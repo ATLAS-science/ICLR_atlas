@@ -10,4 +10,4 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2021, dates: "May 3-7, 2021", place: "online", web: "https://iclr.cc/virtual/2021/workshop/2129", program: "robustml2021.txt", checked: true, host: iclr}
+- {n: 1, year: 2021, dates: "May 3-7, 2021", place: "online", web: "https://iclr.cc/virtual/2021/workshop/2129", program: "robustreal2021.txt", checked: true, host: iclr}

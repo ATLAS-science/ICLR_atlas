@@ -1,12 +1,12 @@
 # Settings of the RobustML atlas. It has no repository of its own: it lives in
-# the folder robustml/ of this conference atlas, and its page is docs/robustml/
-# (build: ATLAS_SUB=robustml). Made by tools/import_workshops.py.
-id: robustml
+# the folder robustreal/ of this conference atlas, and its page is docs/robustreal/
+# (build: ATLAS_SUB=robustreal). Made by tools/import_workshops.py.
+id: robustreal
 short: "RobustML"
 name: "Robust and Reliable Machine Learning in the Real World"
 edition_word: workshop
 repo: https://github.com/ATLAS-science/ICLR_atlas
-site: https://atlas-science.github.io/ICLR_atlas/robustml/
+site: https://atlas-science.github.io/ICLR_atlas/robustreal/
 intro: >-
   Every circle is a person who took part in RobustML (Robust and Reliable Machine Learning in the Real World).
   It is about programs that do not break when the world changes.

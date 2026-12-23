@@ -95,7 +95,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Reasoning and Planning for LLMs](https://atlas-science.github.io/ICLR_atlas/llmreason/) | Workshop on Reasoning and Planning for Large Language Models | 2025 | 108 |
 | [Reliable Autonomy](https://atlas-science.github.io/ICLR_atlas/agenticwild/) | Agentic AI in the Wild: From Hallucinations to Reliable Autonomy | 2026 | 65 |
 | [RLGM](https://atlas-science.github.io/ICLR_atlas/rlgm/) | Representation Learning on Graphs and Manifolds | 2019 | 50 |
-| [RobustML](https://atlas-science.github.io/ICLR_atlas/robustml/) | Robust and Reliable Machine Learning in the Real World | 2021 | 5 |
+| [RobustML](https://atlas-science.github.io/ICLR_atlas/robustreal/) | Robust and Reliable Machine Learning in the Real World | 2021 | 5 |
 | [RRL](https://atlas-science.github.io/ICLR_atlas/rrl/) | Reincarnating Reinforcement Learning | 2023 | 39 |
 | [RSI](https://atlas-science.github.io/ICLR_atlas/rsi/) | AI with Recursive Self-Improvement | 2026 | 113 |
 | [RTML](https://atlas-science.github.io/ICLR_atlas/rtml/) | Trustworthy and Reliable Large-Scale Machine Learning Models | 2023 | 0 |

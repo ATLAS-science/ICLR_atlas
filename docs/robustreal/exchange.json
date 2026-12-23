@@ -2,12 +2,12 @@
  "format": "conference-atlas-exchange",
  "version": 1,
  "conference": {
-  "id": "robustml",
+  "id": "robustreal",
   "short": "RobustML",
   "name": "Robust and Reliable Machine Learning in the Real World",
   "edition_word": "workshop",
   "repo": "https://github.com/ATLAS-science/ICLR_atlas",
-  "site": "https://atlas-science.github.io/ICLR_atlas/robustml/"
+  "site": "https://atlas-science.github.io/ICLR_atlas/robustreal/"
  },
  "editions": [
   {
@@ -370,7 +370,7 @@
  ],
  "items": [
   {
-   "id": "robustml2021:000",
+   "id": "robustreal2021:000",
    "edition": 1,
    "year": 2021,
    "kind": "paper",
@@ -396,7 +396,7 @@
    ]
   },
   {
-   "id": "robustml2021:001",
+   "id": "robustreal2021:001",
    "edition": 1,
    "year": 2021,
    "kind": "paper",
@@ -414,7 +414,7 @@
    ]
   },
   {
-   "id": "robustml2021:002",
+   "id": "robustreal2021:002",
    "edition": 1,
    "year": 2021,
    "kind": "paper",
@@ -436,7 +436,7 @@
    ]
   },
   {
-   "id": "robustml2021:003",
+   "id": "robustreal2021:003",
    "edition": 1,
    "year": 2021,
    "kind": "paper",
@@ -454,7 +454,7 @@
    ]
   },
   {
-   "id": "robustml2021:004",
+   "id": "robustreal2021:004",
    "edition": 1,
    "year": 2021,
    "kind": "paper",
@@ -480,7 +480,7 @@
    ]
   },
   {
-   "id": "robustml2021:005",
+   "id": "robustreal2021:005",
    "edition": 1,
    "year": 2021,
    "kind": "session",
@@ -489,7 +489,7 @@
    "people": []
   },
   {
-   "id": "robustml2021:006",
+   "id": "robustreal2021:006",
    "edition": 1,
    "year": 2021,
    "kind": "talk",
@@ -503,7 +503,7 @@
    ]
   },
   {
-   "id": "robustml2021:007",
+   "id": "robustreal2021:007",
    "edition": 1,
    "year": 2021,
    "kind": "talk",
@@ -517,7 +517,7 @@
    ]
   },
   {
-   "id": "robustml2021:008",
+   "id": "robustreal2021:008",
    "edition": 1,
    "year": 2021,
    "kind": "talk",
@@ -531,7 +531,7 @@
    ]
   },
   {
-   "id": "robustml2021:009",
+   "id": "robustreal2021:009",
    "edition": 1,
    "year": 2021,
    "kind": "talk",
@@ -545,7 +545,7 @@
    ]
   },
   {
-   "id": "robustml2021:010",
+   "id": "robustreal2021:010",
    "edition": 1,
    "year": 2021,
    "kind": "talk",
@@ -559,7 +559,7 @@
    ]
   },
   {
-   "id": "robustml2021:011",
+   "id": "robustreal2021:011",
    "edition": 1,
    "year": 2021,
    "kind": "session",
@@ -568,7 +568,7 @@
    "people": []
   },
   {
-   "id": "robustml2021:012",
+   "id": "robustreal2021:012",
    "edition": 1,
    "year": 2021,
    "kind": "talk",

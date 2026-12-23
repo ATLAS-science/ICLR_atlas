@@ -866,17 +866,17 @@ iclr	2021	rai	invited	Talk	Moritz Hardt#26/4683		https://iclr.cc/virtual/2021/wo
 iclr	2021	rai	invited	Talk	Priya Donti#198/0500		https://iclr.cc/virtual/2021/workshop/2132
 iclr	2021	rai	invited	Talk	Finale Doshi-Velez#64/7056		https://iclr.cc/virtual/2021/workshop/2132
 iclr	2021	rai	organizer	Organizing committee	Ahmad Beirami#41/9367;Emily Black#197/2977;Krishna Gummadi#g/PKrishnaGummadi;Hoda Heidari#07/9377;Baharan Mirzasoleiman#52/10075;Meisam Razaviyayn#43/8577;Joshua Williams#68/3445-1		https://iclr.cc/virtual/2021/workshop/2132
-iclr	2021	robustml	paper	On the Benefits of Defining Vicinal Distributions in Latent Space	Puneet Mangla#245/9037;Vedant Singh#197/3332;Shreyas Jayant Havaldar#260/7163;Vineeth Balasubramanian#88/4691		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	paper	Neural Lower Bounds for Verification	Florian Jaeckle#218/7511;M. Pawan Kumar#45/2527		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	paper	Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks	Curtis G. Northcutt#159/3632;Anish Athalye#203/8790;Jonas Mueller#178/3250		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	paper	A Causal Lens for Controllable Text Generation	Zhiting Hu#134/4031;Li Erran Li#l/ErranLLi		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	paper	On Calibration and Out-of-Domain Generalization	Yoav Wald#165/8048;Amir Feder#214/3604;Daniel Greenfeld#207/7678;Uri Shalit#87/7049		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	talk	AI in the Open World: Discovering Blind Spots of AI	Ece Kamar#36/3834		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	talk	Panda v. Gibbon: Legal Liability for Adversarial ML Attacks	Kendra Albert#228/8199		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	talk	Self-training Algorithms and Analyses for Unsupervised Domain Adaptation	Percy Liang#04/1701		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	talk	Talk	Ruoxi Jia#147/5355-1		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	talk	Secure Learning in Adversarial Environments with Knowledge Inference	Bo Li#50/3402-26		https://iclr.cc/virtual/2021/workshop/2129
-iclr	2021	robustml	organizer	Organizing committee	Di Jin#;Eric Wong#64/1811-1;Yonatan Belinkov#136/8705;Kai-Wei Chang#18/2428-1;Zhijing Jin#229/4267-1;Yanjun Qi#81/3848;Aditi Raghunathan#166/1409;Tristan Naumann#148/5539;Mohit Bansal#32/5243		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	paper	On the Benefits of Defining Vicinal Distributions in Latent Space	Puneet Mangla#245/9037;Vedant Singh#197/3332;Shreyas Jayant Havaldar#260/7163;Vineeth Balasubramanian#88/4691		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	paper	Neural Lower Bounds for Verification	Florian Jaeckle#218/7511;M. Pawan Kumar#45/2527		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	paper	Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks	Curtis G. Northcutt#159/3632;Anish Athalye#203/8790;Jonas Mueller#178/3250		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	paper	A Causal Lens for Controllable Text Generation	Zhiting Hu#134/4031;Li Erran Li#l/ErranLLi		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	paper	On Calibration and Out-of-Domain Generalization	Yoav Wald#165/8048;Amir Feder#214/3604;Daniel Greenfeld#207/7678;Uri Shalit#87/7049		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	talk	AI in the Open World: Discovering Blind Spots of AI	Ece Kamar#36/3834		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	talk	Panda v. Gibbon: Legal Liability for Adversarial ML Attacks	Kendra Albert#228/8199		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	talk	Self-training Algorithms and Analyses for Unsupervised Domain Adaptation	Percy Liang#04/1701		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	talk	Talk	Ruoxi Jia#147/5355-1		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	talk	Secure Learning in Adversarial Environments with Knowledge Inference	Bo Li#50/3402-26		https://iclr.cc/virtual/2021/workshop/2129
+iclr	2021	robustreal	organizer	Organizing committee	Di Jin#;Eric Wong#64/1811-1;Yonatan Belinkov#136/8705;Kai-Wei Chang#18/2428-1;Zhijing Jin#229/4267-1;Yanjun Qi#81/3848;Aditi Raghunathan#166/1409;Tristan Naumann#148/5539;Mohit Bansal#32/5243		https://iclr.cc/virtual/2021/workshop/2129
 iclr	2021	s2dolad	paper	On Adversarial Robustness: A Neural Architecture Search perspective	Chaitanya Devaguptapu#241/7071;Devansh Agarwal#267/3997;Gaurav Mittal#98/6246;Pulkit Gopalani#307/8295;Vineeth N. Balasubramanian#88/4691		https://iclr.cc/virtual/2021/workshop/2139
 iclr	2021	s2dolad	paper	Submodular Mutual Information for Targeted Data Subset Selection	Suraj Kothawade#220/3896;Vishal Kaushal#171/3568;Ganesh Ramakrishnan#r/GaneshRamakrishnan;Jeff A. Bilmes#b/JeffABilmes;Rishabh K. Iyer#37/10544		https://iclr.cc/virtual/2021/workshop/2139
 iclr	2021	s2dolad	paper	Deep Kernels with Probabilistic Embeddings for Small-Data Learning	Ankur Mallick#180/2636;Chaitanya Dwivedi#235/1626;Bhavya Kailkhura#132/8938;Gauri Joshi#119/3872;Thomas Yong-Jin Han#281/8807		https://iclr.cc/virtual/2021/workshop/2139
