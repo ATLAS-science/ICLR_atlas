@@ -1,0 +1,181 @@
+{
+ "year": 2013,
+ "source": "https://iclr.cc/archive/2013/program-details/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Oral session, May 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Recent Applications of Deep Boltzmann Machines",
+     "authors": [
+      "Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Discrete Restricted Boltzmann Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature grouping from spatially constrained multiplicative interaction",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Learning Compositional Models",
+     "authors": [
+      "Alan Yuille {Alan Yuille Dblpefaxeefe}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Learning of Domain-invariant Image Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Indoor Semantic Segmentation using depth information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Neural Representation Benchmark and its Evaluation on Brain and Machine",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral session, May 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Deep Learning of Recursive Structure: Grammar Induction",
+     "authors": [
+      "Jason Eisner {Jason Eisner Dblpdhxdcgd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Learning in Deep Neural Networks - A Study on Speech Recognition Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Barnes-Hut-SNE",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Submodularity and Big Data",
+     "authors": [
+      "Jeff Bilmes {Jeff A. Bilmes Dblpbxjeffabilmes}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Nested HDP for Hierarchical Topic Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Affinity Weighted Embedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Big Neural Networks Waste Capacity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Shot Learning Through Cross-Modal Transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Why Size Matters: Feature Coding as Nystrom Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Training Deep Boltzmann Machines for Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Learning for Detecting Robotic Grasps",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral session, May 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Herded Gibbs Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information Theoretic Learning with Infinitely Divisible Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regularized Auto-Encoders Estimate Local Statistics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Recurrent Sparse Auto-Encoders",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Austerity in MCMC-Land: Cutting the Computational Budget",
+     "authors": [
+      "Max Welling {Max Welling Dblpbgxccig}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Complexity of Representation and Inference in Compositional Models with Part Sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Pooling for Regularization of Deep Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge Matters: Importance of Prior Information for Optimization",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Drednets",
+     "authors": [
+      "Geoffrey Hinton {Geoffrey E. Hinton Dblpbaxdcei}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbaxdcei": "10/3248",
+  "Dblpbgxccig": "16/2286",
+  "Dblpbxjeffabilmes": "b/JeffABilmes",
+  "Dblpdhxdcgd": "37/3263",
+  "Dblpefaxeefe": "450/4454",
+  "Dblpgcxfiie": "62/5884"
+ }
+}

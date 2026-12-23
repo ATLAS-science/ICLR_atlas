@@ -1,0 +1,16 @@
+# All ICLR conferences. n = the number of the conference: ICLR 2013 was the first, and it is held every year.
+# Dates and places: the dblp records of the proceedings and https://iclr.cc/.
+- {n: 1, year: 2013, dates: "May 2-4, 2013", place: "Scottsdale, AZ, USA", web: "https://iclr.cc/archive/www/2013.html", program: "iclr2013.txt", checked: true}
+- {n: 2, year: 2014, dates: "April 14-16, 2014", place: "Banff, Canada", web: "https://iclr.cc/archive/www/2014.html", program: "iclr2014.txt", checked: true}
+- {n: 3, year: 2015, dates: "May 7-9, 2015", place: "San Diego, CA, USA", web: "https://iclr.cc/archive/www/2015.html", program: "iclr2015.txt", checked: true}
+- {n: 4, year: 2016, dates: "May 2-4, 2016", place: "San Juan, Puerto Rico", web: "https://iclr.cc/archive/www/2016.html", program: "iclr2016.txt", checked: true}
+- {n: 5, year: 2017, dates: "April 24-26, 2017", place: "Toulon, France", web: "https://iclr.cc/archive/www/2017.html", program: "iclr2017.txt", checked: true}
+- {n: 6, year: 2018, dates: "April 30 - May 3, 2018", place: "Vancouver, Canada", web: "https://iclr.cc/Conferences/2018", program: "iclr2018.txt", checked: true}
+- {n: 7, year: 2019, dates: "May 6-9, 2019", place: "New Orleans, LA, USA", web: "https://iclr.cc/Conferences/2019", program: "iclr2019.txt", checked: true}
+- {n: 8, year: 2020, dates: "April 26 - May 1, 2020", place: "online (planned in Addis Ababa, Ethiopia)", web: "https://iclr.cc/Conferences/2020", program: "iclr2020.txt", checked: true}
+- {n: 9, year: 2021, dates: "May 3-7, 2021", place: "online", web: "https://iclr.cc/Conferences/2021", program: "iclr2021.txt", checked: true}
+- {n: 10, year: 2022, dates: "April 25-29, 2022", place: "online", web: "https://iclr.cc/Conferences/2022", program: "iclr2022.txt", checked: true}
+- {n: 11, year: 2023, dates: "May 1-5, 2023", place: "Kigali, Rwanda", web: "https://iclr.cc/Conferences/2023", program: "iclr2023.txt", checked: true}
+- {n: 12, year: 2024, dates: "May 7-11, 2024", place: "Vienna, Austria", web: "https://iclr.cc/Conferences/2024", program: "iclr2024.txt", checked: true}
+- {n: 13, year: 2025, dates: "April 24-28, 2025", place: "Singapore", web: "https://iclr.cc/Conferences/2025", program: "iclr2025.txt", checked: true}
+- {n: 14, year: 2026, dates: "April 23-27, 2026", place: "Rio de Janeiro, Brazil", web: "https://iclr.cc/Conferences/2026", program: "iclr2026.txt", checked: true}

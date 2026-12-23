@@ -1,0 +1,29 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: iclr                       # short id, lower case; ids of papers start with it ("iclr2025:004")
+short: ICLR
+name: International Conference on Learning Representations
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/ICLR_atlas
+site: https://atlas-science.github.io/ICLR_atlas/
+intro: >-
+  Every circle is a person who took part in ICLR (the International Conference on Learning Representations),
+  one of the largest yearly conferences on machine learning. A "representation" is the way a computer describes a thing
+  to itself. For example, a photo is millions of coloured points, but a network can learn to describe it in a few numbers:
+  "there are ears, whiskers and a tail". With such a description it is easy to say "a cat". ICLR began in 2013 with
+  55 works and grew to more than 5,000 a year.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at ICLR, or who gave a talk or chaired a session there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the session chairs of 2013-2016, 2018, 2019, 2023 and 2026 (the programmes do not name them).
+talks_note: >-
+  Journal papers, invited talks, panels and session chairs are shown with a label
+  and counted apart from the papers; choose what to see in the list “Show”.
+# the kind of a paper that the words of its title would name wrongly
+kinds:
+  paper: ["title: ^DeMo: Decoupled Momentum"]

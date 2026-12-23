@@ -1,0 +1,121 @@
+# ICLR 2015
+# source: https://dblp.org/db/conf/iclr/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://iclr.cc/archive/www/2015.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 11 papers of the proceedings placed in their sessions, 6 talks only in the programme, 94 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Multiple Object Recognition with Visual Attention | Jimmy Ba {Jimmy Ba Dblphixjbbh}; Volodymyr Mnih {Volodymyr Mnih Dblpaexbjda}; Koray Kavukcuoglu {Koray Kavukcuoglu Dblpjcxfejh}
+Semantic Image Segmentation with Deep Convolutional Nets and Fully Connected CRFs | Liang-Chieh Chen {Liang-Chieh Chen Dblpbdixceed}; George Papandreou {George Papandreou Dblphjxgdc}; Iasonas Kokkinos {Iasonas Kokkinos Dblpcbxejcc}; Kevin Murphy {Kevin Murphy Dblpcgxcfjj}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+Transformation Properties of Learned Visual Representations | Taco S. Cohen {Taco Cohen Dblpbecxcjad}; Max Welling {Max Welling Dblpbgxccig}
+Generative Modeling of Convolutional Neural Networks | Jifeng Dai {Jifeng Dai Dblpbexjdjj}; Ying Nian Wu {Ying Nian Wu Dblpbixfgi}
+Scheduled denoising autoencoders | Krzysztof J. Geras {Krzysztof J. Geras Dblpbcexijca}; Charles Sutton {Charles Sutton Dblpfjxfihj}
+Explaining and Harnessing Adversarial Examples | Ian J. Goodfellow {Ian J. Goodfellow Dblpedxhjea}; Jonathon Shlens {Jonathon Shlens Dblpdhxejef}; Christian Szegedy {Christian Szegedy Dblphixbfdh}
+Modeling Compositionality with Multiplicative Recurrent Neural Networks | Ozan Irsoy {Ozan Irsoy Dblpbccxiggi}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Adam: A Method for Stochastic Optimization | Diederik P. Kingma {Diederik P. Kingma Dblpcgxbaefc}; Jimmy Ba {Jimmy Ba Dblphixjbbh}
+Speeding-up Convolutional Neural Networks Using Fine-tuned CP-Decomposition | Vadim Lebedev {Vadim Lebedev Dblpbfgxaafg}; Yaroslav Ganin {Yaroslav Ganin Dblpbehxfddg}; Maksim V. Rakhuba {Maksim V. Rakhuba Dblpbfgxaahf}; Ivan V. Oseledets {Ivan V. Oseledets Dblpfgxhbhf}; Victor S. Lempitsky {Victor S. Lempitsky Dblpbhxjib}
+Joint RNN-Based Greedy Parsing and Word Composition | Joël Legrand {Joël Legrand Dblpbfaxciaf}; Ronan Collobert {Ronan Collobert Dblpadxeadc}
+Move Evaluation in Go Using Deep Convolutional Neural Networks | Chris J. Maddison {Chris J. Maddison Dblpbdjxbdii}; Aja Huang {Aja Huang Dblpbfgxacaj}; Ilya Sutskever {Ilya Sutskever Dblpgaxfchg}; David Silver {David Silver Dblpdexdgab}
+Zero-bias autoencoders and the benefits of co-adapting features | Roland Memisevic {Roland Memisevic Dblpjixefai}; Kishore Reddy Konda {Kishore Reddy Konda Dblpfbxbbafc}; David Krueger {David Krueger Dblpbecxcheb}
+Deep Narrow Boltzmann Machines are Universal Approximators | Guido Montúfar {Guido Montúfar Dblpehxjehd}
+Automatic Discovery and Optimization of Parts for Image Classification | Sobhan Naderi Parizi {Sobhan Naderi Parizi Dblpddxghgf}; Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}; Pedro F. Felzenszwalb {Pedro F. Felzenszwalb Dblphcxfcjb}
+Techniques for Learning Binary Stochastic Feedforward Neural Networks | Tapani Raiko {Tapani Raiko Dblpfaxghih}; Mathias Berglund {Mathias Berglund Dblpbdgxjdbi}; Guillaume Alain {Guillaume Alain Dblpdjxhagf}; Laurent Dinh {Laurent Dinh Dblpbdbxgibj}
+FitNets: Hints for Thin Deep Nets | Adriana Romero {Adriana Romero Dblpfexbahhb}; Nicolas Ballas {Nicolas Ballas Dblpbcaxjagg}; Samira Ebrahimi Kahou {Samira Ebrahimi Kahou Dblpcaxbbagj}; Antoine Chassang {Antoine Chassang Dblpbffxjijh}; Carlo Gatta {Carlo Gatta Dblpajxcfaa}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Leveraging Monolingual Data for Crosslingual Compositional Word Representations | Hubert Soyer {Hubert Soyer Dblpbdbxgcjb}; Pontus Stenetorp {Pontus Stenetorp Dblpeexidfi}; Akiko Aizawa {Akiko Aizawa Dblpgdxbgaa}
+Understanding Locally Competitive Networks | Rupesh Kumar Srivastava {Rupesh Kumar Srivastava Dblpgjxihhi}; Jonathan Masci {Jonathan Masci Dblpefxjccc}; Faustino J. Gomez {Faustino J. Gomez Dblphdxfdcf}; Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+A Unified Perspective on Multi-Domain and Multi-Task Learning | Yongxin Yang {Yongxin Yang Dblpbfaxecfi}; Timothy M. Hospedales {Timothy M. Hospedales Dblpdcxdfef}
+Embedding Entities and Relations for Learning and Inference in Knowledge Bases | Bishan Yang {Bishan Yang Dblphdxec}; Wen-tau Yih {Wen-tau Yih Dblpahxhbcj}; Xiaodong He {Xiaodong He Dblpadxdjcdyb}; Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}; Li Deng {Li Deng Dblpdbxbjheyb}
+@track paper Workshop Track
+Learning Activation Functions to Improve Deep Neural Networks | Forest Agostinelli {Forest Agostinelli Dblpbdjxbdji}; Matthew D. Hoffman {Matthew D. Hoffman Dblpahxeedd}; Peter J. Sadowski {Peter J. Sadowski Dblpbdjxbdaf}; Pierre Baldi {Pierre Baldi Dblpfexbfge}
+Learning Non-deterministic Representations with Energy-based Ensembles | Maruan Al-Shedivat {Maruan Al-Shedivat Dblpbejxbchd}; Emre Neftci {Emre Neftci Dblpgcxfcid}; Gert Cauwenberghs {Gert Cauwenberghs Dblpefxbiee}
+Diverse Embedding Neural Network Language Models | Kartik Audhkhasi {Kartik Audhkhasi Dblpaexiaff}; Abhinav Sethy {Abhinav Sethy Dblpbcxcied}; Bhuvana Ramabhadran {Bhuvana Ramabhadran Dblpdjxbiej}
+Hot Swapping for Online Adaptation of Optimization Hyperparameters | Kevin Bache {Kevin Bache Dblpbdexdjjh}; Dennis DeCoste {Dennis DeCoste Dblpgaxdieg}; Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}
+Restricted Boltzmann Machine for Classification with Hierarchical Correlated Prior | Gang Chen {Gang Chen Dblpghxgdidydc}; Sargur N. Srihari {Sargur N. Srihari Dblpsxsargurnsrihari}
+Learning Deep Structured Models | Liang-Chieh Chen {Liang-Chieh Chen Dblpbdixceed}; Alexander G. Schwing {Alexander G. Schwing Dblphjxjhhf}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+Discovering Hidden Factors of Variation in Deep Networks | Brian Cheung {Brian Cheung Dblpdexhejd}; Jesse A. Livezey {Jesse A. Livezey Dblpbffxjhdi}; Arjun K. Bansal {Arjun K. Bansal Dblpbffxjhjf}; Bruno A. Olshausen {Bruno A. Olshausen Dblpdaxdigj}
+Representation Learning for cold-start recommendation | Gabriella Contardo {Gabriella Contardo Dblpbdjxaifj}; Ludovic Denoyer {Ludovic Denoyer Dblpfexfffb}; Thierry Artières {Thierry Artières Dblphdxehgh}
+Low precision arithmetic for deep learning | Matthieu Courbariaux {Matthieu Courbariaux Dblpbffxjica}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Jean-Pierre David {Jean-Pierre David Dblpibxbha}
+Theano-based Large-Scale Visual Recognition with Multiple GPUs | Weiguang Ding {Weiguang Ding Dblpbehxejcd}; Ruoyan Wang {Ruoyan Wang Dblpbffxjijf}; Fei Mao {Fei Mao Dblpiixcece}; Graham W. Taylor {Graham W. Taylor Dblpbhxbgdd}
+NICE: Non-linear Independent Components Estimation | Laurent Dinh {Laurent Dinh Dblpbdbxgibj}; David Krueger {David Krueger Dblpbecxcheb}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Improving zero-shot learning by mitigating the hubness problem | Georgiana Dinu {Georgiana Dinu Dblpebxbbji}; Marco Baroni {Marco Baroni Dblpibxdiii}
+Variational Recurrent Auto-Encoders | Otto Fabius {Otto Fabius Dblpbffxjjih}; Joost R. van Amersfoort {Joost R. van Amersfoort Dblpbffxjidh}; Diederik P. Kingma {Diederik P. Kingma Dblpcgxbaefc}
+Learning Compact Convolutional Neural Networks with Nested Dropout | Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Lisa Anne Hendricks {Lisa Anne Hendricks Dblpbfexgdfj}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+Incorporating Both Distributional and Relational Semantics in Word Representations | Daniel Fried {Daniel Fried Dblpbbhxeiae}; Kevin Duh {Kevin Duh Dblpfixdcbh}
+On the Stability of Deep Networks | Raja Giryes {Raja Giryes Dblpfaxhjji}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}; Alexander M. Bronstein {Alexander M. Bronstein Dblphhxdbji}
+Compact Part-Based Image Representations: Extremal Competition and Overgeneralization | Marc Goessling {Marc Goessling Dblpbffxjjbe}; Yali Amit {Yali Amit Dblpbhxfgjc}
+Stochastic Descent Analysis of Representation Learning Algorithms | Richard M. Golden {Richard M. Golden Dblpibxfhcf}
+On distinguishability criteria for estimating generative models | Ian J. Goodfellow {Ian J. Goodfellow Dblpedxhjea}
+Unsupervised Feature Learning from Temporal Data | Ross Goroshin {Ross Goroshin Dblpjbxicaa}; Joan Bruna {Joan Bruna Dblpeexihhg}; Jonathan Tompson {Jonathan Tompson Dblpbdjxahgj}; David Eigen {David Eigen Dblpbbhxehhh}; Yann LeCun {Yann LeCun Dblplxyannlecun}
+Towards Deep Neural Network Architectures Robust to Adversarial Examples | Shixiang Gu {Shixiang Gu Dblpbcbxaffa}; Luca Rigazio {Luca Rigazio Dblpfhxbeac}
+Classifier with Hierarchical Topographical Maps as Internal Representation | Pitoyo Hartono {Pitoyo Hartono Dblpigxdeah}; Paul Hollensen {Paul Hollensen Dblpbfaxcieb}; Thomas Trappenberg {Thomas Trappenberg Dblptxthomastrappenberg}
+Embedding Word Similarity with Neural Machine Translation | Felix Hill {Felix Hill Dblpbbgxafaj}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}; Sébastien Jean {Sébastien Jean Dblphfxecad}; Coline Devin {Coline Devin Dblpbfdxbjhg}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Deep metric learning using Triplet network | Elad Hoffer {Elad Hoffer Dblpbfgxabdf}; Nir Ailon {Nir Ailon Dblpigxgdch}
+Pixel-wise Deep Learning for Contour Detection | Jyh-Jing Hwang {Jyh-Jing Hwang Dblpbfgxacdj}; Tyng-Luh Liu {Tyng-Luh Liu Dblpgixcdgi}
+Understanding Minimum Probability Flow for RBMs Under Various Kinds of Dynamics | Daniel Jiwoong Im {Daniel Jiwoong Im Dblpbffxjihf}; Ethan Buchman {Ethan Buchman Dblpbfgxaaji}; Graham W. Taylor {Graham W. Taylor Dblpbhxbgdd}
+Score Function Features for Discriminative Learning | Majid Janzamin {Majid Janzamin Dblpjdxiddc}; Hanie Sedghi {Hanie Sedghi Dblpggxiddc}; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+Entity-Augmented Distributional Semantics for Discourse Relations | Yangfeng Ji {Yangfeng Ji Dblpjexidcd}; Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}
+Flattened Convolutional Neural Networks for Feedforward Acceleration | Jonghoon Jin {Jonghoon Jin Dblpbbjxejea}; Aysegul Dundar {Aysegul Dundar Dblpbbjxeiff}; Eugenio Culurciello {Eugenio Culurciello Dblpjjxfjib}
+Gradual Training Method for Denoising Auto Encoders | Alexander Kalmanovich {Alexander Kalmanovich Dblpbffxjjfi}; Gal Chechik {Gal Chechik Dblpcxgalchechik}
+Permutohedral Lattice CNNs | Martin Kiefel {Martin Kiefel Dblpfaxjbid}; Varun Jampani {Varun Jampani Dblpbcexchif}; Peter V. Gehler {Peter Vincent Gehler Dblphixbfac}
+Deep Gaze I: Boosting Saliency Prediction with Feature Maps Trained on ImageNet | Matthias Kümmerer {Matthias Kümmerer Dblpbfbxgcjb}; Lucas Theis {Lucas Theis Dblpcixihhc}; Matthias Bethge {Matthias Bethge Dblphhxdaaf}
+N-gram-Based Low-Dimensional Representation for Document Classification | Rémi Lebret {Rémi Lebret Dblpbdjxbadg}; Ronan Collobert {Ronan Collobert Dblpadxeadc}
+Simple Image Description Generator via a Linear Phrase-Based Approach | Rémi Lebret {Rémi Lebret Dblpbdjxbadg}; Pedro H. O. Pinheiro {Pedro H. O. Pinheiro Dblpbdbxggaj}; Ronan Collobert {Ronan Collobert Dblpadxeadc}
+Target Propagation | Dong-Hyun Lee {Dong-Hyun Lee Dblpjdxdbc}; Saizheng Zhang {Saizheng Zhang Dblpbdgxjdec}; Antoine Biard {Antoine Biard Dblpbfgxaaaj}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Purine: A bi-graph based deep learning framework | Min Lin {Min Lin Dblphdxbgif}; Shuo Li {Shuo Li Dblpejxfjf}; Xuan Luo {Xuan Luo Dblpjjxfgbi}; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan}
+Tailoring Word Embeddings for Bilexical Predictions: An Experimental Comparison | Pranava Swaroop Madhyastha {Pranava Swaroop Madhyastha Dblpbfbxifab}; Xavier Carreras {Xavier Carreras Dblpegxebdb}; Ariadna Quattoni {Ariadna Quattoni Dblphhxdiji}
+Ensemble of Generative and Discriminative Techniques for Sentiment Analysis of Movie Reviews | Grégoire Mesnil {Grégoire Mesnil Dblpahxjfaj}; Tomás Mikolov {Tomás Mikolov Dblpefxiaff}; Marc'Aurelio Ranzato {Marc'Aurelio Ranzato Dblpcixbhdc}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Learning Longer Memory in Recurrent Neural Networks | Tomás Mikolov {Tomás Mikolov Dblpefxiaff}; Armand Joulin {Armand Joulin Dblpgixigfd}; Sumit Chopra {Sumit Chopra Dblpgixegib}; Michaël Mathieu {Michaël Mathieu Dblpehxjfaj}; Marc'Aurelio Ranzato {Marc'Aurelio Ranzato Dblpcixbhdc}
+Fast Label Embeddings for Extremely Large Output Spaces | Paul Mineiro {Paul Mineiro Dblpdfxfgbd}; Nikos Karampatziakis {Nikos Karampatziakis Dblpjbxihhe}
+On the Importance of a Hierarchy for Learning Continuous Vector Representations of a Label Space | Jinseok Nam {Jinseok Nam Dblpbchxacfh}; Johannes Fürnkranz {Johannes Fürnkranz Dblpfxjohannesfurnkranz}
+In Search of the Real Inductive Bias: On the Role of Implicit Regularization in Deep Learning | Behnam Neyshabur {Behnam Neyshabur Dblpbdbxjiji}; Ryota Tomioka {Ryota Tomioka Dblpfaxcjef}; Nathan Srebro {Nathan Srebro Dblpfaxdgdd}
+Algorithmic Robustness for Semi-Supervised (ε, γ, τ)-Good Metric Learning | Maria-Irina Nicolae {Maria-Irina Nicolae Dblpbfgxabgh}; Marc Sebban {Marc Sebban Dblpsxmarcsebban}; Amaury Habrard {Amaury Habrard Dblpccxccjh}; Éric Gaussier {Éric Gaussier Dblphgxdaj}; Massih-Reza Amini {Massih-Reza Amini Dblpjjxggg}
+An Analysis of Unsupervised Pre-training in Light of Recent Advances | Tom Le Paine {Tom Le Paine Dblpbffxjjec}; Pooya Khorrami {Pooya Khorrami Dblpbefxiage}; Wei Han {Wei Han Dblpicxbjbbyc}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Learning linearly separable features for speech recognition using convolutional neural networks | Dimitri Palaz {Dimitri Palaz Dblpehxbagjj}; Mathew Magimai-Doss {Mathew Magimai-Doss Dblphgxdhci}; Ronan Collobert {Ronan Collobert Dblpadxeadc}
+Fully Convolutional Multi-Class Multiple Instance Learning | Deepak Pathak {Deepak Pathak Dblpbffxjiga}; Evan Shelhamer {Evan Shelhamer Dblpbfaxgfeb}; Jonathan Long {Jonathan Long Dblpaexbaddf}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+A Group Theoretic Perspective on Unsupervised Deep Learning | Arnab Paul {Arnab Paul Dblphfxegii}; Suresh Venkatasubramanian {Suresh Venkatasubramanian Dblpbcxeggc}
+What Do Deep CNNs Learn About Objects? | Xingchao Peng {Xingchao Peng Dblpbfgxacci}; Baochen Sun {Baochen Sun Dblpbcaxfedb}; Karim Ali {Karim Ali Dblpccxhchbyc}; Kate Saenko {Kate Saenko Dblpiixchfe}
+Parallel training of Deep Neural Networks with Natural Gradient and Parameter Averaging | Daniel Povey {Daniel Povey Dblpdfxeehi}; Xiaohui Zhang {Xiaohui Zhang Dblpffxbddcyh}; Sanjeev Khudanpur {Sanjeev Khudanpur Dblphhxejbj}
+A Generative Model for Deep Convolutional Learning | Yunchen Pu {Yunchen Pu Dblpbchxdaij}; Xin Yuan {Xin Yuan Dblphixhbdyc}; Lawrence Carin {Lawrence Carin Dblpcdxcbgi}
+Random Forests Can Hash | Qiang Qiu {Qiang Qiu Dblpjhxdgayb}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}; Alexander M. Bronstein {Alexander M. Bronstein Dblphhxdbji}
+Representation using the Weyl Transform | Qiang Qiu {Qiang Qiu Dblpjhxdgayb}; Andrew Thompson {Andrew Thompson Dblpgaxiadi}; A. Robert Calderbank {A. Robert Calderbank Dblpcxarobertcalderbank}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}
+Denoising autoencoder with modulated lateral connections learns invariant representations of natural images | Antti Rasmus {Antti Rasmus Dblpiixcihi}; Tapani Raiko {Tapani Raiko Dblpfaxghih}; Harri Valpola {Harri Valpola Dblpvxhvalpola}
+Visual Instance Retrieval with Deep Convolutional Networks | Ali Sharif Razavian {Ali Sharif Razavian Dblpbedxhdeg}; Josephine Sullivan {Josephine Sullivan Dblpdcxdghb}; Atsuto Maki {Atsuto Maki Dblpdgxfeda}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+Training Deep Neural Networks on Noisy Labels with Bootstrapping | Scott E. Reed {Scott E. Reed Dblpbhixcigb}; Honglak Lee {Honglak Lee Dblpfixcfgc}; Dragomir Anguelov {Dragomir Anguelov Dblpaxdragomiranguelov}; Christian Szegedy {Christian Szegedy Dblphixbfdh}; Dumitru Erhan {Dumitru Erhan Dblpjhxcjbe}; Andrew Rabinovich {Andrew Rabinovich Dblpibxebjd}
+Generative Class-conditional Autoencoders | Jan Rudy {Jan Rudy Dblpbfgxadba}; Graham W. Taylor {Graham W. Taylor Dblpbhxbgdd}
+Explorations on high dimensional landscapes | Levent Sagun {Levent Sagun Dblpbffxjigg}; V. Ugur Güney {V. Ugur Güney Dblpbcbxdebd}; Yann LeCun {Yann LeCun Dblplxyannlecun}
+Provable Methods for Training Neural Networks with Sparse Connectivity | Hanie Sedghi {Hanie Sedghi Dblpggxiddc}; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+Attention for Fine-Grained Categorization | Pierre Sermanet {Pierre Sermanet Dblpcixgefh}; Andrea Frome {Andrea Frome Dblpiexcecg}; Esteban Real {Esteban Real Dblpbfgxaaic}
+Visual Scene Representations: Sufficiency, Minimality, Invariance and Deep Approximations | Stefano Soatto {Stefano Soatto Dblpaixbcgc}; Alessandro Chiuso {Alessandro Chiuso Dblphjxefbf}
+Visual Scene Representations: Scaling and Occlusion in Convolutional Architectures | Stefano Soatto {Stefano Soatto Dblpaixbcgc}; Jingming Dong {Jingming Dong Dblpbdhxiaeg}; Nikolaos Karianakis {Nikolaos Karianakis Dblpbffxjjhe}
+Audio Source Separation with Discriminative Scattering Networks | Pablo Sprechmann {Pablo Sprechmann Dblphcxebah}; Joan Bruna {Joan Bruna Dblpeexihhg}; Yann LeCun {Yann LeCun Dblplxyannlecun}
+Striving for Simplicity: The All Convolutional Net | Jost Tobias Springenberg {Jost Tobias Springenberg Dblpbbgxgfbh}; Alexey Dosovitskiy {Alexey Dosovitskiy Dblpbdfxejfg}; Thomas Brox {Thomas Brox Dblpjhxefig}; Martin A. Riedmiller {Martin A. Riedmiller Dblprxmartinariedmiller}
+Learning from Noisy Labels with Deep Neural Networks | Sainbayar Sukhbaatar {Sainbayar Sukhbaatar Dblpfgxbaffa}; Rob Fergus {Rob Fergus Dblphhxdhgd}
+Weakly Supervised Multi-Embeddings Learning of Acoustic Models | Gabriel Synnaeve {Gabriel Synnaeve Dblpgfxihhe}; Emmanuel Dupoux {Emmanuel Dupoux Dblpebxibga}
+Inducing Semantic Representation from Text by Jointly Predicting and Factorizing Relations | Ivan Titov {Ivan Titov Dblpaixfdjbyb}; Ehsan Khoddam {Ehsan Khoddam Dblpbffxjief}
+Example Selection For Dictionary Learning | Tomoki Tsuchida {Tomoki Tsuchida Dblpbfgxacgg}; Garrison W. Cottrell {Garrison W. Cottrell Dblpcxgwcottrell}
+Deep Networks With Large Output Spaces | Sudheendra Vijayanarasimhan {Sudheendra Vijayanarasimhan Dblpaaxbjdj}; Jonathon Shlens {Jonathon Shlens Dblpdhxejef}; Rajat Monga {Rajat Monga Dblpjjxbaggj}; Jay Yagnik {Jay Yagnik Dblpibxdagc}
+Efficient Exact Gradient Update for training Deep Networks with Very Large Sparse Targets | Pascal Vincent {Pascal Vincent Dblpedxigb}
+Real-World Font Recognition Using Deep Network and Domain Adaptation | Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}; Jianchao Yang {Jianchao Yang Dblpjgxdidf}; Hailin Jin {Hailin Jin Dblphixbac}; Eli Shechtman {Eli Shechtman Dblpfaxbjbi}; Aseem Agarwala {Aseem Agarwala Dblpjbxci}; Jonathan Brandt {Jonathan Brandt Dblpadxi}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Self-informed neural network structure learning | David Warde-Farley {David Warde-Farley Dblphbxjecb}; Andrew Rabinovich {Andrew Rabinovich Dblpibxebjd}; Dragomir Anguelov {Dragomir Anguelov Dblpaxdragomiranguelov}
+Unsupervised Domain Adaptation with Feature Embeddings | Yi Yang {Yi Yang Dblpddxeifeydi}; Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}
+Deep learning with Elastic Averaging SGD | Sixin Zhang {Sixin Zhang Dblpbbgxdaae}; Anna Choromanska {Anna Choromanska Dblpffxbbdfc}; Yann LeCun {Yann LeCun Dblplxyannlecun}
+Predictive Encoding of Contextual Relationships for Perceptual Inference, Interpolation and Prediction | Mingmin Zhao {Mingmin Zhao Dblpbfaxdcff}; Chengxu Zhuang {Chengxu Zhuang Dblpbfexgdeh}; Yizhou Wang {Yizhou Wang Dblphbxddihyb}; Tai Sing Lee {Tai Sing Lee Dblpcbxebaf}
+@track
+@session Oral session, May 7 | 
+@keynote Artificial Tasks for Artificial Intelligence | Antoine Bordes {Antoine Bordes Dblpejxefhc}
+Word Representations via Gaussian Embedding | Luke Vilnis {Luke Vilnis Dblpbfdxcbff}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Deep Captioning with Multimodal Recurrent Neural Networks (m-RNN) | Junhua Mao {Junhua Mao Dblpbdgxbbbi}; Wei Xu {Wei Xu Dblpdcxbcbdybh}; Yi Yang {Yi Yang Dblpddxeifeyh}; Jiang Wang {Jiang Wang Dblpabxcjjiyb}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+@keynote Deep Reinforcement Learning | David Silver {David Silver Dblpdexdgab}
+Deep Structured Output Learning for Unconstrained Text Recognition | Max Jaderberg {Max Jaderberg Dblpbegxaiaa}; Karen Simonyan {Karen Simonyan Dblphixeha}; Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Very Deep Convolutional Networks for Large-Scale Image Recognition | Karen Simonyan {Karen Simonyan Dblphixeha}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}
+Fast Convolutional Nets With fbfft: A GPU Performance Evaluation | Nicolas Vasilache {Nicolas Vasilache Dblpfcxfhca}; Jeff Johnson {Jeff Johnson Dblpjixgheg}; Michaël Mathieu {Michaël Mathieu Dblpehxjfaj}; Soumith Chintala {Soumith Chintala Dblpfhxiggc}; Serkan Piantino {Serkan Piantino Dblpbfgxaagd}; Yann LeCun {Yann LeCun Dblplxyannlecun}
+@session Oral session, May 8 | 
+@keynote Beyond Representation Learning | Terrence Sejnowski {Terrence Sejnowski Dblpdiaxjcdj}
+Reweighted Wake-Sleep | Jörg Bornschein {Jörg Bornschein Dblpbdxifba}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+The local low-dimensionality of natural images | Olivier J. Hénaff {Olivier J. Hénaff Dblpbfgxaadf}; Johannes Ballé {Johannes Ballé Dblpiexejhd}; Neil C. Rabinowitz {Neil C. Rabinowitz Dblpbfgxacij}; Eero P. Simoncelli {Eero P. Simoncelli Dblpdaxfgae}
+@keynote Learning Latent Programs for Question Answering | Percy Liang {Percy Liang Dblpaexbhab}
+Memory Networks | Jason Weston {Jason Weston Dblpcjxgjhh}; Sumit Chopra {Sumit Chopra Dblpgixegib}; Antoine Bordes {Antoine Bordes Dblpejxefhc}
+Object Detectors Emerge in Deep Scene CNNs | Bolei Zhou {Bolei Zhou Dblpegxiagg}; Aditya Khosla {Aditya Khosla Dblpabxidbf}; Àgata Lapedriza {Àgata Lapedriza Dblpiaxciih}; Aude Oliva {Aude Oliva Dblpjjxffdi}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
+Qualitatively characterizing neural network optimization problems | Ian J. Goodfellow {Ian J. Goodfellow Dblpedxhjea}; Oriol Vinyals {Oriol Vinyals Dblpafxhcg}
+@session Oral session, May 9 | 
+@keynote Algorithms that Learn to Think on their Feet | Hal Daumé III {Hal Daumé III Dblphhxcifg}
+Neural Machine Translation by Jointly Learning to Align and Translate | Dzmitry Bahdanau {Dzmitry Bahdanau Dblpbfbxgfae}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+@session ICLR/AISTATS oral session, May 9 | 
+@keynote The Ebb and Flow of Deep Learning: a Theory of Local Learning | Pierre Baldi {Pierre Baldi Dblpfexbfge}

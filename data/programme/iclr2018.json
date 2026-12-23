@@ -1,0 +1,245 @@
+{
+ "year": 2018,
+ "source": "https://iclr.cc/Conferences/2018/Schedule",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Mon AM Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "What Can Machine Learning Do? Workforce Implications",
+     "authors": [
+      "Erik Brynjolfsson {Erik Brynjolfsson Dblpbxebrynjolfsson}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Spectral Normalization for Generative Adversarial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AmbientGAN: Generative models from lossy measurements",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Progressive Growing of GANs for Improved Quality, Stability, and Variation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Mon PM Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Learning Causal Mechanisms",
+     "authors": [
+      "Bernhard Schoelkopf {Bernhard Schölkopf Dblpjhxbbj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Wasserstein Auto-Encoders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Convergence of Adam and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the insufficiency of existing momentum schemes for Stochastic Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tue AM Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Augmenting Clinical Intellgence with Machine Intelligence",
+     "authors": [
+      "Suchi Saria {Suchi Saria Dblphcxcedd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Represent Programs with Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Sketch Learning for Conditional Program Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing Adversarial Subspaces Using Local Intrinsic Dimensionality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Certifying Some Distributional Robustness with Principled Adversarial Training",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tue PM Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Visual Learning With Unlabeled Video and Look-Around Policies",
+     "authors": [
+      "Kristen Grauman {Kristen Grauman Dblpfhxeffd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting Dilated Convolutional Networks with Mixed Tensor Decompositions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spherical CNNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Shot Visual Imitation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Scale Dense Networks for Resource Efficient Image Classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wed AM Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "From Generative Models to Generative Agents",
+     "authors": [
+      "Koray Kavukcuoglu {Koray Kavukcuoglu Dblpjcxfejh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Training and Inference with Integers in Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ask the Right Questions: Active Question Reformulation with Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emergence of Linguistic Communication from Referential Games with Symbolic and Pixel Input",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wed PM Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Deep Learning with Ensembles of Neocortical Microcircuits",
+     "authors": [
+      "Blake Richards {Blake Aaron Richards Dblphaxbaifa}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Fireside Chat with Daphne Koller",
+     "authors": [
+      "Daphne Koller {Daphne Koller Dblpkxdaphnekoller}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thu AM Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Reproducibility, Reusability, and Robustness in Deep Reinforcement Learning",
+     "authors": [
+      "Joelle Pineau {Joelle Pineau Dblppxjoellepineau}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Deep Mean Field Games for Modeling Large Population Behavior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous Adaptation via Meta-Learning in Nonstationary and Competitive Environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Thu PM Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "A Neural Network Model That Can Reason",
+     "authors": [
+      "Christopher Manning {Christopher D. Manning Dblpmxchristopherdmanning}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Synthetic and Natural Noise Both Break Neural Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Word Importance: Contextual Decomposition to Extract Interactions from LSTMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Breaking the Softmax Bottleneck: A High-Rank RNN Language Model",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxebrynjolfsson": "b/EBrynjolfsson",
+  "Dblpfhxeffd": "57/4553",
+  "Dblphaxbaifa": "70/10850",
+  "Dblphcxcedd": "72/2433",
+  "Dblpjcxfejh": "92/5497",
+  "Dblpjhxbbj": "97/119",
+  "Dblpkxdaphnekoller": "k/DaphneKoller",
+  "Dblpmxchristopherdmanning": "m/ChristopherDManning",
+  "Dblppxjoellepineau": "p/JoellePineau"
+ }
+}
