@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Consent in Crisis: The Rapid Decline of the AI Data Commons,Shayne Longpre; Robert Mahari; Ariel Lee; Campbell Lund; Hamidah Oderinwale; William Brannon; Nayan Saxena; Naana Obeng-Marnu; Tobin South; Cole Hunter; Kevin Klyman; Christopher Klamm; Hailey Schoelkopf; Nikhil Singh; Manuel Cherep; Ahmad Anis; An Dinh; Caroline Chitongo; Da Yin; Damien Sileo; Deividas Mataciunas; Diganta Misra; Emad A. Alghamdi; Enrico Shippole; Jianguo Zhang; Joanna Materzynska; Kun Qian; Kush Tiwary; Lester James V. Miranda; Manan Dey; Minnie Liang; Mohammed Hamdy; Niklas Muennighoff; Seonghyeon Ye; Seungone Kim; Shrestha Mohanty; Vipul Gupta; Vivek Sharma; Vu Minh Chien; Xuhui Zhou; Yizhi Li; Caiming Xiong; Luis Villa; Stella Biderman; Hanlin Li; Daphne Ippolito; Sara Hooker; Jad Kabbara; Sandy Pentland,,,mldpr2025.txt
+1,2025,paper,Ethical Considerations for Responsible Data Curation,Jerone Theodore Alexander Andrews; Dora Zhao; William Thong; Apostolos Modas; Orestis Papakyriakopoulos; Alice Xiang,,,mldpr2025.txt
+1,2025,paper,Rethinking Dataset Pruning From A Generalization Perspective,Furui Xu; Shaobo Wang; Luo Zhongwei; Linfeng Zhang,,,mldpr2025.txt
+1,2025,paper,DRUPI: Dataset Reduction Using Privileged Information,Shaobo Wang; Yantai Yang; Shuaiyu Zhang; Chenghao Sun; Weiya Li; Xuming Hu; Linfeng Zhang,,,mldpr2025.txt
+1,2025,paper,Estimating Contamination via Perplexity: Quantifying Memorisation in Language Model Evaluation,Yucheng Li,,,mldpr2025.txt
+1,2025,paper,A Guide to Misinformation Detection Datasets,Camille Thibault; Jacob-Junqi Tian; Gabrielle Péloquin-Skulski; Taylor Curtis; Florence Laflamme; James Zhou; Yuxiang Guan; Reihaneh Rabbany; Jean-François Godbout; Kellin Pelrine,,,mldpr2025.txt
+1,2025,paper,Unreflected Use of Tabular Data Repositories Can Undermine Research Quality,Andrej Tschalzev; Lennart Purucker; Stefan Lüdtke; Frank Hutter; Christian Bartelt; Heiner Stuckenschmidt,,,mldpr2025.txt
+1,2025,paper,Machine Learners Should Acknowledge the Legal Implications of Large Language Models as Personal Data,Henrik Nolte; Michèle Finck; Kristof Meding,,,mldpr2025.txt
+1,2025,paper,Towards Operationalizing Right to Data Protection,Simra Shahid; Abhinav Java; Chirag Agarwal,,,mldpr2025.txt
+1,2025,paper,Data Curation for Pluralistic Alignment,Dalia Ali; Aysenur Kocak; Michèle Wieland; Dora Zhao; Allison Koenecke; Orestis Papakyriakopoulos,,,mldpr2025.txt
+1,2025,paper,The Landscape of Causal Discovery Data: Grounding Causal Discovery in Real-World Applications,Philippe Brouillard; Chandler Squires; Jonas Wahl; Konrad P Kording; Karen Sachs; Alexandre Drouin; Dhanya Sridhar,,,mldpr2025.txt
+1,2025,paper,AutoML Benchmark with shorter time constraints and early stopping,Israel Jurado; Pieter Gijsbers; Joaquin Vanschoren,,,mldpr2025.txt
+1,2025,paper,Revisiting Multi-Modal LLM Evaluation,Jian Lu; Shikhar Srivastava; Junyu Chen; Robik Shrestha; Manoj Acharya; Kushal Kafle; Christopher Kanan,,,mldpr2025.txt
+1,2025,paper,Tracing Scientific Evolution: A 30-Year Cross-disciplinary Analysis,Yiqiao Jin; Yijia Xiao; Yiyang Wang; Jindong Wang,,,mldpr2025.txt
+1,2025,session,Organizers,,,,mldpr2025.txt
+1,2025,talk,Organizing committee,Rachel Longjohn (organizer); Markelle Roesti (organizer); Meera Desai (organizer); Shivani Kapania (organizer); Maria Antoniak (organizer); Padhraic Smyth (organizer); Sameer Singh (organizer); Joaquin Vanschoren (organizer); Amy Winecoff (organizer); Daniel Katz (organizer),Organizers,,mldpr2025.txt

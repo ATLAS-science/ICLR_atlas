@@ -1,0 +1,36 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:ankur-mallick-dblpbiaxcgdg,Ankur Mallick,,1,0,0,0,0,0,0,2021,2021,2021,4,0,high,one spelling of the name
+name:bhavya-kailkhura-dblpbdcxijdi,Bhavya Kailkhura,,1,0,0,0,0,0,0,2021,2021,2021,4,0,high,one spelling of the name
+name:chaitanya-devaguptapu-dblpcebxhahb,Chaitanya Devaguptapu,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:chaitanya-dwivedi-dblpcdfxbgcg,Chaitanya Dwivedi,,1,0,0,0,0,0,0,2021,2021,2021,4,0,high,one spelling of the name
+name:devansh-agarwal-dblpcghxdjjh,Devansh Agarwal,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:ganesh-ramakrishnan-dblprxganeshramakrishnan,Ganesh Ramakrishnan,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:gaurav-mittal-dblpjixgceg,Gaurav Mittal,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:gauri-joshi-dblpbbjxdihc,Gauri Joshi,,1,0,0,0,0,0,0,2021,2021,2021,4,0,high,one spelling of the name
+name:goutham-ramakrishnan-dblpcdexhjfd,Goutham Ramakrishnan,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:jeff-a-bilmes-dblpbxjeffabilmes,Jeff A. Bilmes,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:pulkit-gopalani-dblpdahxicjf,Pulkit Gopalani,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:rishabh-k-iyer-dblpdhxbafee,Rishabh K. Iyer,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:siddhant-garg-dblpicxiegh,Siddhant Garg,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:suraj-kothawade-dblpccaxdijg,Suraj Kothawade,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:thomas-yong-jin-han-dblpcibxiiah,Thomas Yong-Jin Han,,1,0,0,0,0,0,0,2021,2021,2021,4,0,high,one spelling of the name
+name:varun-thumbe-dblpcfhxhdhj,Varun Thumbe,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:vineeth-n-balasubramanian-dblpiixegjb,Vineeth N. Balasubramanian,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:vishal-kaushal-dblpbhbxdfgi,Vishal Kaushal,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:alex-hanna-dblpcffxeiag,Alex Hanna,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:bartosz-krawczyk-dblpcgxbbahh,Bartosz Krawczyk,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:bharath-hariharan-dblpafxiebc,Bharath Hariharan,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:chia-yi-hsu-dblpcchxcbfe,Chia-Yi Hsu,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:colin-bellinger-dblpecxjehh,Colin Bellinger,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:daniel-j-wu-dblpchfxdhbd,Daniel J Wu,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:dipam-paul-dblpchdxhjdh,Dipam Paul,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:huck-yang-dblpcdaxeabc,Huck Yang,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:hugo-larochelle-dblpigxdigc,Hugo Larochelle,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:mark-thomas,Mark Thomas,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:muhammad-al-digeil-dblpdixhega,Muhammad Al-Digeil,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:nathalie-japkowicz-dblpjxnjapkowicz,Nathalie Japkowicz,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:nimrah-shakeel,Nimrah Shakeel,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:nitesh-chawla-dblpcxniteshvchawla,Nitesh Chawla,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:roberto-corizzo-dblpbejxjbjf,Roberto Corizzo,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:vincent-dumoulin-dblpbddxigag,Vincent Dumoulin,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:zhichun-huang-dblpcehxgabg,Zhichun Huang,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"

@@ -1,0 +1,43 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,How to Merge Multimodal Models Over Time?,Sebastian Dziadzio; Vishaal Udandarao; Karsten Roth; Ameya Prabhu; Zeynep Akata; Samuel Albanie; Matthias Bethge,,,mcdc2025.txt
+1,2025,paper,MoLEx: Mixture of Layer Experts for Finetuning with Sparse Upcycling,Rachel Teo; Tan Nguyen,,,mcdc2025.txt
+1,2025,paper,Exploring Asynchronism in SWARM Parallelism,Yan Zuo; Gil Avraham; Thalaiyasingam Ajanthan; Sameera Ramasinghe; Alexander Long,,,mcdc2025.txt
+1,2025,paper,Soup-of-Experts: Pretraining Specialist Models via Parameters Averaging,Pierre Ablin; Angelos Katharopoulos; Skyler Seto; David Grangier,,,mcdc2025.txt
+1,2025,paper,Improving the Efficiency of Distributed Training using Sparse Parameter Averaging,Matt Beton; Seth Howes; Alex Cheema; Mohamed Baioumy,,,mcdc2025.txt
+1,2025,paper,Collective Model Intelligence Requires Compatible Specialization,Jyothish Pari; Samy Jelassi; Pulkit Agrawal,,,mcdc2025.txt
+1,2025,paper,Training Plug n' Play Knowledge Modules with Deep Context Distillation,Lucas Caccia; Alan Ansell; Ivan Vulić; Edoardo M. Ponti; Alessandro Sordoni,,,mcdc2025.txt
+1,2025,paper,Exact Unlearning of Finetuning Data via Model Merging at Scale,Kevin Kuo; Amrith Setlur; Kartik Srinivas; Aditi Raghunathan; Virginia Smith,,,mcdc2025.txt
+1,2025,paper,A Framework for Double-Blind Federated Adaptation of Foundation Models,Nurbek Tastan; Karthik Nandakumar,,,mcdc2025.txt
+1,2025,paper,CAMEx: Curvature-aware Merging of Experts,Dung Viet Nguyen; Minh Nguyen; Luc Nguyen; Rachel Teo; Tan Nguyen; Duy Linh Tran,,,mcdc2025.txt
+1,2025,paper,Multi-Agent Verification: Scaling Test-Time Compute with Goal Verifiers,Shalev Lifshitz; Sheila McIlraith; Yilun Du,,,mcdc2025.txt
+1,2025,paper,Rethinking Decentralized Learning: Towards More Realistic Evaluations with a Metadata-Agnostic Approach,Tianyu Zhang; Lu Li; Tongtian Zhu; Suyuchen Wang; Can Wang; Yong Chen,,,mcdc2025.txt
+1,2025,paper,Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models,Victor Weixin Liang; Lili Yu; Liang Luo; Srini Iyer; Ning Dong; Chunting Zhou; Gargi Ghosh; Mike Lewis; Luke Zettlemoyer; Victoria Lin,,,mcdc2025.txt
+1,2025,paper,Federated Circuits: A Unified Framework for Scalable and Efficient Federated Learning,Jonas Seng; Florian Busch; Pooja Prasad; Devendra Singh Dhami; Martin Mundt; Kristian Kersting,,,mcdc2025.txt
+1,2025,paper,ReM: Sparsify and MoEfy Models with Post-Hoc ReLU Modulation,Wenbo Zhang; Xiang Ren,,,mcdc2025.txt
+1,2025,paper,Mastering Massive Multi-Task Reinforcement Learning via Mixture-of-Expert Decision Transformer,Yilun Kong; Guozheng Ma; Qi Zhao; Haoyu Wang; Li Shen; Xueqian Wang; Dacheng Tao,,,mcdc2025.txt
+1,2025,paper,BICEC: Attachable Classification-Based Intelligent Control for Sustainable Computer Vision Systems,Jonathan W Burton-Barr; Deepu Rajan; Basura Fernando,,,mcdc2025.txt
+1,2025,paper,Hierarchical Subspaces of Policies for Continual Offline Reinforcement Learning,Anthony Kobanda; Rémy Portelas; Odalric-ambrym Maillard; Ludovic Denoyer,,,mcdc2025.txt
+1,2025,paper,An Empirical Study of Policy Interpolation via Diffusion Models,Yuqing Xie; Chao Yu; Ya Zhang; Yu Wang,,,mcdc2025.txt
+1,2025,paper,Beyond Top-K: Structured Sparsification for Compression in Pipeline Parallel,Sameera Ramasinghe; Thalaiyasingam Ajanthan; Gil Avraham; Yan Zuo; Alexander Long,,,mcdc2025.txt
+1,2025,paper,NoEsis: A Modular LLM with Differentially Private Knowledge Transfer,Rob Romijnders; Stefanos Laskaridis; Ali Shahin Shamsabadi; Hamed Haddadi,,,mcdc2025.txt
+1,2025,paper,Truncate without Fear: Module Aggregation and Redistribution in Federated Low-Rank Adaptation,Yuxing Liu; Arindam Banerjee,,,mcdc2025.txt
+1,2025,paper,On-Device Collaborative Language Modeling via a Mixture of Generalists and Specialists,Dongyang Fan; Bettina Messmer; Nikita Doikov; Martin Jaggi,,,mcdc2025.txt
+1,2025,paper,ComfyGen: Prompt-Adaptive Workflows for Text-to-Image Generation,Rinon Gal; Adi Haviv; Yuval Alaluf; Amit Bermano; Daniel Cohen-Or; Gal Chechik,,,mcdc2025.txt
+1,2025,paper,Efficient Distributed Optimization under Heavy-Tailed Noise,Su Lee; Manzil Zaheer; Tian Li,,,mcdc2025.txt
+1,2025,paper,Revisiting Sparse Mixture of Experts for Resource-adaptive Federated Fine-tuning Foundation Models,Van-Tuan Tran; Le Khiem; Viet Pham,,,mcdc2025.txt
+1,2025,paper,FedMoDN: Federated Modular Decision Support Networks,Cécile Trottet; Michael Krauthammer; Mary-Anne Hartley,,,mcdc2025.txt
+1,2025,paper,ROBUST ONLINE INFERENCE USING ADAPTIVE MODEL SWITCHING,Kalpan Mukherjee; Vikramank Singh; Abishek Sankararaman; Balakrishnan Narayanaswamy; Tim Kraska,,,mcdc2025.txt
+1,2025,paper,Adaptive Local Training in Federated Learning,Donald Shenaj; Eugene Belilovsky; Pietro Zanuttigh,,,mcdc2025.txt
+1,2025,paper,Exploring Sparse Adapters for Scalable Merging of Parameter Efficient Experts,Samin Yeasar Arnob; Zhan Su; Minseon Kim; Oleksiy Ostapenko; Doina Precup; Lucas Caccia; Alessandro Sordoni,,,mcdc2025.txt
+1,2025,paper,HDEE: Heterogeneous Domain Expert Ensemble,Oguzhan Ersoy; Jari Kolehmainen; Gabriel Andrade,,,mcdc2025.txt
+1,2025,paper,Tight Clusters Make Specialized Experts,Stefan Nielsen; Rachel Teo; Laziz Abdullaev; Tan Nguyen,,,mcdc2025.txt
+1,2025,paper,Momentum Look-Ahead for Asynchronous Distributed Low-Communication Training,Thalaiyasingam Ajanthan; Sameera Ramasinghe; Gil Avraham; Yan Zuo; Alexander Long,,,mcdc2025.txt
+1,2025,paper,Disentangling Sequence Memorization and General Capability in Large Language Models,Gaurav Ghosal; Pratyush Maini; Aditi Raghunathan,,,mcdc2025.txt
+1,2025,session,Talks and panels,,,,mcdc2025.txt
+1,2025,invited,Cohere For AI,Ahmet Üstün,Talks and panels,,mcdc2025.txt
+1,2025,invited,Google DeepMind,Sneha Kudugunta,Talks and panels,,mcdc2025.txt
+1,2025,invited,Olga Golevneva – Meta AI,Olga Golovneva,Talks and panels,,mcdc2025.txt
+1,2025,invited,Max Ryabinin – Together AI,Maksim Riabinin,Talks and panels,,mcdc2025.txt
+1,2025,talk,Conditioning on Local Statistics for Scalable Heterogeneous Federated Learning (Tiny Paper),Rickard Nakamura Brännvall,Talks and panels,,mcdc2025.txt
+1,2025,session,Organizers,,,,mcdc2025.txt
+1,2025,talk,Organizing committee,Arthur Douillard (organizer); Haokun Liu (organizer); Wanru Zhao (organizer); Colin Raffel (organizer); Marco Ciccone (organizer); Prateek Yadav (organizer),Organizers,,mcdc2025.txt

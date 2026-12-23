@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Rethinking Stability for Attribution-based Explanations,Chirag Agarwal; Nari Johnson; Martin Pawelczyk; Satyapriya Krishna; Eshika Saxena; Marinka Zitnik; Hima Lakkaraju,,,pair2struct2022.txt
+1,2022,paper,Invariant Causal Representation Learning for Generalization in Imitation and Reinforcement Learning,Chaochao Lu; José Miguel Hernández Lobato; Bernhard Schoelkopf,,,pair2struct2022.txt
+1,2022,paper,Maximizing Entropy on Adversarial Examples Can Improve Generalization,Amrith Setlur; Benjamin Eysenbach,,,pair2struct2022.txt
+1,2022,paper,Node-Level Differentially Private Graph Neural Networks,Ameya Daigavane; Gagan Madan; Aditya Sinha; Abhradeep Guha Thakurta; Gaurav Aggarwal; Prateek Jain,,,pair2struct2022.txt
+1,2022,paper,REVERSING ADVERSARIAL ATTACKS WITH MULTIPLE SELF SUPERVISED TASKS,Matthew Lawhon; Chengzhi Mao; Gustave Ducrest; Junfeng Yang,,,pair2struct2022.txt
+1,2022,paper,"Global Counterfactual Explanations: Investigations, Implementations and Improvements",Dan Ley; Saumitra Mishra; Daniele Magazzeni,,,pair2struct2022.txt
+1,2022,paper,"Saliency Maps Contain Network ""Fingerprints",Amy Widdicombe; Been Kim; Simon Julier,,,pair2struct2022.txt
+1,2022,paper,Geometrically Guided Saliency Maps,Md Mahfuzur Rahman; Noah Lewis; Sergey Plis,,,pair2struct2022.txt
+1,2022,paper,ConceptDistil: Model-Agnostic Distillation of Concept Explanations,João Pedro Sousa; Ricardo Moreira; Vladimir Balayan; Pedro Saleiro; Pedro Bizarro,,,pair2struct2022.txt
+1,2022,paper,Data Poisoning Attacks on Off-Policy Policy Evaluation Algorithms,Elita Lobo; Harvineet Singh; Marek Petrik; Cynthia Rudin; Hima Lakkaraju,,,pair2struct2022.txt
+1,2022,paper,Efficient Privacy-Preserving Inference for Convolutional Neural Networks,Han Xuanyuan; Francisco Vargas; Stephen Cummins,,,pair2struct2022.txt
+1,2022,paper,Post-hoc Concept Bottleneck Models,Mert Yuksekgonul; Maggie Wang; James Y Zou,,,pair2struct2022.txt
+1,2022,paper,CLIP-Dissect: Automatic description of neuron representations in deep vision networks,Tuomas Oikarinen; Tsui-Wei Weng,,,pair2struct2022.txt
+1,2022,paper,Robust Randomized Smoothing via Two Cost-Effective Approaches,Linbo Liu; Trong Hoang; Lam Nguyen; Tsui-Wei Weng,,,pair2struct2022.txt
+1,2022,paper,Graphical Clusterability and Local Specialization in Deep Neural Networks,Stephen Casper; Shlomi Hod; Daniel Filan; Cody Wild; Andrew Critch; Stuart Russell,,,pair2struct2022.txt
+1,2022,paper,Sparse Logits Suffice to Fail Knowledge Distillation,Haoyu Ma; Yifan Huang; Hao Tang; Chenyu You; Deying Kong; Xiaohui Xie,,,pair2struct2022.txt
+1,2022,paper,User-Level Membership Inference Attack against Metric Embedding Learning,Guoyao Li; Shahbaz Rezaei; Xin Liu,,,pair2struct2022.txt
+1,2022,paper,Towards Differentially Private Query Release for Hierarchical Data,Terrance Liu; Steven Wu,,,pair2struct2022.txt
+1,2022,paper,Sparse Neural Additive Model: Interpretable Deep Learning with Feature Selection via Group Sparsity,Shiyun Xu; Zhiqi Bu; Pratik A Chaudhari; Ian Barnett,,,pair2struct2022.txt
+1,2022,paper,Neural Logic Analogy Learning,Yujia Fan; Yongfeng Zhang,,,pair2struct2022.txt
+1,2022,session,Talks and panels,,,,pair2struct2022.txt
+1,2022,talk,On the Foundations of Causal Artificial Intelligence,Elias Bareinboim,Talks and panels,,pair2struct2022.txt
+1,2022,talk,Trustworthy Machine Learning via Logic Reasoning,Bo Li,Talks and panels,,pair2struct2022.txt
+1,2022,talk,Quantifying Privacy Risks of Machine Learning Models,Yang Zhang,Talks and panels,,pair2struct2022.txt
+1,2022,talk,Interpretable AI for Medical Imaging,Lei Xing,Talks and panels,,pair2struct2022.txt
+1,2022,talk,Learning Structured Dynamics Models for Physical Reasoning and Robot Manipulation,Jiajun Wu,Talks and panels,,pair2struct2022.txt
+1,2022,talk,Adapting Deep Predictors Under Causally Structured Shifts,Zachary Lipton,Talks and panels,,pair2struct2022.txt
+1,2022,talk,Explainable AI in Practice: Challenges and Opportunities,Hima Lakkaraju,Talks and panels,,pair2struct2022.txt
+1,2022,session,Organizers,,,,pair2struct2022.txt
+1,2022,talk,Organizing committee,Hao Wang (organizer); Wanyu LIN (organizer); Hao He (organizer); Di Wang (organizer); Chengzhi Mao (organizer); Muhan Zhang (organizer),Organizers,,pair2struct2022.txt

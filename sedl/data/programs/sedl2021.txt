@@ -1,0 +1,17 @@
+# SEDL 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2128 (read 2026-12-23)
+Model Selection's Disparate Impact in Real-World Deep Learning Applications | Jessica Forde {Jessica Forde Dblpcdjxiejg}; A. Feder Cooper {A. Feder Cooper Dblpcgaxafbe}
+Do Input Gradients Highlight Discriminative Features? | Harshay Shah {Harshay Shah Dblpcbbxhjef}; Prateek Jain {Prateek Jain Dblpdcxegfyc}; Praneeth Netrapalli {Praneeth Netrapalli Dblpfexihhf}
+Mini-Panel: Working towards DL as a methodological tool | Adyasha Maharana {Adyasha Maharana Dblpcaexgjgc}; Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}; Joelle Pineau {Joelle Pineau Dblppxjoellepineau}; Nafissa Yakubova {Nafissa Yakubova Dblpcdaxeegh}; Michela Paganini {Michela Paganini Dblpcbaxcgaj}
+Mini-Panel: Social impact of ML research | Inioluwa Raji {Inioluwa Raji Dblpccixhjbj}; Adina Williams {Adina Williams Dblpbjjxcbae}; Alex Hanna {Alex Hanna Dblpcffxeiag}; Vicente Ordonez {Vicente Ordonez Dblphexhfie}; Emily Denton {Emily Denton Dblpbbhxecce}
+@session Talks and panels |
+@talk Ideas for machine learning from psychology's reproducibility crisis | Samuel J Bell {Samuel J Bell Dblpcjaxhhbf}
+@talk Talk | Adyasha Maharana {Adyasha Maharana Dblpcaexgjgc}
+@talk Talk | Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}
+@talk Talk | Joelle Pineau {Joelle Pineau Dblppxjoellepineau}
+@talk S2: Deb Raji | Inioluwa Raji {Inioluwa Raji Dblpccixhjbj}
+@talk Talk | Adina Williams {Adina Williams Dblpbjjxcbae}
+@talk Talk | Alex Hanna {Alex Hanna Dblpcffxeiag}
+@panel Values in science and engineering of ML research | Danielle Belgrave {Danielle Belgrave Dblpcbdxbgih}; Meredith Broussard; Silvia Chiappa {Silvia Chiappa Dblpegxhaaa}; Jonathan Frankle {Jonathan Frankle Dblpbgjxjhhg}; Sandra Wachter {Sandra Wachter Dblpcajxjici}; Shakir Mohamed {Shakir Mohamed Dblpadxgagd}; Emily Dinan {Emily Dinan Dblpcbdxhjch}
+@session Organizers |
+@talk Organizing committee | Levent Sagun {Levent Sagun Dblpbffxjigg} [organizer]; Caglar Gulcehre {Caglar Gulcehre Dblpbcfxcbdc} [organizer]; Adriana Romero-Soriano {Adriana Romero-Soriano Dblpcdfxfiif} [organizer]; Negar Rostamzadeh {Negar Rostamzadeh Dblpbcgxajic} [organizer]; Stefano Sarao Mannelli {Stefano Sarao Mannelli Dblpcdcxdded} [organizer]; Lenka Zdeborova {Lenka Zdeborova Dblpchxgage} [organizer]; Samy Bengio {Samy Bengio Dblpbxsamybengio} [organizer]

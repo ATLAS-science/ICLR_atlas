@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,PopSparse: Accelerated block sparse matrix multiplication on IPU,Zhiyi Li; Douglas Orr; Valeriu Ohan; Godfrey Da Costa; Tom Murray; Adam Sanders; Deniz Beker; Dominic Masters,,,sparsenn2023.txt
+1,2023,paper,Ten Lessons We Have Learned in the New ''Sparseland'': A Short Handbook for Sparse Neural Network Researchers,Shiwei Liu; Zhangyang Wang,,,sparsenn2023.txt
+1,2023,paper,Dynamic Sparsity Is Channel-Level Sparsity Learner,Lu Yin; Gen Li; Meng Fang; Li Shen; Tianjin Huang; Zhangyang Wang; Xiaolong Ma; Mykola Pechenizkiy; Shiwei Liu,,,sparsenn2023.txt
+1,2023,paper,Massive Language Models Can be Accurately Pruned in One-Shot,Elias Frantar; Dan Alistarh,,,sparsenn2023.txt
+1,2023,paper,Efficient Backpropagation for Sparse Training with Speedup,Mahdi Nikdan; Tommaso Pegolotti; Eugenia Iofinova; Eldar Kurtic; Dan Alistarh,,,sparsenn2023.txt
+1,2023,paper,Automatic Noise Filtering with Dynamic Sparse Training in Deep Reinforcement Learning,Bram Grooten; Ghada Sokar; Shibhansh Dohare; Elena Mocanu; Matthew E. Taylor; Mykola Pechenizkiy; Decebal Constantin Mocanu,,,sparsenn2023.txt
+1,2023,session,Talks and panels,,,,sparsenn2023.txt
+1,2023,talk,Sparsity is Coming of Age,Dan Alistarh,Talks and panels,,sparsenn2023.txt
+1,2023,talk,Talk,Aakanksha Chowdhery,Talks and panels,,sparsenn2023.txt
+1,2023,talk,Talk,Ce Zhang,Talks and panels,,sparsenn2023.txt
+1,2023,talk,Talk,Pavlo Molchanov,Talks and panels,,sparsenn2023.txt
+1,2023,talk,Talk,Jeff Dean,Talks and panels,,sparsenn2023.txt
+1,2023,session,Organizers,,,,sparsenn2023.txt
+1,2023,talk,Organizing committee,Baharan Mirzasoleiman (organizer); Zhangyang Wang (organizer); Decebal Constantin Mocanu (organizer); Elena Mocanu (organizer); Utku Evci (organizer); Trevor Gale (organizer); Aleksandra Nowak (organizer); Ghada Sokar (organizer); Zahra Atashgahi (organizer),Organizers,,sparsenn2023.txt

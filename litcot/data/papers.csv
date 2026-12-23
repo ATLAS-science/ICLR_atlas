@@ -1,0 +1,89 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,From Growing to Looping: A Unified View of Iterative Computation in LLMs,Ferdinand Kapl; Emmanouil Angelis; Kaitlin Maile; Johannes von Oswald; Stefan Bauer,,,litcot2026.txt
+1,2026,paper,Analyzing and Improving Chain-of-Thought Monitorability Through Information Theory,Usman Anwar; Tim Bakker; Dana Kianfar; Cristina Pinneri; Christos Louizos,,,litcot2026.txt
+1,2026,paper,Think-at-Hard: Selective Latent Iterations to Improve Reasoning Language Models,Tianyu Fu; Yichen You; Zekai Chen; Guohao Dai; Huazhong Yang; Yu Wang,,,litcot2026.txt
+1,2026,paper,Latent-DARM: Bridging Discrete Diffusion And Autoregressive Models For Reasoning,Lina Berrayana; Ahmed Heakl; Abdullah Sohail; Thomas Hofmann; Salman Khan; Wei Chen,,,litcot2026.txt
+1,2026,paper,Lightweight Latent Reasoning for Narrative Tasks,Alexander Gurung; Nikolay Malkin; Mirella Lapata,,,litcot2026.txt
+1,2026,paper,Thinking into the Future: Latent Lookahead Training for Transformers,Lorenzo Noci; Gregor Bachmann; Seyed-Mohsen Moosavi-Dezfooli; Moin Nabi,,,litcot2026.txt
+1,2026,paper,The Power of Power Law: Asymmetry Enables Compositional Reasoning,Zixuan Wang; Xingyu Dang; Jason D. Lee; Kaifeng Lyu,,,litcot2026.txt
+1,2026,paper,Mechanistic Analysis Of Universality: Numerical Comparison Circuits Across Transformer Architectures,Arya Bhardia; Julian Ramirez; Siddhanta Verma; Karen Mkrtchyan,,,litcot2026.txt
+1,2026,paper,LLMs Encode Their Failures: Predicting Success from Pre-Generation Activations,William Lugoloobi; Thomas Foster; William Bankes; Chris Russell,,,litcot2026.txt
+1,2026,paper,Bypassing the Rationale: Causal Auditing of Implicit Reasoning in Language Models,Anish Sathyanarayanan; Aditya Nagarsekar; Aarush Rathore,,,litcot2026.txt
+1,2026,paper,Dynamics Within Latent Chain-of-Thought: An Empirical Study of Causal Structure,Zirui Li; Xuefeng Bai; Kehai Chen; Yizhi LI; Jian Yang; Chenghua Lin; Min Zhang,,,litcot2026.txt
+1,2026,paper,Tiny Recursive Reasoning with Mamba-2 Attention Hybrid,Wenlong Wang; Fergal Reid,,,litcot2026.txt
+1,2026,paper,LASER: Low-Rank Activation SVD for Efficient Recursion,Ege Çakar; Ketan Raghu; Lia Zheng,,,litcot2026.txt
+1,2026,paper,Mechanisms of Introspective Awareness,Uzay Macar; Li Yang; Atticus Wang; Peter Wallich; Emmanuel Ameisen; Jack Lindsey,,,litcot2026.txt
+1,2026,paper,LOOK BEFORE YOU LEAP: THERMODYNAMIC ARBITRATION OF PARAMETRIC AND NON-PARAMETRIC KNOWLEDGE IN LLM AGENTS VIA SELF-REGULATING MEMORY ARCHITECTURES,Akash Das; Ishan Roy,,,litcot2026.txt
+1,2026,paper,Learning Multi-step Reasoning via Persistent Latent State Propagation,Yinxi Li; Jiaao Chen; Fang Wu; Jiakai Yu; Heli Qi; Weihao Xuan; Haokai Zhao; Pengyu Nie; Di Jin; Xiangru Tang,,,litcot2026.txt
+1,2026,paper,When Shallow Wins: Silent Failures and the Depth–Accuracy Paradox in Latent Reasoning,Subramanyam Sahoo; Aman Chadha; Vinija Jain; Divya Chaudhary,,,litcot2026.txt
+1,2026,paper,How Do Latent Reasoning Methods Perform Under Weak and Strong Supervision?,Yingqian Cui; Zhenwei Dai; Bing He; Zhan Shi; Hui Liu; Rui Sun; Zhiji Liu; Yue Xing; Jiliang Tang; Benoit Dumoulin,,,litcot2026.txt
+1,2026,paper,Adaptive Loops and Memory in Transformers: Think Harder or Know More?,Markus Frey; Behzad Shomali; Ali Hamza Bashir; David Berghaus; Joachim Koehler; Mehdi Ali,,,litcot2026.txt
+1,2026,paper,Learning State-Tracking from Code: REPL Traces and Probabilistic Automata,Julien Siems; Riccardo Grazzi; Kirill Kalinin; Hitesh Ballani; Babak Rahmani,,,litcot2026.txt
+1,2026,paper,The Illusion of Superposition in Latent CoT via Soft Thinking,Michael Rizvi-Martel; Marius Mosbach,,,litcot2026.txt
+1,2026,paper,Is continuous CoT better suited for multilingual reasoning?,Ali Hamza Bashir; Behzad Shomali; Markus Frey; Mehdi Ali; Rafet Sifa; David Berghaus,,,litcot2026.txt
+1,2026,paper,ActivationReasoning: Logical Reasoning in Latent Activation Spaces,Lukas Helff; Ruben Härle; Wolfgang Stammer; Felix Friedrich; Manuel Brack; Antonia Wüst; Hikaru Shindo; Patrick Schramowski; Kristian Kersting,,,litcot2026.txt
+1,2026,paper,Learning from Partial Chain-of-Thought via Truncated-Reasoning Self-Distillation,Gianluigi Silvestri; Edoardo Cetin,,,litcot2026.txt
+1,2026,paper,Offline RL with Hierarchical Action Chunking,Ahad Jawaid,,,litcot2026.txt
+1,2026,paper,TSLM: Tree-Structured Language Modeling for Divergent Thinking,Doyoung Kim; JaeHyeok Doo; Minjoon Seo,,,litcot2026.txt
+1,2026,paper,Task-Specific Knowledge Distillation via Intermediate Probes,Ryan Brown; Chris Russell,,,litcot2026.txt
+1,2026,paper,Implicit Statistical Inference in Transformers: Approximating Likelihood-Ratio Tests In-Context,Faris Chaudhry; Siddhant Gadkari,,,litcot2026.txt
+1,2026,paper,Are Latent Reasoning Models Easily Interpretable?,Connor Dilgren; Sarah Wiegreffe,,,litcot2026.txt
+1,2026,paper,RFG: Test-Time Scaling for Diffusion Large Language Model Reasoning with Reward-Free Guidance,Tianlang Chen; Minkai Xu; Jure Leskovec; Stefano Ermon,,,litcot2026.txt
+1,2026,paper,Which Heads Matter for Reasoning? RL-Guided KV Cache Compression,Wenjie Du; Li Jiang; Keda TAO; Xue Liu; Huan Wang,,,litcot2026.txt
+1,2026,paper,Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference,Yushi Ye; Feng Hong; Huangjie Zheng; Xu Chen; Zhiyong Chen; Yanfeng Wang; Jiangchao Yao,,,litcot2026.txt
+1,2026,paper,LatentChem: From Textual CoT to Latent Thinking in Chemical Reasoning,Xinwu Ye; Yicheng Mao; Jia Zhang; Yimeng Liu; Li Hao; Fang Wu; Zhiwei Li; Yuxuan Liao; Zehong Wang; Zhiyuan Liu; Zhenfei Yin; Li Yuan; Philip Torr; Huan Sun; xiangxiang Zeng; Mengdi Wang; Le Cong; Shenghua Gao; Xiangru Tang,,,litcot2026.txt
+1,2026,paper,Do Depth-Grown Models Overcome the Curse of Depth? An In-Depth Analysis,Ferdinand Kapl; Emmanouil Angelis; Tobias Höppe; Kaitlin Maile; Johannes von Oswald; Nino Scherrer; Stefan Bauer,,,litcot2026.txt
+1,2026,paper,"THINK DEEP, SPEAK ONCE: RELIT, A RECURSIVE LATENT IMPLICIT TRANSFORMER FRAMEWORK",Abhishek Panwar; Maheep Singh; Saksham Bansal,,,litcot2026.txt
+1,2026,paper,Inference-Time Rethinking with Latent Thought Vectors for Math Reasoning,Deqian Kong; Minglu Zhao; Aoyang Qin; Bo Pang; Chenxin Tao; David Hartmann; Edouardo Honig; Dehong Xu; Amit H. Kumar; Matthew Sarte; Chuan Li; Jianwen Xie; Ying Nian Wu,,,litcot2026.txt
+1,2026,paper,Can the Future Inform the Present? Investigating Latent Lookahead Refinement via Multi-Token Prediction,Somesh Mehra; Alejandro Hernández-Cano; Martin Jaggi,,,litcot2026.txt
+1,2026,paper,When Intermediate Supervision Doesn’t Help: Evidence from Recurrent CNNs,Elisa Klunder; Guillaume Pourcel; Steven Abreu,,,litcot2026.txt
+1,2026,paper,Cross-Layer Clustering for Stochastic Parameter Decomposition,Saman Seshadri; Jack Digilov; Sean Esla; Nathan Zixia Hu; Michael Ivanitskiy; Pablo Bernabeu-Perez,,,litcot2026.txt
+1,2026,paper,Emergent Analogy in Transformers,Gouki Minegishi; Jingyuan Feng; Hiroki Furuta; Takeshi Kojima; Yusuke Iwasawa; Yutaka Matsuo,,,litcot2026.txt
+1,2026,paper,ε-Leaf Enumeration: Non-Repeating Self-Consistency via Truncated Tree Search,Xueyan Li; Johannes Zenn; Ekaterina Fadeeva; Guinan Su; Mrinmaya Sachan; Jonas Geiping,,,litcot2026.txt
+1,2026,paper,Breaking the Reversal Curse in Autoregressive Language Models via Identity Bridge,Xutao Ma; Yixiao Huang; Hanlin Zhu; Somayeh Sojoudi,,,litcot2026.txt
+1,2026,paper,Dual-Channel Steering: Combining Explicit Prompting and Implicit Parameter Modulation for Reasoning Diversity,Takahito Tanimura; Kotaro Furuya,,,litcot2026.txt
+1,2026,paper,On the Residual Scaling of Looped Transformers: Stability and Transferability,Shaowen Wang; Bingrui Li; Ge Zhang; Wenhao Huang; Jian Li,,,litcot2026.txt
+1,2026,paper,Modeling Tool Use in Transformers via Computation Oracles,Utkarsh Tiwari; Sai Soumya Nalli; Amit Deshpande,,,litcot2026.txt
+1,2026,paper,The Mechanistic Invariance Test: Genomic Language Models Fail To Learn Positional Regulatory Logic,Bryan Cheng; Jasper Zhang,,,litcot2026.txt
+1,2026,paper,"Beyond Memorization: Extending Reasoning Depth with Recurrence, Memory and Test-Time Compute Scaling",Ivan Rodkin; Daniil Orel; Konstantin Smirnov; Arman Bolatov; Bilal Elbouardi; Besher Hassan; Yuri Kuratov; Aydar Bulatov; Preslav Nakov; Timothy Baldwin; Artem Shelmanov; Mikhail Burtsev,,,litcot2026.txt
+1,2026,paper,Polestar-Cache: Reconciling Parallel Decoding and Accuracy in Diffusion LLMs via Token Drift-Aware KV Cache Recalibration,Mingyu Lee; Akshat Ramachandran; Souvik Kundu; Tushar Krishna,,,litcot2026.txt
+1,2026,paper,Energy-Conditioned Thinking: A Three-State Framework for Adaptive Depth and Halting,Ning Coeva,,,litcot2026.txt
+1,2026,paper,T2MLR: Transformer with Temporal Middle-Layer Recurrence,Ziyang Cai; Xingyu Zhu; Yihe Dong; Yinghui He; Sanjeev Arora,,,litcot2026.txt
+1,2026,paper,Learning Efficient Latent Reasoning with Abstract Chain-of-Thought,Keshav Ramji; Tahira Naseem; Ramón Fernandez Astudillo,,,litcot2026.txt
+1,2026,paper,Thinking in Latents: Adaptive Anchor Refinement for Implicit Reasoning in LLMs,Disha Sheshanarayana; Rajat Subhra Pal; Manjira Sinha; Tirthankar Dasgupta,,,litcot2026.txt
+1,2026,paper,When does Chain-of-Thought Help: A Markovian Perspective,Zihan Wang; Yijun Dong; Qi Lei,,,litcot2026.txt
+1,2026,paper,Transformers Provably Learn to Internalize Chain-of-Thought,Yixiao Huang; Hanlin Zhu; Zixuan Wang; Jiantao Jiao; Stuart Russell; Somayeh Sojoudi; Song Mei,,,litcot2026.txt
+1,2026,paper,RECURRENT-DEPTH VLA: IMPLICIT TEST-TIME COMPUTE SCALING OF VISION–LANGUAGE–ACTION MODELS VIA LATENT ITERATIVE REASONING,Yalcin Tur; Jalal Naghiyev; Haoquan Fang; Wei-Chuan Tsai; Jiafei Duan; Dieter Fox; Ranjay Krishna,,,litcot2026.txt
+1,2026,paper,Tiny Autoregressive Recursive Models,Paulius Rauba; Claudio Fanconi; Mihaela van der Schaar,,,litcot2026.txt
+1,2026,paper,"Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts",Yeskendir Koishekenov; Aldo Lipani; Nicola Cancedda,,,litcot2026.txt
+1,2026,paper,Recursive Reasoning as Attractor Landscape Search: Mechanistic Dynamics of the Tiny Recursive Model,Andreas Efstathiou; Aishwarya Balwani,,,litcot2026.txt
+1,2026,paper,Test-Time Meta-Adaptation with Self-Synthesis,Zeyneb N. Kaya; Nick Rui,,,litcot2026.txt
+1,2026,paper,LaneRoPE: Positional Encoding for Collaborative Parallel Reasoning and Generation,Gabriele Cesa; Thomas Hehn; Aleix Torres-Camps; Àlex Batlle Casellas; Jordi Ros-Giralt; Arash Behboodi; Tribhuvanesh Orekondy,,,litcot2026.txt
+1,2026,paper,Variational Latent Reasoning Guided by Rendered Chain-of-Thought,Fanmeng Wang; Haotian Liu; Guojiang Zhao; Hongteng Xu; Zhifeng Gao,,,litcot2026.txt
+1,2026,paper,Discovering Interpretable Algorithms by Decompiling Transformers to RASP,Xinting Huang; Aleksandra Bakalova; Satwik Bhattamishra; William Merrill; Michael Hahn,,,litcot2026.txt
+1,2026,paper,Learning to Execute Graph Algorithms Exactly with Graph Neural Networks,Muhammad Fetrat Qharabagh; Artur Back de Luca; George Giapitzakis; Kimon Fountoulakis,,,litcot2026.txt
+1,2026,paper,When Pruning Breaks Reasoning: Chain-of-Thought Similarity and Faithfulness in Language Models,Avinash Kumar Sharma; Tushar Shinde,,,litcot2026.txt
+1,2026,paper,One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models,Chris Cameron; Wangzheng Wang; Nikita Ivanov; Ashmita Bhattacharyya; Didier Chételat; Yingxue Zhang,,,litcot2026.txt
+1,2026,paper,Single-Position Intervention Fails: Distributed Output Templates Drive In-Context Learning,Bryan Cheng; Jasper Zhang,,,litcot2026.txt
+1,2026,paper,ConFu: Contemplate the Future for Better Speculative Sampling,Zongyue Qin; Raghavv Goel; Risheek Garrepalli; Mukul Gagrani; Mingu Lee; Yizhou Sun,,,litcot2026.txt
+1,2026,paper,Reasoning Within the Mind: Dynamic Multimodal Interleaving in Latent Space,Chengzhi Liu; Yuzhe Yang; Yue Fan; Qingyue Wei; Sheng Liu; Xin Eric Wang,,,litcot2026.txt
+1,2026,paper,Debugging code world models,Babak Rahmani,,,litcot2026.txt
+1,2026,paper,Parcae: A Dynamical Systems Perspective to Stable Looped LLMs,Hayden Prairie; Zachary Novack; Taylor Berg-Kirkpatrick; Daniel Y Fu,,,litcot2026.txt
+1,2026,paper,All Roads Lead to Rome: Distilling Verifiable Reasoning via Shared Decision Pivots,Dongkyu Cho; Amy B.Z. Zhang; Bilel Fehri; Sheng Wang; Rumi Chunara; Hengrui Cai; Rui Song,,,litcot2026.txt
+1,2026,paper,MILR: Improving Multimodal Image Generation via Test-Time Latent Reasoning,Yapeng Mi; Yanpeng Zhao; Hengli Li; Chenxi Li; Huimin Wu; Xiaojian Ma; Song-Chun Zhu; Ying Nian Wu; Qing Li,,,litcot2026.txt
+1,2026,paper,Denoising is not the End: Discrete Diffusion Language Models with Self-Correction,Jinwei Zhang; Dimitri von Rütte; Yuhui Ding; Thomas Hofmann,,,litcot2026.txt
+1,2026,paper,Dynamic Large Concept Models: Latent Reasoning in an Adaptive Semantic Space,Xingwei Qu; Shaowen Wang; Zihao Huang; Kai Hua; Fan Yin; Jundong Zhou; Qiyang Min; Zihao Wang; Yizhi LI; Tianyu Zhang; He Xing; Zheng Zhang; Yuxuan Song; Tianyu Zheng; Zhiyuan Zeng; Chenghua Lin; Ge Zhang; Wenhao Huang,,,litcot2026.txt
+1,2026,paper,How to Train Your HRM,Sam Olesker-Taylor; Erika Aranas; Michael Arthur Leopold Pearce; Luke Hudlass-Galley,,,litcot2026.txt
+1,2026,paper,SEMIE: Semantic Entropy-Informed Decoding,Benjamin Patrick Evans; Sumitra Ganesh; Leo Ardon,,,litcot2026.txt
+1,2026,paper,Mechanistic Evidence for Faithfulness Decay in Chain-of-Thought Reasoning,Donald Ye; Max Loffgren; Om Kotadia; Linus Wong; Jonas Rohweder,,,litcot2026.txt
+1,2026,paper,Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models,Sharan Ramjee,,,litcot2026.txt
+1,2026,paper,What are the key challenges in enabling large language models to reason effectively in latent space?,Yuandong Tian; Tom Goldstein,,,litcot2026.txt
+1,2026,session,Talks and panels,,,,litcot2026.txt
+1,2026,invited,Talk,Lingpeng Kong,Talks and panels,,litcot2026.txt
+1,2026,invited,Talk,Tom Goldstein,Talks and panels,,litcot2026.txt
+1,2026,invited,"Dan Fu, UCSD",Daniel Y Fu,Talks and panels,,litcot2026.txt
+1,2026,invited,Xiang Lisa Li,Xiang LI,Talks and panels,,litcot2026.txt
+1,2026,invited,Talk,Yuandong Tian,Talks and panels,,litcot2026.txt
+1,2026,invited,University of Manchester,Xingwei Qu,Talks and panels,,litcot2026.txt
+1,2026,session,Organizers,,,,litcot2026.txt
+1,2026,talk,Organizing committee,Xinyi Wang (organizer); Nikunj Saunshi (organizer); Rui-Jie Zhu (organizer); Liu Yang (organizer); Yuntian Deng (organizer); Nishanth Dikkala (organizer); Jiaheng LIU (organizer); Zhiyuan Li (organizer),Organizers,,litcot2026.txt

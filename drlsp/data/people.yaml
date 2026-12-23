@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-trischler-dblpbhhxjbdh, dblp: "177/9137"}
+  - {id: name:aline-deruyver-dblphjxfjic, dblp: "79/5982"}
+  - {id: name:andre-martins-dblpmxandreftmartins, dblp: "m/AndreFTMartins"}
+  - {id: name:arjun-karuvally-dblpcbfxfajc, dblp: "215/5092"}
+  - {id: name:audrey-durand-dblphaxjiae, dblp: "70/9804"}
+  - {id: name:bowen-tan-dblpbjdxhifb, dblp: "193/7851"}
+  - {id: name:chen-liang-dblpdfxdccb, dblp: "35/3221"}
+  - {id: name:doina-precup-dblppxdoinaprecup, dblp: "p/DoinaPrecup"}
+  - {id: name:eric-p-xing-dblpdgxdiff, dblp: "36/3855"}
+  - {id: name:halley-young-dblpcdbxfbcg, dblp: "231/5126"}
+  - {id: name:herke-van-hoof-dblpbcdxghfj, dblp: "123/6759"}
+  - {id: name:jacob-biloki-dblpcefxejjj, dblp: "245/4999"}
+  - {id: name:jannis-bulian-dblpajxbajgh, dblp: "09/10967"}
+  - {id: name:jason-d-williams-dblpcixfbch, dblp: "28/5127"}
+  - {id: name:jean-luc-laurent-dblpcdcxdbgg, dblp: "232/3166"}
+  - {id: name:layla-el-asri-dblpbcaxciih, dblp: "120/2887"}
+  - {id: name:massimiliano-ciaramita-dblpdbxjbg, dblp: "31/916"}
+  - {id: name:max-welling-dblpbgxccig, dblp: "16/2286"}
+  - {id: name:mayur-naik-dblpjcxghje, dblp: "92/6794"}
+  - {id: name:mohamed-saber-naceur-dblpgixcjhi, dblp: "68/2978"}
+  - {id: name:ni-lao-dblpicxcid, dblp: "82/283"}
+  - {id: name:osbert-bastani-dblpcbxbbchf, dblp: "21/11275"}
+  - {id: name:rodrigo-nogueira-dblpbhfxbfef, dblp: "175/1545"}
+  - {id: name:ruslan-salakhutdinov-dblpgcxfiie, dblp: "62/5884"}
+  - {id: name:simon-gravel-dblpjdxhifb, dblp: "93/7851"}
+  - {id: name:wang-ling-dblpjbxhgfb, dblp: "91/7651"}
+  - {id: name:wouter-kool-dblpbdaxcegdyb, dblp: "130/2463-1"}
+  - {id: name:yesmina-jaafra-dblpcdcxdbib, dblp: "232/3181"}
+  - {id: name:yuandong-tian-dblptxyuandongtian, dblp: "t/YuandongTian"}
+  - {id: name:zafarali-ahmed-dblpccdxeiec, dblp: "223/4842"}
+  - {id: name:zhiting-hu-dblpbdexeadb, dblp: "134/4031"}
+  - {id: name:zichao-yang-dblpahxihah, dblp: "07/8707"}
+  - {id: name:zita-marinho-dblpbhfxbeca, dblp: "175/1420"}

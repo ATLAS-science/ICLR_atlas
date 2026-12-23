@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Towards A Correct Usage of Cryptography in Semantic Watermarks for Diffusion Models,Jonas Thietke; Andreas Müller; Denis Lukovnikov; Asja Fischer; Erwin Quiring,,,wmark2025.txt
+1,2025,paper,Optimizing Adaptive Attacks against Content Watermarks for Language Models,Abdulrahman Diaa; Toluwani Aremu; Nils Lukas,,,wmark2025.txt
+1,2025,paper,STAMP Your Content: Proving Dataset Membership via Watermarked Rephrasings,Saksham Rastogi; Pratyush Maini; Danish Pruthi,,,wmark2025.txt
+1,2025,paper,ON-DEVICE WATERMARKING: A SOCIO-TECHNICAL IMPERATIVE FOR AUTHENTICITY IN THE AGE OF GENERATIVE AI,Houssam Kherraz,,,wmark2025.txt
+1,2025,paper,LEARNING SELF-SUPERVISED STYLE REPRESENTATIONS FOR DETECTING AI GENERATED FACES,Tharun Anand; Sanjeev Manivannan; Siva S; Kaushik Mitra,,,wmark2025.txt
+1,2025,paper,Watermarking Language Models with Error Correcting Codes,Patrick Chao; Yan Sun; Edgar Dobriban; Hamed Hassani,,,wmark2025.txt
+1,2025,paper,SWA-LDM: Toward Stealthy Watermarks for Latent Diffusion Models,Zhonghao Yang; Linye Lyu; Xuanhang Chang; Daojing He; YU LI,,,wmark2025.txt
+1,2025,paper,First-Place Solution to NeurIPS 2024 Invisible Watermark Removal Challenge,Fahad Shamshad; Tameem Bakr; Yahia Shaaban; Noor Hussein; Karthik Nandakumar; Nils Lukas,,,wmark2025.txt
+1,2025,paper,CoheMark: A Novel Sentence-Level Watermark for Enhanced Text Quality,Junyan Zhang; Shuliang Liu; Aiwei Liu; Yubo Gao; Jungang Li; Xiaojie Gu; Xuming Hu,,,wmark2025.txt
+1,2025,paper,"The Good, the Bad and the Ugly: Watermarks, Transferable Attacks and Adversarial Defenses",Grzegorz Gluch; Berkant Turan; Sai Ganesh Nagarajan; Sebastian Pokutta,,,wmark2025.txt
+1,2025,paper,Are Semantic Watermarks for Diffusion Models Resilient to Layout Control?,Denis Lukovnikov; Andreas Müller; Jonas Thietke; Erwin Quiring; Asja Fischer,,,wmark2025.txt
+1,2025,paper,Watermarks vs. Perturbations for Preventing AI-based Style Editing,Qiuyu Tang; Aparna Bharati,,,wmark2025.txt
+1,2025,paper,Robust Multi-bit Text Watermark with LLM-based Paraphrasers,Xiaojun Xu; Jinghan Jia; Yuanshun Yao; Yang Liu; Hang Li,,,wmark2025.txt
+1,2025,paper,On the Coexistence and Ensembling of Watermarks,Aleksandar Petrov; Shruti Agarwal; Philip Torr; Adel Bibi; John Collomosse,,,wmark2025.txt
+1,2025,paper,A Watermark for Black-Box Language Models,Dara Bahri; John Wieting,,,wmark2025.txt
+1,2025,paper,Are Watermarks For Diffusion Models Radioactive?,Jan Dubiński; Michel Meintz; Franziska Boenisch; Adam Dziedzic,,,wmark2025.txt
+1,2025,paper,IConMark: Robust Interpretable Concept-Based Watermark For AI Images,Vinu Sankar Sadasivan; Mehrdad Saberi; Soheil Feizi,,,wmark2025.txt
+1,2025,paper,Proactive Detection of Speaker Identity Manipulation with Neural Watermarking,Wanying Ge; Xin Wang; Junichi Yamagishi,,,wmark2025.txt
+1,2025,paper,Learning to watermark LLM-Generated Text Via Reinforcement Learning,Xiaojun Xu; Yuanshun Yao; Yang Liu,,,wmark2025.txt
+1,2025,paper,Can you Finetune your Binoculars? Embedding Text Watermarks into the Weights of Large Language Models,Fay Elhassan; Niccolò Ajroldi; Antonio Orvieto; Jonas Geiping,,,wmark2025.txt
+1,2025,paper,Distributional Information Embedding: A Framework for Multi-bit Watermarking,Haiyun He; Yepeng Liu; Ziqiao Wang; Yongyi Mao; Yuheng Bu,,,wmark2025.txt
+1,2025,paper,"Digital Art Creation and Copyright Protection in Pollock Style Using GANs, Fractal Analysis, and NFT Generation",Wang Xu; Yiquan Wang; Jiazhuo Pan,,,wmark2025.txt
+1,2025,paper,Radioactive Secrets: Detecting Pretraining Data in Language Models via Data Poisoning,Wassim Bouaziz; Mathurin Videau; Nicolas Usunier; El-Mahdi El-Mhamdi,,,wmark2025.txt
+1,2025,paper,Machine never said that: Defending spoofing attacks by diverse fragile watermark,Yuhang Cai; Yaofei Wang; Donghui Hu; Chen Gu,,,wmark2025.txt
+1,2025,paper,SpARK: An Embarrassingly Simple Sparse Watermarking in LLMs with Enhanced Text Quality,Duy Hoang; Thanh Le; Rui Chu; Ping Li; Weijie Zhao; Yingjie Lao; Khoa Doan,,,wmark2025.txt
+1,2025,paper,Watermarking Degrades Alignment in Language Models: Analysis and Mitigation,Apurv Verma; Hai Phan; Shubhendu Trivedi,,,wmark2025.txt
+1,2025,paper,Detection Limits and Statistical Separability of Tree Ring Watermarks in Rectified Flow-based Text-to-Image Generation Models,Ved Umrajkar; Aakash Kumar Singh,,,wmark2025.txt
+1,2025,paper,Towards Watermarking of Open-Source LLMs,Thibaud Gloaguen; Nikola Jovanović; Robin Staab; Martin Vechev,,,wmark2025.txt
+1,2025,paper,MultiNeRF: Multiple Watermark Embedding for Neural Radiance Fields,Yash Kulthe; Andrew Gilbert; John Collomosse,,,wmark2025.txt
+1,2025,paper,Visual Fidelity vs. Robustness: Trade-Off Analysis of Image Adversarial Watermark Mitigated by SSIM Loss,Jiwoo Choi; Jinwoo Kim; Sejong Yang; Seon Joo Kim,,,wmark2025.txt
+1,2025,paper,Theoretically Grounded Framework for LLM Watermarking: A Distribution-Adaptive Approach,Haiyun He; Yepeng Liu; Ziqiao Wang; Yongyi Mao; Yuheng Bu,,,wmark2025.txt
+1,2025,paper,Optimized Couplings For Watermarking Large Language Models,Carol Long; Dor Tsur; Claudio Mayrink Verdun; Hsiang Hsu; Haim Permuter; Flavio Calmon,,,wmark2025.txt
+1,2025,paper,Can LLM Watermarking Robustly Prevent Unauthorized Knowledge Distillation?,Leyi Pan; Aiwei Liu; Shiyu Huang; Yijian LU; Xuming Hu; Lijie Wen; Irwin King; Philip Yu,,,wmark2025.txt
+1,2025,paper,Watermarking and Metadata for GenAI Transparency at Scale - Lessons Learned and Challenges Ahead,Elizabeth Hilbert; Gretchen Greene; Michael Godwin; Sarah Shirazyan,,,wmark2025.txt
+1,2025,paper,Mark Your LLM: Detecting the Misuse of Open-Source Large Language Models via Watermarking,Yijie Xu; Aiwei Liu; Xuming Hu; Lijie Wen; Hui Xiong,,,wmark2025.txt
+1,2025,paper,Scalable Fingerprinting of Large Language Models,Anshul Hemant Nasery; Jonathan Hayase; Creston Brooks; Peiyao Sheng; Himanshu Tyagi; Pramod Viswanath; Sewoong Oh,,,wmark2025.txt
+1,2025,paper,WaterFlow: Learning Fast & Robust Watermarks using Stable Diffusion,Vinay Shukla; Prachee Sharma; Ryan Rossi; Sungchul Kim; Tong Yu; Aditya Grover,,,wmark2025.txt
+1,2025,paper,Detecting Benchmark Contamination Through Watermarking,Tom Sander; Pierre Fernandez; Saeed Mahloujifar; Alain Oliviero Durmus; Chuan Guo,,,wmark2025.txt
+1,2025,paper,Discovering Spoofing Attempts on Language Model Watermarks,Thibaud Gloaguen; Nikola Jovanović; Robin Staab; Martin Vechev,,,wmark2025.txt
+1,2025,paper,High payload robust watermarking of generative models with multiple triggers and channel coding,Jianwei Fei; Benedetta Tondi; Mauro Barni,,,wmark2025.txt
+1,2025,paper,NSmark: Null Space Based Black-box Watermarking Defense Framework for Language Models,Haodong Zhao; Jinming Hu; Peixuan Li; Li Fangqi; Jinrui Sha; Tianjie Ju; Peixuan Chen; Zhuosheng Zhang; Gongshen Liu,,,wmark2025.txt
+1,2025,paper,DeepMark Benchmark: Redefining Audio Watermarking Robustness,Slavko Kovačević; Murilo Silvestre; Kosta Pavlović; Petar Nedić; Igor Djurović,,,wmark2025.txt
+1,2025,paper,A Taxonomy of Watermarking Methods for AI-Generated Content,Pierre Fernandez; Hady Elsahar; Sylvestre-Alvise Rebuffi; Tomas Soucek; Valeriu Lacatusu; Tuan Tran; Alexandre Mourachko,,,wmark2025.txt
+1,2025,paper,Watermark Smoothing Attacks against Language Models,Hongyan Chang; Hamed Hassani; Reza Shokri,,,wmark2025.txt
+1,2025,paper,Bayesian Inference for Robust Video Watermarking,Wonhyuk Ahn; Jihyeon Kang; Seung-Hun Nam,,,wmark2025.txt
+1,2025,paper,Deep Audio Watermarks are Shallow: Limitations of Post-Hoc Watermarking Techniques for Speech,Patrick OReilly; Zeyu Jin; Jiaqi Su; Bryan Pardo,,,wmark2025.txt
+1,2025,paper,A Robust Invisible Watermark for Tabular Generative Models,Liancheng Fang; Aiwei Liu; Henry Peng Zou; Hengrui Zhang; Philip Yu,,,wmark2025.txt
+1,2025,paper,Hidden in the Noise: Two-Stage Robust Watermarking for Images,Kasra Arabi; Benjamin Feuer; R. Teal Witter; Chinmay Hegde; Niv Cohen,,,wmark2025.txt
+1,2025,session,Talks and panels,,,,wmark2025.txt
+1,2025,talk,"Watermarking for AI-Generated Content Detection: A Review on Text, Visual, and Audio Modalities",Lele Cao,Talks and panels,,wmark2025.txt
+1,2025,talk,Productionizing Audio Watermarking for Short-Form Video,Elias Lumpert,Talks and panels,,wmark2025.txt
+1,2025,talk,Provable Watermark Extraction,Tomer Solberg,Talks and panels,,wmark2025.txt
+1,2025,session,Organizers,,,,wmark2025.txt
+1,2025,talk,Organizing committee,Hady Elsahar (organizer); Pierre Fernandez (organizer); Teddy Furon (organizer); Lucie-Aimée Kaffee (organizer); Jonas Geiping (organizer); Nikola Jovanović (organizer),Organizers,,wmark2025.txt

@@ -1,0 +1,37 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,JAX-XC: Exchange Correlation Functionals Library in Jax,Kunhao Zheng; Min Lin,,,ml4materials2023.txt
+1,2023,paper,Crystal Structure Prediction by Joint Equivariant Diffusion on Lattices and Fractional Coordinates,Rui Jiao; Wenbing Huang; Peijia Lin; Jiaqi Han; Pin Chen; Yutong Lu; Yang Liu,,,ml4materials2023.txt
+1,2023,paper,Cross-Quality Few-Shot Transfer for Alloy Yield Strength Prediction: A New Material Science Benchmark and An Integrated Optimization Framework,Xuxi Chen; Tianlong Chen; Everardo Olivares; Kate Elder; Scott McCall; Aurelien Perron; Joseph McKeown; Bhavya Kailkhura; Zhangyang Wang; Brian Gallagher,,,ml4materials2023.txt
+1,2023,paper,Constructing and Compressing Global Moment Descriptors from Local Atomic Environments,Vahe Gharakhanyan; Max Aalto; Aminah Alsoulah; Nongnuch Artrith; Alexander Urban,,,ml4materials2023.txt
+1,2023,paper,SimuStruct: Simulated Structural Plate with Holes Dataset with Machine Learning Applications,João Alves Ribeiro; Bruno Alves Ribeiro,,,ml4materials2023.txt
+1,2023,paper,Expanding the Extrapolation Limits of Neural Network Force Fields using Physics-Based Data Augmentation,Yuliia Orlova; Gavin Ridley; Frederick Zhao; Rafael Gomez-Bombarelli,,,ml4materials2023.txt
+1,2023,paper,Forward and Inverse design of high $T_C$ superconductors with DFT and deep learning,Daniel Wines; Kevin Garrity; Tian Xie; Kamal Choudhary,,,ml4materials2023.txt
+1,2023,paper,MatKB: Semantic Search for Polycrystalline Materials Synthesis Procedures,Xianjun Yang; Stephen Wilson; Linda Petzold,,,ml4materials2023.txt
+1,2023,paper,A framework for fully autonomous design of materials via multiobjective optimization and active learning: challenges and next steps,Tyler Chang; Jakob Elias; Stefan Wild; Santanu Chaudhuri; Joseph Libera,,,ml4materials2023.txt
+1,2023,paper,Behavioral Cloning for Crystal Design,Prashant Govindarajan; Santiago Miret; Jarrid Rector-Brooks; mariano Phielipp; Janarthanan Rajendran; Sarath Chandar,,,ml4materials2023.txt
+1,2023,paper,Designing Nonlinear Photonic Crystals for High-Dimensional Quantum State Engineering,Eyal Rozenberg; Aviv Karnieli; Ofir Yesharim; Joshua Foley-Comer; Sivan Trajtenberg-Mills; Sarika Mishra; Shashi Prabhakar; Ravindra Singh; Daniel Freedman; Alex Bronstein; Ady Arie,,,ml4materials2023.txt
+1,2023,paper,Controlling Dynamic Spatial Light Modulators using Equivariant Neural Networks,Sumukh Vasisht Shankar; Darrel D'Souza; Jonathan Singer; Robin Walters,,,ml4materials2023.txt
+1,2023,paper,In-situ Anomaly Detection in Additive Manufacturing with Graph Neural Networks,Sebastian Larsen; Paul Hooper,,,ml4materials2023.txt
+1,2023,paper,Machine Learning for XRD Spectra Interpretation in High-Throughput Material Science,Hilary Egan; Davi Febba; Andriy Zakutayev,,,ml4materials2023.txt
+1,2023,paper,Matbench Discovery - Can machine learning identify stable crystals?,Janosh Riebesell; Rhys Goodall; Anubhav Jain; Kristin Persson; Alpha Lee,,,ml4materials2023.txt
+1,2023,paper,Graph-informed simulation-based inference for models of active matter,Namid Stillman; Silke Henkes; Roberto Mayor; Gilles Louppe,,,ml4materials2023.txt
+1,2023,paper,Predicting Density of States via Multi-modal Transformer,Namkyeong Lee; Heewoong Noh; Sungwon Kim; Dongmin Hyun; Gyoung S. Na; Chanyoung Park,,,ml4materials2023.txt
+1,2023,paper,Latent Conservative Objective Models for Offline Data-Driven Crystal Structure Prediction,Han Qi; Stefano Rando; Xinyang Geng; Iku Ohama; Aviral Kumar; Sergey Levine,,,ml4materials2023.txt
+1,2023,paper,Compositional and elemental descriptors for perovskite materials,Jiri Hostas; Maicon Lourenço; John Garcia; Hatef Shahmohamadi; Alain Tchagang; Karthik Shankar; Venkataraman Thangadurai; Dennis Salahub,,,ml4materials2023.txt
+1,2023,paper,Cooperative data-driven modeling: continual learning of different material behavior,Aleksandr Dekhovich; Ozgur Turan; Jiaxiang Yi; Miguel A. Bessa,,,ml4materials2023.txt
+1,2023,paper,3D Graph Conditional Distributions via Semi-Equivariant Continuous Normalizing Flows,Eyal Rozenberg; Ehud Rivlin; Daniel Freedman,,,ml4materials2023.txt
+1,2023,paper,CrysGNN : Distilling pre-trained knowledge to enhance property prediction for crystalline materials,Kishalay DAS; Bidisha Samanta; Pawan Goyal; Seung-Cheol Lee; Satadeep Bhattacharjee; Niloy Ganguly,,,ml4materials2023.txt
+1,2023,paper,Learning single-step retrosynthesis with pseudo-reactions,Shuan Chen; Yousung Jung,,,ml4materials2023.txt
+1,2023,paper,Fragment-based Multi-view Molecular Contrastive Learning,Seojin Kim; Jaehyun Nam; Junsu Kim; Hankook Lee; Sungsoo Ahn; Jinwoo Shin,,,ml4materials2023.txt
+1,2023,paper,Transfer Learning with Diffusion Model for Polymer Property Prediction,Gang Liu; Meng Jiang,,,ml4materials2023.txt
+1,2023,paper,Machine learning-assisted close-set X-ray diffraction phase identification of transition metals,Maksim Zhdanov; Andrey Zhdanov,,,ml4materials2023.txt
+1,2023,session,Talks and panels,,,,ml4materials2023.txt
+1,2023,talk,Machine learning approaches to improve the exchange and correlation functional in Density functional Theory,Marivi Fernandez-Serra,Talks and panels,,ml4materials2023.txt
+1,2023,talk,Harnessing the properties of equivariant neural networks to understand and design materials,Tess Smidt,Talks and panels,,ml4materials2023.txt
+1,2023,talk,Machine learning-guided directed evolution of functional proteins,Andrew Ferguson,Talks and panels,,ml4materials2023.txt
+1,2023,talk,Machine learning to generate molecules and materials and their synthesis predictions,Yousung Jung,Talks and panels,,ml4materials2023.txt
+1,2023,talk,A potential of everything,Shyue Ping Ong,Talks and panels,,ml4materials2023.txt
+1,2023,talk,Open datasets/models in catalysis: recent progress their use to massively accelerate adsorption energy workflows,Zachary Ulissi,Talks and panels,,ml4materials2023.txt
+1,2023,panel,Panel Discussion,Boris Kozinsky; Tess Smidt; Rafael Gomez-Bombarelli; Marivi Fernandez-Serra; Zachary Ulissi; Shyue Ping Ong; Yousung Jung; Andrew Ferguson,Talks and panels,,ml4materials2023.txt
+1,2023,session,Organizers,,,,ml4materials2023.txt
+1,2023,talk,Organizing committee,Tian Xie (organizer); Xiang Fu (organizer); Simon Batzner (organizer); Hanchen Wang (organizer); Adji Dieng (organizer); Ekin Cubuk (organizer); Elsa Olivetti (organizer); Kristin Persson (organizer); Tommi Jaakkola (organizer); Max Welling (organizer),Organizers,,ml4materials2023.txt

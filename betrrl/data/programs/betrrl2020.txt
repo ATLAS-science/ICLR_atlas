@@ -1,0 +1,10 @@
+# BeTR-RL 2020, held with ICLR 2020
+# source: https://iclr.cc/virtual/2020/workshop/1299 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk | Martha White {Martha White Dblpgaxhafh}
+@invited Invited talk | Abhishek Gupta
+@invited Invited talk | Nando de Freitas {Nando de Freitas Dblpecxgdb}
+@invited Invited talk | Ishita Dasgupta
+@session Organizers |
+@talk Organizing committee | Louis Kirsch {Louis Kirsch Dblpcacxcdhj} [organizer]; Ignasi Clavera {Ignasi Clavera Dblpcbaxjgea} [organizer]; Kate Rakelly {Kate Rakelly Dblpbhcxbdfd} [organizer]; Chelsea Finn {Chelsea Finn Dblpbdbxbhid} [organizer]; Jane Wang {Jane Wang Dblpiixbahfh} [organizer]; Jeff Clune {Jeff Clune Dblpejxchjj} [organizer]

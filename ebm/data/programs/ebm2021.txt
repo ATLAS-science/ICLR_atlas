@@ -1,0 +1,13 @@
+# EBM 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2140 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited EBM inference & learning: A personal story | Yingzhen Li {Yingzhen Li Dblpbbhxjcda}
+@invited A deep learning theory for neural networks grounded in physics | Benjamin Scellier {Benjamin Scellier Dblpbhgxffbd}
+@talk Improved Contrastive Divergence Training of EBMs | Yilun Du {Yilun Du Dblpcaexedhj}
+@talk Conjugate EBMs | Hao Wu
+@talk Graph EBMs for Molecular Graph Generation | Ryuichiro Hataya {Ryuichiro Hataya Dblpcdixbagi}
+@talk EBMs for Continual Learning | Shuang Li {Shuang Li Dblpedxgcjeybd}
+@talk GraphEBM Poster | Meng Liu
+@session Organizers |
+@talk Organizing committee | Marc Dymetman {Marc Dymetman Dblphexbccb} [organizer]; Adji Bousso Dieng {Adji Bousso Dieng Dblpbiixgehi} [organizer]; Hady Elsahar {Hady Elsahar Dblpbeexghdj} [organizer]; Igor Mordatch {Igor Mordatch Dblpcbxbh} [organizer]; Marc'Aurelio Ranzato {Marc'Aurelio Ranzato Dblpcixbhdc} [organizer]

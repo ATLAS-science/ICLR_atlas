@@ -1,0 +1,90 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,AlignFlow: Auto cycle-consistent domain translations via normalizing flows,Aditya Grover; Christopher Chute; Rui Shu; Zhangjie Cao; Stefano Ermon,,,dgs2019.txt
+1,2019,paper,WiSE-ALE: Wide Sample Estimator for Approximate Latent Embedding,Shuyu Lin; Ronald Clark; Robert Birke; Niki Trigoni; Stephen J. Roberts,,,dgs2019.txt
+1,2019,paper,Debiasing Deep Generative Models via Likelihood-free Importance Weighting,Aditya Grover; Jiaming Song; Ashish Kapoor; Kenneth Tran; Alekh Agarwal; Eric Horvitz; Stefano Ermon,,,dgs2019.txt
+1,2019,paper,Generative Models for Protein Design,John Ingraham; Vikas K. Garg; Regina Barzilay; Tommi Jaakkola,,,dgs2019.txt
+1,2019,paper,Deep Generative Models for Generating Labeled Graphs,Shuangfei Fan; Bert Huang,,,dgs2019.txt
+1,2019,paper,Learning to Defense by Learning to Attack,Zhehui Chen; Haoming Jiang; Yuyang Shi; Bo Dai; Tuo Zhao,,,dgs2019.txt
+1,2019,paper,On the relationship between Normalising Flows and Variational- and Denoising Autoencoders,Alexey A. Gritsenko; Jasper Snoek; Tim Salimans,,,dgs2019.txt
+1,2019,paper,Interactive Image Generation Using Scene Graphs,Gaurav Mittal; Shubham Agrawal; Anuva Agarwal; Sushant Mehta; Tanya Marwah,,,dgs2019.txt
+1,2019,paper,Deep Random Splines for Point Process Intensity Estimation,Gabriel Loaiza-Ganem; John P. Cunningham,,,dgs2019.txt
+1,2019,paper,Unsupervised Demixing of Structured Signals from Their Superposition Using GANs,Mohammadreza Soltani; Swayambhoo Jain; Abhinav V. Sambasivan,,,dgs2019.txt
+1,2019,paper,Generating Diverse High-Resolution Images with VQ-VAE,Ali Razavi; Aaron van den Oord; Oriol Vinyals,,,dgs2019.txt
+1,2019,paper,Interactive Visual Exploration of Latent Space (IVELS) for peptide auto-encoder model selection,Tom Sercu; Sebastian Gehrmann; Hendrik Strobelt; Payel Das; Inkit Padhi; Cícero Nogueira dos Santos; Kahini Wadhawan; Vijil Chenthamarakshan,,,dgs2019.txt
+1,2019,paper,Adversarial Mixup Resynthesizers,Christopher Beckham; Sina Honari; Alex Lamb; Vikas Verma; Farnoosh Ghadiri; R. Devon Hjelm; Christopher J. Pal,,,dgs2019.txt
+1,2019,paper,Dual Space Learning with variational Autoencoders,Hirono Okamoto; Masahiro Suzuki; Itto Higuchi; Shohei Ohsawa; Yutaka Matsuo,,,dgs2019.txt
+1,2019,paper,Perceptual Generative Autoencoders,Zijun Zhang; Ruixiang Zhang; Zongpeng Li; Yoshua Bengio; Liam Paull,,,dgs2019.txt
+1,2019,paper,Correlated Variational Auto-Encoders,Da Tang; Dawen Liang; Tony Jebara; Nicholas Ruozzi,,,dgs2019.txt
+1,2019,paper,Adjustable Real-time Style Transfer,Mohammad Babaeizadeh; Golnaz Ghiasi,,,dgs2019.txt
+1,2019,paper,Structured Prediction using cGANs with Fusion Discriminator,Faisal Mahmood; Wenhao Xu; Nicholas J. Durr; Jeremiah W. Johnson; Alan L. Yuille,,,dgs2019.txt
+1,2019,paper,FVD: A new Metric for Video Generation,Thomas Unterthiner; Sjoerd van Steenkiste; Karol Kurach; Raphaël Marinier; Marcin Michalski; Sylvain Gelly,,,dgs2019.txt
+1,2019,paper,WiSE-ALE: Wide Sample Estimator for Aggregate Latent Embedding,Shuyu Lin; Ronald Clark; Robert Birke; Niki Trigoni; Stephen J. Roberts,,,dgs2019.txt
+1,2019,paper,Compositional GAN (Extended Abstract): Learning Image-Conditional Binary Composition,Samaneh Azadi; Deepak Pathak; Sayna Ebrahimi; Trevor Darrell,,,dgs2019.txt
+1,2019,paper,Discrete Flows: Invertible Generative Models of Discrete Data,Dustin Tran; Keyon Vafa; Kumar Krishna Agrawal; Laurent Dinh; Ben Poole,,,dgs2019.txt
+1,2019,paper,Disentangling Content and Style via Unsupervised Geometry Distillation,Wayne Wu; Kaidi Cao; Cheng Li; Chen Qian; Chen Change Loy,,,dgs2019.txt
+1,2019,paper,Point Cloud GAN,Chun-Liang Li; Manzil Zaheer; Yang Zhang; Barnabás Póczos; Ruslan Salakhutdinov,,,dgs2019.txt
+1,2019,paper,Improved Adversarial Image Captioning,Pierre L. Dognin; Igor Melnyk; Youssef Mroueh; Jerret Ross; Tom Sercu,,,dgs2019.txt
+1,2019,paper,Fully differentiable full-atom protein backbone generation,Namrata Anand; Raphael Eguchi; Po-Ssu Huang,,,dgs2019.txt
+1,2019,paper,Smoothing Nonlinear Variational Objectives with Sequential Monte Carlo,Antonio Khalil Moretti; Zizhao Wang; Luhuan Wu; Itsik Pe'er,,,dgs2019.txt
+1,2019,paper,Visualizing and Understanding GANs,David Bau; Jun-Yan Zhu; Hendrik Strobelt; Bolei Zhou; Joshua B. Tenenbaum; William T. Freeman; Antonio Torralba,,,dgs2019.txt
+1,2019,paper,Understanding the Relation Between Maximum-Entropy Inverse Reinforcement Learning and Behaviour Cloning,Seyed Kamyar Seyed Ghasemipour; Shane Gu; Richard S. Zemel,,,dgs2019.txt
+1,2019,paper,Understanding Posterior Collapse in Generative Latent Variable Models,James Lucas; George Tucker; Roger B. Grosse; Mohammad Norouzi,,,dgs2019.txt
+1,2019,paper,On Scalable and Efficient Computation of Large Scale Optimal Transport,Yujia Xie; Minshuo Chen; Haoming Jiang; Tuo Zhao; Hongyuan Zha,,,dgs2019.txt
+1,2019,paper,DIVA: Domain Invariant Variational Autoencoder,Maximilian Ilse; Jakub M. Tomczak; Christos Louizos; Max Welling,,,dgs2019.txt
+1,2019,paper,Learning Deep Latent-variable MRFs with Amortized Bethe Free Energy Minimization,Sam Wiseman,,,dgs2019.txt
+1,2019,paper,A RAD approach to deep mixture models,Laurent Dinh; Jascha Sohl-Dickstein; Razvan Pascanu; Hugo Larochelle,,,dgs2019.txt
+1,2019,paper,AlignFlow: Learning from multiple domains via normalizing flows,Aditya Grover; Christopher Chute; Rui Shu; Zhangjie Cao; Stefano Ermon,,,dgs2019.txt
+1,2019,paper,A Seed-Augment-Train Framework for Universal Digit Classification,Vinay Uday Prabhu; Sanghyun Han; Dian Ang Yap; Mihail Douhaniaris; Preethi Seshadri,,,dgs2019.txt
+1,2019,paper,Variational autoencoders trained with q-deformed lower bounds,Septimia Sârbu; Luigi Malagò,,,dgs2019.txt
+1,2019,paper,Generative Models for Graph-Based Protein Design,John Ingraham; Vikas K. Garg; Regina Barzilay; Tommi Jaakkola,,,dgs2019.txt
+1,2019,paper,Bias Correction of Learned Generative Models via Likelihood-free Importance Weighting,Aditya Grover; Jiaming Song; Ashish Kapoor; Kenneth Tran; Alekh Agarwal; Eric Horvitz; Stefano Ermon,,,dgs2019.txt
+1,2019,paper,A Learned Representation for Scalable Vector Graphics,Raphael Gontijo Lopes; David Ha; Douglas Eck; Jonathon Shlens,,,dgs2019.txt
+1,2019,paper,Generating Molecules via Chemical Reactions,John Bradshaw; Matt J. Kusner; Brooks Paige; Marwin H. S. Segler; José Miguel Hernández-Lobato,,,dgs2019.txt
+1,2019,paper,Context Mover's Distance & Barycenters: Optimal transport of contexts for building representations,Sidak Pal Singh; Andreas Hug; Aymeric Dieuleveut; Martin Jaggi,,,dgs2019.txt
+1,2019,paper,Storyboarding of Recipes: Grounded Contextual Generation,Khyathi Raghavi Chandu; Eric Nyberg; Alan W. Black,,,dgs2019.txt
+1,2019,paper,Revisiting Auxiliary Latent Variables in Generative Models,Dieterich Lawson; George Tucker; Bo Dai; Rajesh Ranganath,,,dgs2019.txt
+1,2019,paper,HYPE: Human-eYe Perceptual Evaluation of Generative Models,Sharon Zhou; Mitchell L. Gordon; Ranjay Krishna; Austin Narcomey; Durim Morina; Michael S. Bernstein,,,dgs2019.txt
+1,2019,paper,Disentangled State Space Models: Unsupervised Learning of dynamics across Heterogeneous Environments,Ðorðe Miladinovic; Muhammad Waleed Gondal; Bernhard Schölkopf; Joachim M. Buhmann; Stefan Bauer,,,dgs2019.txt
+1,2019,session,Talks and panels,,,,dgs2019.txt
+1,2019,invited,Meta-transfer learning for factorizing representations and knowledge for AI,Yoshua Bengio,Talks and panels,,dgs2019.txt
+1,2019,invited,Deep Generative Model for Spatiotemporal Data,Rose Yu,Talks and panels,,dgs2019.txt
+1,2019,invited,Continuous-Output Language Generation,Yulia Tsvetkov,Talks and panels,,dgs2019.txt
+1,2019,invited,Learning about Language with Normalizing Flows,Graham Neubig,Talks and panels,,dgs2019.txt
+1,2019,invited,Latent-Space Generative Models,Aaron van den Oord,Talks and panels,,dgs2019.txt
+1,2019,session,Organizers,,,,dgs2019.txt
+1,2019,talk,Organizing committee,Adji Bousso Dieng (organizer); Yoon Kim (organizer); Siva Reddy (organizer); Kyunghyun Cho (organizer); Chris Dyer (organizer); Phil Blunsom (organizer); David Blei (organizer),Organizers,,dgs2019.txt
+2,2022,paper,Bayesian Structure Learning with Generative Flow Networks,Tristan Deleu; António Góis; Chris Emezue; Mansi Rankawat; Simon Lacoste-Julien; Stefan Bauer; Yoshua Bengio,,,dgs2022.txt
+2,2022,paper,Torsional Diffusion for Molecular Conformer Generation,Bowen Jing; Gabriele Corso; Regina Barzilay; Tommi Jaakkola,,,dgs2022.txt
+2,2022,paper,Denoising Diffusion Restoration Models,Bahjat Kawar; Michael Elad; Stefano Ermon; Jiaming Song,,,dgs2022.txt
+2,2022,paper,Semi-Discrete Normalizing Flows through Differentiable Voronoi Tessellation,Tian Qi Chen; Brandon Amos; Maximilian Nickel,,,dgs2022.txt
+2,2022,paper,Meta-FAVAE: Toward Fast and Diverse Few-shot Image Generation via Meta-Learning and Feedback Augmented Adversarial VAE,Fangli Ying; Aniwat Phaphuangwittayakul; Yi Guo; Xiaoyue Huang; Le Wang,,,dgs2022.txt
+2,2022,paper,UNCONDITIONAL IMAGE-TEXT PAIR GENERATION WITH MULTIMODAL CROSS QUANTIZER,Hyungyung Lee; Sungjin Park; Edward Choi,,,dgs2022.txt
+2,2022,paper,MMVAE+: Enhancing the Generative Quality of Multimodal VAEs without Compromises,Emanuele Palumbo; Imant Daunhawer; Julia E Vogt,,,dgs2022.txt
+2,2022,paper,Can GANs Recover Faults in Electrical Motor Sensors?,Sagar Verma; Nicolas Henwood; Marc Castella; Jean-Christophe Pesquet; Al Jebai,,,dgs2022.txt
+2,2022,paper,Video Diffusion Models,Jonathan Ho; Tim Salimans; Alexey A. Gritsenko; William Chan; Mohammad Norouzi; David Fleet,,,dgs2022.txt
+2,2022,paper,Score-Based Generative Models for Wireless Channel Modeling and Estimation,Marius Arvinte; Jonathan Tamir,,,dgs2022.txt
+2,2022,paper,Oracle Guided Image Synthesis with Relative Queries,Alec Helbling; Christopher Rozell; Matthew O'Shaughnessy; Kion Fallah,,,dgs2022.txt
+2,2022,paper,Scalable Computation of Monge Maps with General Costs,Jiaojiao Fan; Shu Liu; Shaojun Ma; Yongxin Chen; Hao-Min Zhou,,,dgs2022.txt
+2,2022,paper,Causal-TGAN: Modeling Tabular Data Using Causally-Aware GAN,Bingyang Wen; Yupeng Cao; Fan Yang; Koduvayur Subbalakshmi; Rajarathnam Chandramouli,,,dgs2022.txt
+2,2022,paper,Implicit Neural Video Compression,Yunfan Zhang; Ties van Rozendaal; Johann Brehmer; Markus Nagel; Taco Cohen,,,dgs2022.txt
+2,2022,paper,Semantic Image Synthesis with Semantically Coupled VQ-Model,Stephan Alaniz; Thomas Hummel; Zeynep Akata,,,dgs2022.txt
+2,2022,paper,Annealed Importance Sampling meets Score Matching,Arnaud Doucet; Will Grathwohl; Alexander de G. Matthews; Heiko Strathmann,,,dgs2022.txt
+2,2022,paper,From Points to Functions: Infinite-dimensional Representations in Diffusion Models,Sarthak Mittal; Guillaume Lajoie; Stefan Bauer; Arash Mehrjou,,,dgs2022.txt
+2,2022,paper,Simulate Time-integrated Coarse-grained Molecular Dynamics with Geometric Machine Learning,Xiang Fu; Tian Xie; Nathan Rebello; Bradley Olsen; Tommi Jaakkola,,,dgs2022.txt
+2,2022,paper,Zero-Shot Recommender Systems,HAO Ding; Anoop Deoras; Bernie Wang; Hao Wang,,,dgs2022.txt
+2,2022,paper,SIReN-VAE: Leveraging Flows and Amortized Inference for Bayesian Networks,Jacobie Mouton; Rodney Kroon,,,dgs2022.txt
+2,2022,paper,Improved Image Generation via Sparsity,Roy Ganz; Michael Elad,,,dgs2022.txt
+2,2022,paper,Graphical Residual Flows,Jacobie Mouton; Rodney Kroon,,,dgs2022.txt
+2,2022,paper,Inkorrect: Digital Ink Spelling Correction,Andrii Maksai; Henry Rowley; Jesse Berent; Claudiu Musat,,,dgs2022.txt
+2,2022,paper,Conditional Generative Quantile Networks via Optimal Transport,Jesse Sun; Dihong Jiang; Yaoliang Yu,,,dgs2022.txt
+2,2022,paper,Benchmarking Generative Latent Variable Models for Speech,Jakob Havtorn; Lasse Borgholt; Søren Hauberg; Jes Frellsen; Lars Maaløe,,,dgs2022.txt
+2,2022,paper,Object Representations as Fixed Points: Training Iterative Inference Algorithms with Implicit Differentiation,Michael Chang; Thomas L. Griffiths; Sergey Levine,,,dgs2022.txt
+2,2022,session,Talks and panels,,,,dgs2022.txt
+2,2022,invited,Invited talk,Max Welling,Talks and panels,,dgs2022.txt
+2,2022,invited,Invited talk,Ellen Zhong,Talks and panels,,dgs2022.txt
+2,2022,invited,Invited talk,Shakir Mohamed,Talks and panels,,dgs2022.txt
+2,2022,invited,Invited talk,Pratyush Tiwary,Talks and panels,,dgs2022.txt
+2,2022,talk,Meta-GAN for Few-Shot Image Generation,Arvind Sridhar,Talks and panels,,dgs2022.txt
+2,2022,talk,An Exploration of Learnt Representations of W Jets,Jack Collins,Talks and panels,,dgs2022.txt
+2,2022,session,Organizers,,,,dgs2022.txt
+2,2022,talk,Organizing committee,Yuanqi Du (organizer); Adji Bousso Dieng (organizer); Yoon Kim (organizer); Rianne van den Berg (organizer); Yoshua Bengio (organizer),Organizers,,dgs2022.txt

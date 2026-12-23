@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Read and Reap the Rewards: Learning to Play Atari with the Help of Instruction Manuals,Yue Wu; Yewen Fan; Paul Pu Liang; Amos Azaria; Yuanzhi Li; Tom Mitchell,,,rrl2023.txt
+1,2023,paper,"Reduce, Reuse, Recycle: Selective Reincarnation in Multi-Agent Reinforcement Learning",Juan Formanek; Callum R. Tilbury; Jonathan P Shock; Kale-ab Tessera; Arnu Pretorius,,,rrl2023.txt
+1,2023,paper,Learning to Modulate pre-trained Models in RL,Thomas Schmied; Markus Hofmarcher; Fabian Paischer; Razvan Pascanu; Sepp Hochreiter,,,rrl2023.txt
+1,2023,paper,Do Embodied Agents Dream of Pixelated Sheep?: Embodied Decision Making using Language Guided World Modelling,Kolby Nottingham; Prithviraj Ammanabrolu; Alane Suhr; Yejin Choi; Hannaneh Hajishirzi; Sameer Singh; Roy Fox,,,rrl2023.txt
+1,2023,paper,Towards A Unified Agent with Foundation Models,Norman Di Palo; Arunkumar Byravan; Leonard Hasenclever; Markus Wulfmeier; Nicolas Heess; Martin Riedmiller,,,rrl2023.txt
+1,2023,paper,Merging Decision Transformers: Weight Averaging for Forming Multi-Task Policies,Daniel Lawson; Ahmed Qureshi,,,rrl2023.txt
+1,2023,paper,Deep Reinforcement Learning with Plasticity Injection,Evgenii Nikishin; Junhyuk Oh; Georg Ostrovski; Clare Lyle; Razvan Pascanu; Will Dabney; Andre Barreto,,,rrl2023.txt
+1,2023,paper,Synthetic Experience Replay,Cong Lu; Philip Ball; Jack Parker-Holder,,,rrl2023.txt
+1,2023,paper,Where are we in the search for an Artificial Visual Cortex for Embodied Intelligence?,Arjun Majumdar; Karmesh Yadav; Sergio Arnaud; Yecheng Jason Ma; Claire Chen; Sneha Silwal; Aryan Jain; Vincent-Pierre Berges; Pieter Abbeel; Dhruv Batra; Yixin Lin; Oleksandr Maksymets; Aravind Rajeswaran; Franziska Meier,,,rrl2023.txt
+1,2023,paper,Cal-QL: Calibrated Offline RL Pre-Training for Efficient Online Fine-Tuning,Mitsuhiko Nakamoto; Yuexiang Zhai; Anikait Singh; Yi Ma; Chelsea Finn; Aviral Kumar; Sergey Levine,,,rrl2023.txt
+1,2023,paper,TGRL: Teacher Guided Reinforcement Learning Algorithm for POMDPs,Idan Shenfeld; Zhang-Wei Hong; Aviv Tamar; Pulkit Agrawal,,,rrl2023.txt
+1,2023,paper,Co-Imitation Learning without Expert Demonstration,Kun-Peng Ning; Hu Xu; Kun Zhu; Sheng-Jun Huang,,,rrl2023.txt
+1,2023,paper,Unsupervised Object Interaction Learning with Counterfactual Dynamics Models,Jongwook Choi; Sungtae Lee; Xinyu Wang; Sungryull Sohn; Honglak Lee,,,rrl2023.txt
+1,2023,paper,Chain-of-Thought Predictive Control with Behavior Cloning,Zhiwei Jia; Fangchen Liu; Vineet Thumuluri; Linghao Chen; Zhiao Huang; Hao Su,,,rrl2023.txt
+1,2023,paper,Think Before You Act: Unified Policy for Interleaving Language Reasoning with Actions,Lina Mezghani; Sainbayar Sukhbaatar; Piotr Bojanowski; Karteek Alahari,,,rrl2023.txt
+1,2023,paper,Offline Visual Representation Learning for Embodied Navigation,Karmesh Yadav; Ram Ramrakhya; Arjun Majumdar; Vincent-Pierre Berges; Sachit Kuhar; Dhruv Batra; Alexei Baevski; Oleksandr Maksymets,,,rrl2023.txt
+1,2023,paper,Imitation from Arbitrary Experience: A Dual Unification of Reinforcement and Imitation Learning Methods,Harshit Sikchi; Amy Zhang; Scott Niekum,,,rrl2023.txt
+1,2023,paper,Self-Generating Data for Goal-Conditioned Compositional Problems,Ying Yuan; Yunfei Li; Yi Wu,,,rrl2023.txt
+1,2023,paper,LIV: Language-Image Representations and Rewards for Robotic Control,Yecheng Jason Ma; Vikash Kumar; Amy Zhang; Osbert Bastani; Dinesh Jayaraman,,,rrl2023.txt
+1,2023,paper,Model-Based Adversarial Imitation Learning As Online Fine-Tuning,Rafael Rafailov; Victor Kolev; Kyle Hatch; John Martin; mariano Phielipp; Jiajun Wu; Chelsea Finn,,,rrl2023.txt
+1,2023,paper,MOTO: Offline to Online Fine-tuning for Model-Based Reinforcement Learning,Rafael Rafailov; Kyle Hatch; Victor Kolev; John Martin; mariano Phielipp; Chelsea Finn,,,rrl2023.txt
+1,2023,paper,"Masked Trajectory Models for Prediction, Representation, and Control",Philipp Wu; Arjun Majumdar; Kevin Stone; Yixin Lin; Igor Mordatch; Pieter Abbeel; Aravind Rajeswaran,,,rrl2023.txt
+1,2023,paper,Knowledge Transfer from Teachers to Learners in Growing-Batch Reinforcement Learning,Patrick Emedom-Nnamdi; Abram Friesen; Bobak Shahriari; Matthew Hoffman; Nando de Freitas,,,rrl2023.txt
+1,2023,paper,Task-Agnostic Continual Reinforcement Learning: Gaining Insights and Overcoming Challenges,Massimo Caccia; Jonas Mueller; Taesup Kim; Laurent Charlin; Rasool Fakoor,,,rrl2023.txt
+1,2023,paper,EDGI: Equivariant diffusion for planning with embodied agents,Johann Brehmer; Joey Bose; Pim De Haan; Taco Cohen,,,rrl2023.txt
+1,2023,paper,Beyond Temporal Credit Assignment in Reinforcement Learning,Sephora Madjiheurem; Kimberly Stachenfeld; Peter Battaglia; Jessica Hamrick,,,rrl2023.txt
+1,2023,paper,Learning How to Infer Partial MDPs for In-Context Adaptation and Exploration,Chentian Jiang; Nan Rosemary Ke; Hado van Hasselt,,,rrl2023.txt
+1,2023,paper,Bootstrapped Representations in Reinforcement Learning,Charline Le Lan; Stephen Tu; Mark Rowland; Anna Harutyunyan; Rishabh Agarwal; Marc G Bellemare; Will Dabney,,,rrl2023.txt
+1,2023,paper,Action Inference by Maximising Evidence: Zero-Shot Imitation from Observation with World Models,Xingyuan Zhang; Philip Becker-Ehmck; Patrick van der Smagt; Maximilian Karl,,,rrl2023.txt
+1,2023,paper,On The Role of Forgetting in Fine-Tuning Reinforcement Learning Models,Maciej Wołczyk; Bartłomiej Cupiał; Michał Zając; Razvan Pascanu; Łukasz Kuciński; Piotr Miłoś,,,rrl2023.txt
+1,2023,paper,PIRLNav: Pretraining with Imitation and RL Finetuning for ObjectNav,Ram Ramrakhya; Dhruv Batra; Erik Wijmans; Abhishek Das,,,rrl2023.txt
+1,2023,paper,Bayesian regularization of empirical MDPs,Samarth Gupta; Daniel Hill; Lexing Ying; Inderjit Dhillon,,,rrl2023.txt
+1,2023,paper,Prioritized offline Goal-swapping Experience Replay,Wenyan Yang; Joni Pajarinen; Dingding Cai; Joni-Kristian Kamarainen,,,rrl2023.txt
+1,2023,paper,Revisiting Behavior Regularized Actor-Critic,Denis Tarasov; Vladislav Kurenkov; Alexander Nikulin; Sergey Kolesnikov,,,rrl2023.txt
+1,2023,paper,Successor Feature Representations,Chris Reinke; Xavier Alameda-Pineda,,,rrl2023.txt
+1,2023,paper,Semi-Supervised Offline Reinforcement Learning with Action-Free Trajectories,Qinqing Zheng; Mikael Henaff; Brandon Amos; Aditya Grover,,,rrl2023.txt
+1,2023,paper,Accelerating Policy Gradient by Estimating Value Function from Prior Computation in Deep Reinforcement Learning,Md Masudur Rahman; Yexiang Xue,,,rrl2023.txt
+1,2023,paper,Instruction-Finetuned Foundation Models for Multimodal Web Navigation,Hiroki Furuta; Ofir Nachum; Kuang-Huei Lee; Yutaka Matsuo; Shixiang Gu; Izzeddin Gur,,,rrl2023.txt
+1,2023,paper,Multi-Environment Pretraining Enables Transfer to Action Limited Datasets,David Venuto; Sherry Yang; Pieter Abbeel; Doina Precup; Igor Mordatch; Ofir Nachum,,,rrl2023.txt
+1,2023,session,Talks and panels,,,,rrl2023.txt
+1,2023,invited,Human-Timescale Adaptation in an Open-Ended Task Space,Avishkar Bhoopchand,Talks and panels,,rrl2023.txt
+1,2023,invited,Skill Reuse in Deep Reinforcement Learning,Joseph Lim,Talks and panels,,rrl2023.txt
+1,2023,invited,Furong Hunag: Adaptable Reinforcement Learning in An Ever-Changing World,Furong Huang,Talks and panels,,rrl2023.txt
+1,2023,invited,RL for Chip Design / LLMs,Anna Goldie,Talks and panels,,rrl2023.txt
+1,2023,invited,Leveraging Offline Datasets / Foundation Models for Real-World RL,Sergey Levine,Talks and panels,,rrl2023.txt
+1,2023,panel,Panel Discussion: Challenges & Open Problems in Reusing Prior Computation,Joseph Lim; Furong Huang; Marc G Bellemare; Linxi Fan; Jeff Clune; Anna Goldie,Talks and panels,,rrl2023.txt
+1,2023,session,Organizers,,,,rrl2023.txt
+1,2023,talk,Organizing committee,Rishabh Agarwal (organizer); Ted Xiao (organizer); Yanchao Sun (organizer); Max Schwarzer (organizer); Susan Zhang (organizer),Organizers,,rrl2023.txt

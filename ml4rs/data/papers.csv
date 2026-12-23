@@ -1,0 +1,169 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Towards Explainable Land Cover Mapping: a Counterfactual-based Strategy,Cassio Dantas; Diego Marcos; Dino Ienco,,,ml4rs2023.txt
+1,2023,paper,Enhancing Acoustic Classification using Meta-Data,Lorene Jeantet; Emmanuel Dufourq,,,ml4rs2023.txt
+1,2023,paper,EXPLAINING MULTIMODAL DATA FUSION: OCCLUSION ANALYSIS FOR WILDERNESS MAPPING,Burak Ekim; Michael Schmitt,,,ml4rs2023.txt
+1,2023,paper,Mask Conditional Synthetic Satellite Imagery,Zixi Chen; Van Anh Le; Mengyuan Li; Varshini Reddy Bogolu; Xinran Tang; Simone Fobi; Anthony Ortiz; Caleb Robinson,,,ml4rs2023.txt
+1,2023,paper,Improving ecological connectivity assessments with transfer learning and function approximation,Michael Catchen; Michelle Lin; Timothée Poisot; David Rolnick; Andrew Gonzalez,,,ml4rs2023.txt
+1,2023,paper,Urban-rural disparities in satellite-based poverty prediction,Emily Aiken; Esther Rolf; Joshua Blumenstock,,,ml4rs2023.txt
+1,2023,paper,Linking population data to high resolution maps: a case study in Burkina Faso,Basile Rousse; Sylvain Lobry; Géraldine Duthé; Valérie Golaz; Laurent Wendling,,,ml4rs2023.txt
+1,2023,paper,Polygonizer: An auto-regressive building delineator,Maxim Khomiakov; Michael Andersen; Jes Frellsen,,,ml4rs2023.txt
+1,2023,paper,Aerial View Localization with Reinforcement Learning: Towards Emulating Search-and-Rescue,Aleksis Pirinen; Anton Samuelsson; John Backsund; Karl Åström,,,ml4rs2023.txt
+1,2023,paper,Improved marine debris detection in satellite imagery with an automatic refinement of coarse hand annotations,Marc Rußwurm; Dilge Gül; Devis Tuia,,,ml4rs2023.txt
+1,2023,paper,Titan Cloud Identification with Deep Transfer Learning,Zachary Yahn; Conor Nixon; John Santerre; Douglas Trent; Ethan Duncan,,,ml4rs2023.txt
+1,2023,paper,Evaluation Challenges for Geospatial ML,Esther Rolf,,,ml4rs2023.txt
+1,2023,paper,Building Light Models with Competitive Performance for Remote Sensing,Olga Garces Ciemerozum; Javier Marin,,,ml4rs2023.txt
+1,2023,paper,Unsupervised Domain Adaptation for semantic segmentation of dwellings with Unbalanced Optimal Transport,Pratichhya Sharma; Nicolas Courty; Getachew Workineh Gella; Stefan Lang,,,ml4rs2023.txt
+1,2023,paper,Efficient Ship Detection on Large Open Sea Areas,Aitor Jara García; Javier Marin,,,ml4rs2023.txt
+1,2023,paper,Remote Control: Debiasing Remote Sensing Predictions for Causal Inference,Megan Ayers; Eliana Stone,,,ml4rs2023.txt
+1,2023,paper,IMPROVE STATE-LEVEL WHEAT YIELD FORECASTS IN KAZAKHSTAN ON GEOGLAM’S EO DATA BY LEVERAGING A SIMPLE SPATIAL-AWARE TECHNIQUE,Anh N. Nhu; Ritvik Sahajpal; Christina Justice; Inbal Becker-Reshef,,,ml4rs2023.txt
+1,2023,paper,Pixel-wise t-test: a new algorithm for persistent building damage detection in synthetic aperture radar imagery,Ollie Ballinger; Gennadii Donchtys,,,ml4rs2023.txt
+1,2023,session,Talks and panels,,,,ml4rs2023.txt
+1,2023,talk,"WorldCereal: making global crop maps and learning from the experience”, Kristof Van Tricht (VITO)",Kristof Van Tricht,Talks and panels,,ml4rs2023.txt
+1,2023,talk,Application of Artificial Intelligence using Earth Observation for land use in Uganda,Joyce Nakatumba-Nabende,Talks and panels,,ml4rs2023.txt
+1,2023,panel,Challenges & opportunities for ML + RS in Africa,Tim Brown,Talks and panels,,ml4rs2023.txt
+1,2023,panel,Bridging the gap between research & deployment,Kristof Van Tricht; Gabriel Tseng; Esther Rolf; Anthony Ortiz,Talks and panels,,ml4rs2023.txt
+1,2023,session,Organizers,,,,ml4rs2023.txt
+1,2023,talk,Organizing committee,Hannah Kerner (organizer); Hamed Alemohammad (organizer); Moise Busogi (organizer); Ronny Hänsch (organizer); Gedeon Muhawenayo (organizer); Catherine L Nakalembe (organizer); Ange Tesire (organizer); Gabriel Tseng (organizer); Ivan Zvonkov (organizer),Organizers,,ml4rs2023.txt
+2,2024,paper,Causal Graph Neural Networks for Wildfire Danger Prediction,Shan Zhao; Ioannis Prapas; Ilektra Karasante; Zhitong Xiong; Gustau Camps-Valls; Xiaoxiang Zhu,,,ml4rs2024.txt
+2,2024,paper,Sparsely Labeled Land Cover Classification with Oversegmentation-based Graph U-Nets,Johannes Leonhardt; Ribana Roscher,,,ml4rs2024.txt
+2,2024,paper,Uncertainty Aware Tropical Cyclone Wind Speed Estimation from Satellite Data,Nils Lehmann; Nina Maria Gottschling; Stefan Depeweg; Eric Nalisnick,,,ml4rs2024.txt
+2,2024,paper,CromSS: Cross-modal pre-training with noisy labels for remote sensing image segmentation,Chenying Liu; Conrad Albrecht; Yi Wang; Xiaoxiang Zhu,,,ml4rs2024.txt
+2,2024,paper,Leveraging Synthetic Data and Machine Learning for Cloud Optical Thickness Estimation,Aleksis Pirinen; Nosheen Abid; György Kovács; Scheirer Ronald; Chiara Ceccobello; Nuria Agues; Thomas Ohlson Timoudas; Anders Persson; Marcus Liwicki,,,ml4rs2024.txt
+2,2024,paper,"Good at captioning, bad at counting: Benchmarking GPT-4V on Earth observation data",Chenhui Zhang; Sherrie Wang,,,ml4rs2024.txt
+2,2024,paper,Evaluating Tool-Augmented Agents in Remote Sensing Platforms,Simranjit Singh; Michael Fore; Dimitrios Stamoulis,,,ml4rs2024.txt
+2,2024,paper,"Learned Embedding Fields for Multi-Source, Multi-Temporal Earth Observation Imagery",Christopher Brown; Michal Kazmierski; William Rucklidge; Valerie Pasquarella; Evan Shelhamer,,,ml4rs2024.txt
+2,2024,paper,GIMI: A Geographical Generalizable Image-to-Image Search Engine with Location-explicit Contrastive Embedding,Hao Li; Jiapan Wang; Balthasar Teuscher; Peng Luo; Danfeng Hong; Gengchen Mai; Martin Werner,,,ml4rs2024.txt
+2,2024,paper,Uncertainty quantification for probabilistic machine learning in earth observation using conformal prediction,Geethen Singh; Glenn R. Moncrieff; Zander S. Venter; Kerry Cawse-Nicholson; Jasper A. Slingsby; Tamara B. Robinson,,,ml4rs2024.txt
+2,2024,paper,Super-resolution of Sentinel-1 Imagery Using an Enhanced Attention Network and Real Ground Truth Data,Christian Ayala; Juan Francisco Amieva; Mikel Galar,,,ml4rs2024.txt
+2,2024,paper,Multi-stage semantic segmentation to map small and sparsely distributed habitats,Thijs van der Plas; Simon Geikie; David Alexander; Daniel Simms,,,ml4rs2024.txt
+2,2024,paper,Noise2Noise Denoising of CRISM Hyperspectral Data,Robert Platt; Cedric John; Rossella Arcucci,,,ml4rs2024.txt
+2,2024,paper,A Concise Tiling Strategy for Preserving Spatial Context in Earth Observation Imagery,Ellianna Abrahams; Tasha Snow; Fernando Pérez; Matthew Siegfried,,,ml4rs2024.txt
+2,2024,paper,Impact of Missing Views in Multi-view Model Predictions for Vegetation Applications,Francisco Mena; Diego Arenas; Marlon Nuske; Andreas Dengel,,,ml4rs2024.txt
+2,2024,paper,AI-powered School Mapping and Connectivity Status Prediction using Earth Observation,Kelsey Doerksen; Isabelle Tingzon; Dohyung Kim,,,ml4rs2024.txt
+2,2024,paper,Towards general deep-learning-based tree instance segmentation models,Jonathan Henrich; Jan van Delden,,,ml4rs2024.txt
+2,2024,paper,Composite Augmentations for Semantic Segmentation in Aerial Images with Few Samples,Pranav Chandramouli; Ian Stavness; Philip McLoughlin; Branden Neufeld,,,ml4rs2024.txt
+2,2024,paper,Red Teaming Models for Hyperspectral Image Analysis Using Explainable AI,Vladimir Zaigrajew; Hubert Baniecki; Lukasz Tulczyjew; Agata Wijata; Jakub Nalepa; Nicolas Longépé; Przemyslaw Biecek,,,ml4rs2024.txt
+2,2024,paper,LEVERAGING 3D MODEL IMAGERY TO ESTIMATE A NEW WINDOW VIEW INDEX,Stephen Law; Steven Stalder; Esra Suel; Atsushi Takizawa,,,ml4rs2024.txt
+2,2024,paper,High-resolution Multi-spectral Image Guided DEM Super-resolution using Sinkhorn Regularized Adversarial Network,Subhajit Paul; Ashutosh Gupta,,,ml4rs2024.txt
+2,2024,paper,Efficient Remote Sensing with Harmonized Transfer Learning and Modality Alignment,Tengjun Huang,,,ml4rs2024.txt
+2,2024,paper,Exploring selective simple image matching methods for Unsupervised Domain adaptation of urban canopy cover and height prediction,John Francis; Stephen Law,,,ml4rs2024.txt
+2,2024,paper,Impacts of Color and Texture Distortions on Earth Observation Data in Deep Learning,Martin Willbo; Aleksis Pirinen; John Martinsson; Edvin Listo Zec; Olof Mogren; Mikael Nilsson,,,ml4rs2024.txt
+2,2024,paper,Towards Climate Variable Prediction with Conditioned Spatio-Temporal Normalizing Flows,Christina Winkler; David Rolnick,,,ml4rs2024.txt
+2,2024,paper,Limitations of non-traditional data: evaluating satellite data and OpenStreetMap for predicting spatio-temporal variation in material wealth,Nathanael Schmidt-Ott; Krisztina Kis-Katos,,,ml4rs2024.txt
+2,2024,paper,Global Above-Ground Biomass Density Estimation from Sentinel-2 Imagery,Max Bereczky; Ka Hei; Dmitry Rashkovetsky; Julia Gottfriedsen,,,ml4rs2024.txt
+2,2024,paper,A Change Detection Reality Check,Isaac Corley; Caleb Robinson; Anthony Ortiz,,,ml4rs2024.txt
+2,2024,paper,Global Mapping of Exposure and Physical Vulnerability Dynamics in Least Developed Countries using Remote Sensing and Machine Learning,Joshua Dimasaka; Christian Geiß; Emily So,,,ml4rs2024.txt
+2,2024,paper,Bootstrapping Rare Object Detection in High-Resolution Satellite Imagery,Akram Zaytar; Caleb Robinson; Gilles Quentin Hacheme; Girmaw Abebe Tadesse; Rahul M Dodhia; Juan M Lavista Ferres,,,ml4rs2024.txt
+2,2024,paper,ESO: Evolutionary Spectrogram Optimisation for Passive Acoustic Monitoring,Ufuk Çakır; Lorene Jeantet; Aaron Joel Lontsi Sob; Emmanuel Dufourq,,,ml4rs2024.txt
+2,2024,paper,Spatiotemporal Rockfall Detection Using Point-Based Neural Networks,Thanasis Zoumpekas; Anna Puig; Maria Salamó,,,ml4rs2024.txt
+2,2024,paper,Leveraging Deep Learning for the Reconstruction of Plant Hyperspectral Data from RGB Images,Serge Sarkis; Ibrahim Issa; Dany Abou Jaoude; Salma Talhouk,,,ml4rs2024.txt
+2,2024,paper,Learning Source Domain Representations for Electro-Optical to SAR Transfer,Boya Zeng; Marcel Hussing; Eric Eaton,,,ml4rs2024.txt
+2,2024,paper,REGION-LEVEL LABELS IN ICE CHARTS CAN PRODUCE PIXEL-LEVEL SEGMENTATION FOR SEA ICE TYPES,Muhammed Patel; Xinwei Chen; Linlin Xu; Yuhao Chen; K Andrea Scott; David Clausi,,,ml4rs2024.txt
+2,2024,paper,"Spatially Far, Ecologically Close: Evaluating Extrapolation on Vegetation Forecasting Models",Claire Robin; Melanie Weynants; Vitus Benson; Marc Rußwurm; Nuno Carvalhais; Markus Reichstein,,,ml4rs2024.txt
+2,2024,paper,Seeing Through the Clouds: Cloud Gap Imputation with Prithvi Foundation Model,Denys Godwin; Hanxi Li; Michael Cecil; Hamed Alemohammad,,,ml4rs2024.txt
+2,2024,paper,Encoding Agent Trajectories as Representations with Sequence Transformers,Athanasios Tsiligkaridis; Zhongheng Li; Elizabeth Hou,,,ml4rs2024.txt
+2,2024,paper,Synthetic data augmentation for earth observation object detection tasks,Syrine Khammari; Enrique Fernández-Laguilhoat Sánchez-Biezma; Sergey Sukhanov; Ivan Tankoyeu,,,ml4rs2024.txt
+2,2024,paper,A BENCHMARK FOR GEOGRAPHIC DISTRIBUTION SHIFT IN SMALLHOLDER AGROFORESTRY: DO FOUNDATION MODELS IMPROVE OOD GENERALIZATION?,Siddharth Sachdeva; Chandrasekhar Biradar; Isabel Lopez; David Lobell,,,ml4rs2024.txt
+2,2024,paper,Physics Informed Modeling of Ecosystem Respiration via Dynamic Mode Decomposition with Control Input,Maha Shadaydeh; Joachim Denzler; Mirco Migliavacca,,,ml4rs2024.txt
+2,2024,session,Talks and panels,,,,ml4rs2024.txt
+2,2024,invited,Keynote #1 Sherrie Wang (MIT),Sherrie Wang,Talks and panels,,ml4rs2024.txt
+2,2024,invited,Talk,Damian Borth,Talks and panels,,ml4rs2024.txt
+2,2024,talk,Integrating physics deductive biases into learning for hyperspectral classification,Romain Thoreau,Talks and panels,,ml4rs2024.txt
+2,2024,panel,Beyond Benchmarks: Machine Learning for the Planet,Ramona Pelich; Stefan Lang; Nico Lang; Matej Batič,Talks and panels,,ml4rs2024.txt
+2,2024,session,Organizers,,,,ml4rs2024.txt
+2,2024,talk,Organizing committee,Marc Rußwurm (organizer); Hannah Kerner (organizer); Ribana Roscher (organizer); Charlotte Pelletier (organizer); Hamed Alemohammad (organizer); Gedeon Muhawenayo (organizer); Gabriel Tseng (organizer); Ronny Hänsch (organizer),Organizers,,ml4rs2024.txt
+3,2025,paper,A Recipe for Improving Remote Sensing VLM Zero Shot Generalization,Aviad Barzilai; Yotam Gigi; Vered Silverman; Bolous Jaber; Amr Helmy; Tomer Shekel; George Leifman; Genady Beryozkin,,,ml4rs2025.txt
+3,2025,paper,Using multiple input modalities can improve data-efficiency for ML with satellite imagery,Arjun Rao; Esther Rolf,,,ml4rs2025.txt
+3,2025,paper,Self-supervised Object Detection in Synthetic Aperture Radar Images,Yasin Almalioglu; Andrzej Kucik; Geoff French; Dafni Antotsiou; Alexander Adam; Cédric Archambeau,,,ml4rs2025.txt
+3,2025,paper,Zero-Shot Tree Detection and Segmentation from Aerial Forest Imagery,Michelle Chen; David Russell; Amritha Pallavoor; Derek Young; Jane Wu,,,ml4rs2025.txt
+3,2025,paper,Leveraging Satellite Imagery for Childhood Poverty Estimation,Fan Yang; Makkunda Sharma; Duy-Nhat Vo; Jack Gidney; Matthew Sutcliffe; Mengyan Zhang; H Juliette T Unwin; Esra Suel; Swapnil Mishra; Samir Bhatt; Oliver Fiala; William Rudgard; Seth Flaxman,,,ml4rs2025.txt
+3,2025,paper,Interactive Few-shot Online Adaptation for User-Guided Segmentation in Aerial Images,Yeongsu Kim; Haeyun Lee; Kyungsu Lee,,,ml4rs2025.txt
+3,2025,paper,PyViT-FUSE: A Foundation Model for Multi-Sensor Earth Observation Data,Manuel Weber; Carly Beneke,,,ml4rs2025.txt
+3,2025,paper,DR-SCAN: AN INTERPRETABLE DUAL-BRANCH RESIDUAL SPATIAL AND CHANNEL ATTENTION NETWORK FOR REMOTE SENSING AND GEOSCIENCE IMAGE SUPER-RESOLUTION,Suraj Neelakantan; Martin Längkvist; Amy Loutfi,,,ml4rs2025.txt
+3,2025,paper,DEAL-YOLO: Drone-based Efficient Animal Localization using YOLO,Aditya Naidu; Hem Gosalia; Ishaan Gakhar; Shaurya Rathore; Krish Didwania; Ujjwal Verma,,,ml4rs2025.txt
+3,2025,paper,Robustness to Geographic Distribution Shift using Location Encoders,Ruth Crasto,,,ml4rs2025.txt
+3,2025,paper,An Analysis of Multimodal Large Language Models for Object Localization in Earth Observation Imagery,Darryl Hannan; John Cooper; Dylan White; Henry Kvinge; Timothy Doster; Yijing Watkins,,,ml4rs2025.txt
+3,2025,paper,LIGHTHOUSE: Fast and Precise Distance to Shoreline Calculations from Anywhere on Earth,Patrick Beukema; Henry Herzog; Yawen Zheng; Favyen Bastani,,,ml4rs2025.txt
+3,2025,paper,Balancing quantity and representativeness in constrained geospatial dataset design,Livia Betti; Esther Rolf,,,ml4rs2025.txt
+3,2025,paper,Do Satellite Tasks Need Special Pretraining?,Ani Vanyan; Alvard Barseghyan; Hakob Tamazyan; Tigran Galstyan; Vahan Huroyan; Hrant Khachatrian,,,ml4rs2025.txt
+3,2025,paper,Tackling Few-Shot Segmentation in Remote Sensing via Inpainting Diffusion Model,Steve Andreas Immanuel; Woojin Cho; Junhyuk Heo; Darongsae Kwon,,,ml4rs2025.txt
+3,2025,paper,OSDMamba: Enhancing Oil Spill Detection from Synthetic Aperture Radar Images Using Selective State Space Model,Shuaiyu Chen; Fu Wang; Peng Ren; Chunbo Luo; Zeyu Fu,,,ml4rs2025.txt
+3,2025,paper,Onboard Terrain Classification via Stacked Intelligent Metasurface-Diffractive Deep Neural Networks from SAR Level-0 Raw Data,Mengbing Liu; Xin Li; Jiancheng An; Chau Yuen,,,ml4rs2025.txt
+3,2025,paper,"Metadata, Wavelet, and Time Aware Diffusion Models for Satellite Image Super Resolution",Luigi Sigillo; Renato Giamba; Danilo Comminiello,,,ml4rs2025.txt
+3,2025,paper,Assessing SAM for tree crown instance segmentation from drone imagery,Mélisande Teng; Arthur Ouaknine; Etienne Laliberté; Yoshua Bengio; David Rolnick; Hugo Larochelle,,,ml4rs2025.txt
+3,2025,paper,LandsatQuake: A Large-Scale Dataset For Practical Landslide Detection,Vihaan Akshaay Rajendiran; Amanda Roeliza Hunt; Gen Li; Lei Li,,,ml4rs2025.txt
+3,2025,paper,Efficient Land-Cover Image Classification via Mixed Bit-Precision Quantization,Tushar Shinde; Ahmed Silima Vuai,,,ml4rs2025.txt
+3,2025,paper,Predicting out-of-domain performance under geographic distribution shifts,Haoran Zhang; Konstantin Klemmer; Esther Rolf; David Alvarez-Melis,,,ml4rs2025.txt
+3,2025,paper,SAMSelect: An Spectral Index Search for Marine Debris Visualization using Segment Anything,Joost van Dalen; Yuki Asano; Marc Rußwurm,,,ml4rs2025.txt
+3,2025,paper,Large Language Models for Captioning and Retrieving Remote Sensing Images,Joao Daniel Silva; Joao Magalhaes; Devis Tuia; Bruno Martins,,,ml4rs2025.txt
+3,2025,session,Talks and panels,,,,ml4rs2025.txt
+3,2025,invited,Talk,Stefano Ermon,Talks and panels,,ml4rs2025.txt
+3,2025,invited,Talk,Hao Li,Talks and panels,,ml4rs2025.txt
+3,2025,invited,Talk,Soo Chin Liew,Talks and panels,,ml4rs2025.txt
+3,2025,invited,Talk,Xiaoxiang Zhu,Talks and panels,,ml4rs2025.txt
+3,2025,invited,Talk,Konstantin Klemmer,Talks and panels,,ml4rs2025.txt
+3,2025,talk,Monitoring Illicit Rare Earth Mining in Myanmar via Self-Supervised Learning,Ollie Ballinger,Talks and panels,,ml4rs2025.txt
+3,2025,talk,Self-Supervised Representation Learning on Remote Sensing Pixel Time Series with Patch-Based Masking,Jackline Tum,Talks and panels,,ml4rs2025.txt
+3,2025,session,Organizers,,,,ml4rs2025.txt
+3,2025,talk,Organizing committee,Hannah Kerner (organizer); Marc Rußwurm (organizer); Hamed Alemohammad (organizer); Gedeon Muhawenayo (organizer); Gabriel Tseng (organizer); Ribana Roscher (organizer); Ronny Hänsch (organizer); Evan Shelhamer (organizer); Esther Rolf (organizer); Mirali Purohit (organizer),Organizers,,ml4rs2025.txt
+4,2026,paper,Assessing the Impact of Threshold on Cloud Masking Algorithms for Downstream Tasks,Fernando Kenzo Imami Fugihara; Marlon Fernandes de Souza; Rubens Augusto Camargo Lamparelli; Helio Pedrini,,,ml4rs2026.txt
+4,2026,paper,GeoCrossBench: Cross-Band Generalization for Remote Sensing,Hakob Tamazyan; Ani Vanyan; Alvard Barseghyan; Anna Khosrovyan; Evan Shelhamer; Hrant Khachatrian,,,ml4rs2026.txt
+4,2026,paper,CERBERUS: A Three-Headed Decoder for Vertical Cloud Profiles,Emily Katherine de Jong; Kevin M. Smalley; Peter Martin Caldwell; Nipun Gunawardena; Hassan Beydoun,,,ml4rs2026.txt
+4,2026,paper,Label-Efficient Change Detection with Precomputed Satellite Embeddings under Spatial and Temporal Shift,Preetam Chhimpa,,,ml4rs2026.txt
+4,2026,paper,The Robustness of Natural Image Priors in Remote Sensing: A Zero-Shot VAE Study,Zhenyuan Chen; Feng Zhang,,,ml4rs2026.txt
+4,2026,paper,A Benchmark for Presence-Uncertain Few-Shot Segmentation in Real-World Remote Sensing Scenarios,Youngtack Oh; Jeongwon Ryu; Minseok Seo,,,ml4rs2026.txt
+4,2026,paper,Correcting Geospatial Data Displacement with Foundation Vision Models,Eduardo Lopes de Lemos; Jefersson A Dos Santos; Wesley Nunes Gonçalves,,,ml4rs2026.txt
+4,2026,paper,Fields of The World: A Field Guide for Extracting Agricultural Field Boundaries,Isaac Corley; Hannah Kerner; Caleb Robinson; Jennifer Marcus,,,ml4rs2026.txt
+4,2026,paper,Addressing SAR Ship Class Imbalance via Targeted Oversampling of Foundation Model Embeddings,Ch Muhammad Awais; Marco Reggiannini; Davide Moroni; Oktay Karakus,,,ml4rs2026.txt
+4,2026,paper,Survey Protocol Cards for Crop Maps,Akram Zaytar; Girmaw Abebe Tadesse; Caleb Robinson; Gilles Hacheme; Inbal Becker-Reshef; Rahul M Dodhia; Juan M Lavista Ferres,,,ml4rs2026.txt
+4,2026,paper,Getting Started with OlmoEarth: From Embeddings to Fine-tuning,Joseph Redmon; Henry Herzog; Favyen Bastani; Yawen Zhang; Gabriel Tseng; Hadrien Sablon; Piper Wolters; Ryan Park; Jacob Morrison; Alexandra Buraczynski; Karen Farley; Josh Hansen; Andrew Howe; Patrick Alan Johnson; Mark Otterlee; Ted Schmitt; Hunter Pitelka; Stephen Daspit; Rachel Ratner; Christopher Wilhelm; Sebastian Wood; Mike Jacobi; Hannah Kerner; Evan Shelhamer; Ali Farhadi; Ranjay Krishna; Patrick Beukema,,,ml4rs2026.txt
+4,2026,paper,EMBEDDING-ONLY UPLINK FOR ONBOARD RETRIEVAL UNDER SHIFT IN REMOTE SENSING,Sangcheol Sim,,,ml4rs2026.txt
+4,2026,paper,"Global Particulate Matter Forecasting Using Lightweight, Region-Specific Deep Learning Models",Ansh Kushwaha; Kaushik Gopalan,,,ml4rs2026.txt
+4,2026,paper,Beyond Spatial Resolution: Comparing Sentinel-2 and PlanetScope imagery for efficient remote mapping,Murilo Henrique Souza de Oliveira; Marlon Fernandes de Souza; Fernando Kenzo Imami Fugihara; Rubens Augusto Camargo Lamparelli,,,ml4rs2026.txt
+4,2026,paper,EarthEmbeddingExplorer: A Web Application for Cross-Modal Retrieval of Global Satellite Images,Yijie Zheng; Weijie Wu; Bingyue Wu; Long Zhao; Guoqing Li; Mikolaj Czerkawski; Konstantin Klemmer,,,ml4rs2026.txt
+4,2026,paper,Multimodal AI-Driven Global Mapping of Anthropogenic Methane Emitters,Jiahao Li; Xiaomeng Huang,,,ml4rs2026.txt
+4,2026,paper,Physically Informed Deep Learning for Predicting Tropical Cyclone Risk in a Warming Climate,Hyunjeong Kim,,,ml4rs2026.txt
+4,2026,paper,When Vision Needs a Second Look: Tool-Augmented Active Perception for Earth Observation,Atul Dev; Shivank Garg,,,ml4rs2026.txt
+4,2026,paper,SAR-Conditioned Flow Matching for SAR-to-Optical Image Translation,Jeongwon Ryu; Youngtack Oh; Minseok Seo,,,ml4rs2026.txt
+4,2026,paper,VibrantSR: Sub-Meter Canopy Height Models from Sentinel-2 Using Generative Flow Matching,Kiarie Ndegwa,,,ml4rs2026.txt
+4,2026,paper,Large Multimodal Models Enable Scalable Monitoring of Aquaculture Ponds,Anmol Kabra; Felipe Siqueira Pacheco; Brendan Hogan Rappazzo; Laura Greenstreet; Joshua Fan; Aaron M Ferber; Marta Eichemberger Ummus; Alecsander Gomes Brito; Alexander Flecker; Carla P Gomes,,,ml4rs2026.txt
+4,2026,paper,DiffuSAM: Diffusion Guided Zero-Shot Object Grounding for Remote Sensing Imagery,Geet Sethi; Panav Shah; Ashutosh Gandhe; Soumitra Darshan Nayak,,,ml4rs2026.txt
+4,2026,paper,Advancing Earth Observation Through Machine Learning: A TorchGeo Tutorial,Caleb Robinson; Nils Lehmann; Adam J Stewart; Burak Ekim; Heng Fang; Isaac Corley; Mauricio Cezar Rebello Cordeiro,,,ml4rs2026.txt
+4,2026,paper,MapRef: A Referring Expression Comprehension Benchmark for Maps,Michael J. Bianco; Jacob Kovarskiy; Raphael Tang; Qi Zhang; Xiaojie Guo; Jay Patravali; Cassandra Burgess; Heming Liao; Matthew Scott Washburn; Suvam Bag; Talha Kilic; Zirui Xu; Nikolaos Karianakis; Fuxun Yu,,,ml4rs2026.txt
+4,2026,paper,WHAT BREAKS IN PRACTICE? A FAILURE TAXONOMY FOR FOUNDATION MODELS IN REMOTE SENSING,Mahule Roy; Subhas Roy,,,ml4rs2026.txt
+4,2026,paper,When Does Embedding Arithmetic Fail? A Systematic Analysis in Remote Sensing Vision-Language Models,Jinpyo Hong; Le Yu,,,ml4rs2026.txt
+4,2026,paper,Transitive Semantic Alignment in Class-Conditioned Latent Diffusion for Martian Hyperspectral Mineral Mapping,Abhiroop Chatterjee; Susmita Ghosh; Ashish Ghosh; Emmett Ientilucci,,,ml4rs2026.txt
+4,2026,paper,Sat-JEPA-Diff: Bridging Self-Supervised Learning and Generative Diffusion for Remote Sensing,Kursat Komurcu; Linas Petkevicius,,,ml4rs2026.txt
+4,2026,paper,Improving Satellite-based Wildfire Smoke Plume Detection with Deep Ensembles,Annabel Wade; Rey Koki; Christina Kumler-Bonfanti; Dale Durran,,,ml4rs2026.txt
+4,2026,paper,Recovering Cloud Microstructures with Cascaded Diffusion Inversion,Hanan Gani; Guy Pulik; Daniel Rosenfeld; Duncan Watson-Parris; Salman Khan,,,ml4rs2026.txt
+4,2026,paper,Representation Mismatch in Remote Sensing Foundation Models,Gabriel Nixon; Aditya Mhatre,,,ml4rs2026.txt
+4,2026,paper,Spectral Gaps and Spatial Priors: Studying Hyperspectral Downstream Adaptation Using TerraMind,Julia Anna Leonardi; Johannes Jakubik; Paolo Fraccaro; Maria Antonia Brovelli,,,ml4rs2026.txt
+4,2026,paper,Fusion of Foundation Models for Imbalanced SAR Ship Classification,Ch Muhammad Awais; Marco Reggiannini; Davide Moroni; Oktay Karakus,,,ml4rs2026.txt
+4,2026,paper,Spatially-Constrained Clustering of Geospatial Features for Heat Vulnerability Assessment of Favelas in Rio de Janeiro,Baptiste Clemence; Thomas Hallopeau; Laurent Demagistri; Joris Guerin,,,ml4rs2026.txt
+4,2026,paper,HOSS-Bench: Open-Set Cross-Modal Vessel Re-Identification Benchmark,Anna Khosrovyan; Hakob Tamazyan; Hrant Khachatrian,,,ml4rs2026.txt
+4,2026,paper,Human-Guided Causal Hypothesis Testing for Remote Sensing Anomaly Detection,Kaustubha V,,,ml4rs2026.txt
+4,2026,paper,Monitoring access to piped water and sanitation infrastructure in Africa at disaggregated scales using satellite imagery and self-supervised learning,Othmane Echchabi; Aya Lahlou; Nizar Talty; Tongshu Zheng; Ka Leung Lam,,,ml4rs2026.txt
+4,2026,paper,"PRACTICAL EMBEDDING WORKFLOWS WITH TERRATORCH, THE GEOSPATIAL FINE-TUNING TOOLKIT",Romeo Kienzler; Isabelle Wittmann; Paolo Fraccaro,,,ml4rs2026.txt
+4,2026,paper,When Less Is More: Simplicity Beats Complexity for Physics-Constrained InSAR Phase Unwrapping,Prabhjot Singh; Manmeet Singh,,,ml4rs2026.txt
+4,2026,paper,Self-Supervised Pretraining for Power Generation via Dynamic Guided Masking,Ananya Shriram; Advika Srivastava; Ishita Choudhary; Ananya Das; Sarvesh Kumar,,,ml4rs2026.txt
+4,2026,paper,Hedgementation = Hedgerow Segmentation: A Remote Sensing Benchmark,Nathan Senyard; Salem Hamdani; Astrid Zhang; Derek Wang; Evan Shelhamer; Mathias Lécuyer; Joséphine Gantois,,,ml4rs2026.txt
+4,2026,paper,EO-VAE: Towards A Multi-sensor Tokenizer for Earth Observation Data,Nils Lehmann; Yi Wang; Zhitong Xiong; Xiaoxiang Zhu,,,ml4rs2026.txt
+4,2026,paper,Deep Learning for Super-resolution of Sea Ice Concentration: Case Study of OSISAF Downscaler,Julia Borisova; Dmitry Morozov; Dmitry Gilemkhanov; Nikolay Nikitin,,,ml4rs2026.txt
+4,2026,paper,From Pixels to Patches: Pooling Strategies for Earth Embeddings,Isaac Corley; Caleb Robinson; Juan M Lavista Ferres; Inbal Becker-Reshef,,,ml4rs2026.txt
+4,2026,paper,"Bridging the ""Predictability Desert"": A Probabilistic Bias Correction Framework for AI and Dynamical Subseasonal Forecasts",Hannah Guan; Soukayna Mouatadid; Paulo Orenstein; Judah Cohen; Zekun Ni; Haiyu Dong; Genevieve Elaine Flaspohler; Alex Xijie Lu; Jonathan A. Weyn; Lester Mackey,,,ml4rs2026.txt
+4,2026,paper,Precipitation nowcasting of satellite data using physically-aligned neural networks,Antônio Catão; Melvin Poveda; Leonardo Voltarelli; Paulo Orenstein,,,ml4rs2026.txt
+4,2026,paper,"Changing Modalities by Cross-Band Transfer, Addition, and Peeking",Tim G. Zhou; Anthony Fuller; Geoff Pleiss; Evan Shelhamer,,,ml4rs2026.txt
+4,2026,paper,ACCELERATED HIGH-RESOLUTION RADIATIVE TRANSFER SIMULATION FOR CO2 CONCENTRATION ESTIMATION FROM NANOCARB MEASUREMENTS,Jordan Lontsi Tedongmo; Pablo Musé; Andres Almansa; Gabriele Facciolo,,,ml4rs2026.txt
+4,2026,paper,Cropland Mapping using Geospatial Embeddings,Ivan Zvonkov; Gabriel Tseng; Inbal Becker-Reshef; Hannah Kerner,,,ml4rs2026.txt
+4,2026,paper,Evaluating Self-Supervised Objectives for Spectroscopic Satellite Embeddings,Manuel Ignacio Pérez-Carrasco; Core Francisco Park; Qindan Zhu; Rocco Di Tella; Zolal Ayazpour; Gonzalo González Abad; Cecilia Garraffo,,,ml4rs2026.txt
+4,2026,paper,Characterizing Brazilian Atlantic Forest Restoration Outcomes with Geospatial Alpha-Earth Embeddings,Alice Heiman,,,ml4rs2026.txt
+4,2026,paper,GeoAI Agency Primitives,Akram Zaytar; Rohan Sawahn; Caleb Robinson; Gilles Quentin Hacheme; Girmaw Abebe Tadesse; Inbal Becker-Reshef; Rahul M Dodhia; Juan M Lavista Ferres,,,ml4rs2026.txt
+4,2026,paper,Understanding Representation Gaps across Scales in Tropical Tree Species Classification from Drone Imagery,Sulagna Saha; Arthur Ouaknine; Etienne Laliberté; Carol Altimas; Evan M. Gora; Adriane Esquivel Muelbert; Ian R. McGregor; Cesar Gutierrez; Vanessa E. Rubio; David Rolnick,,,ml4rs2026.txt
+4,2026,paper,FOCUS: A Noise-Aware Geospatial Learning Framework for PFAS Contamination Mapping,Jowaria Khan; Alexa Friedman; Sydney Evans; Rachel Klein; Runzi Wang; Katherine E. Manz; Kaley Beins; David Q. Andrews; Elizabeth Bondi-Kelly,,,ml4rs2026.txt
+4,2026,paper,​#virtual When Less Is More: Simplicity Beats Complexity for Physics-Constrained InSAR Phase Unwrapping,Prabhjot Singh; Manmeet Singh,,,ml4rs2026.txt
+4,2026,paper,​#virtual When Does Embedding Arithmetic Fail? A Systematic Analysis in Remote Sensing Vision-Language Models,Jinpyo Hong; Le Yu,,,ml4rs2026.txt
+4,2026,paper,​#virtual DiffuSAM: Diffusion Guided Zero-Shot Object Grounding for Remote Sensing Imagery,Geet Sethi; Panav Shah; Ashutosh Gandhe; Soumitra Darshan Nayak,,,ml4rs2026.txt
+4,2026,session,Talks and panels,,,,ml4rs2026.txt
+4,2026,talk,Why you shouldn’t trust results tables in remote-sensing-foundation-model (RSFM) papers,Anthony Fuller,Talks and panels,,ml4rs2026.txt
+4,2026,session,Organizers,,,,ml4rs2026.txt
+4,2026,talk,Organizing committee,Esther Rolf (organizer); Bianca Zadrozny (organizer); Hannah Kerner (organizer); Marc Rußwurm (organizer); Evan Shelhamer (organizer); Gabriel Tseng (organizer); Ronny Hänsch (organizer); Hamed Alemohammad (organizer),Organizers,,ml4rs2026.txt

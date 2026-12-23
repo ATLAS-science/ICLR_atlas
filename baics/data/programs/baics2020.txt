@@ -1,0 +1,53 @@
+# BAICS 2020, held with ICLR 2020
+# source: https://baicsworkshop.github.io/ (read 2026-12-23)
+From heuristic to optimal models in naturalistic visual search | Angela Radulescu {Angela Radulescu Dblpbffxdicf}; Bas van Opheusden {Bas van Opheusden Dblpbjbxcdib}; Frederick Callaway {Frederick Callaway Dblpcbaxaidh}; Thomas Griffiths {Thomas Griffiths Dblpdexeehc}; James Hillis {James Hillis Dblpcajxfjde}
+Public Self-consciousness for Endowing Consistent Persona to Dialogue Agents | Hyunwoo Kim {Hyunwoo Kim Dblpacxihgiyc}; Byeongchang Kim {Byeongchang Kim Dblpdcxeabbyc}; Gunhee Kim {Gunhee Kim Dblpefxbbf}
+Reinforcement Learning through Active Inference | Alexander D Tschanz; Beren Millidge {Beren Millidge Dblpceexjjgh}; Anil Seth {Anil Seth Dblphfxdfj}; Christopher Buckley
+Global-Local Network for Learning Depth Via Interaction | Antonio Loquercio {Antonio Loquercio Dblpcadxfbdb}; Alexey Dosovitskiy {Alexey Dosovitskiy Dblpbdfxejfg}; Davide Scaramuzza {Davide Scaramuzza Dblpgcxddbi}
+Entropy Minimization In Emergent Languages | Eugene Kharitonov {Eugene Kharitonov Dblpbbhxeccj}; Rahma Chaabouni {Rahma Chaabouni Dblpbdjxgjhiyb}; Diane Bouchacourt {Diane Bouchacourt Dblpbhgxbeji}; Marco Baroni {Marco Baroni Dblpibxdiii}
+What can human minimal videos tell us about dynamic recognition models? | Guy Ben-Yosef {Guy Ben-Yosef Dblphjxigfd}; Gabriel Kreiman {Gabriel Kreiman Dblpbcxbdgh}; Shimon Ullman {Shimon Ullman Dblpjdxcbfi}
+Probabilistic Successor Features Allow for Flexible Behaviour | Jesse Geerts {Jesse Geerts Dblpccaxchbf}; Kimberly Stachenfeld {Kimberly Stachenfeld Dblpebdxgcgj}; Neil Burgess {Neil Burgess Dblpfexecad}
+Levels of Analysis for Machine Learning | Jessica Hamrick {Jessica Hamrick Dblpbffxbiif}; Shakir Mohamed {Shakir Mohamed Dblpadxgagd}
+Coarse-to-Fine Curriculum Learning for Classification | Otilia Stretcu {Otilia Stretcu Dblpbhjxgbfb}; Anthony Platanios; Tom Mitchell {Tom Mitchell Dblpibxbega}; Barnabas Poczos {Barnabas Poczos Dblpbfxeicj}
+Ecological Semantics: Programming Environments for Situated Language Understanding | Ronen Tamari {Ronen Tamari Dblpbiixfhhb}; Gabriel Stanovsky {Gabriel Stanovsky Dblpbggxbhea}; Dafna Shahaf {Dafna Shahaf Dblpacxcghc}; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}
+Analyzing acoustic word embeddings | Yevgen Matusevych {Yevgen Matusevych Dblpbhgxaacj}; Herman Kamper {Herman Kamper Dblpjjxbagei}; Sharon Goldwater {Sharon Goldwater Dblphfxfhjj}
+Convolutional Neural Networks as a Model of Visual Activity in The Brain: Greater Contribution of Architecture Than Learned Weights | Anna Truzzi {Anna Truzzi Dblpciexfagi}; Rhodri Cusack {Rhodri Cusack Dblpiixdjgc}
+Can neural network language models understand spatial perspective? | Carolyn J Anderson {Carolyn J Anderson Dblpbdcxdahf}; Tessa Masis {Tessa Masis Dblpdcbxacaf}
+Learning Intuitive Physics Through Objects | Luis S Piloto {Luis S Piloto Dblpcbixfeij}; Ari Weinstein {Ari Weinstein Dblpafxjhjj}; Peter Battaglia {Peter Battaglia Dblpebxdeaa}; Matthew Botvinick {Matthew Botvinick Dblpdihxdaad}
+Learning Hierarchical Syntactic Transformations with Encoder-Decoder Networks | Max A Nelson {Max A Nelson Dblpecdxfgbe}
+Towards Curiosity-Driven Learning of Physical Dynamics | Michael Lingelbach {Michael Lingelbach Dblpchaxadea}; Damian Mrowca {Damian Mrowca Dblpbhaxaaca}; Nick Haber {Nick Haber Dblpbhjxejid}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}; Daniel Yamins {Daniel Yamins Dblpegxdcgg}
+Deep Active Inference for Autonomous Robot Navigation | Ozan Catal {Ozan Catal Dblpcdjxffjd}; Tim Verbelen {Tim Verbelen Dblphbxiifd}; Cedric De Boom {Cedric De Boom Dblpbfaxgjdj}; Bart Dhoedt {Bart Dhoedt Dblpdjxcbb}; Samuel T Wauthier {Samuel T Wauthier Dblpcgaxagej}
+Weakly-Supervised Trajectory Segmentation for Learning Reusable Skills | Parsa Mahmoudieh {Parsa Mahmoudieh Dblpbgexicge}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}; Deepak Pathak {Deepak Pathak Dblpbffxjiga}
+On Systematic Generalization of Sequence to Sequence Models | Prabhu Prakash Kagitha {Prabhu Prakash Kagitha Dblpeaixcfgh}
+CognitiveCNN: Mimicking Human Cognitive Models to resolve Texture-Shape Bias | Satyam Mohla {Satyam Mohla Dblpcgixfded}; Anshul Nasery {Anshul Nasery Dblpcgixfgfa}; Biplab Banerjee {Biplab Banerjee Dblpihxjfhb}; Subhasis Chaudhuri {Subhasis Chaudhuri Dblpcxsubhasischaudhuri}
+A Neuro-AI Interface for Evaluating Generative Adversarial Networks | Zhengwei Wang {Zhengwei Wang Dblpbgbxidbd}; Qi She {Qi She Dblpbhbxhhhd}; Alan Smeaton {Alan Smeaton Dblpsxalanfsmeaton}; Tomas Ward {Tomas Ward Dblpefxfcjg}; Graham Healy {Graham Healy Dblpbaxhefi}
+Exploring Exploration: Comparing Children with RL agents in Unified Environments | Eliza Kosoy {Eliza Kosoy Dblpcbcxedhc}; Jasmine Collins {Jasmine Collins Dblpbihxjfji}; David Chan {David Chan Dblpiaxjgfj}; Jessica Hamrick {Jessica Hamrick Dblpbffxbiif}; Sandy H Huang {Sandy H Huang Dblpbfdxhieb}; John F Canny {John F Canny Dblpcxjohnfcanny}; Alison Gopnik {Alison Gopnik Dblpejxcaii}
+Brain-like replay for continual learning with artificial neural networks | Gido M van de Ven {Gido M van de Ven Dblpcdjxgabi}; Hava Siegelmann {Hava Siegelmann Dblpsxhavatsiegelmann}; Andreas Tolias {Andreas Tolias Dblpdcxdafh}
+Product Kanerva Machines: Factorized Bayesian Memory | Adam Marblestone {Adam Marblestone Dblpicxhffi}; Yan Wu {Yan Wu Dblpaexdaabyba}; Greg Wayne {Greg Wayne Dblpbfaxigbc}
+Model Zoology and Neural Taskonomy for Better Characterizing Mouse Visual Cortex | Colin Conwell {Colin Conwell Dblpdajxgbch}; Michael Buice {Michael Buice Dblphaxihgd}; Andrei Barbu {Andrei Barbu Dblpfixidgf}; George Alvarez {George Alvarez Dblpiexhdbe}
+Towards modeling the developmental variability of human attention | Daniel Yamins {Daniel Yamins Dblpegxdcgg}; Kun Ho Kim {Kun Ho Kim Dblpcahxhjjj}; Megumi Sano {Megumi Sano Dblpcejxgigc}; Julian De Freitas {Julian De Freitas Dblpbfjxjfeh}; Nick Haber {Nick Haber Dblpbhjxejid}
+Theory of Mind with Guilt Aversion Facilitates Cooperative Reinforcement Learning | Dung Nguyen {Dung Nguyen Dblpbdxcfcgyb}; Svetha Venkatesh {Svetha Venkatesh Dblpibxbjie}; Truyen Tran {Truyen Tran Dblpffxccgj}
+Cognitive Architectures for Introspecting Deep Reinforcement Learning Agents | Konstantinos Mitsopoulos {Konstantinos Mitsopoulos Dblpcejxhcgg}; Sterling Somers {Sterling Somers Dblpifxbafda}; Christian Lebiere {Christian Lebiere Dblpfhxceb}; Robert Thomson
+Mental models for neural models | Owen Lewis {Owen Lewis Dblpbhgxcbab}
+Relaxed Graph Matching for Analogical Reasoning | Simon Segert {Simon Segert Dblpecaxeaad}; Mariano Tepper {Mariano Tepper Dblpaexhfef}; Javier S Turek {Javier S Turek Dblpdhxiaaa}; Jonathan Cohen {Jonathan Cohen Dblpdbxffajyd}
+On Memory in Human and Artificial Language Processing Systems | Aida Nematzadeh {Aida Nematzadeh Dblpbfdxjffg}; Sebastian Ruder {Sebastian Ruder Dblpbigxhagg}; Dani Yogatama {Dani Yogatama Dblpaixibhi}
+Causal Learning by a Robot with Semantic-Episodic Memory in an Aesop's Fable Experiment | Ajaz A Bhat
+Learning robust visual representations using data augmentation invariance | Alex Hernández-García {Alex Hernández-García Dblpcbdxifhd}; Peter König {Peter König Dblphjxfed}; Tim C. Kietzmann {Tim C. Kietzmann Dblpbgxcjbe}
+Curiosity Increases Equality in Competitive Resource Allocation | Bernadette K Bucher {Bernadette K Bucher Dblpcfbxfegb}; Siddharth Singh {Siddharth Singh Dblpchxfceb}; Clelia de Mulatier {Clelia de Mulatier Dblpcdbxjafh}; Kostas Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis}; Vijay Balasubramanian {Vijay Balasubramanian Dblpddxejgd}
+The perceptual boost of visual attention is task-dependent in naturalistic settings | Freddie Bickford Smith {Freddie Bickford Smith Dblpcgaxaide}; Xiaoliang Luo {Xiaoliang Luo Dblpcfixafgd}; Brett Roads {Brett Roads Dblpbhcxbadf}; Bradley Love {Bradley Love Dblpfgxbecc}
+Attention Driven Dynamic Memory Maps | Himanshu Sahni {Himanshu Sahni Dblpbfbxaaba}; Shray Bansal {Shray Bansal Dblpbfbxjgdc}; Charles Isbell {Charles Isbell Dblpixlcisbell}
+Deep Learning Needs a Prefrontal Cortex | Jacob L Russin {Jacob L Russin Dblpcgixbjjb}; Randall O'Reilly; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Active World Model Learning in Agent-rich Environments with Progress Curiosity | Kun Ho Kim {Kun Ho Kim Dblpcahxhjjj}; Megumi Sano {Megumi Sano Dblpcejxgigc}; Julian De Freitas {Julian De Freitas Dblpbfjxjfeh}; Nick Haber {Nick Haber Dblpbhjxejid}; Daniel Yamins {Daniel Yamins Dblpegxdcgg}
+Toward A Neuro-Inspired Creative Decoder | Payel Das {Payel Das Dblpfgxhjcg}; Brian Quanz {Brian Quanz Dblpiexdjgd}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}; Jae-wook Ahn {Jae-wook Ahn Dblpigxejgj}; Dhruv Shah {Dhruv Shah Dblpgcxibdf}
+What does a pruned deep neural network "forget"? | Sara Hooker {Sara Hooker Dblpcbaxcgbb}; Aaron Courville; Andrea Frome {Andrea Frome Dblpiexcecg}; Yann Dauphin {Yann Dauphin Dblpccxjjii}
+Modeling Conversation Context by Adapting Cognitive Architectures | Sashank Santhanam {Sashank Santhanam Dblpccbxfjfj}; Samira Shaikh {Samira Shaikh Dblpfjxbejg}
+Simulated sleep helps to generalize knowledge in a spiking network trained with spike-timing dependent plasticity | Timothy Tadros {Timothy Tadros Dblpcegxfcca}; Giri Krishnan {Giri Krishnan Dblpdgjxfcah}; Maxim Bazhenov {Maxim Bazhenov Dblpiaxccig}
+Toward Human-like Object Naming in Artificial Neural Systems | Tiwalayo Eisape {Tiwalayo Eisape Dblpcdjxafdh}; Roger Levy {Roger Levy Dblpcdxja}; Joshua B. Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum}; Noga Zaslavsky {Noga Zaslavsky Dblpbgaxiida}
+@session Talks and panels |
+@invited Not playing by the rules: Play, problems, and human cognition | Laura Schulz {Laura Schulz Dblpdjxihaa}
+@invited Representation Learning in the Hippocampal-Entorhinal circuit | Kim Stachenfeld {Kim Stachenfeld Dblpbffxbiii}
+@invited Bridging intelligent robotics and cognitive science | Leslie Kaelbling {Leslie Kaelbling Dblpkxlesliepackkaelbling}
+@invited Autism-Inspired AI for Visuospatial and Social Reasoning | Maithilee Kunda {Maithilee Kunda Dblpjbxdidj}
+@invited Cognitive technologies for making the invisible visible | Judy Fan {Judy Fan Dblpcebxfded}
+@session Organizers |
+@talk Organizing committee | Jessica Hamrick {Jessica Hamrick Dblpbffxbiif} [organizer]; Aida Nematzadeh {Aida Nematzadeh Dblpbfdxjffg} [organizer]; Kaylee Burns {Kaylee Burns Dblpcbhxdaac} [organizer]; Emmanuel Dupoux {Emmanuel Dupoux Dblpebxibga} [organizer]; Alison Gopnik {Alison Gopnik Dblpejxcaii} [organizer]; Josh Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum} [organizer]

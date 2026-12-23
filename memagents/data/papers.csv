@@ -1,0 +1,75 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,ATOD: An Evaluation Framework and Benchmark for Agentic Task-Oriented Dialogue Systems,Yifei Zhang; Hooshang Nayyeri; Rinat Khaziev; Emine Yilmaz; Gokhan Tur; Dilek Hakkani-Tür; Hari P Thadakamalla,,,memagents2026.txt
+1,2026,paper,PROCED-MEM: BENCHMARKING PROCEDURAL MEMORY RETRIEVAL IN LANGUAGE AGENTS ACROSS DOMAINS,Ishant Kohar; Aswanth Krishnan,,,memagents2026.txt
+1,2026,paper,Toward a Theory of Hierarchical Memory for Language Agents,Yashar Talebirad; Ali Parsaee; Csongor Y. Szepesvari; Amirhossein Nadiri; Osmar Zaiane,,,memagents2026.txt
+1,2026,paper,Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models,Qizheng Zhang; Changran Hu; Shubhangi Upasani; Boyuan Ma; Fenglu Hong; Vamsidhar Kamanuru; Jay Rainton; Chen Wu; Mengmeng Ji; Hanchen Li; Urmish Thakker; James Zou; Kunle Olukotun,,,memagents2026.txt
+1,2026,paper,Memory Transplants for LLM Agents: Disentangling Architecture and Content Transfer under a Code-to-Math Shift,Zhaoxiang Feng; Mingyang Yao; David Scott Lewis,,,memagents2026.txt
+1,2026,paper,LLMs Can't Play Hangman: On the Necessity of a Private Working Memory for Language Agents,Davide Baldelli; Ali Parviz; Amal Zouaq; Sarath Chandar,,,memagents2026.txt
+1,2026,paper,SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning,Peng Xia; Jianwen Chen; Hanyang Wang; Jiaqi Liu; Kaide Zeng; Yu Wang; Siwei Han; Yiyang Zhou; Xujiang Zhao; Haifeng Chen; Zeyu Zheng; Cihang Xie; Huaxiu Yao,,,memagents2026.txt
+1,2026,paper,ShiftBench: Measuring Recovery of Agent Memory Under Distribution Shift,Teresa Zhang,,,memagents2026.txt
+1,2026,paper,SimpleMem: Efficient Lifelong Memory for LLM Agents,Jiaqi Liu; Yaofeng Su; Peng Xia; Siwei Han; Zeyu Zheng; Cihang Xie; Mingyu Ding; Huaxiu Yao,,,memagents2026.txt
+1,2026,paper,SuperIntelligent Retrieval Agent: The Next Frontier of Information Retrieval,Zeyu Yang; Qi Ma; Chun-cheng Jason Chen; Anshumali Shrivastava,,,memagents2026.txt
+1,2026,paper,"SABER: Small Actions, Big Errors — Safeguarding Mutating Steps in LLM Agents",Alejandro Cuadron; Pengfei Yu; Yang Liu; Arpit Gupta,,,memagents2026.txt
+1,2026,paper,Episodic Memory from Compression Boundaries in Latent Representation Space,David Oneil Campos Ferreira; Priscila Rocha Maia Freitas Ribeiro; Emanuel Borges Passinato; Diogo Fernandes Costa Silva; Arlindo Rodrigues Galvão Filho,,,memagents2026.txt
+1,2026,paper,WebCoach: Self-Evolving Web Agents with Cross-Session Memory Guidance,Genglin Liu; Shijie Geng; Sha Li; Hejie Cui; Sarah Zhang; Xin Liu; Tianyi Liu,,,memagents2026.txt
+1,2026,paper,MemGrad: A Memory-Guided Optimization of Agentic Software Development via Abstracted Textual Gradients,Anish Natekar; Ashutosh Ranjan; Vivek Srivastava; Shirish Karande,,,memagents2026.txt
+1,2026,paper,AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications,Yujie Zhao; Boqin Yuan; Junbo Huang; Haocheng Yuan; Zhongming Yu; Lanxiang Hu; Haozhou Xu; Abhilash Shankarampeta; Zimeng Huang; Wentao Ni; Yuandong Tian; Jishen Zhao,,,memagents2026.txt
+1,2026,paper,Spectral Attention Steering for Prompt Highlighting,Weixian Waylon Li; Yuchen Niu; Yongxin Yang; Keshuang Li; Tiejun Ma; Shay B Cohen,,,memagents2026.txt
+1,2026,paper,Real-Time Procedural Learning From Experience for AI Agents,Dasheng Bi; Yubin Hu; Mohammed N Nasir,,,memagents2026.txt
+1,2026,paper,Retrieval-Augmented LLM Agents: Learning to Learn from Experience,Thomas Palmeira Ferraz; Romain Deffayet; Vassilina Nikoulina; Hervé Déjean; Stéphane Clinchant,,,memagents2026.txt
+1,2026,paper,MemoGraph: Augmenting LLMs with Explicit Episodic Memory for Multi-step Mathematical Reasoning,Yutong Li; Yitian Zhou; Guo Chen; Xudong Wang; Chenghao Li; Chaoning Zhang,,,memagents2026.txt
+1,2026,paper,MIRROR: Complementary Encoding and Reconstructive Consolidation for Persistent State in LLM Systems,Nicole Hsing,,,memagents2026.txt
+1,2026,paper,Learning Safe Robot Planning from Unsafe Experiences: An Episodic Memory Approach for LLM-based Agents,Hang Zhao; Jing Du; Shengwei An,,,memagents2026.txt
+1,2026,paper,LaCy: What Small Language Models Can and Should Learn into Limited Parametric Memory,Szilvia Ujváry; Louis Béthune; Pierre Ablin; Joao Monteiro; Marco Cuturi; Michael Kirchhof,,,memagents2026.txt
+1,2026,paper,"A Lightweight, Domain-Adaptive Memory System for LLM Agents",Juntao Tan; Liangwei Yang; Wenting Zhao; Jielin Qiu; Ming Zhu; Rithesh Murthy; Silvio Savarese; Huan Wang; Shelby Heinecke; Caiming Xiong,,,memagents2026.txt
+1,2026,paper,Learning to Continually Learn via Meta-learning Agentic Memory Designs,Yiming Xiong; Shengran Hu; Jeff Clune,,,memagents2026.txt
+1,2026,paper,Multi-Agent Collaborative Framework for Intelligent IT Operations: An AOI System with Context-Aware Compression and Dynamic Task Scheduling,Yixin Wang; Yingxin Su; Bingli Zhang; Zishan Bai; Guozhong Zhang; Junzhao Jiang; Xinyu Wang; Zhang Chengbiao; Yifan Wang; Xiang Luo; Jin Cheng; Ernie Tian; Xiaotong Ding,,,memagents2026.txt
+1,2026,paper,Memory-Efficient Multilingual Embeddings with a Diffusion-LM Backbone,Sedigheh Eslami; Maksim Gaiduk; Markus Krimmel; Louis Mark Milliken; Bo Wang; Denis Bykov,,,memagents2026.txt
+1,2026,paper,Learning What to Learn: Curriculum Curation for Test-Time Agent Learning,Qizheng Zhang; Sherry Ruan; Shubhangi Upasani; Fenglu Hong; Changxiu Ji; Changran Hu; Bo Li; Hanchen Li; Kunle Olukotun,,,memagents2026.txt
+1,2026,paper,Human-Like Lifelong Memory: A Neuroscience-Grounded Architecture for Infinite Interaction,Diego C. Lerma-Torres,,,memagents2026.txt
+1,2026,paper,FactorMiner: A Self-Evolving Agent with Skills and Experience Memory for Financial Alpha Discovery,Yanlong Wang; Jian Xu; Hongkang Zhang; Shao-Lun Huang; Danny Dongning Sun; Xiao-Ping Zhang,,,memagents2026.txt
+1,2026,paper,CraniMem: Cranial Inspired Gated and Bounded Memory for Agentic Systems,Pearl Mody; Mihir Panchal; Rishit Kar; Kiran Bhowmick; Ruhina Karani,,,memagents2026.txt
+1,2026,paper,R-KVHash: Reasoning Model KV Cache Compression Via SimHash-based Estimation of Redundant Tokens,Aadi Palnitkar; Tahseen Rabbani; Dixi Yao; Ce Zhang; Tian Li,,,memagents2026.txt
+1,2026,paper,Feedback Descent: Open-Ended Text Optimization via Pairwise Comparison,Yoonho Lee; Joseph Boen; Chelsea Finn,,,memagents2026.txt
+1,2026,paper,Learning Multimodal Trajectory Representations for Web Agent Planning,Xuan Zhang; Shengbo Cai; Ziyan Jiang; Rui Meng; Zora Zhiruo Wang; Lu Guangcheng; Zhiyong Wu; Yanyi Shang; Dehan Kong,,,memagents2026.txt
+1,2026,paper,LP-RAG: A Link Prediction-Based Framework for Retrieval-Augmented Generation,Erik Jhones Freitas do Nascimento; Jorge Luiz Franco; Amauri H Souza,,,memagents2026.txt
+1,2026,paper,"Fast-Write, Deep-Read: EcphoryRAG as Dynamic Associative Memory for Lifelong Agents",Zirui Liao; ZhengXian Wu; Zhuohong Chen; Xiaoyu Liu; Yifan Xu; Yunyao Yu; Haoqian Wang,,,memagents2026.txt
+1,2026,paper,"MEMORY IS RECONSTRUCTED, NOT RETRIEVED: GRAPH MEMORY FOR LLM AGENTS",Shuo Ji; Yibo Li; Bryan Hooi,,,memagents2026.txt
+1,2026,paper,Evaluating Memory Structure in LLM Agents,Alina Shutova; Alexandra Olenina; Vinogradov Ivan; Anton Sinitsin,,,memagents2026.txt
+1,2026,paper,Belief Engine: Bayesian Memory for Configurable Opinion Dynamics in LLM Agents,Joshua C. Yang; Damian Dailisan; Maurice Flechtner,,,memagents2026.txt
+1,2026,paper,Diagnosing Retrieval vs. Utilization Bottlenecks in LLM Agent Memory,Boqin Yuan; Yue Su; Kun Yao,,,memagents2026.txt
+1,2026,paper,From Lossy to Verified: A Provenance-Aware Tiered Memory for Agents,Qiming Zhu; Shunian Chen; Rui Yu; Zhehao Wu; Benyou Wang,,,memagents2026.txt
+1,2026,paper,Experiential Reflective Learning for Self-Improving LLM Agents,Allard Marc-Antoine; Arnaud Teinturier; Victor Xing; Gautier Viaud,,,memagents2026.txt
+1,2026,paper,Distilling Feedback into Memory-as-a-Tool,Victor Gallego,,,memagents2026.txt
+1,2026,paper,Memory Injection Attacks on LLM Agents via Query-Only Interaction,Shen Dong; Shaochen Xu; Pengfei He; Yige Li; Jiliang Tang; Tianming Liu; Hui Liu; Zhen Xiang,,,memagents2026.txt
+1,2026,paper,CloneMem: Benchmarking Long-Term Memory for AI Clones,Sen Hu; Zhiyu Zhang; Yuxiang WEI; Xueran Han; Zhenheng Tang; Ronghao Chen; Huacan Wang,,,memagents2026.txt
+1,2026,paper,Did You Check the Right Pocket? Cost-Sensitive Store Routing for Memory-Augmented Agents,Madhava Gaikwad,,,memagents2026.txt
+1,2026,paper,DialSim: A Dialogue Simulator for Evaluating Long-Term Multi-Party Dialogue Understanding of Conversational Agents,Jiho Kim; Woosog Chay; Hyeonji Hwang; Daeun Kyung; Hyunseung Chung; Eunbyeol Cho; Yeonsu Kwon; Yohan Jo; Edward Choi,,,memagents2026.txt
+1,2026,paper,Chow–Liu Ordering for Long-Context Reasoning in Chain-of-Agents,Naman Gupta; Vaibhav Singh; Arun Iyer; Kirankumar Shiragur; Pratham Grover; Ramakrishna B Bairi; Ritabrata Maiti; Sankarshan Damle; Shachee Mishra Gupta; Rishikesh Maurya; Vageesh D C,,,memagents2026.txt
+1,2026,paper,From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms,Jinghao Luo; Yuchen Tian; Chuxue Cao; Ziyang Luo; Hongzhan Lin; Kaixin Li; Chuyi Kong; Ruichao Yang; Jing Ma,,,memagents2026.txt
+1,2026,paper,SelfEvoWM:Self-Evolving Task Discovery and In-Imagination Robot Learning with DROID-Grounded World Models,Chen hao; Min Zhang; Sen Cui,,,memagents2026.txt
+1,2026,paper,Adaptive Memory Admission Control For LLM Agents,Guilin Zhang; Wei Jiang; Xiejiashan Wang; Aisha Behr; Kai Zhao; Jeffrey Friedman; Xu Chu; Amine Anoun,,,memagents2026.txt
+1,2026,paper,GAM: Hierarchical Graph Memory for LLM-based Agents,Zhaofen Wu; Hanrong Zhang; Fulin Lin; Wujiang Xu; Xinran Xu; Yankai Chen; Henry Peng Zou; Shaowen Chen; Weizhi Zhang; Xue Liu; Philip S. Yu; Hongwei Wang,,,memagents2026.txt
+1,2026,paper,Latent Action Reparameterization for Efficient Agent Inference,Qingwen Zeng; Wenhao Huang; Zerui Xu; Zijie Guo; Yu Sun; Cheng Yang; Siru Ouyang; Jiri Gesi; Fang Wu; Jiayi Zhang; Bang Liu; Chenglin Wu; Xiangru Tang,,,memagents2026.txt
+1,2026,paper,Compute Allocation for Reasoning-Intensive Retrieval Agents,Sreeja Apparaju; Nilesh Gupta,,,memagents2026.txt
+1,2026,paper,Alleviating Forgetfulness of Linear Attention by Hybrid Sparse Attention and Contextualized Learnable Token Eviction,Mutian He; Philip N. Garner,,,memagents2026.txt
+1,2026,paper,Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?,Thibaud Gloaguen; Niels Mündler; Mark Niklas Mueller; Veselin Raychev; Martin Vechev,,,memagents2026.txt
+1,2026,paper,Do LLMs Benefit From Their Own Words?,Jenny Y. Huang; Leshem Choshen; Ramón Fernandez Astudillo; Tamara Broderick; Jacob Andreas,,,memagents2026.txt
+1,2026,paper,"ENGRAM: Effective, Lightweight Memory Orchestration for Conversational Agents",Daivik Patel; Shrenik Patel,,,memagents2026.txt
+1,2026,paper,Tool use is provably more scalable than in-weight memory for Large Language Models,Sam Houliston; Ambroise Odonnat; Charles Arnal; Vivien Cabannes,,,memagents2026.txt
+1,2026,paper,CoMem: Context Management with A Decoupled Long-Context Model,Yuwei Zhang; Chengyu Dong; Shuowei Jin; Changlong Yu; Hejie Cui; Hongye Jin; Xinyang Zhang; Hamed Bonab; Colin Lockard; Jianshu Chen; Zhenyu Shi; Jingbo Shang; Xian Li; Bing Yin,,,memagents2026.txt
+1,2026,paper,Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation,Peter Baile Chen; Yi Zhang; Dan Roth; Samuel Madden; Jacob Andreas; Mike Cafarella,,,memagents2026.txt
+1,2026,paper,Epistemic Memory Failures in Long-Form Narrative Agents: A Deployment Study,Chen Xiwei,,,memagents2026.txt
+1,2026,paper,MemFly: On-the-Fly Memory Optimization via Information Bottleneck,Zhenyuan Zhang; Jia Xianzhang; Zhiqin Yang; Mingming Chen; Zhenbo Song; Wei Xue; Sirui Han; Yike Guo,,,memagents2026.txt
+1,2026,paper,Entropic Memory: A Thermodynamics-Inspired Consolidation Mechanism for Lifelong Agent Learning,Jing Du; Hang Zhao,,,memagents2026.txt
+1,2026,paper,Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates,Yibo Li; Zijie Lin; Ailin Deng; Xuan Zhang; Yufei He; Shuo Ji; Tri Cao; Bryan Hooi,,,memagents2026.txt
+1,2026,paper,Look Before You Leap: Thermodynamic Arbitration of Parametric and Non-Parametric Knowledge in LLM Agents via Self-Regulating Memory Architectures,Akash Das; Ishan Roy,,,memagents2026.txt
+1,2026,paper,Norm-Guided KV-Cache Eviction for Memory-Efficient Reasoning,Prasanth,,,memagents2026.txt
+1,2026,paper,UltRAG: A universal simple scalable recipe for knowledge graph RAG,Dobrik Georgiev Georgiev; Kheeran K. Naidu; Alberto Cattaneo; Federico Monti; Carlo Luschi; Daniel Justus,,,memagents2026.txt
+1,2026,paper,CAOTE: Optimizing KV Cache Memory Through Attention Output Error-based Token Eviction,Raghavv Goel; Junyoung Park; Mukul Gagrani; Dalton Jones; Matthew J Morse; Matthew Harper Langston; Christopher Lott; Mingu Lee,,,memagents2026.txt
+1,2026,paper,INFMEM: Learning System-2 Memory Control for Long-Context Agent,Xinyu Wang; Mingze Li; Peng Lu; Xiao-Wen Chang; Lifeng Shang; Jinpeng Li; Fei Mi; Prasanna Parthasarathi; Yufei Cui,,,memagents2026.txt
+1,2026,paper,Agentic Memory Should Localize Compression,Izaaz Inhar,,,memagents2026.txt
+1,2026,session,Talks and panels,,,,memagents2026.txt
+1,2026,invited,Talk,Chelsea Finn,Talks and panels,,memagents2026.txt
+1,2026,session,Organizers,,,,memagents2026.txt
+1,2026,talk,Organizing committee,Yunpu Ma (organizer); Ercong Nie (organizer); Keshuang Li (organizer); Wenyue Hua (organizer); Karolina Stanczak (organizer); Zhenguang Cai (organizer); Matthew E Taylor (organizer); Hinrich Schuetze (organizer),Organizers,,memagents2026.txt

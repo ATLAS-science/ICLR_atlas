@@ -1,0 +1,5 @@
+# MLPCP 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2131 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Pengtao Xie {Pengtao Xie Dblpbddxbjji} [organizer]; Xiaodan Liang {Xiaodan Liang Dblpbdgxajaa} [organizer]; Jure Leskovec {Jure Leskovec Dblplxjureleskovec} [organizer]; Judy Wawira [organizer]; Jeremy Weiss {Jeremy Weiss Dblpbbhxejbg} [organizer]; Manuel Gomez Rodriguez {Manuel Gomez Rodriguez Dblphdxicga} [organizer]; Madalina Fiterau {Madalina Fiterau Dblpafxiaja} [organizer]; Yueyu Jiang {Yueyu Jiang Dblpcihxjgbc} [organizer]; Leo Celi {Leo Celi Dblpjfxbaafc} [organizer]; Eric P Xing {Eric P Xing Dblpdgxdiff} [organizer]

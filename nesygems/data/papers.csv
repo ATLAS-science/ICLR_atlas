@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Online Spotlight Talk Session 1,Michihiro Yasunaga; Kaustubh Sridhar; Eleonora Misino; Emanuele Sansone; Ziyi Wu,,,nesygems2023.txt
+1,2023,paper,In-Person Spotlight Talks,Deepak Ramachandran; Karolis Martinkus; Alexey Kovalev; Emile van Krieken,,,nesygems2023.txt
+1,2023,paper,Online Spotlight Talk Session 2,Pierre-Alexandre Kamienny; Claire Glanois; Yanbo Wang; Christopher Hahn; Connor Pryor; Cedegao Zhang,,,nesygems2023.txt
+1,2023,paper,[Remote Poster] Open-Ended Dreamer: An Unsupervised Diversity-Oriented Neurosymbolic Learner,Claire Glanois; Shyam Sudhakaran; Elias Najarro; Sebastian Risi,,,nesygems2023.txt
+1,2023,paper,[Remote poster] Grounded physical language understanding with probabilistic programs and simulated worlds,Cedegao Zhang; Catherine Wong; Gabriel Grand; Joshua B Tenenbaum,,,nesygems2023.txt
+1,2023,paper,[Remote poster] Guaranteed Conformance of Neurosymbolic Dynamics Models to Natural Constraints,Kaustubh Sridhar; Souradeep Dutta; James Weimer; Insup Lee,,,nesygems2023.txt
+1,2023,paper,Discovering Graph Generation Algorithms,Mihai Babiac; Karolis Martinkus; Roger Wattenhofer,,,nesygems2023.txt
+1,2023,paper,[Remote poster] Using Domain Knowledge to Guide Dialog Structure Induction via Neural Probabilistic Soft Logic,Connor Pryor; Quan Yuan; Jeremiah Zhe Liu; Seyed Mehran Kazemi; Deepak Ramachandran; Tania Bedrax-Weiss; Lise Getoor,,,nesygems2023.txt
+1,2023,paper,[Remote poster] Generating Temporal Logical Formulas with Transformer GANs,Jens U Kreber; Christopher Hahn,,,nesygems2023.txt
+1,2023,paper,Symbolic Disentangled Representations in Hyperdimensional Latent Space,Alexandr Korchemnyi; Alexey Kovalev; Aleksandr Panov,,,nesygems2023.txt
+1,2023,paper,[Remote poster] Learning Symbolic Representations Through Joint GEnerative and DIscriminative Training,Emanuele Sansone; Robin Manhaeve,,,nesygems2023.txt
+1,2023,paper,[Remote poster] Slot-VAE: Slot Attention enables Object-Centric Scene Generation,Yanbo Wang; Letao Liu; Justin Dauwels,,,nesygems2023.txt
+1,2023,paper,[Remote Poster] VAEL: Bridging Variational Autoencoders and Probabilistic Logic Programming,Eleonora Misino; Giuseppe Marra; Emanuele Sansone,,,nesygems2023.txt
+1,2023,paper,A-NeSI: A Scalable Approximate Method for Probabilistic Neurosymbolic Inference,Emile van Krieken; Thiviyan Thanapalasingam; Jakub Tomczak; Frank van Harmelen; Annette ten Teije,,,nesygems2023.txt
+1,2023,paper,[Remote poster] Deep Generative Symbolic Regression with Monte-Carlo-Tree-Search,Pierre-Alexandre Kamienny; Guillaume Lample; Sylvain Lamprier; Marco Virgolin,,,nesygems2023.txt
+1,2023,paper,LAMBADA: Backward Chaining for Automated Reasoning in Natural Language,Seyed Mehran Kazemi; Najoung Kim; Deepti Bhatia; Xin Xu; Deepak Ramachandran,,,nesygems2023.txt
+1,2023,paper,[Remote poster] SlotDiffusion: Unsupervised Object-Centric Learning with Diffusion Models,Ziyi Wu; Jingyu Hu; Wuyue Lu; Igor Gilitschenski; Animesh Garg,,,nesygems2023.txt
+1,2023,paper,[Remote poster] Deep Bidirectional Language-Knowledge Graph Pretraining,Michihiro Yasunaga; Antoine Bosselut; Hongyu Ren; Xikun Zhang; Christopher Manning; Percy Liang; Jure Leskovec,,,nesygems2023.txt
+1,2023,session,Talks and panels,,,,nesygems2023.txt
+1,2023,talk,Learning with Discrete Structures and Algorithms,Mathias Niepert,Talks and panels,,nesygems2023.txt
+1,2023,talk,Reflections on a few neurosymbolic approaches to ML4Code in the age of Transformers,Danny Tarlow,Talks and panels,,nesygems2023.txt
+1,2023,talk,Building AI with neuro-symbolic generative models,Tuan Anh Le,Talks and panels,,nesygems2023.txt
+1,2023,talk,"Discovering abstractions that bridge perception, action, and communication",Judith Fan,Talks and panels,,nesygems2023.txt
+1,2023,talk,AI can learn from data. But can it learn to reason?,Guy Van den Broeck,Talks and panels,,nesygems2023.txt
+1,2023,panel,Panel Discussion,Kevin Ellis; Guy Van den Broeck; Judith Fan; Danny Tarlow,Talks and panels,,nesygems2023.txt
+1,2023,session,Organizers,,,,nesygems2023.txt
+1,2023,talk,Organizing committee,Thiviyan Thanapalasingam (organizer); Emile van Krieken (organizer); Halley Young (organizer); Disha Shrivastava (organizer); Kevin Ellis (organizer); Jakub Tomczak (organizer),Organizers,,nesygems2023.txt

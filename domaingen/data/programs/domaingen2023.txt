@@ -1,0 +1,6 @@
+# Domain Generalization 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12824 (read 2026-12-23)
+Pareto Invariant Risk Minimization: Towards Mitigating The Optimization Dilemma in Out-of-Distribution Generalization | Yongqiang Chen {Yongqiang Chen Dblphgxfhheyc}; Kaiwen Zhou {Kaiwen Zhou Dblpcbfxejdgyb}; Yatao Bian {Yatao Bian Dblpcccxcgje}; Binghui Xie {Binghui Xie Dblpcigxedbd}; Bingzhe Wu {Bingzhe Wu Dblpcahxeied}; Yonggang Zhang {Yonggang Zhang Dblpchxgifjyd}; Kaili Ma {Kaili Ma Dblpcaaxaifeyb}; Han Yang {Han Yang Dblpecxbcccyc}; Peilin Zhao {Peilin Zhao Dblpiexiebb}; Bo Han {Bo Han Dblpcebxaehcyd}; James Cheng {James Cheng Dblpagxebhb}
+Low-Entropy Latent Variables Hurt Out-of-Distribution Performance | Nandi Schoots {Nandi Schoots Dblpcifxaebc}; Dylan Cope {Dylan Cope Dblpcjaxhjbb}
+@session Organizers |
+@talk Organizing committee | Aniket Anand Deshmukh {Aniket Anand Deshmukh Dblpbdhxibgj} [organizer]; Henry Gouk {Henry Gouk Dblpbhcxajed} [organizer]; Da Li [organizer]; Cuiling Lan {Cuiling Lan Dblpjfxibbf} [organizer]; Kaiyang Zhou {Kaiyang Zhou Dblpcadxdbff} [organizer]; Timothy Hospedales {Timothy Hospedales Dblpdcxdfef} [organizer]

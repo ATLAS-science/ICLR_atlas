@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Increasing the robustness of DNNs against image corruptions by playing the Game of Noise,Evgenia Rusak; Lukas Schott; Roland S. Zimmermann; Julian Bitterwolf; Oliver Bringmann; Matthias Bethge; Wieland Brendel,,,ttml2020.txt
+1,2020,paper,Bounding Singular Values of Convolution Layers,Sahil Singla; Soheil Feizi,,,ttml2020.txt
+1,2020,paper,Revisiting Ensembles in an Adversarial Context: Improving Natural Accuracy,Aditya Saligrama; Guillaume Leclerc,,,ttml2020.txt
+1,2020,paper,Games for Fairness and Interpretability,Eric Chu; Nabeel N Gillani; Sneha Priscilla Makini,,,ttml2020.txt
+1,2020,paper,Output Diversified Initialization for Adversarial Attacks,Yusuke Tashiro; Yang Song; Stefano Ermon,,,ttml2020.txt
+1,2020,paper,On the Benefits of Models with Perceptually-Aligned Gradients,Gunjan Aggarwal; Abhishek Sinha; Mayank Singh; Nupur Kumari,,,ttml2020.txt
+1,2020,paper,Randomized Smoothing of All Shapes and Sizes,Greg Yang; Tony Duan; J. Edward Hu; Hadi Salman; Ilya Razenshteyn; Jerry Li,,,ttml2020.txt
+1,2020,paper,On Pruning Adversarially Robust Neural Networks,Vikash Sehwag; Shiqi Wang; Prateek Mittal; Suman Jana,,,ttml2020.txt
+1,2020,paper,DADI: Dynamic Discovery of Fair Information with Adversarial Reinforcement Learning,Michiel A Bakker; Duy Patrick Tu; Humberto Riveron Valdes; Krishna Gummadi; Kush R Varshney; Adrian Weller; Alex `Sandy' Pentland,,,ttml2020.txt
+1,2020,paper,Attacking Neural Text Detectors,Maximilian Wolff,,,ttml2020.txt
+1,2020,paper,Black-Box Smoothing: A Provable Defense for Pretrained Classifiers,Hadi Salman; Mingjie Sun; Greg Yang; Ashish Kapoor; Zico Kolter,,,ttml2020.txt
+1,2020,paper,Privacy-preserving collaborative machine learning on genomic data using TensorFlow,Cheng Hong; Zhicong Huang; Wen-jie Lu; Hunter Qu; Li Ma; Morten Dahl; Jason Mancuso,,,ttml2020.txt
+1,2020,paper,Preventing backdoor attacks via Student-Teacher Ensemble Training,Nur Muhammad Shafiullah; Shibani Santurkar; Dimitris Tsipras; Aleksander Madry,,,ttml2020.txt
+1,2020,paper,Politics of Adversarial Machine Learning,Kendra Albert; Jonathon Penney; Bruce Schneier; Ram Shankar Siva Kumar,,,ttml2020.txt
+1,2020,paper,Improved Wasserstein Attacks and Defenses,J. Edward Hu; Greg Yang; Adith Swaminathan; Hadi Salman,,,ttml2020.txt
+1,2020,paper,Adversarial robustness in data augmentation,Hamid Eghbal-zadeh; Khaled Koutini; Verena Haunschmid; Paul Primus; Michal Lewandowski; Werner Zellinger; Gerhard Widmer,,,ttml2020.txt
+1,2020,session,Talks and panels,,,,ttml2020.txt
+1,2020,invited,"Beyond ""provable"" robustness: new directions in adversarial robustness",Zico Kolter,Talks and panels,,ttml2020.txt
+1,2020,invited,On the Susceptibility to Adversarial Examples Under Real-World Constraints,Lujo Bauer,Talks and panels,,ttml2020.txt
+1,2020,invited,"Context, Research, Refusal: Perspectives on Abstract Problem-Solving",Seeta Peña Gangadharan,Talks and panels,,ttml2020.txt
+1,2020,invited,Lessons from Archives: Strategies for Collecting Sociocultural Data in Machine Learning,Timnit Gebru,Talks and panels,,ttml2020.txt
+1,2020,panel,Panel discussion,Zico Kolter; Lujo Bauer; Seeta Peña Gangadharan; Timnit Gebru; Justin Gilmer; Ram Shankar Siva Kumar,Talks and panels,,ttml2020.txt
+1,2020,session,Organizers,,,,ttml2020.txt
+1,2020,talk,Organizing committee,Nicolas Papernot (organizer); Florian Tramèr (organizer); Carmela Troncoso (organizer); Nicholas Carlini (organizer); Shibani Santurkar (organizer),Organizers,,ttml2020.txt

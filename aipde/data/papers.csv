@@ -1,0 +1,126 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Constructing Machine-Precision Neural Networks with Quasi-Interpolants,Catherine Deng; Junmiao Hu; Milan Rohatgi; Jerry Weihong Liu; Christopher Re,,,aipde2026.txt
+1,2026,paper,Split Conformal Prediction in the Function Space via Neural Operator Learning,David Millard; Lars Lindemann; Ali Baheri,,,aipde2026.txt
+1,2026,paper,A Neural Score-Based Method for Deterministic Collisional Plasma Simulation,Vasily Ilin; Jingwei Hu,,,aipde2026.txt
+1,2026,paper,Multi-Trajectory Physics-Informed Neural Networks for HJB Equations with Hard Terminal Constraints: Optimal Execution and High-Dimensional LQR,Anthime Valin,,,aipde2026.txt
+1,2026,paper,ATTENTION-ENHANCED NEURAL OPERATOR FOR VARIABLE-TIMESTEP PREDICTION OF PDES,Oluwaseun Coker; Peter Kane Jimack; He Wang; Amirul Khan,,,aipde2026.txt
+1,2026,paper,On the Value of Tokeniser Pretraining in Physics Foundation Models,Hadi Sotoudeh; Payel Mukhopadhyay; Ruben Ohana; Michael McCabe; Neil D Lawrence; Shirley Ho; Miles Cranmer,,,aipde2026.txt
+1,2026,paper,Gradient Scaling Effects In Adaptive Spectral PINNs For Stiff Nonlinear ODEs,Isabela M. Yepes,,,aipde2026.txt
+1,2026,paper,OpInf-LLM: Parametric PDE Solving with LLMs via Operator Inference,Zhuoyuan Wang; Hanjiang Hu; Xiyu Deng; Saviz Mowlavi; Yorie Nakahira,,,aipde2026.txt
+1,2026,paper,Towards Uncertainty Quantification in Data-Driven Reduced-Order Models via Bayesian Graph Neural Networks,Giovanni Canali; Filippo Olivo; Dario Coscia; Nicola Demo; Gianluigi Rozza,,,aipde2026.txt
+1,2026,paper,mPOD-DeepONet: POD-DeepONet for Multiple Outputs,Chieh-An Chou; Lu-Hung Chen,,,aipde2026.txt
+1,2026,paper,A Data-Parallel Additively Preconditioned Trust-Region Strategy for Physics-Informed Neural Networks,Bindi Çapriqi; Shega Likaj; Ken Trotti; Rolf Krause,,,aipde2026.txt
+1,2026,paper,Limits of Resolution Equivariance in Fourier Neural Operators,Alex Colagrande; Paul Caillon; Eva Feillet; Alexandre Allauzen,,,aipde2026.txt
+1,2026,paper,Physics-Informed Conditional Diffusion for Multi-Modal PDEs,Tanmay Garg; Thanh Ngoc Pham; Barnabas Poczos; Aarti Singh,,,aipde2026.txt
+1,2026,paper,Universal Diffusion-Based Probabilistic Downscaling,Roberto Molinaro; Niall Siegenheim; Henry Martin; Mark Frey; Niels Poulsen; Philipp Seitz; Marvin Vincent Gabler,,,aipde2026.txt
+1,2026,paper,Flow-Matching Sampling in Physics-Informed Neural Networks for PDEs with Sharp Source Terms,Yana Khassan Nibal; Dmitry Efremenko; Fedor Buzaev; Denis Derkach,,,aipde2026.txt
+1,2026,paper,Kraus Constrained Sequence Learning For Quantum Trajectories from Continuous Measurement,Priyanshi Singh; Krishna Bhatia,,,aipde2026.txt
+1,2026,paper,Learning Parameterized Nonlinear Elasticity on Curved Surfaces,Yankang Liu; Ke Zhang; Maziar Raissi; Roya Zandi,,,aipde2026.txt
+1,2026,paper,Smoothness Errors in Dynamics Models and How to Avoid Them,Edward Berman; Luisa Li; Jung Yeon Park; Robin Walters,,,aipde2026.txt
+1,2026,paper,Learning Dengue Dynamics through Hybrid Equation-Guided and Data-Driven Models,Americo Cunha Jr; Emanuelle Arantes Paixão; Paulo A. A. Esquef; Marcelo Rubens dos Santos do Amaral,,,aipde2026.txt
+1,2026,paper,OtterWeather: Highly Skillful Medium-Range Weather Forecasting on a Single GPU,Jonas Scholz; Cristiana Diaconu; Aliaksandra Shysheya; Stratis Markou; Richard E. Turner,,,aipde2026.txt
+1,2026,paper,"Text-Trained LLMs Can Zero-Shot Extrapolate PDE Dynamics, Revealing a Three-Stage In-Context Learning Mechanism",Jiajun Bao; Nicolas Boullé; Toni J.B. Liu; Raphaël Sarfati; Christopher Earls,,,aipde2026.txt
+1,2026,paper,Learning Spatially-Varying Fractional Orders in PDEs,Hrishikesh Bhagwat; Pranav Janjani,,,aipde2026.txt
+1,2026,paper,Physics Informed Neural Networks for Magnetohydrodynamic Equations,Eva Jaillon; Pavlos Protopapas,,,aipde2026.txt
+1,2026,paper,Towards Efficient and Stable Ocean State Forecasting: A Continuous-Time Koopman Approach,Rares Dimitrie Grozavescu; Pengyu Zhang; Mark Girolami; Etienne Meunier,,,aipde2026.txt
+1,2026,paper,CHLU: The Causal Hamiltonian Learning Unit as a Symplectic Primitive for Deep Learning,Pratik Jawahar; Maurizio Pierini,,,aipde2026.txt
+1,2026,paper,Physics-Informed Adaptive Training for 3D Acoustic Wave Propagation,Leonardo Mendonça; Márcio Marques; Pavel Petrov; Lucas Nissenbaum,,,aipde2026.txt
+1,2026,paper,UNED: One-shot Uncertainty-aware Neural Experimental Design for Transient PDEs,Mahdi Masmoudi; Xuyang Li; Rami Gharbi; Nizar Lajnef; Vishnu Boddeti,,,aipde2026.txt
+1,2026,paper,Function-Space Decoupled Diffusion for Forward and Inverse Modeling in Carbon Capture and Storage,Xin Ju; Jiachen Yao; Anima Anandkumar; Sally M Benson; Gege Wen,,,aipde2026.txt
+1,2026,paper,$PINN - a Domain Decomposition Method for Bayesian Physics-Informed Neural Networks,Júlia Vicens-Figueres; Juliette Vanderhaeghen; Federica Bragone; Kateryna Morozovska; Khemraj Shukla,,,aipde2026.txt
+1,2026,paper,Neural likelihood surrogates for parameter inference via log-density PDE,Kasper Bågmark; Filip Rydin,,,aipde2026.txt
+1,2026,paper,Point Cloud Sequence Encoding for Material-conditioned Graph Network Simulators,Philipp Dahlinger; Balázs Gyenes; Niklas Freymuth; Tobias Würth; Tai Hoang; Johannes Mitsch; Luise Kärger; Gerhard Neumann,,,aipde2026.txt
+1,2026,paper,Kinetic-based regularization: Learning spatial derivatives and PDE applications,Abhisek Ganguly; Santosh Ansumali; Sauro Succi,,,aipde2026.txt
+1,2026,paper,Momentum-Accelerated Structured Preconditioning for Physics-Informed Neural Networks,Indra Priyadarsini; Onur Boyar; Sina Klampt,,,aipde2026.txt
+1,2026,paper,SoL-DeepONet: Solver-In-The-Loop Deep Operator Networks for Parametric PDEs,Átila Ambrósio Luna; Ulisses Braga-Neto; Maziar Raissi; Eduardo Gildin,,,aipde2026.txt
+1,2026,paper,Physics-Constrained Neural Networks for Improved Short-Term Weather Forecasting: A Case Study over the South Pacific,Egor Bugaev; Fedor Buzaev; Dmitry Efremenko; Denis Derkach; Fedor Ratnikov,,,aipde2026.txt
+1,2026,paper,Neural operators for varying geometry in the forward EMG model,Dimitrios Halatsis; Noura Ezaz-Nikpay; Dario Farina,,,aipde2026.txt
+1,2026,paper,Physics-Constrained Stochastic ROMs for Unsteady Airfoil Flows,Giacomo Baldan; Qiang Liu; Alberto Guardone; Nils Thuerey,,,aipde2026.txt
+1,2026,paper,Decoupled Diffusion Solver for Inverse Problems on Function Spaces,Thomas Y.L. Lin; Jiachen Yao; Lufang Chiang; Julius Berner; Anima Anandkumar,,,aipde2026.txt
+1,2026,paper,Semi-Lagrangian Physics-Informed Neural Networks (SL-PINNs) for solving hyperbolic Partial Differential Equations (PDEs),Edoardo Monti; Kateryna Morozovska; Aurora Poggi; Khemraj Shukla,,,aipde2026.txt
+1,2026,paper,Causal Field Theory: Causal Semantics for PDE-Based Spatio-Temporal Systems,Arash Mehrjou; Bernhard Schölkopf,,,aipde2026.txt
+1,2026,paper,Probabilistic Retrofitting of Learned Simulators,Cristiana Diaconu; Miles Cranmer; Richard E. Turner; Tanya Marwah; Payel Mukhopadhyay,,,aipde2026.txt
+1,2026,paper,Discovering Bäcklund Transformations with PDE Foundation Models,Eloisa Bentivegna; Tong Luo,,,aipde2026.txt
+1,2026,paper,When Does Physics Help? A Systematic Study of Physics-Guided Learning for Robotic Contact Dynamics,Chinmayee Prabhakar; Prathamesh Dinesh Joshi; Raj Dandekar; Rajat Dandekar; Sreedath Panat,,,aipde2026.txt
+1,2026,paper,From RawTokens to PhysSummary: Probing Text Interfaces for Inverse 1D PDE Parameter Estimation,Yiderigun Yiderigun; Arman Shojaei; Christian J Cyron; Roland Aydin,,,aipde2026.txt
+1,2026,paper,"Fast, Convex and Conditioned Single-Layer Network for Learning Multi-Fidelity Univariate Data and Linear Differential Equations",Siddharth Rout,,,aipde2026.txt
+1,2026,paper,"Re4: Scientific Computing Agent with Rewriting, Resolution, Review and Revision",Ao Cheng; Lei Zhang; Guowei He,,,aipde2026.txt
+1,2026,paper,Diversity-Aware Adaptive Collocation for Physics-Informed Neural Networks via Sparse QUBO Optimization and Hybrid Coresets,Hadi Salloum; Maximilian Mifsud Bonici; Sinan Ibrahim; Pavel Osinenko; Alexei Kornaev,,,aipde2026.txt
+1,2026,paper,AB-PIELMS: ADAPTIVE-BASIS PHYSICS-INFORMED EXTREME LEARNING MACHINES FOR RESIDUAL-DRIVEN DOMAIN DECOMPOSITION,Aldis Daniel; Vikas Dwivedi; Balaji Srinivasan,,,aipde2026.txt
+1,2026,paper,POSEIDON: POSEIDON: Physics-Optimized Seismic Energy Inference and Detection Operating Network,Boris Kriuk; Fedor Kriuk,,,aipde2026.txt
+1,2026,paper,Neural Bloch Eigensolver for Honeycomb Lattices,Haaris Mian,,,aipde2026.txt
+1,2026,paper,Neural-VSI: Variational System Identification of Structural Parameter Fields in High-Order PDEs,Xuyang Li; Mahdi Masmoudi; Rami Gharbi; Nizar Lajnef; Vishnu Boddeti; John Harlim; Romit Maulik,,,aipde2026.txt
+1,2026,paper,TINNs: Time-Induced Neural Networks for Solving Time-Dependent PDEs,Chen-Yang Dai; Che-Chia Chang; Te-Sheng Lin; Ming-Chih Lai; Chieh-Hsin Lai,,,aipde2026.txt
+1,2026,paper,Green's Neural Operator with Neumann conditions for EMG volume conductor modelling,Noura Ezaz-Nikpay; Dimitrios Halatsis; Dario Farina,,,aipde2026.txt
+1,2026,paper,Fourier Neural Operators for Geodynamic Modeling: A Hybrid Surrogate–Solver Framework,Viven Sharma,,,aipde2026.txt
+1,2026,paper,Astral: training physics-informed neural networks with error majorants,Vladimir Fanaskov; Tianchi Yu; Alexander Rudikov; Ivan Oseledets,,,aipde2026.txt
+1,2026,paper,Compositional Neural Operators for Multi-Dimensional Fluid Dynamics,Hamda Hmida; Hsiu-Wen Chang; Youssef Mesri,,,aipde2026.txt
+1,2026,paper,The Fractal Neural Operator: Overcoming Spectral Bias in Chaotic Attractors via Prime-Harmonic Weierstrass Encodings,Kanishk Awadhiya,,,aipde2026.txt
+1,2026,paper,TOWARD THE THERMODYNAMIC LIMIT: NEURAL OPERATORS FOR NON-EQUILIBRIUM DYNAMICS OF MOTT INSULATORS,Miles Waugh; Chuwei Wang; Radu Andrei; Nusair Islam; Taylor Lee Patti; Eugene Demler; Anima Anandkumar,,,aipde2026.txt
+1,2026,paper,(U)NFV: (Un)Supervised Neural Finite Volume Methods for Solving Hyperbolic PDEs,Nathan Lichtlé; Alexi Canesse; Zhe Fu; Hossein Nick Zinat Matin; Maria Laura Delle Monache; Alexandre M Bayen,,,aipde2026.txt
+1,2026,paper,Particle-Guided Diffusion for Gas-Phase Reaction Kinetics,Andrew Millard; Henrik Pedersen,,,aipde2026.txt
+1,2026,paper,LLM-Driven Loss Balancing for Physics-Informed Neural Networks,Denis Degtiarev; Anastassiya Ryabkova; Alexei Kornaev,,,aipde2026.txt
+1,2026,paper,Latent Reciprocity Representation: Bidirectional Latent-Space Alignment as Physics-Aware Regularization for Neural Operators,Mamta Saini,,,aipde2026.txt
+1,2026,paper,Generalization Analysis and Improved Shape Representation with Neural Signed Distance Functions,Meenakshi Krishnan; Ramani Duraiswami,,,aipde2026.txt
+1,2026,paper,Intrinsic Green's Learning: Supervised Learning on Manifolds via Inverse PDE,Alexandre Quemy,,,aipde2026.txt
+1,2026,paper,Out-of-distribution generalization of deep-learning surrogates for 2D PDE-generated dynamics in the small-data regime,Binh Duong Nguyen; Stefan Sandfeld,,,aipde2026.txt
+1,2026,paper,Physics-informed fine-tuning of foundation models for partial differential equations,Vlad Medvedev; Leon Armbruster; Christopher Straub; Georg Kruse; Andreas Rosskopf,,,aipde2026.txt
+1,2026,paper,Kernel-Adaptive Physics-Informed Shallow Meta-Learning for Parametric Linear PDEs,Vikas Dwivedi; Monica Sigovan; Sixou Bruno,,,aipde2026.txt
+1,2026,paper,Deep Learning Based Surrogate Modeling of PDE Governed Systems Using Fourier Neural Operators (FNOs): Application to Clarifier Dynamics in Wastewater Treatment,Mihirkumar Patel; Shankar B. Kausley; Shirish Karande,,,aipde2026.txt
+1,2026,paper,Learning-guided Kansa collocation for forward and inverse PDEs beyond linearity,Zheyuan Hu; Weitao Chen; Cengiz Oztireli; Chenliang Zhou; Fangcheng Zhong,,,aipde2026.txt
+1,2026,paper,Chebyshev-Augmented One-Shot Transfer Learning for PINNs on Nonlinear Differential Equations,Yiqi Rao; Pavlos Protopapas,,,aipde2026.txt
+1,2026,paper,Decoding Partial Differential Equations: Cross-Modal Adaptation of Decoder-only Models to PDEs,Paloma García-de-Herreros; Philipp Slusallek; Dietrich Klakow; Vagrant Gautam,,,aipde2026.txt
+1,2026,paper,FastLSQ: Solving PDEs in One Shot via Fourier Features with Exact Analytical Derivatives,Antonin Sulc,,,aipde2026.txt
+1,2026,paper,Evolutionary Two-Stage Hyperparameter Optimization Strategies for Physics-Informed Neural Networks,Fedor Buzaev; Dmitry Efremenko; Egor Bugaev; Andrei Ermakov; Denis Derkach; Daria Pugacheva; Fedor Ratnikov,,,aipde2026.txt
+1,2026,paper,Supervised Metric Regularization Through Alternating Optimization for Multi-Regime Physics-Informed Neural Networks,Enzo Nicolás Spotorno; Josafat Ribeiro Leal Filho; Antonio Augusto Medeiros Frohlich,,,aipde2026.txt
+1,2026,paper,What Does a Neural PDE Solver Really Learn? A Residual-Spectrum Diagnostic,Ali Baheri,,,aipde2026.txt
+1,2026,paper,Born-Series-Inspired Residual Metric for Learned Preconditioners,Juntao Wang; Xinliang Liu; Jiwei Jia,,,aipde2026.txt
+1,2026,paper,Probabilistic residual transport between multi-fidelity manifolds,Sahil Bhola; Karthik Duraisamy,,,aipde2026.txt
+1,2026,paper,Learning Heat-Based Equations in Self-Similar Variables,Shihao Wang; Qipeng Qian; Jingquan Wang,,,aipde2026.txt
+1,2026,paper,Relative Position Biases for Transformer PINNs,Fedor Buzaev; Andrei Ermakov; Mariia Ivanova; Fedor Ratnikov; Denis Derkach; Ilya Makarov,,,aipde2026.txt
+1,2026,paper,Adaptive SDE Interpolants for Calibrated Probabilistic PDE Forecasting,Jorge Mifsut Benet; Armand Kassaï Koupaï; Ramon Daniel Regueiro-Espino; Nicolas Baskiotis; Patrick Gallinari,,,aipde2026.txt
+1,2026,paper,Empirical Stability Analysis of Kolmogorov-Arnold Networks in Hard-Constrained Recurrent Physics-Informed Discovery,Enzo Nicolás Spotorno; Josafat Ribeiro Leal Filho; Antonio Augusto Medeiros Frohlich,,,aipde2026.txt
+1,2026,paper,From Large-Scale Winds to Urban Decision Making: A Cross-Scale Framework for Wind-Aware UAV Navigation,Shaoxiang Qin; Fuyuan Lyu; Di Zhou; Xue Liu; Xiongye Xiao; Anima Anandkumar; Liangzhu Wang,,,aipde2026.txt
+1,2026,paper,Accelerating PINN Training via RL-based Adaptive Loss Control,Vladislav Kolzhetsov; Andrei Zakharov; Ilya Makarov,,,aipde2026.txt
+1,2026,paper,PRESS: Physics-Regularized Parameter Estimation from Steady-State Turing Patterns,Zi-Yan Shi; Jaron Yeh; Chien Yu Hung,,,aipde2026.txt
+1,2026,paper,Late Fusion Neural Operators for Parameterized Partial Differential Equations,Eva van Tegelen; Taniya Kapoor; George A. K. van Voorn; Ioannis N. Athanasiadis,,,aipde2026.txt
+1,2026,paper,Data-Efficient Neural Operator Training via Physics-Based Active Learning,Alicja Polanska; Vignesh Gopakumar; Lorenzo Zanisi; Stanislas Pamela,,,aipde2026.txt
+1,2026,paper,Learning Where the Physics Is: Probabilistic Adaptive Sampling for Stiff PDEs,Akshay Govind Srinivasan; Balaji Srinivasan,,,aipde2026.txt
+1,2026,paper,One Operator to Rule Them All? On Boundary-Indexed Operator Families in Neural PDE Solvers,Lennon Shikhman,,,aipde2026.txt
+1,2026,paper,A Multigrid-inspired Neural Iterative Solver for Poisson Equations on Large Voxel Grids,Kangbo Lyu; Ruihong Cen; Yushen Wu; Tao Du,,,aipde2026.txt
+1,2026,paper,"ECLIPSE: A Composable Pipeline for Predicting ecDNA Formation, Evolution, and Therapeutic Vulnerabilities in Cancer",Bryan Cheng; Jasper Zhang,,,aipde2026.txt
+1,2026,paper,HyperKKL: Enabling Non-Autonomous State Estimation through Dynamic Weight Conditioning,Yahia Salaheldin Shaaban; Salem Lahlou; Abdelrahman Sayed Sayed,,,aipde2026.txt
+1,2026,paper,A Conservation Law Perspective on Explainability in Spiking Neural Networks,Sylvester Kaczmarek,,,aipde2026.txt
+1,2026,paper,3D-PINNS: A UNIFIED FRAMEWORK FOR DIMENSION-WISE INTERPRETABILITY AND ADAPTIVE DOMAIN DECOMPOSITION,Shuyuan Shang; Ming Zhong; Ren Wang,,,aipde2026.txt
+1,2026,paper,Time-Splitting Fourier Neural Operator with Coordinate Injection for Scalable Reservoir Simulation,Gabriel F. Barros; Amanda C N de Oliveira; Rômulo Montalvão Silva; Ezequiel Souza dos Santos; Rodolfo da Silva Machado de Freitas; Dakshina Murthy Valiveti; Xiao-Hui Wu; Fernando Alves Rochinha; Alvaro L. G. A. Coutinho,,,aipde2026.txt
+1,2026,paper,"AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing",Jianda Du; Youran Sun; Haizhao Yang,,,aipde2026.txt
+1,2026,paper,EqGINO: Equivariant Geometry-Informed Fourier Neural Operators for 3D PDEs,Sungwon Kim; Juho Song; Seungmin Shin; Guimok Cho; Sangkook Kim; Chanyoung Park,,,aipde2026.txt
+1,2026,paper,Representation Learning for Spatiotemporal Physical Systems,Helen Qu; Rudy Morel; Michael McCabe; Francois Lanusse; Alberto Bietti; Shirley Ho; Yann LeCun,,,aipde2026.txt
+1,2026,paper,Adaptive Tokenization for Vision Transformer PDE Simulation,Hanwen Wang; Paris Perdikaris,,,aipde2026.txt
+1,2026,paper,LEARNING EMBEDDINGS OF NON-LINEAR PDES: THE BURGERS’ EQUATION,Raul Jimenez; Pavlos Protopapas; Leonid Sarieddine; Pedro Tarancón-Álvarez,,,aipde2026.txt
+1,2026,paper,Physics-Informed Shearlet Neural Operator (PI-ShearletNO) for parametric partial differential equations,Fabio Pereira dos Santos; Júlio de Castro Vargas Fernandes; Adriano M A Cortes,,,aipde2026.txt
+1,2026,paper,Reinforcement Learning Agent for PINN Optimizer Chains,Rustam Gabdrakhmanov; Dmitry A. Gusarov; Daniel Ezhov; Alexander Hvatov,,,aipde2026.txt
+1,2026,paper,Neuro-Spectral Architectures with Time-Domain Decomposition,Vitor Balestro; Márcio Marques; Leonardo Mendonça; Leonardo M. Moreira; Christian Júnior de Oliveira; Francisco Ganacim; Tiago Novello; Pavel Petrov; Daniel Yukimura; Lucas Nissenbaum,,,aipde2026.txt
+1,2026,paper,Learning Mesh-Free Discrete Differential Operators with Self-Supervised Graph Neural Networks,Lucas Gerken Starepravo; Steven John Lind; Georgios Fourtakas; Ajay B Harish; Tianning Tang; Jack R C King,,,aipde2026.txt
+1,2026,paper,Resolving Extreme Data Scarcity by Explicit Physics Integration: An Application to Groundwater Heat Transport,Julia Pelzer; Corné Verburg; Alexander Heinlein; Miriam Schulte,,,aipde2026.txt
+1,2026,paper,Fast Multiscale PDE Solvers via Multilevel Domain Decomposition and Random Features,Eray Yildiz; Chinmay Datar; Atamert Rahma; Victorita Dolean; Felix Dietrich,,,aipde2026.txt
+1,2026,paper,Physics-Informed Deep B-Spline Networks,Zhuoyuan Wang; Raffaele Romagnoli; Saviz Mowlavi; Yorie Nakahira,,,aipde2026.txt
+1,2026,paper,Adaptive Test-Time Compute Allocation for Neural PDE Solvers,Ben Jenkins,,,aipde2026.txt
+1,2026,paper,Direct Learning of Calibration-Aware Uncertainty for Neural PDE Surrogates,Carlos Stein Brito,,,aipde2026.txt
+1,2026,paper,Out-of-distribution transfer of PDE foundation models to material dynamics under extreme loading,Mahindra Singh Rautela; Siddharth Mansingh; Aleksandra Pachalieva; Alexander Most; Kyle S. Hickmann; Daniel O'Malley; Alexander Scheinker; Bradley C. Love; Diane Oyen; Nathan A. DeBardeleben; Earl Lawrence; Ayan Biswas,,,aipde2026.txt
+1,2026,paper,COARSERL: A GRAPH REINFORCEMENT LEARNING METHOD FOR ALGEBRAIC MULTIGRID COARSENING,Soha Yusuf; Zechen Zhang; Kowshik Thopalli; Rui Peng Li,,,aipde2026.txt
+1,2026,paper,"Neural Geometry for PDEs: Regularity, Stability, and Convergence Guarantees",Samundra Karki; Adarsh Krishnamurthy; Baskar Ganapathysubramanian,,,aipde2026.txt
+1,2026,paper,(10:35-11:35) The Future of AI and PDEs: An Industrial View,Lucas Nissenbaum; Pablo Blanco; Alvaro L. G. A. Coutinho; John Smith; Ana Paula Muller,,,aipde2026.txt
+1,2026,paper,(15:45–16:00) EqGINO: Equivariant Geometry-Informed Fourier Neural Operators for 3D PDEs,Sungwon Kim; Juho Song; Seungmin Shin; Guimok Cho; Sangkook Kim; Chanyoung Park,,,aipde2026.txt
+1,2026,paper,(16:00–16:15) A Multigrid-inspired Neural Iterative Solver for Poisson Equations on Large Voxel Grids,Kangbo Lyu; Ruihong Cen; Yushen Wu; Tao Du,,,aipde2026.txt
+1,2026,paper,(16:15–16:30) Constructing Machine-Precision Neural Networks with Quasi-Interpolants,Catherine Deng; Junmiao Hu; Milan Rohatgi; Jerry Weihong Liu; Christopher Re,,,aipde2026.txt
+1,2026,paper,(16:30–16:45)Generalization Analysis and Improved Shape Representation with Neural Signed Distance Functions,Meenakshi Krishnan; Ramani Duraiswami,,,aipde2026.txt
+1,2026,paper,(16:45–17:00) Out-of-distribution generalization of deep-learning surrogates for 2D PDE-generated dynamics in the small-data regime,Binh Duong Nguyen; Stefan Sandfeld,,,aipde2026.txt
+1,2026,session,Talks and panels,,,,aipde2026.txt
+1,2026,talk,(08:20–08:35) Opening Remarks,Renato Cerqueira,Talks and panels,,aipde2026.txt
+1,2026,talk,(08:35–09:00) Clécio R. Bom (CBPF),Clecio De Bom,Talks and panels,,aipde2026.txt
+1,2026,talk,(09:00–09:45) Build AI to push scientific discovery — Neural operators and function-space generative models,Jiachen Yao,Talks and panels,,aipde2026.txt
+1,2026,talk,(13:25-14:10) Unlocking the Performance of Neural Surrogates in Real-World Applications,A. Cristiano I. Malossi,Talks and panels,,aipde2026.txt
+1,2026,talk,(14:10-14:55) Rose Yu (UC San Diego & Amazon Scholar),Rose Yu,Talks and panels,,aipde2026.txt
+1,2026,session,Organizers,,,,aipde2026.txt
+1,2026,talk,Organizing committee,Eduardo Soares (organizer); Daniel Yukimura (organizer); Nara Bobko (organizer); Arthur Bizzi (organizer); Siddhartha Mishra (organizer); Elisa Serioli (organizer); Ana Paula Muller (organizer); Emilio Vital Brazil (organizer),Organizers,,aipde2026.txt

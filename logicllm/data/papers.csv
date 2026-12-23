@@ -1,0 +1,166 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Entropy Jurisprudence: Auditing Procedural Fidelity in LLM Normative Reasoning,Chen Xiwei,,,logicllm2026.txt
+1,2026,paper,"Think Less, Code Better: Probing When Chain-of-Thought Hurts and How to Route Around It",Rajarshi Ghoshal; Salma Emad Mahmoud Abdelhalim; Debadri Basak; Pratibha kaur arora,,,logicllm2026.txt
+1,2026,paper,DECODING LOGICAL NEGATION IN LARGE LANGUAGE MODELS: FROM STATISTICAL HEURISTICS TO CAUSAL SEMANTIC CIRCUITS,Umair Tariq; Brian Cong; Archish Prakhya; Tinuade Adeleke; Sean Wu; Ruizhe Li,,,logicllm2026.txt
+1,2026,paper,The First Tokens Matter: Early Confidence Signals for Evaluating LLM Reasoning,Ali Keramati; Justin Cheok; Jacob Horne; Mark Warschauer,,,logicllm2026.txt
+1,2026,paper,Finny: A Multi-Agent System for Structured Decision-Making with LLMs,Harshitha Ravindra; Utkarsh Bajaj; Madhur Mehta,,,logicllm2026.txt
+1,2026,paper,PRISM: Prompt-Refined In-Context System Modeling for Financial Retrieval,Chun Chet Ng; Jia Yu Lim; Low Wei Zeng,,,logicllm2026.txt
+1,2026,paper,DeltaLogic: Minimal Premise Edits Reveal Belief-Revision Failures in Logical Reasoning Models,Amit Dhanda,,,logicllm2026.txt
+1,2026,paper,Actor-Curator: Co-adaptive curricula via policy-improvement bandits for post-training,Zhengyao Gu; Jonathan Light; Raul Astudillo; Ziyu Ye; Langzhou He; Wei Cheng; Santiago Paternain; Philip S. Yu; Yisong Yue,,,logicllm2026.txt
+1,2026,paper,LLM-FE: Automated Feature Engineering for Tabular Data with LLMs as Evolutionary Optimizers,Nikhil Abhyankar; Parshin Shojaee; Chandan K. Reddy,,,logicllm2026.txt
+1,2026,paper,AGM-Bench: Do Large Language Models Revise Beliefs Rationally?,Ben Jenkins,,,logicllm2026.txt
+1,2026,paper,Revisiting Causal Reasoning in Language Models through Controlled Synthetic Worlds,Abhirath Sangala; Vineeth N. Balasubramanian; Amit Sharma,,,logicllm2026.txt
+1,2026,paper,SELF-AWARE MARKOV MODELS FOR DISCRETE REASONING,Gregor Kornhardt; Jannis Chemseddine; Christian Wald; Gabriele Steidl,,,logicllm2026.txt
+1,2026,paper,Reasoning Structure of Large Language Models,Frédéric Berdoz; Luca A Lanzendörfer; Fabian Farestam; Roger Wattenhofer,,,logicllm2026.txt
+1,2026,paper,Logical Reasoning Evaluation and Social Bias,Sofia Martinelli; Guido Ivetta; Luciana Benotti,,,logicllm2026.txt
+1,2026,paper,LogicVault: Persistent Symbolic Belief States for Cross-Query Logical Consistency in LLMs,Sarim Chaudhry,,,logicllm2026.txt
+1,2026,paper,LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking,Lukas Helff; Quentin Delfosse; David Steinmann; Ruben Härle; Hikaru Shindo; Patrick Schramowski; Wolfgang Stammer; Kristian Kersting; Felix Friedrich,,,logicllm2026.txt
+1,2026,paper,Semantic Search over 9 Million Mathematical Theorems,Luke Alexander; Eric Leonen; Sophie Szeto; Artemii Remizov; Ignacio Tejeda; Giovanni Inchiostro; Vasily Ilin; Jarod Alper,,,logicllm2026.txt
+1,2026,paper,Learning Reasoning Reward Models from Expert Demonstration via Inverse Reinforcement Learning,Claudio Fanconi; Nicolás Astorga; Mihaela van der Schaar,,,logicllm2026.txt
+1,2026,paper,Rethinking LLMs as Verifiers: When Verification is Harder Than Solving,Varul Srivastava; Sankarshan Damle; Manisha Padala,,,logicllm2026.txt
+1,2026,paper,Confidence-Gated RAG for Adaptive Retrieval in Sequential Agents,Srikanth Devarakonda; Rajesh Lingam; Vagdevi Challa,,,logicllm2026.txt
+1,2026,paper,PeerCoT: Structured Multi-Agent Chain-of-Thought Collaboration for Error Localization in LLM Reasoning,Isha Chaturvedi; Rhys Llewellyn-Jones; Sage Rain Schaffer,,,logicllm2026.txt
+1,2026,paper,Embedding Distance as a Reward Signal can replace Verifiers for LLM Reasoning,Abdelhakim Benechehab; Youssef Attia El Hili; Albert Thomas; Giuseppe Paolo; Maurizio Filippone,,,logicllm2026.txt
+1,2026,paper,A Causal Legal Reasoning Method for Judicial Subjective Questions via Key Legal Fact Identification,Jinze Sang; Jiawen Zhang,,,logicllm2026.txt
+1,2026,paper,Benchmarking Logical Reasoning Inconsistencies in Local Large Language Models: Evidence from Multi-Domain Evaluation,Tadisetty Sai Yashwanth; Dhatri C,,,logicllm2026.txt
+1,2026,paper,ContraPrompt: Contrastive Prompt Optimization via Dyadic Reasoning Trace Analysis,Rishav Rishav; Pushpak Pujari; Pushpendre Rastogi,,,logicllm2026.txt
+1,2026,paper,Do Depth-Grown Models Overcome the Curse of Depth? An In-Depth Analysis,Ferdinand Kapl; Emmanouil Angelis; Tobias Höppe; Kaitlin Maile; Johannes von Oswald; Nino Scherrer; Stefan Bauer,,,logicllm2026.txt
+1,2026,paper,RecRoll: Adaptive Depth First Search in Autoregressive Predictive Space,Mykyta Ielanskyi; Sepp Hochreiter,,,logicllm2026.txt
+1,2026,paper,ResistIA: Reasoning-Guided Agentic Evaluation of Synthetic Metal-Resistance Genes from Conditional Genomic Foundation Models,José Vásquez-Bastías; Juan Stockle,,,logicllm2026.txt
+1,2026,paper,GBQA: A Game Benchmark for Evaluating LLMs as Quality Assurance Engineers,Shufan Jiang; Chios Chen; Zhiyang Chen,,,logicllm2026.txt
+1,2026,paper,The Yes-Bias in LLM Reasoning,Mark Obozov; Egor Salygin; Peter Losev; Artem Alekseev; Nikolay Bushkov; Stanislav Moiseev,,,logicllm2026.txt
+1,2026,paper,LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision,Jundong Xu; Hao Fei; Huichi Zhou; Xin Quan; Qijun Huang; Shengqiong Wu; William Yang Wang; Mong-Li Lee; Wynne Hsu,,,logicllm2026.txt
+1,2026,paper,Do Transformers Use Their Depth Adaptively? Evidence from a Relational Reasoning Task,Alicia Curth; Rachel Lawrence; Sushrut Karmalkar; Niranjani Prasad,,,logicllm2026.txt
+1,2026,paper,When “Just Read the Chain of Thought” Fails: Five Tasks for Stress-Testing CoT Monitors,Daria Ivanova; Riya Tyagi; Joshua Engels; Neel Nanda,,,logicllm2026.txt
+1,2026,paper,VariantBench: Benchmarking Language Models on Scientific Reasoning Across the Pharmacogenomic Evidence Pipeline,Shlok Natarajan; Andrew Lanpouthakoun; Etash Kumar Guha; Aaron Fanous; Roxana Daneshjou,,,logicllm2026.txt
+1,2026,paper,CausalSim: Counterfactual Implication Inversion as a Logical Consistency Stress Test for Large Language Models,Youla Yang,,,logicllm2026.txt
+1,2026,paper,Residual Drift Dominates Contradiction in Multi-Turn Constraint Reasoning,Sebastien Kawada,,,logicllm2026.txt
+1,2026,paper,From Natural Language to Exact Cover: A Neuro-Symbolic Approach to Zebra Puzzles,Paulius Skaisgiris; Thomas Pammer; Veronika Semmelrock; Mykyta Ielanskyi; Maximilian Heisinger; Erich Kobler,,,logicllm2026.txt
+1,2026,paper,Emergent Reasoning via Recursive Latent Reinforcement Pretraining,Gopeshh Subbaraj; Istabrak Abbes; Artem Zholus; Matthew Riemer; Irina Rish; Sarath Chandar,,,logicllm2026.txt
+1,2026,paper,"Correct Chains, Wrong Answers: Dissociating Reasoning from Output in LLM Logic",Abinav Rao; Sujan Rachuri; Nikhil Vemuri,,,logicllm2026.txt
+1,2026,paper,The Capability Frontier: Benchmarks Miss 82% of Model Performance,Bradley Fowler; Ryan Smith; Daniel Thi Graviet; William Myers; Joshua Greaves; Narmeen Fatimah Oozeer; Antía García; Philip Quirke; Fazl Barez; Shriyash Kaustubh Upadhyay,,,logicllm2026.txt
+1,2026,paper,MUX: Continuous Reasoning via Multiplexed Tokens,Ayhan Suleymanzade; Halil Alperen Gozeten; Ismail Ilkan Ceylan; Jinwoo Kim,,,logicllm2026.txt
+1,2026,paper,Recurrent Reasoning on Symbolic Puzzles with Sequence Models,Gowrav Mannem; Chowdhury Marzia Mahjabin; Jason Chen; Shivank Garg; Kevin Zhu,,,logicllm2026.txt
+1,2026,paper,Small LLMs with Expert Blocks Are Good Enough for Hyperparamter Tuning,Om Naphade; Saksham Bansal; Parikshit Pareek,,,logicllm2026.txt
+1,2026,paper,Evaluation of Multi-Turn Consistency in LLM Agents: Survival Analysis and Failure-Rationale Taxonomy,Igor Bogdanov; Olga Manakina; Chung-Horng Lung,,,logicllm2026.txt
+1,2026,paper,HALLUCINATION AS MISCLASSIFICATION: A COMPOSITE ABSTENTION ARCHITECTURE FOR LANGUAGE MODEL OUTPUT CONTROL,Angelina Davini,,,logicllm2026.txt
+1,2026,paper,Better Think Thrice: Learning to Reason Causally with Double Counterfactual Consistency,Victoria Lin; Xinnuo Xu; Rachel Lawrence; Risa Ueno; Amit Sharma; Javier Gonzalez; Niranjani Prasad,,,logicllm2026.txt
+1,2026,paper,LLATAS: Large LAnguage models as Tabular Auxiliary feature Synthesizer,Yuzhen Mao; Martin Ester,,,logicllm2026.txt
+1,2026,paper,Beyond Self-Refinement: Ensembling and Chaining for Neurosymbolic Reasoning,Devesh Maheshwari; Surbhi Sharma,,,logicllm2026.txt
+1,2026,paper,Mamba-SSM with LLM Reasoning for Feature Selection: Faithfulness-Aware Biomarker Discovery,Pushpa Kumar Balan; Aijing Feng,,,logicllm2026.txt
+1,2026,paper,GRPO-VPS: Enhancing Group Relative Policy Optimization with Verifiable Process Supervision for Effective Reasoning,Jingyi Wang; Lei Zhu; Tengjin Weng; Song-Li Wu; Haochen Tan; Jierun Chen; Chaofan Tao; Haoli Bai; Lu Hou; Lifeng Shang; Xiao-Ping Zhang,,,logicllm2026.txt
+1,2026,paper,Entailment Closure Failures in Large Language Models: A Benchmark for Cross-Query Logical Consistency,Ben Jenkins,,,logicllm2026.txt
+1,2026,paper,AVSAD: Automating Vector Symbolic Architecture Discovery with Iterative Evolution,Deja N Scott; Dmitry Zubarev; Massimiliano Esposito; Avraham Shinnar; Abbas Rahimi; Kenneth L. Clarkson; Lior Horesh; Michael Hersche; Shashanka Ubaru,,,logicllm2026.txt
+1,2026,paper,Rubric as Reward: Decomposing Verification Signals for Logical Reasoning in GRPO,Ishaan Gangwani; Aayam Bansal,,,logicllm2026.txt
+1,2026,paper,"RAG over Tables: Hierarchical Memory Index, Multi-Stage Retrieval, and Benchmarking",Jiaru Zou; Dongqi Fu; Sirui Chen; Xinrui He; Zihao Li; Yada Zhu; Jiawei Han; Jingrui He,,,logicllm2026.txt
+1,2026,paper,"RIGHT ANSWERS, WRONG REASONS: DISSOCIATING UNDERSTANDING FROM CORRECTNESS IN LLM REASONING",Vimanyu Taneja; Soumya Banerjee,,,logicllm2026.txt
+1,2026,paper,Neuro-Symbolic Rule Discovery: Empowering LLMs with Causality for Vehicle Diagnostics,Hugo Math; Julian Lorenz; Rainer Lienhart,,,logicllm2026.txt
+1,2026,paper,MTIR-SQL: Multi-turn Tool-Integrated Reasoning Reinforcement Learning for Text-to-SQL,Zekun Xu; Siyu Xia; Chuhuai Yue; Jiajun Chai; Mingxue Tian; Xiaohan Wang; Wei Lin; Haoxuan Li; Guojun Yin,,,logicllm2026.txt
+1,2026,paper,Commitment-Aware Axiomatic Coherence: Measuring Non-Vacuous Consistency in LMM Logical Reasoning,Md Muntaqim Meherab,,,logicllm2026.txt
+1,2026,paper,Mathematical Reasoning for Unmanned Aerial Vehicles: A RAG-Based Approach for Complex Arithmetic Reasoning,Mehdi Azarafza; Mojtaba Nayyeri; Faezeh Pasandideh; Steffen Staab; Achim Rettberg,,,logicllm2026.txt
+1,2026,paper,Interventional Grounding Audits: Black-Box Premise-Dependency Tests for LLM Chain-of-Thought via Predicate Substitution,Hironao Nakamura,,,logicllm2026.txt
+1,2026,paper,CROP: Token-Efficient Reasoning in Large Language Models via Regularized Prompt Optimization,Deep Shah; Sanket Badhe; Nehal Kathrotia; Priyanka Tiwari,,,logicllm2026.txt
+1,2026,paper,Benchmark for Assessing Olfactory Perception of Large Language Models,Eftychia Makri; Nikolaos Nakis; Laura Sisson; Leandros Tassiulas; Vahid Satarifard; Nicholas A. Christakis,,,logicllm2026.txt
+1,2026,paper,Position: Logical Soundness is not a Reliable Criterion for Neurosymbolic Fact-Checking with LLMs,Jason Chan; Robert J. Gaizauskas; Zhixue Zhao,,,logicllm2026.txt
+1,2026,paper,SATQuest: A Verifier for Logical Reasoning Evaluation and Reinforcement Fine-Tuning of LLMs,Yanxiao Zhao; Yaqian Li; Zi-Hao Bo; Rinyoichi Takezoe; Haojia Hui; Mo Guang; Lei Ren; Xiaolin Qin; Kaiwen Long,,,logicllm2026.txt
+1,2026,paper,Detecting Scaling Factors Beyond the Model: A Reporting Framework for AI Agent Systems,Kenta Kitamura,,,logicllm2026.txt
+1,2026,paper,LLM-as-a-Prophet: Understanding AI's Predictive Intelligence with Prophet Arena,Qingchuan Yang; Simon Mahns; Sida Li; Anri Gu; Jibang Wu; Haifeng Xu,,,logicllm2026.txt
+1,2026,paper,Riemann-Bench: A Benchmark for Moonshot Mathematics,Sushant Mehta,,,logicllm2026.txt
+1,2026,paper,LLM Routing as Reasoning: A MaxSAT View,Son Nguyen; Xinyuan Liu; Ransalu Senanayake,,,logicllm2026.txt
+1,2026,paper,ChaosBench-Logic v2: Evaluating LLM Logical Reasoning over Dynamical Systems at Scale,Noel Thomas,,,logicllm2026.txt
+1,2026,paper,Logic-Verified GRPO: Graded Z3 Process Rewards for Logical Reasoning in Small LLMs,Ishaan Gangwani; Aayam Bansal,,,logicllm2026.txt
+1,2026,paper,Reasoning Under Constraint: How Batch Prompting Suppresses Overthinking in Reasoning Models,Saurabh Srivastava; Janit Bidhan; Hao Yan; Abhishek Dey; Tanu Kansal; Paras Kath; Sina Mansouri; Mohit Marvania; Vamsi Shankar Simhadri; Gaurav Singh,,,logicllm2026.txt
+1,2026,paper,DEDUCTIVE CONSTRAINT SATISFACTION VS. PREVALENCE PRIORS: BENCHMARKING LLM LOGIC IN CLINICAL DIAGNOSTICS,Dharini Raghavan,,,logicllm2026.txt
+1,2026,paper,"Are VLM Identity Judgments Logically Consistent? Evaluating Symmetry, Chain-of-Thought, and Transitivity in Person Re-Identification",Alok Upadhyay,,,logicllm2026.txt
+1,2026,paper,Surrogate Signals from Format and Length: Reinforcement Learning for Solving Mathematical Problems without Ground Truth Answers,Rihui Xin; Han Liu; Zecheng Wang; Yupeng Zhang; Dianbo Sui; Xiaolin Hu; Bingning Wang,,,logicllm2026.txt
+1,2026,paper,PAVE: Premise-Aware Validation and Editing for Retrieval-Augmented LLMs,Tianyi Huang; Caden Yang; Emily Yin; Eric Wang; Michael Zhang,,,logicllm2026.txt
+1,2026,paper,Stratum-Aware LLM Reasoning under Per-User Slot Constraints,Shijin Zhang; Tianyu Xia,,,logicllm2026.txt
+1,2026,paper,"Your Model Diversity, Not Method, Determines Reasoning Strategy",Moulik Choraria; Argyrios Gerogiannis; Anirban Das; Supriyo Chakraborty; Berkcan Kapusuzoglu; Chia-Hsuan Lee; Kartik Balasubramaniam; Shi-Xiong Zhang; Sambit Sahu,,,logicllm2026.txt
+1,2026,paper,From Facts to Conclusions : Integrating Deductive Reasoning in Retrieval-Augmented LLMs,Shubham Mishra; Shiv Tiwari; Samyek Jain; Gorang Mehrishi; Dhruv Kumar; Pratik Narang; Harsh Sharma,,,logicllm2026.txt
+1,2026,paper,Do LLM Recommenders Obey Preference Axioms? Testing Logical Rationality in LLM-Based Recommendation,Alok Upadhyay,,,logicllm2026.txt
+1,2026,paper,Against Homogeneous Consensus: Why Scientific Discovery Requires Heterogeneous Adversarial LLM Agents,Shuai Wang,,,logicllm2026.txt
+1,2026,paper,Debugging code world models,Babak Rahmani,,,logicllm2026.txt
+1,2026,paper,GIFT: Guided Importance-Aware Fine-Tuning for Diffusion Language Models,Guowei Xu; Wenxin Xu; Zhao Jiawang; Kaisheng Ma,,,logicllm2026.txt
+1,2026,paper,Autoformalizing Biomedical Text into Verified Knowledge Graph Reasoning: A Neuro-Symbolic Architecture for Alzheimer's Disease,David Scott Lewis; Enrique Zueco,,,logicllm2026.txt
+1,2026,paper,Position: Beyond Reasoning Zombies — AI Reasoning Requires Process Validity,Rachel Lawrence; Jacqueline R. M. A. Maasch,,,logicllm2026.txt
+1,2026,paper,"On the ""Induction Bias"" in Sequence Models",Reza Ebrahimi; Michaël Defferrard; Sunny Panchal; Roland Memisevic,,,logicllm2026.txt
+1,2026,paper,Quantifying Consistency in LLM Logical Reasoning via Structural Uncertainty,Baishali Chaudhury; Mengdie Flora Wang; Hyunji Hayley Park; Rahul Ghosh; Sungmin Hong; Jae Oh Woo,,,logicllm2026.txt
+1,2026,paper,Fully Asynchronous Federated Learning with Faster Convergence for LLM Reasoning,Jingyuan Zheng; Siyu Li,,,logicllm2026.txt
+1,2026,paper,Scaffolding the Strategist: Architecture-Dependent Reasoning Interventions in Hotelling Spatial Markets,Pratyush Singh,,,logicllm2026.txt
+1,2026,paper,AtManRL: Towards Faithful Reasoning via Differentiable Attention Saliency,Max Henning Höth; Kristian Kersting; Björn Deiseroth; Letitia Parcalabescu,,,logicllm2026.txt
+1,2026,paper,How Clued up are LLMs? Evaluating Multi-Step Deductive Reasoning in a Text-Based Game Environment,Rebecca Ansell; Autumn Toney,,,logicllm2026.txt
+1,2026,paper,Enforcing Logical Invariance in Large Language Models via Symmetry Pair Training,Prasanth,,,logicllm2026.txt
+1,2026,paper,Governed Self-Improvement for Logical Reasoning: Edit-Time Governance for Developmental Consistency,David Scott Lewis; Enrique Zueco,,,logicllm2026.txt
+1,2026,paper,Beyond Rationalization: Criteria and Guidelines for Algorithmic Reasoning Traces in LLM Logical Reasoning,Karun Thankachan; Prateek Kohli,,,logicllm2026.txt
+1,2026,paper,Single-Position Intervention Fails: Distributed Output Templates Drive In-Context Learning,Bryan Cheng; Jasper Zhang,,,logicllm2026.txt
+1,2026,paper,The AI Barrister Flight Simulator: A Neuro-Symbolic Benchmark for Structured Legal Reasoning,David Scott Lewis; Enrique Zueco; Haley Yi,,,logicllm2026.txt
+1,2026,paper,An Investigation of Robustness of LLMs in Mathematical Reasoning: Benchmarking with Mathematically-Equivalent Transformation of Advanced Mathematical Problems,Yuren Hao; Xiang Wan; ChengXiang Zhai,,,logicllm2026.txt
+1,2026,paper,Out-of-Distribution Study of Rule-Based and Strategic Reasoning in Chess Transformers,Anna Mészáros; Patrik Reizinger; Ferenc Huszár,,,logicllm2026.txt
+1,2026,paper,Selective Enforcement of Order-Invariant Causal Reasoning in Language Models,Devon Copley,,,logicllm2026.txt
+1,2026,paper,EsoLang-Bench: Evaluating Genuine Reasoning in Large Language Models via Esoteric Programming Languages,Aman Sharma; Paras Chopra,,,logicllm2026.txt
+1,2026,paper,AI-BAAM: AI-Driven Bank Statement Analytics as Alternative Data for Malaysian MSME Credit Scoring,Chun Chet Ng; Zhen Hao Chu; Jia Yu Lim; Boon Yin Yin; Low Wei Zeng; Jin Khye Tan,,,logicllm2026.txt
+1,2026,paper,POSITION: THE REASONING TRAP — LOGICAL REASONING AS A MECHANISTIC PATHWAY TO SITUATIONAL AWARENESS,Subramanyam Sahoo; Aman Chadha; Vinija Jain; Divya Chaudhary,,,logicllm2026.txt
+1,2026,paper,Logical Consistency Under Pressure: Probing and Repairing Cross-Query Contradictions in LLMs,Aayam Bansal; Ishaan Gangwani,,,logicllm2026.txt
+1,2026,paper,Automatically Generating Hard Math Problems from Hypothesis-Driven Error Analysis,Jiayu Fu; Mourad Heddaya; Chenhao Tan,,,logicllm2026.txt
+1,2026,paper,Characterizing Backtracking in CoT through Internal Probes and Surface-Level Features,Adiba Ejaz; Aditya Gupta; Arthur Pogosian; Peter Hase,,,logicllm2026.txt
+1,2026,paper,Premises Reordering in Forward Chaining Improves LLM Symbolic Reasoning,Xin Zhang,,,logicllm2026.txt
+1,2026,paper,"AtomGraph: Reasoning Isn't Linear, Why Should Verification Be?",Aryan Karmore,,,logicllm2026.txt
+1,2026,paper,ERA-GAC for Stable Structured Reasoning with Attention Priors and Gain-Aware Entropy Control,Rian Atri,,,logicllm2026.txt
+1,2026,paper,Enhancing Code LLMs with Reinforcement Learning in Code Generation: A Survey,Junqiao Wang; Zeng Zhang; Yangfan He; Zihao Zhang; Xinyuan Song; Yuyang Song; Tianyu SHI; Yuchen Li; Hengyuan Xu; Kunyu Wu; Yi Xin; Zhongwei Wan; Xinhang Yuan; Zijun Wang; Kuan Lu; Menghao Huo; Jingqun Tang; Guangwu Qian; Keqin Li; Qiuwu Chen; Lewei He,,,logicllm2026.txt
+1,2026,paper,RSCE: Training-Free Residual Stream Encoding for Persistent Context Amortization,Adam Kamel; Eric Xu,,,logicllm2026.txt
+1,2026,paper,Linear Mechanisms of Spatiotemporal Reasoning in Vision Language Models,Raphi Kang; Hongqiao Chen; Georgia Gkioxari; Pietro Perona,,,logicllm2026.txt
+1,2026,paper,Scaling Reasoning Depth Reveals Three Tiers of Failure in Multi-Model Mathematical Deduction,Harsh Rathwa,,,logicllm2026.txt
+1,2026,paper,STRuCT-LLM: Unifying Tabular and Graph Reasoning with Reinforcement Learning for Semantic Parsing,Josefa Lia Stoisser; Marc Boubnovski Martell; Lawrence Phillips; Casper Hansen; Julien Fauqueur,,,logicllm2026.txt
+1,2026,paper,INVESTIGATING EQUATION-ONLY REASONING IN LARGE LANGUAGE MODELS,Jonathan Chung,,,logicllm2026.txt
+1,2026,paper,interwhen: A Generalizable Framework for Verifiable Reasoning with Test-time Monitors,Vishak K Bhat; Prateek Chanda; Ashmit Khandelwal; Maitreyi Swaroop; Subbarao Kambhampati; Vineeth N. Balasubramanian; Nagarajan Natarajan; Amit Sharma,,,logicllm2026.txt
+1,2026,paper,An Informal Logic LLM-Based Argumentation Framework,Paulo Pirozelli; Douglas Aldred; Victor Hugo Nascimento Rocha; Fabio Cozman,,,logicllm2026.txt
+1,2026,paper,TopoBench: Benchmarking LLMs on hard topological reasoning,Mayug Maniparambil; Nils Hoehing; Janak Kapuriya; Arjun Karuvally; Ellen Rushe; Anthony Ventresque; Noel O'Connor; Fergal Reid,,,logicllm2026.txt
+1,2026,paper,The Epistemic Cost of Preference Optimization,Rian Atri,,,logicllm2026.txt
+1,2026,paper,Bootstrapped Mixed Rewards for RL Post-Training: Injecting Canonical Action Order,Prakhar Gupta; Vaibhav Gupta,,,logicllm2026.txt
+1,2026,paper,Certified Coherent Reasoning for LLMs via Weighted MaxSAT and Belief-Revision Geometry,Murari Ambati,,,logicllm2026.txt
+1,2026,paper,LaPep: Can Language Contribute to Property-Guided Peptide Design?,Kimberly Liang; Tong Chen; Pranam Chatterjee,,,logicllm2026.txt
+1,2026,paper,Large Language Models Generate Harmful Content Using a Unified Mechanism,Hadas Orgad; Boyi Wei; Kaden Zheng; Martin Wattenberg; Peter Henderson; Seraphina Goldfarb-Tarrant; Yonatan Belinkov,,,logicllm2026.txt
+1,2026,paper,Latent-Implicit Thinking with Proof-Carrying Neuro-Symbolic Outputs for Biomedical Discovery,David Scott Lewis; Enrique Zueco,,,logicllm2026.txt
+1,2026,paper,DIFFUSION REASONING FOR FORMAL LOGIC: CLOSING THE GAP BETWEEN MATHEMATICAL AND DEDUCTIVE CONSISTENCY IN LLMS,Ritika Lamba,,,logicllm2026.txt
+1,2026,paper,When Long Contexts Break Logic: Separating Evidence Use and Decision Bias in Instruction-Tuned LLMs,Pravish Sainath,,,logicllm2026.txt
+1,2026,paper,R1-Code-Interpreter: LLMs Reason with Code via Supervised and Multi-stage Reinforcement Learning,Yongchao Chen; Yueying Liu; Junwei Zhou; Yilun Hao; Jingquan Wang; Yang Zhang; Na Li; Chuchu Fan,,,logicllm2026.txt
+1,2026,paper,Stabilizing Iterative Self-Training with Verified Reasoning via Symbolic Recursive Self-Alignment,Xinyu Zhang,,,logicllm2026.txt
+1,2026,paper,Neuro-Symbolic Active Causal Hypothesis Testing for NAD+-Centered Alzheimer's Disease Reversal,David Scott Lewis; Enrique Zueco,,,logicllm2026.txt
+1,2026,paper,Reasoning or Rhetoric? An Empirical Analysis of Moral Reasoning Explanations in Large Language Models,Aryan Kasat; Smriti Singh; Vinija Jain; Aman Chadha,,,logicllm2026.txt
+1,2026,paper,M3Kang: Evaluating Multilingual Multimodal Mathematical Reasoning in Vision-Language Models,Aleix Torres-Camps; Nathaniel Mitrani Hadida; Victor Conchello Vendrell; Àlex Batlle Casellas; Arnau Padrés Masdemont; Jordi Ros-Giralt,,,logicllm2026.txt
+1,2026,paper,Distilling SMT Solver Reasoning into Compact Language Models,Emre Kıyak; Cagatay Cingoz; Hakan Çapuk; Aykut Erdem,,,logicllm2026.txt
+1,2026,paper,OmniEAR: Benchmarking Agent Reasoning in Embodied Tasks,Zixuan Wang; Dingming Li; Hongxing Li; Yuchen Yan; Shuo Chen; Zhipiao Liu; Hongwei Yang; XIE Guoqing; Wenqi Zhang; Yongliang Shen; Weiming Lu; Jun Xiao; Yueting Zhuang,,,logicllm2026.txt
+1,2026,paper,Constrained Wikigame: Benchmarking Deductive Reasoning for Multi-Step Planning,Rafael Mosquera-Gómez; Juan Felipe Rodriguez; Martin Diaz Velez; Ivan Alvarenga de Sousa Junior; Juan Jaramillo,,,logicllm2026.txt
+1,2026,paper,Causal Evidence of Stack Representations in Modeling Counter Languages Using Transformers,Nishit Singh,,,logicllm2026.txt
+1,2026,paper,Configuration Perturbation Induces Logical Contradictions Across Related Queries,Raghav Subramaniam,,,logicllm2026.txt
+1,2026,paper,Beyond Clause Count: A Study of Proof-Relevant Difficulty in LLM SAT Reasoning,Tao Jiang; Shaowei Cai,,,logicllm2026.txt
+1,2026,paper,CFLBENCH: BENCHMARKING NOVEL CONTROL FLOW LANGUAGE LEARNING,Aaroosh Rustagi; Jounghyuck Sohn; Thomas Peng; Mykaala Firdaus; Huanzhi Mao,,,logicllm2026.txt
+1,2026,paper,Interpreting Chain-of-thought Reasoning via Partial Information Decomposition,Barproda Halder; Qiuyi Zhang; Sanghamitra Dutta,,,logicllm2026.txt
+1,2026,paper,MODALBENCH: EVALUATING MODAL AND DEONTIC LOGIC REASONING IN LARGE LANGUAGE MODELS,Mujtaba Hasan,,,logicllm2026.txt
+1,2026,paper,Confident RAG: Enhancing the Performance of LLMs for Mathematics Question Answering through Multi-Embedding and Confidence Scoring,Shi-Ting Chen; Zijian Zhao; Jinsong Chen,,,logicllm2026.txt
+1,2026,paper,The Language Of Bargaining: Linguistic Effects In LLM Negotiations,Stuti Sinha; Himanshu Kumar; Aryan Raju Mandapati; Rakshit Sakhuja; Dhruv Kumar,,,logicllm2026.txt
+1,2026,paper,Chain-of-Thought Injection as an Inference-Time Safety Intervention,Lindsay M. Smith; Ananya Malik; Edward James Young; Puria Radmard; Cameron Tice; Hannes Whittingham,,,logicllm2026.txt
+1,2026,paper,Quantifying Cross-Query Contradictions in Multi-Query LLM Reasoning,Rohit Kumar Salla; Ramya Manasa Amancherla; Manoj Saravanan,,,logicllm2026.txt
+1,2026,paper,Spectral Attention Steering for Prompt Highlighting,Weixian Waylon Li; Yuchen Niu; Yongxin Yang; Keshuang Li; Tiejun Ma; Shay B Cohen,,,logicllm2026.txt
+1,2026,paper,Rethinking LLM Judges: Chain-of-Thought and Multi-Step Pipelines for Math Grading,Eric Chen; Aryan Gulati; Brando Miranda; Zeyu Tang; Sanmi Koyejo,,,logicllm2026.txt
+1,2026,paper,KV Cache as a Reasoning Primitive for Long Context Reasoning,Rian Atri,,,logicllm2026.txt
+1,2026,paper,Safe Context Switching for Agents in the Wild: Mitigating Subspace Interference via Orthogonal Adaptation,Akash Das,,,logicllm2026.txt
+1,2026,paper,Prompt-Level Distillation: A Non-Parametric Alternative to Model Fine-Tuning for Efficient Reasoning,Sanket Badhe; Deep Shah,,,logicllm2026.txt
+1,2026,paper,Enhancing LLMs in Legal Judgment Prediction via Neuro-Symbolic Reasoning,Zhaozuo Liu; Zhengnan Li; Fengxiang Cheng; Fenrong Liu,,,logicllm2026.txt
+1,2026,paper,Agentic Proving for Program Verification,Alessandro Sosso; Akhil Arora; Bas Spitters,,,logicllm2026.txt
+1,2026,paper,ProcessThinker: Enhancing Multi-modal Large Language Models Reasoning via Rollout-based Process Reward,Jingpei Wu; Xiao Han; Weixiang Shen; Boer Zhang; Zifeng Ding; Volker Tresp,,,logicllm2026.txt
+1,2026,paper,CONSTRAINING PROBABILITY WITH LOGIC: A SPECTRUM FROM STATISTICAL ALIGNMENT TO STRUCTURAL GUARANTEE,Kun Yuan,,,logicllm2026.txt
+1,2026,paper,Improving Reachability on Reasoning Puzzles,Sukruta Prakash Midigeshi; Sai Soumya Nalli; Utkarsh Tiwari; Amit Deshpande; Nagarajan Natarajan; Vineeth N. Balasubramanian; Amit Sharma; Gaurav Sinha,,,logicllm2026.txt
+1,2026,paper,Pruning via Causal Attribution Preserves Reasoning in Large Language Models,Amogh Sheth; Andrew Lin; Yi Wen Huang; Biruk Assefa; Yuhao Ge,,,logicllm2026.txt
+1,2026,paper,Decoupling Reasoning from Action: Architectural Impacts on Agentic Planning Consistency,Himaneesh Sompalle,,,logicllm2026.txt
+1,2026,paper,Sparse Spectral Signatures of Reasoning: Model-Agnostic Verification via Sentence- Level Graph Signals,Arjun Balaji,,,logicllm2026.txt
+1,2026,paper,From Growing to Looping: A Unified View of Iterative Computation in LLMs,Ferdinand Kapl; Emmanouil Angelis; Kaitlin Maile; Johannes von Oswald; Stefan Bauer,,,logicllm2026.txt
+1,2026,paper,"Grounding the ""Not"": Symbolic Representation of Negation for Logical Reasoning in VLMs",Inha Kang; Seonho Lee; Jiho Choi; Junsuk Choe; Hyunjung Shim,,,logicllm2026.txt
+1,2026,paper,Structured Abductive-Deductive-Inductive Reasoning for LLMs via Algebraic Invariants,Sankalp Gilda; Shlok Gilda,,,logicllm2026.txt
+1,2026,paper,RHIM: Benchmarking Redundant Hypothesis Identification Reveals Systematic Gaps in LLM Logical Reasoning,Hai Dinh; Minh-Tuan Luong; Kha Pham,,,logicllm2026.txt
+1,2026,session,Talks and panels,,,,logicllm2026.txt
+1,2026,invited,Talk,Mengyue Yang,Talks and panels,,logicllm2026.txt
+1,2026,invited,Talk,Carlos Areces,Talks and panels,,logicllm2026.txt
+1,2026,talk,Where Deduction Breaks Down: Diagnosing Reasoning Failures in Research-Level Mathematics,Sushant Mehta,Talks and panels,,logicllm2026.txt
+1,2026,session,Organizers,,,,logicllm2026.txt
+1,2026,talk,Organizing committee,Haoxuan Li (organizer); Fenrong Liu (organizer); Michael Witbrock (organizer); Arman Cohan (organizer); Peter Clark (organizer); Johan van Benthem (organizer); Zhouchen Lin (organizer),Organizers,,logicllm2026.txt

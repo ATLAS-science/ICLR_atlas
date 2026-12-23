@@ -1,0 +1,19 @@
+# PML4DC 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2121 (read 2026-12-23)
+Prediction of Tuberculosis using U-Net and segmentation techniques | Dennis Núñez Fernández {Dennis Núñez Fernández Dblpcbexcdjh}; Lamberto Ballan {Lamberto Ballan Dblpcexbcjh}; Gabriel Jiménez-Avalos {Gabriel Jiménez-Avalos Dblpchaxcich}; Jorge Coronel {Jorge Coronel Dblpchaxdbfa}; Patricia Sheen {Patricia Sheen Dblpchbxeeeg}; Mirko Zimic {Mirko Zimic Dblpdexjgja}
+Detection of COVID-19 Disease using Deep Neural Networks with Ultrasound Imaging | Carlos Rojas-Azabache {Carlos Rojas-Azabache Dblpcijxhehg}; Karen Vilca-Janampa {Karen Vilca-Janampa Dblpcijxhfce}; Renzo Guerrero-Huayta {Renzo Guerrero-Huayta Dblpcijxhcbf}; Dennis Núñez Fernández {Dennis Núñez Fernández Dblpcbexcdjh}
+Data-driven Weight Initialization with Sylvester Solvers | Debasmit Das {Debasmit Das Dblpbffxechb}; Yash Bhalgat {Yash Bhalgat Dblpbigxidid}; Fatih Porikli {Fatih Porikli Dblppxfatihmuratporikli}
+Bambara Language Dataset for Sentiment Analysis | Mountaga Diallo {Mountaga Diallo Dblpcjjxbiic}; Chayma Fourati {Chayma Fourati Dblpcgdxjjhi}; Hatem Haddad {Hatem Haddad Dblpadxejec}
+Efficient Click-Through Rate Prediction for Developing Countries via Tabular Learning | Buru Chang {Buru Chang Dblpccbxddja}; Joonyoung Yi {Joonyoung Yi Dblpcecxicca}
+@session Talks and panels |
+@talk AI in Emerging Markets: Governance, Infrastructure, Language | Mark Weber {Mark Weber Dblpjgxgcf}
+@talk Zero-shot spoken language understanding for English-Hindi: An easy victory against word order divergence | Judith Gaspers {Judith Gaspers Dblpcfxbbbaf}
+@talk Automated Detection of Food Water-Borne Parasites in Low Cost Smartphone Microscope Image | Bishesh Khanal {Bishesh Khanal Dblpbixbaffg}
+@talk Boosting Classification Accuracy of Fertile Sperm Cell Images leveraging cDCGAN | Dipam Paul {Dipam Paul Dblpchdxhjdh}
+@talk Fairly Estimating Socioeconomic Status Under Costly Feature Acquisition | Kush R Varshney {Kush R Varshney Dblpacxdagj}
+@talk ANEA: Distant Supervision for Low-Resource Named Entity Recognition | Michael Hedderich {Michael Hedderich Dblpccdxechc}
+@talk PROBLEM AND SOLUTION DOCUMENTATION TEMPLATE FOR MACHINE LEARNING COMPETITIONS TO ENHANCE EXPLAINABILITY, REPRODUCIBILITY, AND COLLABORATION BETWEEN STAKEHOLDERS | Oluwaseun Hamzat
+@talk Computationally Accelerating Protein-Ligand Docking for Neglected Tropical Diseases: a case study on Drug Repurposing for Leishmaniasis | Hassan Kane {Hassan Kane Dblpcbbxhaag}
+@talk Optimizing for Human-centric AI in the Global South | Chinasa Okolo {Chinasa Okolo Dblpciaxaggf}
+@session Organizers |
+@talk Organizing committee | Esube Bekele {Esube Bekele Dblpbjaxdafi} [organizer]; Waheeda Saib {Waheeda Saib Dblpchexbafg} [organizer]; Timnit Gebru {Timnit Gebru Dblpbffxdbbj} [organizer]; Meareg Hailemariam [organizer]; Vukosi Marivate {Vukosi Marivate Dblphdxbdad} [organizer]; Judy Gichoya {Judy Gichoya Dblpbdexcdfd} [organizer]

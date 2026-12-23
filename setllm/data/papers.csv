@@ -1,0 +1,74 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Group Preference Optimization: Few-Shot Alignment of Large Language Models,Siyan Zhao; John Dang; Aditya Grover,,,setllm2024.txt
+1,2024,paper,Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression,Junyuan Hong; Jinhao Duan; Chenhui Zhang; Zhangheng LI; Chulin Xie; Kelsey Lieberman; James Diffenderfer; Brian Bartoldson; Ajay Jaiswal; Kaidi Xu; Bhavya Kailkhura; Dan Hendrycks; Dawn Song; Zhangyang Wang; Bo Li,,,setllm2024.txt
+1,2024,paper,Leveraging Context in Jailbreaking Attacks,Yixin Cheng; Markos Georgopoulos; Volkan Cevher; Grigorios Chrysos,,,setllm2024.txt
+1,2024,paper,Self-Alignment of Large Language Models via Social Scene Simulation,Xianghe Pang; Shuo Tang; Rui Ye; Yuxin Xiong; Bolun Zhang; Yanfeng Wang; Siheng Chen,,,setllm2024.txt
+1,2024,paper,Initial Response Selection for Prompt Jailbreaking using Model Steering,Thien Tran; Koki Wataoka; Tsubasa Takahashi,,,setllm2024.txt
+1,2024,paper,Are Large Language Models Bayesian? A Martingale Perspective on In-Context Learning,Fabian Falck; Ziyu Wang; Christopher Holmes,,,setllm2024.txt
+1,2024,paper,Attacks on Third-Party APIs of Large Language Models,Wanru Zhao; Vidit Khazanchi; Haodi Xing; Xuanli He; Qiongkai Xu; Nic Lane,,,setllm2024.txt
+1,2024,paper,How Susceptible are Large Language Models to Ideological Manipulation?,Kai Chen; Zihao He; Jun Yan; Taiwei Shi; Kristina Lerman,,,setllm2024.txt
+1,2024,paper,Enhancing and Evaluating Logical Reasoning Abilities of Large Language Models,Shujie Deng; Honghua Dong; Xujie Si,,,setllm2024.txt
+1,2024,paper,Preventing Memorized Completions through White-Box Filtering,Oam Patel; Rowan Wang,,,setllm2024.txt
+1,2024,paper,Safer-Instruct: Aligning Language Models with Automated Preference Data,Taiwei Shi; Kai Chen; Jieyu Zhao,,,setllm2024.txt
+1,2024,paper,Tailoring Self-Rationalizers with Multi-Reward Distillation,Sahana Ramnath; Brihi Joshi; Skyler Hallinan; Ximing Lu; Liunian Li; Aaron Chan; Jack Hessel; Yejin Choi; Xiang Ren,,,setllm2024.txt
+1,2024,paper,GUARD: Role-playing to Generate Natural-language Jailbreakings to Test Guideline Adherence of Large Language Models,Haibo Jin; Ruoxi Chen; Andy Zhou; Yang Zhang; Haohan Wang,,,setllm2024.txt
+1,2024,paper,Shadowcast: Stealthy Data Poisoning Attacks Against Vision-Language Models,Yuancheng Xu; Jiarui Yao; Manli Shu; Yanchao Sun; Zichu Wu; Ning Yu; Tom Goldstein; Furong Huang,,,setllm2024.txt
+1,2024,paper,WinoViz: Probing Visual Properties of Objects Under Different States,Woojeong Jin; Tejas Srinivasan; Jesse Thomason; Xiang Ren,,,setllm2024.txt
+1,2024,paper,TrustScore: Reference-Free Evaluation of LLM Response Trustworthiness,Danna Zheng; Danyang Liu; Mirella Lapata; J Pan,,,setllm2024.txt
+1,2024,paper,Fight Back Against Jailbreaking via Prompt Adversarial Tuning,Yichuan Mo; Yuji Wang; Zeming Wei; Yisen Wang,,,setllm2024.txt
+1,2024,paper,Rainbow Teaming: Open-Ended Generation of Diverse Adversarial Prompts,Mikayel Samvelyan; Sharath Raparthy; Andrei Lupu; Eric Hambro; Aram Markosyan; Manish Bhatt; Yuning Mao; Minqi Jiang; Jack Parker-Holder; Jakob Foerster; Tim Rocktaeschel; Roberta Raileanu,,,setllm2024.txt
+1,2024,paper,A closer look at adversarial suffix learning for Jailbreaking LLMs,Zhe Wang; Yanjun Qi,,,setllm2024.txt
+1,2024,paper,Exploring the Adversarial Capabilities of Large Language Models,Lukas Struppek; Minh Le; Dominik Hintersdorf; Kristian Kersting,,,setllm2024.txt
+1,2024,paper,Simple Permutations Can Fool LLaMA: Permutation Attack and Defense for Large Language Models,Liang Chen; Yatao Bian; Li Shen; Kam-Fai Wong,,,setllm2024.txt
+1,2024,paper,On Prompt-Driven Safeguarding for Large Language Models,Chujie Zheng; Fan Yin; Hao Zhou; Fandong Meng; Jie Zhou; Kai-Wei Chang; Minlie Huang; Nanyun Peng,,,setllm2024.txt
+1,2024,paper,Differentially Private Synthetic Data via Foundation Model APIs 2: Text,Chulin Xie; Zinan Lin; Arturs Backurs; Sivakanth Gopi; Da Yu; Huseyin Inan; Harsha Nori; Haotian Jiang; Huishuai Zhang; Yin Tat Lee; Bo Li; Sergey Yekhanin,,,setllm2024.txt
+1,2024,paper,Watermark Stealing in Large Language Models,Nikola Jovanović; Robin Staab; Martin Vechev,,,setllm2024.txt
+1,2024,paper,WatME: Towards Lossless Watermarking Through Lexical Redundancy,Liang Chen; Yatao Bian; Yang Deng; Deng Cai; Shuaiyi Li; Peilin Zhao; Kam-Fai Wong,,,setllm2024.txt
+1,2024,paper,I'm not familiar with the name Harry Potter: Prompting Baselines for Unlearning in LLMs,Pratiksha Thaker; Yash Maurya; Virginia Smith,,,setllm2024.txt
+1,2024,paper,"What's in Your ""Safe"" Data?: Identifying Benign Data that Breaks Safety",Luxi He; Mengzhou Xia; Peter Henderson,,,setllm2024.txt
+1,2024,paper,Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications,Boyi Wei; Kaixuan Huang; Yangsibo Huang; Tinghao Xie; Xiangyu Qi; Mengzhou Xia; Prateek Mittal; Mengdi Wang; Peter Henderson,,,setllm2024.txt
+1,2024,paper,ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs,Fengqing Jiang; Zhangchen Xu; Luyao Niu; Zhen Xiang; Bhaskar Ramasubramanian; Bo Li; Radha Poovendran,,,setllm2024.txt
+1,2024,paper,Robust Prompt Optimization for Defending Language Models Against Jailbreaking Attacks,Andy Zhou; Bo Li; Haohan Wang,,,setllm2024.txt
+1,2024,paper,Mechanistically analyzing the effects of fine-tuning on procedurally defined tasks,Samyak Jain; Robert Kirk; Ekdeep Singh Lubana; Robert Dick; Hidenori Tanaka; Edward Grefenstette; Tim Rocktaeschel; David Krueger,,,setllm2024.txt
+1,2024,paper,Bayesian reward models for LLM alignment,Adam Yang; Maxime Robeyns; Thomas Coste; Jun Wang; Haitham Bou Ammar; Laurence Aitchison,,,setllm2024.txt
+1,2024,paper,Character-level robustness should be revisited,Elias Abad Rocamora; Yongtao Wu; Fanghui Liu; Grigorios Chrysos; Volkan Cevher,,,setllm2024.txt
+1,2024,paper,Backward Chaining Circuits in a Transformer Trained on a Symbolic Reasoning Task,Jannik Brinkmann; Abhay Sheshadri; Victor Levoso; Paul Swoboda; Christian Bartelt,,,setllm2024.txt
+1,2024,paper,Coercing LLMs to do and reveal (almost) anything,Jonas Geiping; Alex Stein; Manli Shu; Khalid Saifullah; Yuxin Wen; Tom Goldstein,,,setllm2024.txt
+1,2024,paper,LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B,Simon Lermen; Charlie Rogers-Smith,,,setllm2024.txt
+1,2024,paper,Assessing Prompt Injection Risks in 200+ Custom GPTs,Jiahao Yu; Yuhang Wu; Dong Shu; Mingyu Jin; Sabrina Yang; Xinyu Xing,,,setllm2024.txt
+1,2024,paper,DUAW: Data-free Universal Adversarial Watermark against Stable Diffusion Customization,Xiaoyu Ye; Hao Huang; Jiaqi An; Yongtao Wang,,,setllm2024.txt
+1,2024,paper,Red Teaming GPT-4V: Are GPT-4V Safe Against Uni/Multi-Modal Jailbreak Attacks?,Shuo Chen; Zhen Han; Bailan He; Zifeng Ding; Wenqian Yu; Philip Torr; Volker Tresp; Jindong Gu,,,setllm2024.txt
+1,2024,paper,SafeDecoding: Defending against Jailbreak Attacks via Safety-Aware Decoding,Zhangchen Xu; Fengqing Jiang; Luyao Niu; Jinyuan Jia; Bill Yuchen Lin; Radha Poovendran,,,setllm2024.txt
+1,2024,paper,Retrieval Augmented Prompt Optimization,Yifan Sun; Jean-Baptiste Tien; Karthik lakshmanan,,,setllm2024.txt
+1,2024,paper,Sequence-Level Certainty Reduces Hallucination In Knowledge-Grounded Dialogue Generation,Yixin Wan; Fanyou Wu; Weijie Xu; Srinivasan Sengamedu,,,setllm2024.txt
+1,2024,paper,On Trojan Signatures in Large Language Models of Code,Aftab Hussain; Md Rafiqul Islam Rabin; Amin Alipour,,,setllm2024.txt
+1,2024,paper,Steering LLMs Towards Unbiased Responses: A Causality-Guided Debiasing Framework,Jingling Li; Zeyu Tang; Xiaoyu Liu; Peter Spirtes; Kun Zhang; Liu Leqi; Yang Liu,,,setllm2024.txt
+1,2024,paper,Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations,Katie Matton; Robert Ness; Emre Kiciman,,,setllm2024.txt
+1,2024,paper,On Fairness Implications and Evaluations of Low-Rank Adaptation of Large Models,Ken Liu; Zhoujie Ding; Berivan Isik; Sanmi Koyejo,,,setllm2024.txt
+1,2024,paper,CollabEdit: Towards Non-destructive Collaborative Knowledge Editing,Jiamu Zheng; Jinghuai Zhang; Futing Wang; Tianyu Du; Tao Lin,,,setllm2024.txt
+1,2024,paper,MARS: Meaning-Aware Response Scoring for Uncertainty Estimation in Generative LLMs,Yavuz Faruk Bakman; Duygu Nur Yaldiz; Baturalp Buyukates; Chenyang Tao; Dimitrios Dimitriadis; Salman Avestimehr,,,setllm2024.txt
+1,2024,paper,Attacking LLM Watermarks by Exploiting Their Strengths,Qi Pang; Shengyuan Hu; Wenting Zheng; Virginia Smith,,,setllm2024.txt
+1,2024,paper,Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models,Hanlin Zhang; Benjamin Edelman; Danilo Francati; Daniele Venturi; Giuseppe Ateniese; Boaz Barak,,,setllm2024.txt
+1,2024,paper,Towards Principled Evaluations of Sparse Autoencoders for Interpretability and Control,Aleksandar Makelov; Georg Lange; Neel Nanda,,,setllm2024.txt
+1,2024,paper,Privacy-preserving Fine-tuning of Large Language Models through Flatness,Tiejin Chen; Longchao Da; Huixue Zhou; Pingzhi Li; Kaixiong Zhou; Tianlong Chen; Hua Wei,,,setllm2024.txt
+1,2024,paper,Large Language Model Bias Mitigation from the Perspective of Knowledge Editing,Ruizhe Chen; Yichen Li; Zikai Xiao; Zuozhu Liu,,,setllm2024.txt
+1,2024,paper,Single-pass detection of jailbreaking input in large language models,Leyla Naz Candogan; Yongtao Wu; Elias Abad Rocamora; Grigorios Chrysos; Volkan Cevher,,,setllm2024.txt
+1,2024,paper,How many Opinions does your LLM have? Improving Uncertainty Estimation in NLG,Lukas Aichberger; Kajetan Schweighofer; Mykyta Ielanskyi; Sepp Hochreiter,,,setllm2024.txt
+1,2024,paper,Self-evaluation and self-prompting to improve the reliability of LLMs,Alexandre Piche; Aristides Milios; Dzmitry Bahdanau; Christopher Pal,,,setllm2024.txt
+1,2024,paper,BEYOND FINE-TUNING: LORA MODULES BOOST NEAR- OOD DETECTION AND LLM SECURITY,Etienne Salimbeni; Francesco Craighero; Renata Khasanova; Milos Vasic; Pierre Vandergheynst,,,setllm2024.txt
+1,2024,paper,PETA: PARAMETER-EFFICIENT TROJAN ATTACKS,Lauren Hong; Ting Wang,,,setllm2024.txt
+1,2024,paper,Is Your Jailbreaking Prompt Truly Effective for Large Language Models?,Bochuan Cao; Tianrong Zhang; Yuanpu Cao; Jinyuan Jia; Lu Lin; Jinghui Chen,,,setllm2024.txt
+1,2024,paper,TOFU: A Task of Fictitious Unlearning for LLMs,Pratyush Maini; Zhili Feng; Avi Schwarzschild; Zachary Lipton; J Kolter,,,setllm2024.txt
+1,2024,paper,The Effect of Model Size on LLM Post-hoc Explainability via LIME,Henning Heyen; Amy Widdicombe; Noah Siegel; Philip Treleaven; Maria Perez-Ortiz,,,setllm2024.txt
+1,2024,paper,Calibrating Language Models With Adaptive Temperature Scaling,Johnathan Xie; Annie Chen; Yoonho Lee; Eric Mitchell; Chelsea Finn,,,setllm2024.txt
+1,2024,paper,Source-Aware Training Enables Knowledge Attribution in Language Models,Muhammad Khalifa; David Wadden; Emma Strubell; Honglak Lee; Lu Wang; Iz Beltagy; Hao Peng,,,setllm2024.txt
+1,2024,paper,Shadow Alignment: The Ease of Subverting Safely-Aligned Language Models,Xianjun Yang; Xiao Wang; Qi Zhang; Linda Petzold; William Wang; XUN Zhao; Dahua Lin,,,setllm2024.txt
+1,2024,paper,PANDORA: Detailed LLM Jailbreaking via Collaborated Phishing Agents with Decomposed Reasoning,Zhaorun Chen; Zhuokai Zhao; Wenjie Qu; Zichen Wen; Zhiguang Han; Zhihong Zhu; Jiaheng Zhang; Huaxiu Yao,,,setllm2024.txt
+1,2024,paper,Quantitative Certification of Knowledge Comprehension in LLMs,Isha Chaudhary; Vedaant Jain; Gagandeep Singh,,,setllm2024.txt
+1,2024,paper,Toward Robust Unlearning for LLMs,Rishub Tamirisa; Bhrugu Bharathi; Andy Zhou; Bo Li; Mantas Mazeika,,,setllm2024.txt
+1,2024,paper,Explorations of Self-Repair in Language Model,Cody Rushing; Neel Nanda,,,setllm2024.txt
+1,2024,paper,Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?,Egor Zverev; Sahar Abdelnabi; Mario Fritz; Christoph Lampert,,,setllm2024.txt
+1,2024,paper,An Assessment of Model-on-Model Deception,Julius Heitkoetter; Michael Gerovitch; Laker Newhouse,,,setllm2024.txt
+1,2024,paper,Open Sesame! Universal Black-Box Jailbreaking of Large Language Models,Raz Lapid; Ron Langberg; Moshe Sipper,,,setllm2024.txt
+1,2024,session,Organizers,,,,setllm2024.txt
+1,2024,talk,Organizing committee,Yisen Wang (organizer); Ting Wang (organizer); Jinghui Chen (organizer); Chaowei Xiao (organizer); Jieyu Zhao (organizer); Nanyun Peng (organizer); Yulia Tsvetkov (organizer); Anima Anandkumar (organizer),Organizers,,setllm2024.txt

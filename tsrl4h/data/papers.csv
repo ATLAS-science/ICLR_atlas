@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Post-Hoc Uncertainty Quantification for QT Interval Measurements with Ensembles of Electrocardiographic Leads and Deep Models,Mously Diaw; Stéphane Papelier; Alexandre Durand-Salmon; Jacques Felblinger; Julien Oster,,,tsrl4h2023.txt
+1,2023,paper,A Continuous-time Generative Model for EHR Time Series,Jingge Xiao; Leonie Basso; Niloy Ganguly; Sandipan Sikdar,,,tsrl4h2023.txt
+1,2023,paper,Sound-Based Sleep Staging By Exploiting Real-World Unlabeled Data,JongMok Kim; Daewoo Kim; Eunsung Cho; Hai Tran; Joonki Hong; Dongheon Lee; JungKyung Hong; In-Young Yoon; Jeong-Whun Kim; Hyeryung Jang; Nojun Kwak,,,tsrl4h2023.txt
+1,2023,paper,Diffsurv: Differentiable sorting for censored time-to-event data,Andre Vauvelle; Benjamin Wild; Sera Aylin Cakiroglu; Roland Eils; Spiros Denaxas,,,tsrl4h2023.txt
+1,2023,paper,Clinical Trajectory Representations for Clustering,Haobo Li; Alizée Pace; Martin Faltys; Gunnar Ratsch,,,tsrl4h2023.txt
+1,2023,paper,Time-Dependent Iterative Imputation for Multivariate Longitudinal Clinical Data,Omer Noy; Ron Shamir,,,tsrl4h2023.txt
+1,2023,paper,EXPLORING A GRADIENT-BASED EXPLAINABLE TECHNIQUE FOR TIME-SERIES DATA: A CASE STUDY OF ASSESSING STROKE REHABILITATION EXERCISES,Yi Choy; Min Lee,,,tsrl4h2023.txt
+1,2023,paper,CLEEGN: A Convolutional Neural Network for Plug-and-Play Automatic EEG Reconstruction,Pin-Hua Lai; Wei-Chun Yang; Hsiang-Chieh Tsou; Chun-Shu Wei,,,tsrl4h2023.txt
+1,2023,paper,IVP-VAE: Modeling EHR Time Series with Initial Value Problem Solvers,Jingge Xiao; Leonie Basso; Niloy Ganguly; Sandipan Sikdar,,,tsrl4h2023.txt
+1,2023,paper,Time Series as Images: Vision Transformer for Irregularly Sampled Time Series,Zekun Li; Shiyang Li; Xifeng Yan,,,tsrl4h2023.txt
+1,2023,paper,Detecting Periodic Biases in Wearable-Based Illness Detection Models,Amit Klein; Varun Viswanath; Benjamin Smarr; Edward Wang,,,tsrl4h2023.txt
+1,2023,paper,Modeling Multivariate Biosignals with Graph Neural Networks and Structured State Space,Siyi Tang; Jared Dunnmon; Liangqiong Qu; Khaled Saab; Tina Baykaner; Christopher Lee-Messer; Daniel Rubin,,,tsrl4h2023.txt
+1,2023,paper,Labeling EEG Components with a Bag of Waveforms from Learned Dictionaries,Austin Meek; Carlos Mendoza-Cardenas; Austin Brockmeier,,,tsrl4h2023.txt
+1,2023,paper,VARIATIONAL MODELLING OF TEMPORAL EHRS FOR PHENOTYPIC CLUSTERING,Henrique Aguiar; Mauro Santos; Peter Watkinson; Tingting Zhu,,,tsrl4h2023.txt
+1,2023,paper,DyNeMoC: A semi-supervised architecture for classifying time series brain data,Abu Mohammad Shabbir Khan; Chetan Gohil; Pascal Notin; Joost van Amersfoort; Mark Woolrich; Yarin Gal,,,tsrl4h2023.txt
+1,2023,paper,ForecastPFN: Universal Forecasting for Healthcare,Gurnoor Khurana; Samuel Dooley; Siddartha Naidu; Colin White,,,tsrl4h2023.txt
+1,2023,paper,SILICONet : A Siamese Lead Invariant Convolutional Network for Ventricular Heartbeat Detection in Electrocardiograms (ECG),Pierre Aublin; Jacques Felblinger; Julien Oster,,,tsrl4h2023.txt
+1,2023,paper,Clinically Relevant Unsupervised Online Representation Learning of ICU Waveforms,Faris Gulamali; Ashwin S Sawant; Ira Hofer; Matt Levin; Karandeep Singh; Benjamin Glicksberg; Girish Nadkarni,,,tsrl4h2023.txt
+1,2023,session,Talks and panels,,,,tsrl4h2023.txt
+1,2023,talk,Causal vs causality-inspired representation learning,Sara Magliacane,Talks and panels,,tsrl4h2023.txt
+1,2023,talk,Help – I Need Somebody! On the Importance of Humans in Sequential Decision-Making,Sonali Parbhoo,Talks and panels,,tsrl4h2023.txt
+1,2023,talk,The Journey Towards Digital Twins: Current Challenge and Future Applications,Tingting Zhu,Talks and panels,,tsrl4h2023.txt
+1,2023,talk,MS Mosaic: A Multiple Sclerosis Mobile Study,Katherine Heller,Talks and panels,,tsrl4h2023.txt
+1,2023,talk,Time Series Representation Learning from Wearable Devices,Tim Althoff,Talks and panels,,tsrl4h2023.txt
+1,2023,session,Organizers,,,,tsrl4h2023.txt
+1,2023,talk,Organizing committee,Heike Leutheuser (organizer); Laura Manduchi (organizer); Alexander Marx (organizer); Emanuele Palumbo (organizer); Ece Özkan Elsen (organizer); Julia Vogt (organizer),Organizers,,tsrl4h2023.txt

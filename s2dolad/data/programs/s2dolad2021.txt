@@ -1,0 +1,22 @@
+# S2D-OLAD 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2139 (read 2026-12-23)
+On Adversarial Robustness: A Neural Architecture Search perspective | Chaitanya Devaguptapu {Chaitanya Devaguptapu Dblpcebxhahb}; Devansh Agarwal {Devansh Agarwal Dblpcghxdjjh}; Gaurav Mittal {Gaurav Mittal Dblpjixgceg}; Pulkit Gopalani {Pulkit Gopalani Dblpdahxicjf}; Vineeth N. Balasubramanian {Vineeth N. Balasubramanian Dblpiixegjb}
+Submodular Mutual Information for Targeted Data Subset Selection | Suraj Kothawade {Suraj Kothawade Dblpccaxdijg}; Vishal Kaushal {Vishal Kaushal Dblpbhbxdfgi}; Ganesh Ramakrishnan {Ganesh Ramakrishnan Dblprxganeshramakrishnan}; Jeff A. Bilmes {Jeff A. Bilmes Dblpbxjeffabilmes}; Rishabh K. Iyer {Rishabh K. Iyer Dblpdhxbafee}
+Deep Kernels with Probabilistic Embeddings for Small-Data Learning | Ankur Mallick {Ankur Mallick Dblpbiaxcgdg}; Chaitanya Dwivedi {Chaitanya Dwivedi Dblpcdfxbgcg}; Bhavya Kailkhura {Bhavya Kailkhura Dblpbdcxijdi}; Gauri Joshi {Gauri Joshi Dblpbbjxdihc}; Thomas Yong-Jin Han {Thomas Yong-Jin Han Dblpcibxiiah}
+Towards Robustness to Label Noise in Text Classification via Noise Modeling | Siddhant Garg {Siddhant Garg Dblpicxiegh}; Goutham Ramakrishnan {Goutham Ramakrishnan Dblpcdexhjfd}; Varun Thumbe {Varun Thumbe Dblpcfhxhdhj}
+@session Talks and panels |
+@talk Google Brain Montréal, Adjunct Professor at Université de Montréal and a Canada CIFAR Chair | Hugo Larochelle {Hugo Larochelle Dblpigxdigc}
+@talk Voice2Series: Reprogramming Acoustic Models for Time Series Classification | Huck Yang {Huck Yang Dblpcdaxeabc}
+@talk Density Approximation in Deep Generative Models with Kernel Transfer Operators | Zhichun Huang {Zhichun Huang Dblpcehxgabg}
+@talk Adversarial Data Augmentation Improves Unsupervised Machine Learning | Chia-Yi Hsu {Chia-Yi Hsu Dblpcchxcbfe}
+@talk Data-Efficient Training of Autoencoders for Mildly Non-Linear Problems | Muhammad Al-Digeil {Muhammad Al-Digeil Dblpdixhega}
+@talk Min-Entropy Sampling Might Lead to Better Generalization in Deep Text Classification | Nimrah Shakeel
+@talk Frank M. Freimann Professor of Computer Science & Engineering and Director of Lucy Family Institute for Data and Society at the University of Notre Dame | Nitesh Chawla {Nitesh Chawla Dblpcxniteshvchawla}
+@talk Talk | Bharath Hariharan {Bharath Hariharan Dblpafxiebc}
+@talk Leveraging Unlabelled Data through Semi-supervised Learning to Improve the Performance of a Marine Mammal Classification System | Mark Thomas
+@talk Continuous Weight Balancing | Daniel J Wu {Daniel J Wu Dblpchfxdhbd}
+@talk Boosting Classification Accuracy of Fertile Sperm Cell Images leveraging cDCGAN | Dipam Paul {Dipam Paul Dblpchdxhjdh}
+@talk DeepSMOTE: Deep Learning for Imbalanced Data | Bartosz Krawczyk {Bartosz Krawczyk Dblpcgxbbahh}
+@talk Senior Research Scientist on the Ethical AI team at Google | Alex Hanna {Alex Hanna Dblpcffxeiag}
+@session Organizers |
+@talk Organizing committee | Colin Bellinger {Colin Bellinger Dblpecxjehh} [organizer]; Roberto Corizzo {Roberto Corizzo Dblpbejxjbjf} [organizer]; Vincent Dumoulin {Vincent Dumoulin Dblpbddxigag} [organizer]; Nathalie Japkowicz {Nathalie Japkowicz Dblpjxnjapkowicz} [organizer]

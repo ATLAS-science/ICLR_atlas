@@ -34,7 +34,7 @@ MARK = "# dblp ids, written by tools/import_workshops.py (do not edit by hand be
 CONTACT = "ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20="
 READ = {"neurips": "2026-12-22"}         # the day the pages of a conference were read
 READ_ELSE = "2026-12-23"
-PAPER_LINK = re.compile(r"openreview\.net|doi\.org|arxiv\.org|/hash/|ceur-ws\.org/.*pdf|\.pdf$")
+PAPER_LINK = re.compile(r"proceedings\.mlr\.press/v|openreview\.net|doi\.org|arxiv\.org|/hash/|ceur-ws\.org/.*pdf|\.pdf$")
 SUFFIX = re.compile(r"\s+\d{4}$")          # dblp homonym number: "Wei Zhang 0015"
 FRONT = re.compile(r"^(foreword|preface|front ?matter|message from|editorial|organizing committee|program committee|"
                    r"welcome|(an )?introduction to the \d|workshop on [\w\s]+$)", re.I)

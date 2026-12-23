@@ -1,0 +1,29 @@
+# Synthetic Data Generation 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2125 (read 2026-12-23)
+Synthetic Data for Model selection | Nadav Bhonker {Nadav Bhonker Dblpbjaxhhga}; Alon Shoshan {Alon Shoshan Dblpcdaxefhg}
+Ensembles of GANs for synthetic training data generation | Gabriel Eilertsen {Gabriel Eilertsen Dblpbdcxfffh}; Apostolia Tsirikoglou {Apostolia Tsirikoglou Dblpbfdxfhah}; Claes Lundström {Claes Lundström Dblpdexgdid}; Jonas Unger {Jonas Unger Dblpeexdjig}
+Few-shot learning via tensor hallucination | Michalis Lazarou {Michalis Lazarou Dblpchixiebe}; Yannis Avrithis {Yannis Avrithis Dblpaxysavrithis}; Tania Stathaki {Tania Stathaki Dblpsxtaniastathaki}
+Leveraging Public Data for Practical Private Query Release | Terrance Liu {Terrance Liu Dblpcfgxajca}; Giuseppe Vietri {Giuseppe Vietri Dblpccdxaice}; Thomas Steinke {Thomas Steinke Dblphdxeacfyc}; Jonathan R. Ullman {Jonathan R. Ullman Dblpbgixihhi}; Zhiwei Steven Wu {Zhiwei Steven Wu Dblpbdhxidfa}
+FFPDG: Fast, Fair and Private Data Generation | Weijie Xu {Weijie Xu Dblpbjfxbghf}; Jinjin Zhao {Jinjin Zhao Dblpcdexbbbc}; Francis Iannacci {Francis Iannacci Dblpggxjfeb}; Bo Wang {Bo Wang Dblphcxgibb}
+Overcoming Barriers to Data Sharing with Medical Image Generation: A Comprehensive Evaluation | Stefan Bauer {Stefan Bauer Dblpefxjbba}; August DuMont Schütte {August DuMont Schütte Dblpcgfxgdcf}
+Imperfect ImaGANation: Implications of GANs Exacerbating Biases on Facial Data | Alberto Olmo {Alberto Olmo Dblpbhxjejh}; Niharika Jain {Niharika Jain Dblpfbxbbahh}
+@session Talks and panels |
+@talk Can Machine Learning Revolutionize Healthcare? Synthetic Data may be the Answer" by Mihaela van der Schaar, UCLA | Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+@talk Introducing contributed talks 1-2 | Jamie Hayes {Jamie Hayes Dblpbgixibge}
+@talk Intoducing Jan Kautz | Jamie Hayes {Jamie Hayes Dblpbgixibge}
+@talk Generative Models for Image Synthesis" by Jan Kautz, NVIDIA | Jan Kautz {Jan Kautz Dblpeixgcbe}
+@talk Intoducing Jinsung Yoon | Edward Choi {Edward Choi Dblpebxdiigyd}
+@talk Differentially Private Synthetic Data Generations Using Generative Adversarial Networks" by Jinsung Yoon, Google Cloud AI | Jinsung Yoon {Jinsung Yoon Dblpbhdxfeaj}
+@talk Introducing contributed talks 3-4 | Jamie Hayes {Jamie Hayes Dblpbgixibge}
+@talk Introducing Manuela M. Veloso | Sergul Aydore {Sergul Aydore Dblpiaxbbfbb}
+@talk Towards Financial Synthetic Data" by Manuela M. Veloso, J.P.Morgan, CMU | Manuela Veloso {Manuela Veloso Dblpvxmanuelamveloso}
+@talk Introducing Stefano Ermon | Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}
+@talk Bias and Generalization of Deep Generative Models" by Stefano Ermon, Stanford University | Stefano Ermon {Stefano Ermon Dblpehxibdf}
+@talk Introducing contributed talks 5-6-7 | Haipeng Chen {Haipeng Chen Dblpfdxiahdyb}
+@talk Intoducing Sander Dieleman | Haipeng Chen {Haipeng Chen Dblpfdxiahdyb}
+@talk Generative Modeling for Music Generation" by Sander Dieleman, DeepMind | Sander Dieleman {Sander Dieleman Dblpigxbafgj}
+@talk Introducing Emily Denton | Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}
+@talk Ethical Considerations of Generative AI" by Emily Denton, Google’s Ethical AI team | Emily Denton {Emily Denton Dblpbbhxecce}
+@panel Discussion Panel by All invited speakers | Mario Fritz {Mario Fritz Dblpahxfhab}
+@session Organizers |
+@talk Organizing committee | Sergul Aydore {Sergul Aydore Dblpiaxbbfbb} [organizer]; Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib} [organizer]; Haipeng Chen {Haipeng Chen Dblpfdxiahdyb} [organizer]; Edward Choi {Edward Choi Dblpebxdiigyd} [organizer]; Jamie Hayes {Jamie Hayes Dblpbgixibge} [organizer]; Mario Fritz {Mario Fritz Dblpahxfhab} [organizer]; Rachel Cummings {Rachel Cummings Dblpfgxjieb} [organizer]

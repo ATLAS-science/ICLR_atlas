@@ -1,0 +1,7 @@
+# Embodied City 2025, held with ICLR 2025
+# source: https://iclr.cc/virtual/2025/workshop/23964 (read 2026-12-23)
+Semantic Reasoning with Knowledge Graphs for Material-Aware Obstacle Handling in Autonomous Vehicles | Ayush Bheemaiah {Ayush Bheemaiah Dblpdjhxhjhg}; Seungyong Yang {Seungyong Yang Dblpccbxciig}
+A Large Language Model-Driven Heterogeneous Air-Ground Search Swarm | Zhuozhu Jian {Zhuozhu Jian Dblpdbfxfbca}; Xuran Pu; Jianjie Fang {Jianjie Fang Dblpdjaxheac}; Zhiyuan Deng {Zhiyuan Deng Dblpcihxgifi}; Xueqian Wang {Xueqian Wang Dblpedxdfgdyb}; Xinlei Chen {Xinlei Chen Dblpebxjjcc}
+Learning to Navigate in Open Urban Environments Using a Simple Sim2Real Strategy | Lixuan He {Lixuan He Dblpebaxejfa}; Haoyu Dong; Yangcheng Yu {Yangcheng Yu Dblpeajxacdh}; Zhenxing Chen {Zhenxing Chen Dblphbxcjdh}; Jie Feng; Xin Wang; Yong Li
+@session Organizers |
+@talk Organizing committee | Chen Gao {Chen Gao Dblphgxfabdyb} [organizer]; Yitao Liang {Yitao Liang Dblpbhdxejgj} [organizer]; Xin Wang [organizer]; Yu Zheng [organizer]; Tong Xia {Tong Xia Dblpcbhxffib} [organizer]; Fengli Xu {Fengli Xu Dblpbgjxiibi} [organizer]; Yong Li {Yong Li Dblpjdxcddeyi} [organizer]

@@ -1,0 +1,51 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Pessimistic Minimax Value Iteration: Provably Efficient Equilibrium Learning from Offline Datasets,Han Zhong; Wei Xiong; Jiyuan Tan; Liwei Wang; Tong Zhang; Zhaoran Wang; Zhuoran Yang,,,gamify2022.txt
+1,2022,paper,Learning to Share in Multi-Agent Reinforcement Learning,Yuxuan Yi; Ge Li; Yaowei Wang; Zongqing Lu,,,gamify2022.txt
+1,2022,paper,A Regret Minimization Approach to Multi-Agent Control,Udaya Ghai; Udari Madhushani; Naomi Leonard; Elad Hazan,,,gamify2022.txt
+1,2022,paper,A Game-Theoretic Approach for Improving Generalization Ability of TSP Solvers,Chenguang Wang; Yaodong Yang; Oliver Slumbers; Congying Han; Tiande Guo; Haifeng Zhang; Jun Wang,,,gamify2022.txt
+1,2022,paper,Near-Optimal Learning of Extensive-Form Games with Imperfect Information,Yu Bai; Chi Jin; Song Mei; Tiancheng Yu,,,gamify2022.txt
+1,2022,paper,Learning Robust Algorithms for Online Allocation Problems Using Adversarial Training,Goran Zuzic; Di Wang; Aranyak Mehta; D. Sivakumar,,,gamify2022.txt
+1,2022,paper,"V-Learning -- A Simple, Efficient, Decentralized Algorithm for Multiagent RL",Chi Jin; Qinghua Liu; Yuanhao Wang; Tiancheng Yu,,,gamify2022.txt
+1,2022,paper,Model-Free Opponent Shaping,Chris Lu; Timon Willi; Christian Schroeder de Witt; Jakob Foerster,,,gamify2022.txt
+1,2022,paper,Influencing Long-Term Behavior in Multiagent Reinforcement Learning,Dong Ki Kim; Matt Riemer; Miao Liu; Jakob Foerster; Michael Everett; Chuangchuang Sun; Gerald Tesauro; Jonathan HOW,,,gamify2022.txt
+1,2022,paper,Zero-Sum Stochastic Stackelberg Games,Denizalp Goktas; Jiayi Zhao; Amy Greenwald,,,gamify2022.txt
+1,2022,paper,Modeling Strong and Human-like Gameplay with KL-Regularized Search,Athul Paul Jacob; David Wu; Gabriele Farina; Adam Lerer; Hengyuan Hu; Anton Bakhtin; Jacob Andreas; Noam Brown,,,gamify2022.txt
+1,2022,paper,"Optimal Correlated Equilibria in General-Sum Extensive-Form Games: Fixed-Parameter Algorithms, Hardness, and Two-Sided Column-Generation",Brian Zhang; Gabriele Farina; Andrea Celli; Tuomas Sandholm,,,gamify2022.txt
+1,2022,paper,General sum stochastic games with networked information flow,Sarah Li; Lillian J Ratliff; Peeyush Kumar,,,gamify2022.txt
+1,2022,paper,Finding and only finding local Nash equilibria by both pretending to be a follower,Xuchan Bao; Guodong Zhang,,,gamify2022.txt
+1,2022,paper,Automated equilibrium analysis of 2x2x2 games,Sahar Jahani; Bernhard Von Stengel,,,gamify2022.txt
+1,2022,paper,Coalition Formation in Ridesharing with Walking Options,Lucia Cipolina Kun; Sebastian Stein; Vahid Yazdanpanah; Enrico Gerding,,,gamify2022.txt
+1,2022,paper,Stackelberg Policy Gradient: Evaluating the Performance of Leaders and Followers,Quoc-Liem Vu; Zane Alumbaugh; Ryan Ching; Quanchen Ding; Arnav Mahajan; Benjamin Chasnov; Sam Burden; Lillian J Ratliff,,,gamify2022.txt
+1,2022,paper,Generalization Games for Reinforcement Learning,Manfred Diaz; Charlie Gauthier; Glen Berseth; Liam Paull,,,gamify2022.txt
+1,2022,paper,Object Representations as Equilibria: Training Iterative Inference Algorithms with Implicit Differentiation,Michael Chang; Thomas L. Griffiths; Sergey Levine,,,gamify2022.txt
+1,2022,paper,Team Belief DAG Form: A Concise Representation for Team-Correlated Game-Theoretic Decision Making,Brian Zhang; Gabriele Farina; Tuomas Sandholm,,,gamify2022.txt
+1,2022,paper,Staged independent learning: Towards decentralized cooperative multi-agent Reinforcement Learning,Hadi Nekoei; Akilesh Badrinaaraayanan; Amit Sinha; Mohammad Amini; Janarthanan Rajendran; Aditya Mahajan; Sarath Chandar,,,gamify2022.txt
+1,2022,paper,Competitive Physics Informed Networks,Qi Zeng; Spencer Bryngelson; Florian Schaefer,,,gamify2022.txt
+1,2022,paper,Multi-Agent Neural Rewriter for Vehicle Routing with Limited Disclosure of Costs,Nathalie Paul; Alexander Kiser; Tim Wirtz; Stefan Wrobel,,,gamify2022.txt
+1,2022,paper,A Non-Negative Matrix Factorization Game,Satpreet H Singh,,,gamify2022.txt
+1,2022,paper,Online Learning in Iterated Prisoner's Dilemma to Mimic Human Behavior,Baihan Lin; Djallel Bouneffouf; Guillermo Cecchi,,,gamify2022.txt
+1,2022,paper,Solving Structured Hierarchical Games Using Differential Backward Induction,Zun Li; Feiran Jia; Aditya Mate; Shahin Jabbari; Mithun Chakraborty; Milind Tambe; Yevgeniy Vorobeychik,,,gamify2022.txt
+1,2022,paper,Introducing Coordination in Concurrent Reinforcement Learning,Adrien Ali Taiga; Aaron Courville; Marc G Bellemare,,,gamify2022.txt
+1,2022,paper,Learning Meta Representations for Agents in Multi-Agent Reinforcement Learning,Shenao Zhang; Li Shen; Lei Han,,,gamify2022.txt
+1,2022,paper,Dynamic Noises of Multi-Agent Environments Can Improve Generalization: Agent-based Models meets Reinforcement Learning,Mohamed Akrout; Bob McLeod,,,gamify2022.txt
+1,2022,paper,When is Offline Two-Player Zero-Sum Markov Game Solvable?,Qiwen Cui; Simon Du,,,gamify2022.txt
+1,2022,paper,A Self-Play Posterior Sampling Algorithm for Zero-Sum Markov Games,Wei Xiong; Han Zhong; Chengshuai Shi; Cong Shen; Tong Zhang,,,gamify2022.txt
+1,2022,paper,Can Reinforcement Learning Efficiently Find Stackelberg-Nash Equilibria in General-Sum Markov Games with Myopic Followers？,Han Zhong; Zhuoran Yang; Zhaoran Wang; Michael Jordan,,,gamify2022.txt
+1,2022,paper,Teamwork Reinforcement Learning with Concave Utilities,Zheng Yu; Junyu Zhang; Zheng Wen; Andrea Tacchetti; Mengdi Wang; Ian Gemp,,,gamify2022.txt
+1,2022,paper,EigenGame Unloaded: When playing games is better than optimizing,Ian Gemp; Brian McWilliams; Claire Vernade; Thore Graepel,,,gamify2022.txt
+1,2022,paper,Backdoors Stuck At The Frontdoor: Multi-Agent Backdoor Attacks That Backfire,Siddhartha Datta; Nigel Shadbolt,,,gamify2022.txt
+1,2022,paper,Safe Opponent-Exploitation Subgame Refinement,Mingyang Liu; Chengjie Wu; Qihan Liu; Yansen Jing; Jun Yang; Pingzhong Tang; Chongjie Zhang,,,gamify2022.txt
+1,2022,paper,HCMD-zero: Learning Value Aligned Mechanisms from Data,Jan Balaguer; Raphael Koster; Ari Weinstein; Lucy Campbell-Gillingham; Christopher Summerfield; Matthew Botvinick; Andrea Tacchetti,,,gamify2022.txt
+1,2022,paper,The Good Shepherd: An Oracle Agent for Mechanism Design,Jan Balaguer; Raphael Koster; Christopher Summerfield; Andrea Tacchetti,,,gamify2022.txt
+1,2022,paper,"Learning Truthful, Efficient, and Welfare Maximizing Auction Rules",Andrea Tacchetti; DJ Strouse; Marta Garnelo; Thore Graepel; Yoram Bachrach,,,gamify2022.txt
+1,2022,paper,MTLight: Efficient Multi-Task Reinforcement Learning for Traffic Signal Control,Liwen Zhu; Peixi Peng; Zongqing Lu; Yonghong Tian,,,gamify2022.txt
+1,2022,paper,Global Convergence of Multi-Agent Policy Gradient in Markov Potential Games,Stefanos Leonardos; Will Overman; Ioannis Panageas; Georgios Piliouras,,,gamify2022.txt
+1,2022,session,Talks and panels,,,,gamify2022.txt
+1,2022,talk,Agent-Human Complex Games for Multi-agent Studies,Sarit Kraus,Talks and panels,,gamify2022.txt
+1,2022,talk,Talk,Constantinos C Daskalakis,Talks and panels,,gamify2022.txt
+1,2022,talk,Multi-agent Reinforcement Learning in Stochastic Games: From AlphaGo to Robust Control,Kaiqing Zhang,Talks and panels,,gamify2022.txt
+1,2022,talk,Talk,Lillian J Ratliff,Talks and panels,,gamify2022.txt
+1,2022,talk,Collaborative Auto-Curricula Multi-Agent Reinforcement Learning with Graph Neural Network Communication Layer for Open-ended Wildfire-Management Resource Distribution,Philipp D Siedler,Talks and panels,,gamify2022.txt
+1,2022,talk,FOLLOW THE NEURALLY-PERTURBED LEADER FOR ADVERSARIAL TRAINING,Ari Azarafrooz,Talks and panels,,gamify2022.txt
+1,2022,session,Organizers,,,,gamify2022.txt
+1,2022,talk,Organizing committee,Andrea Tacchetti (organizer); Ian Gemp (organizer); Elise van der Pol (organizer); Arash Mehrjou (organizer); Satpreet H Singh (organizer); Noah Golowich (organizer); Sarah Perrin (organizer); Nina Vesseron (organizer),Organizers,,gamify2022.txt

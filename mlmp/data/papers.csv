@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,On the successful Incorporation of Scale into Graph Neural Networks,Christian Koke; Yuesong Shen; Abhishek Saroha; Marvin Eisenberger; Bastian Rieck; Michael Bronstein; Daniel Cremers,,,mlmp2025.txt
+1,2025,paper,DoMiNO: Down-scaling Molecular Dynamics with Neural Graph Ordinary Differential Equations,Fang Sun; Zijie Huang; Yadi Cao; Xiao Luo; Wei Wang; Yizhou Sun,,,mlmp2025.txt
+1,2025,paper,LOGLO-FNO: Efficient Learning of Local and Global Features in Fourier Neural Operators,Marimuthu Kalimuthu; Daniel Musekamp; David Holzmüller; Mathias Niepert,,,mlmp2025.txt
+1,2025,paper,5D Neural Surrogates for Nonlinear Gyrokinetic Simulations of Plasma Turbulence,Gianluca Galletti; Fabian Paischer; Paul Setinek; William Hornsby; Lorenzo Zanisi; Naomi Carey; Stanislas Pamela; Johannes Brandstetter,,,mlmp2025.txt
+1,2025,paper,SpectralFlowNet: Resolution-Invariant Continuous Neural Dynamics for Mesh-Based PDE Modeling,Tianrun Yu; Fang Sun; Haixin Wang; Xiao Luo; Yizhou Sun,,,mlmp2025.txt
+1,2025,paper,Flow Domain Parameterization and Training of Generalized Physics-Informed Neural Networks for Solving Navier-Stokes Equations,Ivan Stebakov; Alexei Kornaev; Elena Kornaeva,,,mlmp2025.txt
+1,2025,paper,"Scalable and Efficient Multi-Weather Classification for Autonomous Driving with Coresets, Pruning, and Resolution Scaling",Ahmed Silima Vuai; Tushar Shinde; Avinash Kumar Sharma,,,mlmp2025.txt
+1,2025,paper,Scaling Dynamic Mode Decomposition For Real Time Analysis Of Infant Movements,Navya Annapareddy; Lisa Letzkus; Santina Zanelli; Stephen Baek,,,mlmp2025.txt
+1,2025,paper,NeuralDEM: Real-time Simulation of Industrial Particulate Flows,Benedikt Alkin; Tobias Kronlachner; Samuele Papa; Stefan Pirker; Thomas Lichtenegger; Johannes Brandstetter,,,mlmp2025.txt
+1,2025,paper,UPT++: Latent Point Set Neural Operators for Modeling System State Transitions,Andreas Fürst; Florian Sestak; Artur Toshev; Benedikt Alkin; Nikolaus Adams; Andreas Mayr; Günter Klambauer; Johannes Brandstetter,,,mlmp2025.txt
+1,2025,paper,Analysis of Neural ODE Performance in Long-term PDE Sequence Modeling,Fang Sun; Maxwell Dalton; Yizhou Sun,,,mlmp2025.txt
+1,2025,paper,Leveraging LLM-based sentiment analysis for portfolio allocation with proximal policy optimization,Kemal Kirtac; Guido Germano,,,mlmp2025.txt
+1,2025,paper,Physics-Transfer Learning: A Framework to Address the Accuracy-Performance Dilemma in Modeling Morphological Complexities in Brain Development,Yingjie Zhao; Zhiping Xu,,,mlmp2025.txt
+1,2025,paper,Hard-constraining Neumann boundary conditions in physics-informed neural networks via Fourier feature embeddings,Christopher Straub; Philipp Brendel; Vlad Medvedev; Andreas Rosskopf,,,mlmp2025.txt
+1,2025,paper,An Property-prompted Multi-scale Data Augmentation Approach for Crystal Representation,Zhongyi Deng; Shuzhou LI; Tong Zhang; C. L. Philip Chen,,,mlmp2025.txt
+1,2025,paper,Towards Interpretable Structure Prediction With Multiscale Sparse Autoencoders,Nithin Parsan; David Yang; John J. Yang,,,mlmp2025.txt
+1,2025,paper,Generating $\pi$-Functional Molecules Using STGG+ with Active Learning,Alexia Jolicoeur-Martineau; Yan Zhang; Boris Knyazev; Aristide Baratin; Chenghao Liu,,,mlmp2025.txt
+1,2025,paper,Unifying Renormalization with Markov Categories,Paolo Perrone; Andrey Ustyuzhanin,,,mlmp2025.txt
+1,2025,paper,Compute-Adaptive Surrogate Modeling of Partial Differential Equations,Alberto Bietti; Payel Mukhopadhyay; Michael McCabe; Ruben Ohana; Miles Cranmer,,,mlmp2025.txt
+1,2025,paper,Exploring Thermodynamic Behavior of Spin Glasses with Machine Learning,Vitalii Kapitan; Dmitrii Kapitan; Petr Andriushchenko,,,mlmp2025.txt
+1,2025,paper,Improved Sampling of Diffusion Models in Fluid Dynamics with Tweedie's Formula,Youssef Shehata; Benjamin Holzschuh; Nils Thuerey,,,mlmp2025.txt
+1,2025,paper,FreeFlow: Latent Flow Matching for Free Energy Difference Estimation,Ege Erdogan; Radoslav Ralev; Mika Rebensburg; Céline Marquet; Leon Klein; Hannes Stärk,,,mlmp2025.txt
+1,2025,paper,On Learning Quasi-Lagrangian Turbulence,Artur Toshev; Teodor Kalinov; Nicholas Gao; Stephan Günnemann; Nikolaus Adams,,,mlmp2025.txt
+1,2025,paper,Symbolic Regression for Learning Scale Transition Equations in Synthetic Fractal Surface Roughness,Aneesh Chatrathi; Zayan Hasan,,,mlmp2025.txt
+1,2025,paper,Boosting Protein Graph Representations through Static-Dynamic Fusion,Pengkang Guo; Bruno Correia; Pierre Vandergheynst; Daniel Probst,,,mlmp2025.txt
+1,2025,paper,ViNE-GATr: scaling geometric algebra transformers with virtual nodes embeddings,Julian Suk; Gabriele Cesa; Thomas Hehn; Arash Behboodi,,,mlmp2025.txt
+1,2025,paper,When is Bayesian Optimization Beneficial? A Critical Assessment of Optimization Strategies in High-Throughput Organic Photovoltaic Manufacturing,Leonard Ng Wei Tat; Matthew Osvaldo,,,mlmp2025.txt
+1,2025,paper,A Joint Space-Time Encoder for Geographic Time-Series Data,David Mickisch; Konstantin Klemmer; Mélisande Teng; David Rolnick,,,mlmp2025.txt
+1,2025,paper,Generative subgrid-scale modeling,Jiaxi Zhao; Sohei Arisaka; Qianxiao Li,,,mlmp2025.txt
+1,2025,paper,AdS-GNN - a Conformally Equivariant Graph Neural Network,Maksim Zhdanov; Nabil Iqbal; Erik Bekkers; Patrick Forré,,,mlmp2025.txt
+1,2025,paper,$\textbf{PRISM:}$ Enhancing $\textbf{PR}$otein $\textbf{S}$equence Design through Fine-Grained Retr$\textbf{I}$eval on Structure-Sequence $\textbf{M}$ultimodal Representations,Sazan Mahbub; Souvik Kundu; Eric P Xing,,,mlmp2025.txt
+1,2025,paper,Connecting Scales: Learning Dynamics for Efficient Ionic Conductivity Predictions with Graphs,Volha Turchyna; Artem Maevskiy; Alexandra Carvalho; Andrey Ustyuzhanin,,,mlmp2025.txt
+1,2025,session,Talks and panels,,,,mlmp2025.txt
+1,2025,talk,Functional Intelligent Materials,Kostya Novoselov,Talks and panels,,mlmp2025.txt
+1,2025,talk,Math + AI = AGI,Sergei Gukov,Talks and panels,,mlmp2025.txt
+1,2025,talk,Constructing macroscopic dynamics using deep learning,Qianxiao Li,Talks and panels,,mlmp2025.txt
+1,2025,talk,Virtual Cells and Digital Twins: Multi-Scale and Multi-Modal AI for Biomedicine,Charlotte Bunne,Talks and panels,,mlmp2025.txt
+1,2025,talk,On a Method for the Hierarchical Modeling of Complex Hamiltonian Systems,Daniel Polani,Talks and panels,,mlmp2025.txt
+1,2025,talk,The (Near) Future of Multiscale ML,Andrey Ustyuzhanin,Talks and panels,,mlmp2025.txt
+1,2025,talk,"Multi-Scale Modeling of Financial Systems Using Neural Differential Equations: Applications to High-Frequency Trading, Regime Switching, and Portfolio Optimization",Tao Qiu,Talks and panels,,mlmp2025.txt
+1,2025,talk,Constructor,Dmitriy Istomin,Talks and panels,,mlmp2025.txt
+1,2025,session,Organizers,,,,mlmp2025.txt
+1,2025,talk,Organizing committee,Nikita Kazeev (organizer); Eleonore Vissol-Gaudin (organizer); Mengyi Chen (organizer); Isabelle Guyon (organizer); Bingjia Yang (organizer); Andrey Ustyuzhanin (organizer),Organizers,,mlmp2025.txt

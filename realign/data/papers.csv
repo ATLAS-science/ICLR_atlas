@@ -1,0 +1,193 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,"Temperature-scaling surprisal estimates improve fit to human reading times – But does it do so for the ""right reasons""?",Tong Liu; Iza Škrjanec; Vera Demberg,,,realign2024.txt
+1,2024,paper,Immediate generalisation in humans but a generalisation lag in deep neural networks—evidence for representational divergence?,Lukas Huber; Fred Mast; Felix Wichmann,,,realign2024.txt
+1,2024,paper,Wild Comparisons: A Study of how Representation Similarity Changes when Input Data is Drawn from a Shifted Distribution,Davis Brown; Madelyn Shapiro; Alyson Bittner; Jackson Warley; Henry Kvinge,,,realign2024.txt
+1,2024,paper,Measuring Human-CLIP Alignment at Different Abstraction Levels,Pablo Hernández-Cámara; Jorge Vila Tomás; Jesus Malo; Valero Laparra,,,realign2024.txt
+1,2024,paper,Comparing Abstraction in Humans and Large Language Models Using Multimodal Serial Reproduction,Sreejan Kumar; Raja Marjieh; Byron Zhang; Declan Campbell; Michael Hu; Umang Bhatt; Brenden Lake; Thomas L. Griffiths,,,realign2024.txt
+1,2024,paper,Unsupervised alignment reveals structural commonalities and differences in neural representations of natural scenes across individuals and brain areas,Ken Takeda; Kota Abe; Jun Kitazono; Masafumi Oizumi,,,realign2024.txt
+1,2024,paper,Identifying and Interpreting Non-Aligned Human Conceptual Representations using Language Modeling,Wanqian Bao; Uri Hasson,,,realign2024.txt
+1,2024,paper,Learning and Aligning Structured Random Feature Networks,Vivian White; Muawiz Chaudhary; Guy Wolf; Guillaume Lajoie; Kameron Decker Harris,,,realign2024.txt
+1,2024,paper,Enriching ConvNets with pre-cortical processing enhances alignment with human brain responses,Niklas Mueller; H.Steven Scholte; Iris Groen,,,realign2024.txt
+1,2024,paper,"Saliency Suppressed, Semantics Surfaced: Visual Transformations in Neural Networks and the Brain",Gustaw Opielka; Jessica Loke; H.Steven Scholte,,,realign2024.txt
+1,2024,paper,MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data,Paul Scotti; Mihir Tripathy; Cesar Torrico; Reese Kneeland; Tong Chen; Ashutosh Narang; Charan Santhirasegaran; Jonathan Xu; Thomas Naselaris; Kenneth Norman; Tanishq Abraham,,,realign2024.txt
+1,2024,paper,On the universality of neural encodings in CNNs,Florentin Guth; Brice Ménard,,,realign2024.txt
+1,2024,paper,"Towards neural foundation models for vision: Aligning EEG, MEG and fMRI representations to perform decoding, encoding and modality conversion",Matteo Ferrante; Tommaso Boccato; Nicola Toschi,,,realign2024.txt
+1,2024,paper,Does resistance to style-transfer equal Global Shape Bias? Measuring network sensitivity to global shape configuration,Ziqi Wen; Tianqin Li; Zhi Jing; Tai Lee,,,realign2024.txt
+1,2024,paper,Categories vs Semantic Features: What shape the similarities people discern in photographs of objects?,Siddharth Suresh; Wei-Chun Huang; Kushin Mukherjee; Timothy Rogers,,,realign2024.txt
+1,2024,paper,Human-like Geometric Abstraction in Large Pre-Trained Neural Networks,Declan Campbell; Sreejan Kumar; Tyler Giallanza; Jonathan Cohen; Thomas L. Griffiths,,,realign2024.txt
+1,2024,paper,Inferring DNN-brain alignment using representational similarity analyses can be problematic,Marin Dujmovic; Jeffrey Bowers; Federico Adolfi; Gaurav Malhotra,,,realign2024.txt
+1,2024,paper,Koopman Operator Based Dynamical Similarity Analysis for Data-driven Quantification of Distance between Dynamics,Shunsuke Kamiya; Jun Kitazono; Masafumi Oizumi,,,realign2024.txt
+1,2024,paper,How aligned are different alignment metrics?,Jannis Ahlert; Thomas Klein; Felix Wichmann; Robert Geirhos,,,realign2024.txt
+1,2024,paper,Explaining Human Comparisons using Alignment-Importance Heatmaps,Nhut Truong; Dario Pesenti; Uri Hasson,,,realign2024.txt
+1,2024,paper,Can Generative Multimodal Models Count to Ten?,Sunayana Rane; Alexander Ku; Jason Baldridge; Ian Tenney; Thomas L. Griffiths; Been Kim,,,realign2024.txt
+1,2024,paper,Harmony in Diversity: Merging Neural Networks with Canonical Correlation Analysis,Stefan Horoi; Albert M Orozco Camacho; Eugene Belilovsky; Guy Wolf,,,realign2024.txt
+1,2024,paper,Brain-inspired $L_p$-Convolution benefits large kernels and aligns better with visual cortex,Jea Kwon; Kyungwoo Song; C. Lee,,,realign2024.txt
+1,2024,paper,Can Foundation Models Smell Like Humans?,Farzaneh Taleb; Miguel Vasco; Nona Rajabi; Mårten Björkman; Danica Kragic,,,realign2024.txt
+1,2024,paper,Unveiling the Dynamics of Transfer Learning Representations,Thomas Goerttler; Klaus Obermayer,,,realign2024.txt
+1,2024,paper,An Analysis of Human Alignment of Latent Diffusion Models,Lorenz Linhardt; Marco Morik; Sidney Bender; Naima Elosegui Borras,,,realign2024.txt
+1,2024,paper,"The impact of task structure, representational geometry, and learning mechanism on compositional generalization",Samuel Lippl; Kimberly Stachenfeld,,,realign2024.txt
+1,2024,paper,Learning to Abstract Visuomotor Mappings using Meta-Reinforcement Learning,Carlos Velazquez-Vargas; Isaac Christian; Jordan Taylor; Sreejan Kumar,,,realign2024.txt
+1,2024,paper,Self-supervised learning facilitates neural representation structures that can be unsupervisedly aligned to human behaviors,Soh Takahashi; Masaru Sasaki; Ken Takeda; Masafumi Oizumi,,,realign2024.txt
+1,2024,paper,Context-Sensitive Semantic Reasoning in Large Language Models,Tyler Giallanza; Declan Campbell,,,realign2024.txt
+1,2024,paper,Measuring Mechanistic Interpretability at Scale Without Humans,Roland Zimmermann; David Klindt; Wieland Brendel,,,realign2024.txt
+1,2024,paper,Inter-animal transforms as a guide to model-brain comparison,Imran Thobani; Javier Sagastuy-Brena; Aran Nayebi; Rosa Cao; Daniel L Yamins,,,realign2024.txt
+1,2024,paper,Less is More: Discovering Concise Network Explanations,Neehar Kondapaneni; Markus Marks; Oisin Mac Aodha; Pietro Perona,,,realign2024.txt
+1,2024,paper,Removing High Frequency Information Improves DNN Behavioral Alignment,Max Wolff; Evgenia Rusak; Wieland Brendel,,,realign2024.txt
+1,2024,paper,Disentangling Recurrent Neural Dynamics with Stochastic Representational Geometry,David Lipshutz; Amin Nejatbakhsh; Alex Williams,,,realign2024.txt
+1,2024,paper,Human and Deep Neural Network Alignment in Navigational Affordance Perception,Clemens Bartnik; Iris Groen,,,realign2024.txt
+1,2024,paper,Beyond Sight: Probing Alignment Between Image Models and Blind V1,Galen Pogoncheff; Jacob Granley; Alfonso Rodil; Leili Soo; Lily Turkstra; Lucas Nadolskis; Arantxa Saez; Cristina Sanchez; Eduardo Fernandez; Michael Beyeler,,,realign2024.txt
+1,2024,paper,The role of shared labels and experiences in representational alignment,Kushin Mukherjee; Siddharth Suresh; Xizheng Yu; Gary Lupyan,,,realign2024.txt
+1,2024,paper,Correcting Biased Centered Kernel Alignment Measures in Biological and Artificial Neural Networks,Alex Murphy; Joel Zylberberg; Alona Fyshe,,,realign2024.txt
+1,2024,paper,Humans diverge from language models when predicting spoken language,Thomas Botch; Emily Finn,,,realign2024.txt
+1,2024,paper,Simplicity in Complexity,Surabhi S Nath; Kevin Shen; Aenne Brielmann; Peter Dayan,,,realign2024.txt
+1,2024,paper,Texture bias in primate ventral visual cortex,Akshay Jagadeesh; Margaret Livingstone,,,realign2024.txt
+1,2024,paper,Differentiable Optimization of Similarity Scores Between Models and Brains,Nathan Cloos; Markus Siegel; Scott Brincat; Earl Miller; Christopher Cueva,,,realign2024.txt
+1,2024,paper,ReAlnet: Achieving More Human Brain-Like Vision via Human Neural Representational Alignment,Zitong Lu; Yile Wang; Julie D. Golomb,,,realign2024.txt
+1,2024,paper,What Causes Polysemanticity? An Alternative Origin Story of Mixed Selectivity from Incidental Causes,Victor Lecomte; Kushal Thaman; Rylan Schaeffer; Naomi Bashkansky; Trevor Chow; Sanmi Koyejo,,,realign2024.txt
+1,2024,paper,The benefits of Incorporating Shape Priors in Contrastive Learning,Junru Zhao; Tianqin Li; Tai Lee,,,realign2024.txt
+1,2024,paper,On convex decision regions in deep network representations,Lenka Tetkova; Thea Brüsch; Teresa Scheidt; Fabian Mager; Rasmus Aagaard; Jonathan Foldager; Tommy Sonne Alstrøm; Lars Kai Hansen,,,realign2024.txt
+1,2024,paper,Symbolic Variables in Distributed Networks that Count,Satchel Grant; Zhengxuan Wu; James McClelland; Noah Goodman,,,realign2024.txt
+1,2024,paper,A case for sparse positive alignment of neural systems,Jacob Prince; Colin Conwell; George Alvarez; Talia Konkle,,,realign2024.txt
+1,2024,paper,Modality-Agnostic fMRI Decoding of Vision and Language,Mitja Nikolaus; Milad Mozafari; Nicholas Asher; Leila Reddy; Rufin VanRullen,,,realign2024.txt
+1,2024,paper,Improving Intervention Efficacy via Concept Realignment in Concept Bottleneck Models,Nishad Singhi; Karsten Roth; Jae Myung Kim; Zeynep Akata,,,realign2024.txt
+1,2024,paper,The Curious Case of Representational Alignment: Unravelling Visio-Linguistic Tasks in Emergent Communication,Tom Kouwenhoven; Max Peeperkorn; Bram Van Dijk; Stephan Raaijmakers; Tessa Verhoef,,,realign2024.txt
+1,2024,paper,Biased Causal Strength Judgments in Humans and Large Language Models,Anita Keshmirian; Moritz Willig; Babak Hemmatian; Ulrike Hahn; Kristian Kersting; Tobias Gerstenberg,,,realign2024.txt
+1,2024,paper,"Is my ""red"" your ""red""?: Unsupervised alignment of qualia structures via optimal transport",Genji Kawakita; Ariel Zeleznikow-Johnston; Ken Takeda; Naotsugu Tsuchiya; Masafumi Oizumi,,,realign2024.txt
+1,2024,paper,Topoformer: brain-like topographic organization in Transformer language models through spatial querying and reweighting,Taha Binhuraib; Greta Tuckute; Nicholas M. Blauch,,,realign2024.txt
+1,2024,paper,Lessons learned in the study of representational alignment in physical reasoning,Felix Jedidja Binder; Rahul Venkatesh; Daniel L Yamins; Judith Fan,,,realign2024.txt
+1,2024,session,Talks and panels,,,,realign2024.txt
+1,2024,talk,Confronting the challenges of comparing human and machine cognition,Simon Kornblith,Talks and panels,,realign2024.txt
+1,2024,talk,Spectral theory of neural prediction and alignment,SueYeon Chung,Talks and panels,,realign2024.txt
+1,2024,talk,Aligning to learn,Bradley Love,Talks and panels,,realign2024.txt
+1,2024,talk,Improving neural network representations by aligning with human knowledge,Andrew Lampinen,Talks and panels,,realign2024.txt
+1,2024,talk,Language modeling beyond language modeling,Mariya Toneva,Talks and panels,,realign2024.txt
+1,2024,session,Organizers,,,,realign2024.txt
+1,2024,talk,Organizing committee,Erin Grant (organizer); Ilia Sucholutsky (organizer); Jascha Achterberg (organizer); Katherine Hermann (organizer); Lukas Muttenthaler (organizer),Organizers,,realign2024.txt
+2,2025,paper,Hackathon Tutorial,Siddharth Suresh; Brian Cheung,,,realign2025.txt
+2,2025,paper,Traveling Waves Integrate Spatial Information Into Spectral Representations,Mozes Jacobs; Roberto Budzinski; Lyle Muller; Demba Ba; T. Anderson Keller,,,realign2025.txt
+2,2025,paper,Understanding task representations in neural networks via Bayesian ablation,Andrew Nam; Declan Campbell; Thomas L. Griffiths; Jonathan Cohen; Sarah-Jane Leslie,,,realign2025.txt
+2,2025,paper,Brain-like slot representation for sequence working memory in recurrent neural networks,Mingye Wang; Stefano Fusi; Kimberly Stachenfeld,,,realign2025.txt
+2,2025,paper,"Cat, Rat, Meow: On the Alignment of Language Model and Human Term-Similarity Judgments",Lorenz Linhardt; Tom Neuhäuser; Lenka Tetkova; Oliver Eberle,,,realign2025.txt
+2,2025,paper,Aligning LLMs with Domain Invariant Reward Models,David Wu; Sanjiban Choudhury,,,realign2025.txt
+2,2025,paper,Model alignment using inter-modal bridges,Ali Gholamzadeh; Noor Sajid,,,realign2025.txt
+2,2025,paper,Unsupervised Neuronal Matching with Spontaneous Neuronal Activity,Shunsuke Kamiya; Taiga Mitamura; Muneki Ikeda; Masafumi Oizumi,,,realign2025.txt
+2,2025,paper,Beyond Adversarial Robustness: Breaking the Robustness-Alignment Trade-off in Object Recognition,Pinyuan Feng; Drew Linsley; Thibaut Boissin; Alekh Ashok; Thomas Fel; Stephanie Olaiya; Thomas Serre,,,realign2025.txt
+2,2025,paper,Investigating the Role of Representation Switching Costs in Goal Persistence Bias,Gaia Molinaro; Aly Lidayan; Anne Collins,,,realign2025.txt
+2,2025,paper,The Effect of Representational Compression on Flexibility Across Learning in Humans and Artificial Neural Networks,Mia Whitefield; Christopher Summerfield,,,realign2025.txt
+2,2025,paper,Conjuring Semantic Similarity,Tian Yu Liu; Stefano Soatto,,,realign2025.txt
+2,2025,paper,Modularity is the Bedrock of Natural and Artificial Intelligence,Alessandro Salatiello,,,realign2025.txt
+2,2025,paper,Augmenting X-ray Astronomical Representations with Scientific Knowledge through Contrastive Learning,Rafael Martinez-Galarza; Nicolò Oreste Pinciroli Vago; Shivam Raval; Carolina Cuesta-Lazaro; Melanie Weber; David Alvarez-Melis; Alberto Accomazzi; Cecilia Garraffo; Joshua Knutson; Ryan Thill; Christopher Green; Imantha Ahangama,,,realign2025.txt
+2,2025,paper,Exploring Geometric Representational Alignment through Ollivier Ricci curvature and Ricci Flow,Nahid Torbati; Michael Gaebler; Simon M. Hofmann; Nico Scherf,,,realign2025.txt
+2,2025,paper,Kernel Alignment using Manifold Approximation,Mohammad Tariqul Islam; Du Liu; Deblina Sarkar,,,realign2025.txt
+2,2025,paper,AlignVLM: Bridging Vision and Language Latent Spaces for Multimodal Understanding,Ahmed Masry; Juan A. Rodriguez; Tianyu Zhang; Suyuchen Wang; Chao Wang; Aarash Feizi; Akshay Suresh; Abhay Puri; Xiangru Jian; Pierre-André Noël; Sathwik Tejaswi Madhusudhan; Marco Pedersoli; Bang Liu; Nicolas Chapados; Yoshua Bengio; Enamul Hoque; Christopher Pal; Issam Laradji; David Vazquez; Perouz Taslakian; Spandana Gella; Sai Rajeswar,,,realign2025.txt
+2,2025,paper,"Complexity in Complexity: Understanding Visual Complexity Through Structure, Color, and Surprise",Karahan Sarıtaş; Peter Dayan; Kevin Shen; Surabhi S Nath,,,realign2025.txt
+2,2025,paper,Partial Alignment of Representations via Interventional Consistency,Felix Leeb; Satoshi Hayakawa; Yuhta Takida; Yuki Mitsufuji,,,realign2025.txt
+2,2025,paper,The Spotlight Resonance Method: Resolving The Alignment of Embedded Activations,George Bird,,,realign2025.txt
+2,2025,paper,Contrastive Representations for Combinatorial Reasoning,Alicja Ziarko; Michał Bortkiewicz; Michał Zawalski; Benjamin Eysenbach; Piotr Miłoś,,,realign2025.txt
+2,2025,paper,Place Field Representation Learning During Policy Learning,M Ganesh Kumar; Blake Bordelon; Jacob Zavatone-Veth; Cengiz Pehlevan,,,realign2025.txt
+2,2025,paper,Beyond Scalars: Concept-Based Alignment Analysis in Vision Transformers,Johanna Vielhaben; Dilyara Bareeva; Jim Berend; Wojciech Samek; Nils Strodthoff,,,realign2025.txt
+2,2025,paper,Representation-alignment in Theory-of-Mind tasks across Language Models and Agents,Rohini Das; Krissh Bhargava; Krishna Shinde; Rajarshi Das,,,realign2025.txt
+2,2025,paper,Model Connectomes: A Generational Approach to Data-Efficient Language Models,Klemen Kotar; Greta Tuckute,,,realign2025.txt
+2,2025,paper,Linking Neural Representations To Adaptive Behavior With Cognitive Modeling,Christina Maher; Salman Qasim; Lizbeth Martinez; Angela Radulescu; Ignacio Saez,,,realign2025.txt
+2,2025,paper,Computer Graphics from a Neuroscientist's perspective,Shreya Kapoor; Bernhard Egger,,,realign2025.txt
+2,2025,paper,Cognitive Neural Architecture Search Reveals Hierarchical Entailment,Lukas Kuhn; Sari Sadiya; Gemma Roig,,,realign2025.txt
+2,2025,paper,Dual-Pathway Neural Networks: Harnessing Scene and Object Pathways for Enhanced Visual Understanding,Fahad Sarfraz; Bahram Zonooz; Elahe Arani,,,realign2025.txt
+2,2025,paper,Representational alignment of glomeruli activation in murine olfactory bulb,Vivek Agarwal; Julia Manasson; Mario Garrido-Czacki; Ilia Sucholutsky,,,realign2025.txt
+2,2025,paper,Shared Global and Local Geometry of Language Model Embeddings,Andrew Lee; Fernanda Viégas; Martin Wattenberg,,,realign2025.txt
+2,2025,paper,Understanding the Emergence of Multimodal Representation Alignment,Megan Tjandrasuwita; Chanakya Ekbote; Liu Ziyin; Paul Pu Liang,,,realign2025.txt
+2,2025,paper,Cross-Modal Alignment Regularization: Enhancing Language Models with Vision Model Representations,Yulu Gan; Phillip Isola,,,realign2025.txt
+2,2025,paper,Revisiting the Relation Between Robustness and Universality,Max Klabunde; Laura Caspari; Florian Lemmerich,,,realign2025.txt
+2,2025,paper,The in-context inductive biases of vision-language models differ across modalities,Kelsey Allen; Ishita Dasgupta; Eliza Kosoy; Andrew Lampinen,,,realign2025.txt
+2,2025,paper,Do Large Language Models Perceive Orderly Number Concepts as Humans?,Xuanjie Liu; Cong Zeng; Shengkun Tang; Ziyu Wang; Zhiqiang Xu; Gus Xia,,,realign2025.txt
+2,2025,paper,Generalizing from SIMPLE to HARD Visual Reasoning: Can We Mitigate Modality Imbalance in VLMs?,Simon Park; Abhishek Panigrahi; Yun Cheng; Dingli Yu; Anirudh Goyal; Sanjeev Arora,,,realign2025.txt
+2,2025,session,Talks and panels,,,,realign2025.txt
+2,2025,talk,What Representational Similarity Measures Imply about Decodable Information,Alex Williams,Talks and panels,,realign2025.txt
+2,2025,talk,Representations with a Purpose: Grounding Alignment in Use-Driven Questions,Martin Schrimpf,Talks and panels,,realign2025.txt
+2,2025,talk,Good token representation improves the creativity of generative models,Dianbo Liu,Talks and panels,,realign2025.txt
+2,2025,talk,Representational alignment between DNNs and the brain: Going beyond objects,Iris Groen,Talks and panels,,realign2025.txt
+2,2025,talk,Model Alignment Search,Satchel Grant,Talks and panels,,realign2025.txt
+2,2025,panel,Panel Discussion,Martin Schrimpf; Noah Goodman; Janet Wiles; Alex Williams; Dianbo Liu; Iris Groen,Talks and panels,,realign2025.txt
+2,2025,session,Organizers,,,,realign2025.txt
+2,2025,talk,Organizing committee,Brian Cheung (organizer); Dota Tianai Dong (organizer); Erin Grant (organizer); Ilia Sucholutsky (organizer); Lukas Muttenthaler (organizer); Siddharth Suresh (organizer),Organizers,,realign2025.txt
+3,2026,paper,Maximally Disagreeing Images: CKA-Weighted Multi-Scale Divergence for Red Team Stimulus Selection,Dhia naouali,,,realign2026.txt
+3,2026,paper,SSDE for Divergence Selection,Pravish Sainath,,,realign2026.txt
+3,2026,paper,Maximizing Alignment via the Densest $k$-Subgraph,Nathan Roll; Dillon Silzer,,,realign2026.txt
+3,2026,paper,Maximizing Representational Divergence via Semantic Restriction,Nathan Roll,,,realign2026.txt
+3,2026,paper,Architecture-Homogeneous Model Selection for Representational Alignment,Varun Kotte,,,realign2026.txt
+3,2026,paper,HOW WELL CAN A LARGE LANGUAGE MODEL INFER THE VALUE REPRESENTATIONS EXPRESSED BY ANOTHER INSTANCE OF THE SAME MODEL?,Maryam Ghorbansabagh; Amir-Hossein Karimi; Igor Grossmann,,,realign2026.txt
+3,2026,paper,Training Large Language Models for Self-Explanation Faithfulness,Yeoktatt Cheah; Maria Perez-Ortiz; Noah Y Siegel; Oana-Maria Camburu,,,realign2026.txt
+3,2026,paper,Emotion is Not Just a Label: Latent Emotional Factors in LLM Processing,Benjamin Reichman; Adar Avsian; Larry Heck,,,realign2026.txt
+3,2026,paper,On the Identifiability of Steering Vectors in Large Language Models,Sohan Venkatesh; Ashish Kurapath,,,realign2026.txt
+3,2026,paper,RT-TopKSAE: Improving Top-k Sparse Autoencoders with the Rotation Trick,Sulayman Yusuf; Saksham Nirvan; Aishwarya Balwani,,,realign2026.txt
+3,2026,paper,Nature vs. Nurture: Limits of Representation Universality Reveal Architectural and Training Differences in Image Models,Fredo Guan; Shreyan Banerjee; Aditya Bajoria; Akarsh Shetty; Cole Blondin,,,realign2026.txt
+3,2026,paper,Constructive Circuit Amplification: Improving Math Reasoning in LLMs via Targeted Sub-Network Updates,Nikhil Prakash; Donghao Ren; Dominik Moritz; Yannick Assogba,,,realign2026.txt
+3,2026,paper,Semantic Containment as a Fundamental Property of Emergent Misalignment,Rohan Saxena,,,realign2026.txt
+3,2026,paper,Probing and Steering Chain-of-Thought Unfaithfulness in Language Models,Giovanni Occhipinti; Alessandro Abate; Nandi Schoots,,,realign2026.txt
+3,2026,paper,Does human-alignment benefit interpretability?,Julien Colin; Nuria Oliver; Thomas Serre,,,realign2026.txt
+3,2026,paper,Enhancing Deep Neural Network Reliability with Refinement and Calibration,Ramya Hebbalaguppe; Ajay Shastry; Soumya Suvra Ghosal; Chetan Arora,,,realign2026.txt
+3,2026,paper,LatentLens: Revealing Highly Interpretable Visual Tokens in LLMs,Benno Krojer; Shravan Nayak; Oscar Mañas; Vaibhav Adlakha; Desmond Elliott; Siva Reddy; Marius Mosbach,,,realign2026.txt
+3,2026,paper,Back to the Feature: Toward a Feature-Centric Account of Brain–LM Alignment,Timna Kleinman; Ariel Goldstein,,,realign2026.txt
+3,2026,paper,Self-supervised EEG pretraining amplifies individual differences in neural representations,Laurine Marty; Michael Pereira; Guillaume Bellec; Joao Barbosa,,,realign2026.txt
+3,2026,paper,Do Large Language Models Encode Instruction Overwrites?,You-Chen Lin; Fu-Chieh Chang; Pei-Yuan Wu,,,realign2026.txt
+3,2026,paper,WHAT TO SHOW AND HOW TO SHOW: STRUCTURED FAILURE-GUIDED SUPERVISION FOR T2I ALIGNMENT,Pulkit Bansal; Vivek Srivastava; Shirish Karande,,,realign2026.txt
+3,2026,paper,The Preference is in the Details: Text-to-Image Preference Alignment with Fine-grained Visual Cues,Pulkit Bansal; Vivek Srivastava; Shirish Karande,,,realign2026.txt
+3,2026,paper,Canonicalizing Multimodal Contrastive Representation Learning,Sharut Gupta; Sanyam Kansal; Stefanie Jegelka; Phillip Isola; Vikas Garg,,,realign2026.txt
+3,2026,paper,From Interaction to Abstraction: Behavior and Neuroimaging Evidence That Reasoning Models Learn Games Like Humans,Botos Csaba; Sreejan Kumar; Austin Andrews; Rui Ponte Costa; Marcelo G Mattar; Momchil Tomov,,,realign2026.txt
+3,2026,paper,Atlas-Alignment: Making Interpretability Transferable Across Language Models,Bruno Puri; Jim Berend; Sebastian Lapuschkin; Wojciech Samek,,,realign2026.txt
+3,2026,paper,Don’t Forget the Context: A Multitask Transformer for Intracortical Speech Decoding,Michał Olak; Tommaso Boccato; Matteo Ferrante,,,realign2026.txt
+3,2026,paper,Cross-subject decoding of human neural data for speech Brain Computer Interfaces,Tommaso Boccato; Michał Olak; Matteo Ferrante,,,realign2026.txt
+3,2026,paper,Optimizing Language Models for Crosslingual Knowledge Consistency,Tianyu Liu; Jirui Qi; Mrinmaya Sachan; Ryan Cotterell; Raquel Fernández; Arianna Bisazza,,,realign2026.txt
+3,2026,paper,OrtSAE: Orthogonal Sparse Autoencoders Uncover Atomic Features,Anton Korznikov; Andrey Galichin; Alexey Dontsov; Oleg Rogov; Ivan Oseledets; Elena Tutubalina,,,realign2026.txt
+3,2026,paper,Weight Space Detection of Backdoors in LoRA Adapters,David Merenciano; Ekaterina Vasiagina; Raghav Dixit; Kevin Zhu; Ruizhe Li; Maheep Chaudhary,,,realign2026.txt
+3,2026,paper,Aligning Visual Structural Compositionality in Humans & Vision-Language Models,Helena Balabin; Lauren DeLong; Rohan Saha; Rik Vandenberghe; Marie-Francine Moens; Alona Fyshe,,,realign2026.txt
+3,2026,paper,THE ILLUSION OF LATENT GENERALIZATION: BI- DIRECTIONALITY AND THE REVERSAL CURSE,Julian Coda-Forno; Jane Wang; Arslan Chaudhry,,,realign2026.txt
+3,2026,paper,Characterizing Mechanistic Uniqueness and Identifiability Through Circuit Analysis,Ali Sahi; Imran Kutianawala; Medhansh Beeram; Siwoo Song; Aryan Shrivastava,,,realign2026.txt
+3,2026,paper,Aligning Sentence Embeddings to Human Concepts via Sparse Autoencoders,Wonseok Shin; Songkuk Kim,,,realign2026.txt
+3,2026,paper,From Leads to Latents: Attention-Driven Masked Autoencoder for ECG Time Series,Moritz Vandenhirtz; Samuel Campillo; Simon Böhi; Sonia Laguna; Irene Cannistraci; Andrea Agostini; Ece Ozkan; Thomas Sutter; Julia E Vogt,,,realign2026.txt
+3,2026,paper,Context Sensitivity Improves Human-Machine Visual Alignment,Frieda Born; Tom Neuhäuser; Lukas Muttenthaler; Brett Roads; Bernhard Spitzer; Andrew Lampinen; Matt Jones; Klaus R Muller; Michael Mozer,,,realign2026.txt
+3,2026,paper,Do Monolingual Language Models Learn Cross-Lingual Universal Conceptual Representations?,Suchir Salhan; Ej Zhou; Paula Buttery,,,realign2026.txt
+3,2026,paper,Bridging Perceptual and Analytic Dynamics via Function Alignment,Yuxuan Wu; Gus Xia,,,realign2026.txt
+3,2026,paper,"Evolution of CLIP representations: Texture Bias, Human Alignment and Noise Robustness",Pablo Hernández-Cámara; Jose Jaén-Lorites; Alex Gomez-Villa; Jorge Vila Tomás; Valero Laparra; Jesus Malo,,,realign2026.txt
+3,2026,paper,Task Representational Dynamics For Compositional Generalization During Context-Dependent Cognitive Tasks,Lakshman Chakrav Nallan Chakravarthula; Michael Cole; Takuya Ito,,,realign2026.txt
+3,2026,paper,IBMA: Information Bottleneck-Based Multimodal Alignment,Yancheng Wang; Zeyu Dong; Dongfang Sun; Alvin Silva; Teresa Wu; Yingzhen Yang,,,realign2026.txt
+3,2026,paper,Sparks of Rationality: Do Reasoning LLMs Align with Human Judgment and Choice?,Ala N. Tak; Mohammadamin Banayeeanzade; Anahita Bolourani; Fatemeh Bahrani; Ashutosh Chaubey; Sai Karimireddy; Norbert Schwarz; Jonathan Gratch,,,realign2026.txt
+3,2026,paper,Safe Downstream Adaptation of LLMs via Refusal-Orthogonal Gated Editing,Nayeema Nonta; Sirisha Rambhatla,,,realign2026.txt
+3,2026,paper,TADA! Tuning Audio Diffusion Models through Activation Steering,Łukasz Staniszewski; Katarzyna Zaleska; Mateusz Modrzejewski; Kamil Deja,,,realign2026.txt
+3,2026,paper,Steered LLM Activations are Non-Surjective,Aayush Mishra; Daniel Khashabi; Anqi Liu,,,realign2026.txt
+3,2026,paper,Steer2Adapt: Dynamically Composing Steering Vectors Elicits Efficient Adaptation of LLMs,Pengrui Han; Xueqiang Xu; Keyang Xuan; Peiyang Song; Siru Ouyang; Runchu Tian; Yuqing Jiang; Cheng Qian; Pengcheng Jiang; Jiashuo Sun; Junxia Cui; Ming Zhong; Ge Liu; Jiawei Han; Jiaxuan You,,,realign2026.txt
+3,2026,paper,Does Downstream Fine-Tuning Undo Embedded Activation Steering?,Philipp E. Glass; Allan Tucker; Yongmin Li; Alina Miron,,,realign2026.txt
+3,2026,paper,Seeing the imagined: a latent functional alignment in visual imagery decoding from fMRI data,Fabrizio Spera; Tommaso Boccato; Michał Olak; Sara Cammarota; Matteo Ciferri; Michelangelo Tronti; Nicola Toschi; Matteo Ferrante,,,realign2026.txt
+3,2026,paper,Aligning Human and Mouse EEG representations of Sleep Stages with a Quadruplet Split Latent Permutation Auto-Encoder,Javier Ciudad; Anders Nørskov; Alexander Zahid; Birgitte Kornum; Morten Mørup,,,realign2026.txt
+3,2026,paper,Steering at the Source: Style Modulation Heads for Robust Persona Control,Yoshihiro Izawa; Gouki Minegishi; Koshi Eguchi; Sosuke Hosokawa; Kenjiro Taura,,,realign2026.txt
+3,2026,paper,"Polysemantic Experts, Monosemantic Paths: Routing as Control in MoEs",Charles Ye; Bo Yuan; Lee Sharkey,,,realign2026.txt
+3,2026,paper,Aligning Mass Spectra with Molecular Structure for Fast Computational Olfaction,Ziqi Zhang; Eunyeong Jin; Miguel Vasco; Farzaneh Taleb; Nona Rajabi; Alexandra Gutmann; Jonathan Williams; Antônio Ribeiro; Danica Kragic,,,realign2026.txt
+3,2026,paper,CorrSteer: Generation-Time LLM Steering via Correlated Sparse Autoencoder Features,Seonglae Cho; Zekun Wu; Adriano Koshiyama,,,realign2026.txt
+3,2026,paper,Verbalizing LLMs' Assumptions to Reduce Sycophancy,Myra Cheng; Sunny Yu; Lujain Ibrahim; Diyi Yang; Dan Jurafsky,,,realign2026.txt
+3,2026,paper,Automated Concept Discovery for LLM-as-a-Judge Preference Analysis,James Wedgwood; Chhavi Yadav; Virginia Smith,,,realign2026.txt
+3,2026,paper,Value-Based Pre-Training with Downstream Feedback,Shuqi Ke; Giulia Fanti,,,realign2026.txt
+3,2026,paper,Information-Theoretic Unsupervised Embedding Quality Evaluation,Mikhail Kuznetsov; Ivan Butakov; Marina Munkhoeva; Alexey Frolov; Ivan Oseledets,,,realign2026.txt
+3,2026,paper,Hair-Trigger Alignment: Black-Box Evaluation Cannot Guarantee Post-Update Alignment,Yavuz Faruk Bakman; Duygu Nur Yaldiz; Salman Avestimehr; Sai Karimireddy,,,realign2026.txt
+3,2026,paper,"Modulating Cross-Modal Convergence with Single-Stimulus, Intra-Modal Dispersion",Eghbal Hosseini; Brian Cheung; Evelina Fedorenko; Alex Williams,,,realign2026.txt
+3,2026,paper,Multi-Way Representation Alignment,Akshit Achara; Tatiana Gaintseva; Matéo Mahaut; Pritish Chakraborty; Viktor Johansson; Melih Barsbey; Emanuele Rodolà; Donato Crisostomi,,,realign2026.txt
+3,2026,paper,Using What You Know: Understanding the Role of Supervised Learning in Using Semantic Knowledge,Zach Studdiford; Gary Lupyan,,,realign2026.txt
+3,2026,paper,Emergent Structured Representations Support Flexible In-Context Inference in Large Language Models,Ningyu Xu; Qi Zhang; Xipeng Qiu; Xuanjing Huang,,,realign2026.txt
+3,2026,paper,Accelerating Adversarial Suffix Optimization via Continuous Relaxation and Activation-Guided Objectives,Ege Çakar; Hannah Guan; Kayden Kehe,,,realign2026.txt
+3,2026,paper,Mapping Whisper Representations to Human ECoG Responses with Interpretable Time-Resolved Neural Encoding,Matteo Ciferri; Tommaso Boccato; Michał Olak; Matteo Ferrante; Nicola Toschi,,,realign2026.txt
+3,2026,paper,Preventing Representation Collapse in Latent Prediction via Context-Conditional Alignment under Missing Modalities,Jungwon Choi; Juho Lee,,,realign2026.txt
+3,2026,paper,"Align Representations, Not Points: Efficient Rigid Invariant Transport Distance",Zakk Heile; Peilin He; Jayson Tran; Ruiling Wang; Shrikant Chand,,,realign2026.txt
+3,2026,paper,How Data Augmentation Shapes Neural Representations,Tianxiao He; Alex Williams; Sarah Harvey,,,realign2026.txt
+3,2026,paper,DSPA: Dynamic SAE Steering for Data-Efficient Preference Alignment,James Wedgwood; Aashiq Muhamed; Mona Diab; Virginia Smith,,,realign2026.txt
+3,2026,paper,MEG-XL: Data-Efficient Brain-to-Text via Long-Context Pre-Training,Dulhan Jayalath; Oiwi Parker Jones,,,realign2026.txt
+3,2026,paper,Representational Space Alignment for Vision-Language Models,Tian Yun; Tarun Kalluri; Xuefei Cao; Dat Huynh; Jiacheng Zhu; Bor-Chun Chen; Yifan Wu; Yuhao Wang; Ning Zhang; Miao Liu; Hengduo Li,,,realign2026.txt
+3,2026,paper,Vision-Language Models Fail to Generalize Across Modalities,Yonatan Gideoni; Yoav Gelberg; Tim G. J. Rudner; Yarin Gal,,,realign2026.txt
+3,2026,paper,Modeling the language cortex with form-independent and enriched representations of sentence meaning reveals remarkable semantic abstractness,Shreya Saha; Shurui Li; Greta Tuckute; Yuanning Li; Ru-Yuan Zhang; Leila Wehbe; Evelina Fedorenko; Meenakshi Khosla,,,realign2026.txt
+3,2026,paper,Depth-Wise Activation Steering for Honest Language Models,Marysia Winkels; Gracjan Góral; Steven Basart,,,realign2026.txt
+3,2026,session,Talks and panels,,,,realign2026.txt
+3,2026,talk,Traces of Meaning and Binding in LLMs,David Bau,Talks and panels,,realign2026.txt
+3,2026,talk,Toward Verifiably Steerable Language Models,Valentina Pyatkin,Talks and panels,,realign2026.txt
+3,2026,talk,Robusto-2: Benchmarking Humans and VLMs for Autonomous Driving in Lima & NYC,Arturo Deza,Talks and panels,,realign2026.txt
+3,2026,talk,Cognitive inspirations for Large Language Models,Alona Fyshe,Talks and panels,,realign2026.txt
+3,2026,talk,Dogs aren’t Cars: The Dangers of Poor Objectives for Representational Alignment,Nathan Roll,Talks and panels,,realign2026.txt
+3,2026,talk,"Alignment is the solution, not the problem: A developmental mechanism for collective intelligence",Danielle Perszyk,Talks and panels,,realign2026.txt
+3,2026,session,Organizers,,,,realign2026.txt
+3,2026,talk,Organizing committee,Badr AlKhamissi (organizer); Brian Cheung (organizer); Dota Tianai Dong (organizer); Stephanie Fu (organizer); Erin Grant (organizer); Kushin Mukherjee (organizer); Ilia Sucholutsky (organizer); Siddharth Suresh (organizer),Organizers,,realign2026.txt

@@ -1,0 +1,56 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Three morning spotlight talks,Charlie Hou; Pan Li; Alisia Lupidi,,,syndataaccess2025.txt
+1,2025,paper,Three afternoon spotlight talks,Shripad Gade; Haolin Wang; Giulia DeSalvo,,,syndataaccess2025.txt
+1,2025,paper,Source2Synth: Synthetic Data Generation and Curation Grounded in Real Data Sources,Alisia Lupidi; Carlos Gemmell; Nicola Cancedda; Jane Dwivedi-Yu; Jason E Weston; Jakob Foerster; Roberta Raileanu; Maria Lomeli,,,syndataaccess2025.txt
+1,2025,paper,Can LLMs Replace Economic Choice Prediction Labs? The Case of Language-based Persuasion Games,Eilam Shapira; Omer Madmon; Roi Reichart; Moshe Tennenholtz,,,syndataaccess2025.txt
+1,2025,paper,Human-like compositional learning of visually-grounded concepts using synthetic data,Zijun Lin; M Ganesh Kumar; Cheston Tan,,,syndataaccess2025.txt
+1,2025,paper,TIMER: Temporal Instruction Modeling and Evaluation for Longitudinal Clinical Records,Hejie Cui; Alyssa Unell; Bowen Chen; Jason Fries; Emily Alsentzer; Sanmi Koyejo; Nigam Shah,,,syndataaccess2025.txt
+1,2025,paper,Did You Hear That? Introducing AADG: A Framework for Generating Benchmark Data in Audio Anomaly Detection,Ksheeraja Raghavan; Samiran Gode; Ankit Parag Shah; Surabhi Raghavan; Wolfram Burgard; Bhiksha Raj; Rita Singh,,,syndataaccess2025.txt
+1,2025,paper,Grounding QA Generation in Knowledge Graphs and Literature: A Scalable LLM Framework for Scientific Discovery,Marc Boubnovski Martell; Kaspar Märtens; Lawrence Phillips; Daniel Keitley; Maria Dermit; Julien Fauqueur,,,syndataaccess2025.txt
+1,2025,paper,Compositional World Knowledge leads to High Utility Synthetic data,Sachit Gaudi; Gautam Sreekumar; Vishnu Boddeti,,,syndataaccess2025.txt
+1,2025,paper,Is API Access to LLMs Useful for Generating Private Synthetic Tabular Data?,Marika Swanberg; Ryan McKenna; Edo Roth; Albert Cheu; Peter Kairouz,,,syndataaccess2025.txt
+1,2025,paper,DIET-PATE: Knowledge Transfer in PATE without Public Data,Michel Meintz; Adam Dziedzic; Franziska Boenisch,,,syndataaccess2025.txt
+1,2025,paper,Accelerating Differentially Private Federated Learning via Adaptive Extrapolation,Shokichi Takakura; Seng Pei Liew; Satoshi Hasegawa,,,syndataaccess2025.txt
+1,2025,paper,[Tiny] Synthetic-based retrieval of patient medical data,Rinat Mullahmetov; Ilya Pershin,,,syndataaccess2025.txt
+1,2025,paper,SyntheRela: A Benchmark For Synthetic Relational Database Generation,Martin Jurkovic; Valter Hudovernik; Erik Štrumbelj,,,syndataaccess2025.txt
+1,2025,paper,Orchestrating Synthetic Data with Reasoning,Tim R. Davidson; Hamza Harkous; Benoit Seguin; Enrico Bacis; Cesar Ilharco,,,syndataaccess2025.txt
+1,2025,paper,Breaking Focus: Contextual Distraction Curse in Large Language Models,Yanbo Wang; Zixiang Xu; Yue Huang; Chujie Gao; Siyuan Wu; Jiayi Ye; Xiuying Chen; Pin-Yu Chen; Xiangliang Zhang,,,syndataaccess2025.txt
+1,2025,paper,LayerDAG: A Layerwise Autoregressive Diffusion Model for Directed Acyclic Graph Generation,Mufei Li; Viraj Shitole; Eli Chien; Changhai Man; Zhaodong Wang; Srinivas; Ying Zhang; Tushar Krishna; Pan Li,,,syndataaccess2025.txt
+1,2025,paper,AN OPTIMAL CRITERION FOR STEERING DATA DISTRIBUTIONS TO ACHIEVE EXACT FAIRNESS,Mohit Sharma; Amit Jayant Deshpande; Chiranjib Bhattacharyya; Rajiv Ratn Shah,,,syndataaccess2025.txt
+1,2025,paper,Deconstructing Bias: A Multifaceted Framework for Diagnosing Cultural and Compositional Inequities in Text-to-Image Generative Models,Muna Said; Aarib Zaidi; Rabia Usman; Sonia Okon; Praneeth Medepalli; Kevin Zhu; Vasu Sharma,,,syndataaccess2025.txt
+1,2025,paper,Training-Free Safe Denoisers For Safe Use of Diffusion Models,Mingyu Kim; Dongjun Kim; Amman Yusuf; Stefano Ermon; Mijung Park,,,syndataaccess2025.txt
+1,2025,paper,How Well Does Your Tabular Generator Learn the Structure of Tabular Data?,Xiangjian Jiang; Nikola Simidjievski; Mateja Jamnik,,,syndataaccess2025.txt
+1,2025,paper,ProVision: Programmatically Scaling Vision-centric Instruction Data for Multimodal Language Models,Jieyu Zhang; Le Xue; Linxin Song; Jun Wang; Weikai Huang; Manli Shu; An Yan; Zixian Ma; Juan Carlos Niebles; Silvio Savarese; Caiming Xiong; Zeyuan Chen; Ranjay Krishna; Ran Xu,,,syndataaccess2025.txt
+1,2025,paper,SoftSRV: Learn to generate targeted synthetic data,Giulia DeSalvo; Jean-François Kagy; Lazaros Karydas; Afshin Rostamizadeh; Sanjiv Kumar,,,syndataaccess2025.txt
+1,2025,paper,Synthetic Poisoning Attacks: The Impact of Poisoned MRI Image on U-Net Brain Tumor Segmentation,Tianhao Li; Tianyu Zeng; Yujia Zheng; Zhang Chulong; Jingyu Lu; Haotian Huang; Chuangxin Chu; Fang-Fang Yin; Zhenyu Yang,,,syndataaccess2025.txt
+1,2025,paper,Out-of-Distribution Detection using Synthetic Data Generation,Momin Abbas; Muneeza Azmat; Raya Horesh; Mikhail Yurochkin,,,syndataaccess2025.txt
+1,2025,paper,Synthetic Data for Blood Vessel Network Extraction,Joël Mathys; Andreas Plesner; Jorel Elmiger; Roger Wattenhofer,,,syndataaccess2025.txt
+1,2025,paper,Efficient Randomized Experiments Using Foundation Models,Piersilvio De Bartolomeis; Javier Abad; Guanbo Wang; Konstantin Donhauser; Raymond Duch; Fanny Yang; Issa Dahabreh,,,syndataaccess2025.txt
+1,2025,paper,[Tiny] Parameterized Synthetic Text Generation with SimpleStories,Lennart Finke; Juan Rodriguez; Thomas Dooms; Mat Allen; Thomas Marshall; Noa Nabeshima; Dan Braun,,,syndataaccess2025.txt
+1,2025,paper,Can Transformers Learn Full Bayesian Inference In Context?,Arik Reuter; Tim G. J. Rudner; Vincent Fortuin; David Rügamer,,,syndataaccess2025.txt
+1,2025,paper,Improved Density Ratio Estimation for Evaluating Synthetic Data Quality,Lukas Gruber; Markus Holzleitner; Sepp Hochreiter; Werner Zellinger,,,syndataaccess2025.txt
+1,2025,paper,Augmented Conditioning Is Enough For Effective Training Image Generation,Jiahui Chen; Amy Zhang; Adriana Romero-Soriano,,,syndataaccess2025.txt
+1,2025,paper,Synthetic Data Pruning in High Dimensions: A Random Matrix Perspective,Aymane El Firdoussi; Mohamed El Amine Seddik; Soufiane Hayou; Reda Alami; Ahmed Alzubaidi; Hakim Hacid,,,syndataaccess2025.txt
+1,2025,paper,V-LASIK: Consistent Glasses-Removal from Videos Using Synthetic Data,Rotem Shalev-Arkushin; Aharon Azulay; Tavi Halperin; Eitan Richardson; Amit Bermano; Ohad Fried,,,syndataaccess2025.txt
+1,2025,paper,Stronger Models are NOT Always Stronger Teachers for Instruction Tuning,Zhangchen Xu; Fengqing Jiang; Luyao Niu; Bill Yuchen Lin; Radha Poovendran,,,syndataaccess2025.txt
+1,2025,paper,[Tiny] Evaluating Inter-Column Logical Relationships in Synthetic Tabular Data Generation,Yunbo Long; Liming Xu; Alexandra Brintrup,,,syndataaccess2025.txt
+1,2025,paper,Private Federated Learning using Preference-Optimized Synthetic Data,Charlie Hou; Mei-Yu Wang; Yige Zhu; Daniel Lazar; Giulia Fanti,,,syndataaccess2025.txt
+1,2025,paper,Differentially Private Synthetic Data via APIs 3: Using Simulators Instead of Foundation Model,Zinan Lin; Tadas Baltrusaitis; Sergey Yekhanin,,,syndataaccess2025.txt
+1,2025,paper,Towards Internet-Scale Training For Agents,Brandon Trabucco; Gunnar Sigurdsson; Robinson Piramuthu; Russ Salakhutdinov,,,syndataaccess2025.txt
+1,2025,paper,Euclid: Supercharging Multimodal LLMs with Synthetic High-Fidelity Visual Descriptions,Jiarui Zhang; Ollie Liu; Tianyu Yu; Jinyi Hu; Willie Neiswanger,,,syndataaccess2025.txt
+1,2025,paper,Leveraging Vertical Public-Private Split for Improved Synthetic Data Generation,Samuel Maddock; Shripad Gade; Graham Cormode; Will Bullock,,,syndataaccess2025.txt
+1,2025,paper,[Tiny] Understanding the Impact of Data Domain Extraction on Synthetic Data Privacy,Georgi Ganev; Meenatchi Sundaram Muthu Selva Annamalai; Sofiane Mahiou; Emiliano De Cristofaro,,,syndataaccess2025.txt
+1,2025,paper,Text to 3D Object Generation for Scalable Room Assembly,Sonia Laguna; Alberto Garcia-Garcia; Marie-Julie Rakotosaona; Stylianos Moschoglou; Leonhard Helminger; Sergio Orts-Escolano,,,syndataaccess2025.txt
+1,2025,paper,TRIG-Bench: A Benchmark for Text-Rich Image Grounding,Ming Li; Ruiyi Zhang; Jian Chen; Tianyi Zhou,,,syndataaccess2025.txt
+1,2025,paper,Empowering LLMs in Decision Games through Algorithmic Data Synthesis,Haolin Wang; Xueyan Li; Yazhe Niu; Shuai Hu; Hongsheng Li,,,syndataaccess2025.txt
+1,2025,paper,Benchmarking Differentially Private Tabular Data Synthesis Algorithms,Kai Chen; Xiaochen Li; Chen Gong; Ryan McKenna; Tianhao Wang,,,syndataaccess2025.txt
+1,2025,session,Talks and panels,,,,syndataaccess2025.txt
+1,2025,invited,From Synthetic Data to Digital Twins: The Next Frontier in Machine Learning,Mihaela van der Schaar,Talks and panels,,syndataaccess2025.txt
+1,2025,invited,Model Collapse Does Not Mean What You Think,Sanmi Koyejo,Talks and panels,,syndataaccess2025.txt
+1,2025,invited,"Differentially private synthetic data: why, how and what's next",Natalia Ponomareva,Talks and panels,,syndataaccess2025.txt
+1,2025,invited,SuperBPE: Tokenization across whitespaces for more efficient LLMs,Sewoong Oh,Talks and panels,,syndataaccess2025.txt
+1,2025,invited,Grounding Medical LLMs in Clinical Narratives: Scalable and Participatory Synthesis of Plausible Patient Data,Mary-Anne Hartley,Talks and panels,,syndataaccess2025.txt
+1,2025,invited,TxT360 WORCS: an Open Recipe and Framework for Language Model Pretraining Data,Zhengzhong Liu,Talks and panels,,syndataaccess2025.txt
+1,2025,panel,Panel Discussion,Lipika Ramaswamy; Matthias Gerstgrasser; Tao Lin; Mohamed El Amine Seddik; Karsten Kreis; Peter Kairouz,Talks and panels,,syndataaccess2025.txt
+1,2025,session,Organizers,,,,syndataaccess2025.txt
+1,2025,talk,Organizing committee,Zheng Xu (organizer); Peter Kairouz (organizer); Herbie Bradley (organizer); Rachel Cummings (organizer); Giulia Fanti (organizer); Lipika Ramaswamy (organizer); Chulin Xie (organizer),Organizers,,syndataaccess2025.txt

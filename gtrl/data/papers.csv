@@ -1,0 +1,63 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Directional Graph Networks,Dominique Beaini; Saro Passaro; Vincent Létourneau; William Hamilton; Gabriele Corso; Pietro Lio,,,gtrl2021.txt
+1,2021,paper,"Don't Stack Layers in Graph Neural Networks, Wire Them Randomly",Diego Valsesia; Giulia Fracastoro; Enrico Magli,,,gtrl2021.txt
+1,2021,paper,Geometry Encoding for Numerical Simulations,Amir Maleki; Jan F Heyse; Rishikesh Ranade; Haiyang He; Priya Kasimbeg; Jay Pathak,,,gtrl2021.txt
+1,2021,paper,On Linear Interpolation in the Latent Space of Deep Generative Models,Mike Yan Michelis; Quentin Becker,,,gtrl2021.txt
+1,2021,paper,Weisfeiler and Lehman Go Topological: Message Passing Simplicial Networks,Cristian Bodnar; Fabrizio Frasca; Yuguang Wang; Nina Otter; Guido Montufar; Pietro Lio; Michael Bronstein,,,gtrl2021.txt
+1,2021,session,Talks and panels,,,,gtrl2021.txt
+1,2021,talk,Geometric Deep Learning,Fernando Gama,Talks and panels,,gtrl2021.txt
+1,2021,talk,Topological Data Analysis,Théo Lacombe,Talks and panels,,gtrl2021.txt
+1,2021,talk,Interpretable Recommender System With Heterogeneous Information: A Geometric Deep Learning Perspective,Yan Leng,Talks and panels,,gtrl2021.txt
+1,2021,talk,Few-Shot Learning for Network Biology,Marinka Zitnik,Talks and panels,,gtrl2021.txt
+1,2021,talk,LambdaZero— Exascale Search of Molecules,Maksym Korablyov,Talks and panels,,gtrl2021.txt
+1,2021,talk,Topological Representations in Functional Neuroimaging,Tristan Yates,Talks and panels,,gtrl2021.txt
+1,2021,talk,Topological Analysis of Cancer Genomes,Javier Arsuaga,Talks and panels,,gtrl2021.txt
+1,2021,talk,Visualizing the PHATE of deep neural networks,Gal Mishne,Talks and panels,,gtrl2021.txt
+1,2021,talk,MALDI-TOF Mass Spectrometry for Antimicrobial Resistance Prediction,Caroline Weis,Talks and panels,,gtrl2021.txt
+1,2021,talk,Prot-A-GAN: Automatic Functional Annotation of Proteins,Bishnu Sarker,Talks and panels,,gtrl2021.txt
+1,2021,session,Organizers,,,,gtrl2021.txt
+1,2021,talk,Organizing committee,Guy Wolf (organizer); Xiuyuan Cheng (organizer); Smita Krishnaswamy (organizer); Jure Leskovec (organizer); Bastian Rieck (organizer); Soledad Villar (organizer),Organizers,,gtrl2021.txt
+2,2022,paper,Neural Approximation of Extended Persistent Homology on Graphs,Zuoyu Yan; Tengfei Ma; Liangcai Gao; Zhi Tang; Yusu Wang; Chao Chen,,,gtrl2022.txt
+2,2022,paper,RipsNet: a general architecture for fast and robust estimation of the persistent homology of point clouds,Thibault de Surrel; Felix Hensel; Mathieu Carrière; Théo Lacombe; Yuichi Ike; Hiroaki Kurihara; Marc Glisse; Frederic Chazal,,,gtrl2022.txt
+2,2022,paper,Pre-training Molecular Graph Representation with 3D Geometry,Shengchao Liu; Hanchen Wang; Weiyang Liu; Joan Lasenby; Hongyu Guo; Jian Tang,,,gtrl2022.txt
+2,2022,paper,TopTemp: Parsing Precipitate Structure from Temper Topology,Tegan Emerson; Lara Kassab; Scott Howland; Henry Kvinge; Keerti Kappagantula,,,gtrl2022.txt
+2,2022,paper,A Piece-wise Polynomial Filtering Approach for Graph Neural Networks,Vijay Lingam; Chanakya Ekbote; Manan Sharma; Rahul Ragesh; Arun Iyer; Sundararajan Sellamanickam,,,gtrl2022.txt
+2,2022,paper,Message passing all the way up,Petar Velickovic,,,gtrl2022.txt
+2,2022,paper,Neural Sheaf Diffusion: A Topological Perspective on Heterophily and Oversmoothing in GNNs,Cristian Bodnar; Francesco Di Giovanni; Benjamin Chamberlain; Pietro Lio; Michael Bronstein,,,gtrl2022.txt
+2,2022,paper,EquiBind: Geometric Deep Learning for Drug Binding Structure Prediction,Hannes Stärk; Octavian Ganea; Lagnajit Pattanaik; Regina Barzilay; Tommi Jaakkola,,,gtrl2022.txt
+2,2022,paper,Efficient Representation Learning of Subgraphs by Subgraph-To-Node Translation,Dongkwan Kim; Alice Oh,,,gtrl2022.txt
+2,2022,paper,On the Inadequacy of CKA as a Measure of Similarity in Deep Learning,MohammadReza Davari; Stefan Horoi; Amine Natik; Guillaume Lajoie; Guy Wolf; Eugene Belilovsky,,,gtrl2022.txt
+2,2022,paper,WEISFEILER AND LEMAN GO INFINITE: SPECTRAL AND COMBINATORIAL PRE-COLORINGS,Or Feldman; Amit Boyarski; Shai Feldman; Dani Kogan; Avi Mendelson; Chaim Baskin,,,gtrl2022.txt
+2,2022,paper,ON RECOVERABILITY OF GRAPH NEURAL NETWORK REPRESENTATIONS,Maxim Fishman; Chaim Baskin; Evgenii Zheltonozhskii; Ron Banner; Avi Mendelson,,,gtrl2022.txt
+2,2022,paper,SpeqNets: Sparsity-aware Permutation-equivariant Graph Networks,Christopher Morris; Gaurav Rattan; Sandra Kiefer; Siamak Ravanbakhsh,,,gtrl2022.txt
+2,2022,paper,Denoising Diffusion Probabilistic Models on SO(3) for Rotational Alignment,Adam Leach; Sebastian Schmon; Matteo Degiacomi; Chris G Willcocks,,,gtrl2022.txt
+2,2022,paper,Diffusion-Based Methods for Estimating Curvature in Data,Dhananjay Bhaskar; Kincaid MacDonald; Dawson Thomas; Sarah Zhao; Kisung You; Jennifer Paige; Yariv Aizenbud; Bastian Rieck; Ian Adelstein; Smita Krishnaswamy,,,gtrl2022.txt
+2,2022,paper,HIGH SKIP NETWORKS: A HIGHER ORDER GENERALIZATION OF SKIP CONNECTIONS,Mustafa Hajij; Karthikeyan Natesan Ramamurthy; Aldo Guzmán-Sáenz; Ghada Za,,,gtrl2022.txt
+2,2022,paper,Message Passing Neural Processes,Catalina Cangea; Ben Day; Arian Jamasb; Pietro Lio,,,gtrl2022.txt
+2,2022,paper,Graph Anisotropic Diffusion,Ahmed Elhag; Gabriele Corso; Hannes Stärk; Michael Bronstein,,,gtrl2022.txt
+2,2022,paper,Graph Neural Networks are Dynamic Programmers,Andrew Dudzik; Petar Velickovic,,,gtrl2022.txt
+2,2022,paper,Cycle Representation Learning for Inductive Relation Prediction,Zuoyu Yan; Tengfei Ma; Liangcai Gao; Zhi Tang; Chao Chen,,,gtrl2022.txt
+2,2022,paper,Riemannian Neural SDE: Learning Stochastic Representations on Manifolds,Sung Woo Park; Hyomin Kim; Hyeseong Kim; Junseok Kwon,,,gtrl2022.txt
+2,2022,paper,Simplicial Attention Networks,Christopher Goh; Cristian Bodnar; Pietro Lio,,,gtrl2022.txt
+2,2022,paper,Gauge Equivariant Deep Q-Learning on Discrete Manifolds,Sourya Basu; Pulkit Katdare; Katherine Driggs-Campbell; Lav R Varshney,,,gtrl2022.txt
+2,2022,paper,Manifold-aligned Neighbor Embedding,Mohammad Tariqul Islam; Jason Fleischer,,,gtrl2022.txt
+2,2022,paper,Decoupled Graph Neural Networks based on Label Agreement Message Propagation,Zhicheng An; Zhengwei Wu; Binbin Hu; Zhiqiang Zhang; JUN Zhou; Yue Wang; Shao-Lun Huang,,,gtrl2022.txt
+2,2022,paper,Reducing Learning on Cell Complexes to Graphs,Fabian Jogl; Maximilian Thiessen; Thomas Gärtner,,,gtrl2022.txt
+2,2022,paper,Multi-scale Physical Representations for Approximating PDE Solutions with Graph Neural Operators,Léon Migus; Yuan Yin; Ahmed Mazari; Patrick Gallinari,,,gtrl2022.txt
+2,2022,paper,Learning Weighted Product Spaces Representations for Graphs of Heterogeneous Structures,Tuc Nguyen; Dung Le; Anh Ta,,,gtrl2022.txt
+2,2022,paper,Sign and Basis Invariant Networks for Spectral Graph Representation Learning,Derek Lim; Joshua Robinson; Lingxiao Zhao; Tess Smidt; Suvrit Sra; Haggai Maron; Stefanie Jegelka,,,gtrl2022.txt
+2,2022,paper,CubeRep: Learning Relations Between Different Views of Data,Rishi Sonthalia; Anna Gilbert; Matthew Durham,,,gtrl2022.txt
+2,2022,paper,Two-dimensional visualization of large document libraries using t-SNE,Rita González-Márquez; Philipp Berens; Dmitry Kobak,,,gtrl2022.txt
+2,2022,paper,REMuS-GNN: A Rotation-Equivariant Model for Simulating Continuum Dynamics,Mario Lino Valencia; Stathi Fotiadis; Anil Bharath; Chris Cantwell,,,gtrl2022.txt
+2,2022,paper,Random Filters for Enriching the Discriminatory Power of Topological Representations,Tegan Emerson; Grayson Jorgenson; Henry Kvinge; Colin Olson,,,gtrl2022.txt
+2,2022,paper,Sparsifying the Update Step in Graph Neural Networks,Johannes Lutzeyer; Changmin Wu; Michalis Vazirgiannis,,,gtrl2022.txt
+2,2022,paper,An extensible Benchmarking Graph-Mesh dataset for studying Steady-State Incompressible Navier-Stokes Equations,Florent Bonnet; Ahmed Mazari; Thibaut Munzer; Pierre Yser; Patrick Gallinari,,,gtrl2022.txt
+2,2022,paper,Diversified Multiscale Graph Learning with Graph Self-Correction,Yuzhao Chen; Yatao Bian; Jiying Zhang; Xi Xiao; Tingyang Xu; Yu Rong,,,gtrl2022.txt
+2,2022,paper,Heterogeneous manifolds for curvature-aware graph embedding,Francesco Di Giovanni; Giulia Luise; Michael Bronstein,,,gtrl2022.txt
+2,2022,paper,Fiber Bundle Morphisms as a Framework for Modeling Many-to-Many Maps,Elizabeth Coda; Nico Courts; Colby Wight; Loc Truong; WoongJo Choi; Charles Godfrey; Tegan Emerson; Keerti Kappagantula; Henry Kvinge,,,gtrl2022.txt
+2,2022,paper,Persistent Tor-algebra based stacking ensemble learning (PTA-SEL) for protein-protein binding affinity prediction,Xiang LIU; Kelin XIA,,,gtrl2022.txt
+2,2022,session,Talks and panels,,,,gtrl2022.txt
+2,2022,talk,Group Symmetry in PAC Learning,Bryn Elesedy,Talks and panels,,gtrl2022.txt
+2,2022,talk,On subsampling and inference for multiparameter persistence homology,Vinoth Nandakumar,Talks and panels,,gtrl2022.txt
+2,2022,session,Organizers,,,,gtrl2022.txt
+2,2022,talk,Organizing committee,Alexander Cloninger (organizer); Manohar Kaul (organizer); Ira Ktena (organizer); Nina Miolane (organizer); Bastian Rieck (organizer); Guy Wolf (organizer),Organizers,,gtrl2022.txt

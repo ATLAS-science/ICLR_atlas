@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-esuli-dblphexecaj, dblp: "74/4209"}
+  - {id: name:andrew-lih-dblpbfjxgaai, dblp: "159/6008"}
+  - {id: name:byungsoo-ko-dblpbjhxecjh, dblp: "197/4297"}
+  - {id: name:caroline-becker-dblpbddxbjdi, dblp: "133/1938"}
+  - {id: name:davide-alessandro-coccomini-dblpcggxbhid, dblp: "266/1783"}
+  - {id: name:diane-larlus-dblpeixeadd, dblp: "48/4033"}
+  - {id: name:emily-lescak-dblpdbixajhj, dblp: "318/0979"}
+  - {id: name:fabrizio-falchi-dblpdcxegfj, dblp: "32/4659"}
+  - {id: name:geonmo-gu-dblpbgexfgje, dblp: "164/5694"}
+  - {id: name:hady-elsahar-dblpbeexghdj, dblp: "144/6739"}
+  - {id: name:isaac-johnson-dblpbgfxdcac, dblp: "165/3202"}
+  - {id: name:jason-baldridge-dblpjaxggbh, dblp: "90/6617"}
+  - {id: name:krishna-srinivasan-dblpfaxbef, dblp: "50/145"}
+  - {id: name:leila-zia-dblpfcxdegh, dblp: "52/3467"}
+  - {id: name:lijuan-wang-dblpbexebbj, dblp: "14/4119"}
+  - {id: name:lucia-specia-dblpcdxcjaa, dblp: "23/2900"}
+  - {id: name:lucie-aimee-kaffee-dblpcaexjfdg, dblp: "204/9536"}
+  - {id: name:marcus-rohrbach-dblpgfxhchb, dblp: "65/7271"}
+  - {id: name:margaret-mitchell-dblpfgxcifg, dblp: "56/2856"}
+  - {id: name:miriam-redi-dblpifxjjjh, dblp: "85/9997"}
+  - {id: name:nicola-messina-dblpcdexccgc, dblp: "234/2262"}
+  - {id: name:omar-sanseviero-dblpddaxfajg, dblp: "330/5096"}
+  - {id: name:preethi-jyothi-dblpabxjabe, dblp: "01/9014"}
+  - {id: name:stephane-clinchant-dblpjhxcjba, dblp: "97/2910"}
+  - {id: name:tiziano-piccardi-dblpbeexfdfh, dblp: "144/5357"}
+  - {id: name:tom-duerig-dblpbhcxbacj, dblp: "172/1029"}
+  - {id: name:yacine-jernite-dblpbdjxbdci, dblp: "139/1328"}
+  - {id: name:yannis-kalantidis-dblpddxigjd, dblp: "33/8693"}
+  - {id: name:zhao-he-dblpbfdxidjd, dblp: "153/8393"}

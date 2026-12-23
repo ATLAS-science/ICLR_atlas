@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Graph Attention Retrospective,Kimon Fountoulakis; Amit Levi; Shenghao Yang; Aseem Baranwal; Aukosh Jagannath,,,groundedml2022.txt
+1,2022,paper,The CLRS Algorithmic Reasoning Benchmark,Petar Veličković; Adria Puigdomenech Badia; David Budden; Razvan Pascanu; Andrea Banino; Misha Dashevskiy; Raia Hadsell; Charles Blundell,,,groundedml2022.txt
+1,2022,paper,Continuous cutting plane algorithms in integer programming,Didier Chételat; Andrea Lodi,,,groundedml2022.txt
+1,2022,paper,Prizes and Closing Remarks,Perouz Taslakian; Pierre-André Noël; David Vazquez; Jian Tang; Xavier Bresson,,,groundedml2022.txt
+1,2022,paper,K-level SLOPE: Simplified and Adaptive Variable Selection for Optimization of Estimation Risk,Zhiqi Bu; Rachel Wu,,,groundedml2022.txt
+1,2022,paper,Learning heuristics for A*,Danilo Numeroso; Davide Bacciu; Petar Veličković,,,groundedml2022.txt
+1,2022,paper,Meta Mirror Descent: Optimiser Learning for Fast Convergence,Boyan Gao; Henry Gouk; Hae Beom Lee; Timothy Hospedales,,,groundedml2022.txt
+1,2022,paper,Graph Neural Networks are Dynamic Programmers,Andrew Dudzik; Petar Veličković,,,groundedml2022.txt
+1,2022,paper,Continuous Neural Algorithmic Planners,Yu He; Petar Veličković; Pietro Lio; Andreea Deac,,,groundedml2022.txt
+1,2022,session,Talks and panels,,,,groundedml2022.txt
+1,2022,talk,Learning Algorithmic Tasks with Graph Neural Networks: Generalization and Extrapolation,Stefanie Jegelka,Talks and panels,,groundedml2022.txt
+1,2022,talk,Enabling Empirically and Theoretically Sound Algorithmic Alignment,Petar Veličković,Talks and panels,,groundedml2022.txt
+1,2022,talk,Local Signal Adaptivity: Feature learning in Neural networks beyond kernels,Aarti Singh,Talks and panels,,groundedml2022.txt
+1,2022,talk,Deep learning theory vs traditional theory of algorithms,Sanjeev Arora,Talks and panels,,groundedml2022.txt
+1,2022,talk,"Optimization Algorithms in the Large: Exact Dynamics, Average-case Analysis, and Stepsize Criticality",Courtney Paquette,Talks and panels,,groundedml2022.txt
+1,2022,talk,"Distribution-dependent generalization bounds for noisy, iterative learning algorithms",Gintare Dziugaite,Talks and panels,,groundedml2022.txt
+1,2022,talk,Dual Conservative Policy Update for Efficient Model-Based Reinforcement Learning,Shenao Zhang,Talks and panels,,groundedml2022.txt
+1,2022,session,Organizers,,,,groundedml2022.txt
+1,2022,talk,Organizing committee,Perouz Taslakian (organizer); Pierre-André Noël (organizer); David Vazquez (organizer); Jian Tang (organizer); Xavier Bresson (organizer),Organizers,,groundedml2022.txt

@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Neural Nonmyopic Bayesian Optimization in Dynamic Cost Settings,Sang Truong; Duc Nguyen; Willie Neiswanger; Ryan-Rhys Griffiths; Stefano Ermon; Nick Haber; Sanmi Koyejo,,,agentscience2025.txt
+1,2025,paper,Large Language Models Are Innate Crystal Structure Generators,Jingru Gan; Peichen Zhong; Yuanqi Du; Yanqiao Zhu; Chenru Duan; Haorui Wang; Daniel Schwalbe-Koda; Carla Gomes; Kristin Persson; Wei Wang,,,agentscience2025.txt
+1,2025,paper,LLM-Augmented Chemical Synthesis and Design Decision Programs,Haorui Wang; Jeff Guo; Lingkai Kong; Rampi Ramprasad; Philippe Schwaller; Yuanqi Du; Chao Zhang,,,agentscience2025.txt
+1,2025,paper,MOOSE-Chem: Large Language Models for Rediscovering Unseen Chemistry Scientific Hypotheses,Zonglin Yang; Wanhao Liu; Ben Gao; Tong Xie; Yuqiang Li; Wanli Ouyang; Soujanya Poria; Erik Cambria; Dongzhan Zhou,,,agentscience2025.txt
+1,2025,paper,Large Language Models powered Neural Solvers for Generalized Vehicle Routing Problems,Dao Tran; Quan Nguyen-Tri; Huynh Thi Thanh Binh; Thanh Tung Hoang,,,agentscience2025.txt
+1,2025,paper,Agent S: An Open Agentic Framework that Uses Computers Like a Human,Saaket Agashe; Jiuzhou Han; Shuyu Gan; Jiachen Yang; Ang Li; Xin Wang,,,agentscience2025.txt
+1,2025,paper,CMAT: A Multi-Agent Collaboration Tuning Framework for Enhancing Small Language Models,Xuechen Liang; Yangfan He; Meiling Tao; Yinghui XIA; Yijin Wang; Jianhui Wang; Kun Li; Jiayi Su; Tianyu SHI; Jun Wang; Yang Jingsong,,,agentscience2025.txt
+1,2025,paper,AstroAgents: A Multi-Agent AI for Hypothesis Generation from Mass Spectrometry Data,Daniel Saeedi; Denise Buckner; Jose Aponte; Amirali Aghazadeh,,,agentscience2025.txt
+1,2025,paper,ML-Bench: Evaluating Large Language Models and Agents for Machine Learning Tasks on Repository-Level Code,Xiangru Tang; Yuliang Liu; Zefan Cai; Daniel Shao; Junjie Lu; Yichi Zhang; Zexuan Deng; Helan Hu; Kaikai An; Ruijun Huang; Shuzheng Si; Chen Sheng; Haozhe Zhao; Liang Chen; Tianyu Liu; Yujia Qin; Wangchunshu Zhou; Yilun Zhao; Zhiwei Jiang; Baobao Chang; Arman Cohan; Mark Gerstein,,,agentscience2025.txt
+1,2025,paper,Orchestrating Tool Ecosystem of Drug Discovery with Intention-Aware LLM Agents,Mingyu Derek Ma; Karina Zadorozhny; Jesse Swanson; Nathan Frey; Keunwoo Choi; Maksim Eremeev; Sabrina Mielke; Wenmo Sun; Melody Liu; Jonathan Wickes; Vladimir Gligorijevic; Richard Bonneau; Henri Dwyer; Kyunghyun Cho; Stephen Ra,,,agentscience2025.txt
+1,2025,paper,ENHANCING DIVERSITY AND NOVELTY IN TEXT GENERATION VIA MULTI-VIEW EMBEDDINGS,Arash Lagzian; Srinivas Anumasa; Dianbo Liu,,,agentscience2025.txt
+1,2025,paper,Evaluation of a Robust Control System in Real-World Cable-Driven Parallel Robots,Damir Nurtdinov; Aliaksei Korshuk; Alexei Kornaev; Alexander Maloletov,,,agentscience2025.txt
+1,2025,paper,Emerging Multi-AI Agent Framework for Autonomous Agentic AI Solution Optimization,Kamer Yuksel; Hassan Sawaf,,,agentscience2025.txt
+1,2025,paper,HEP-JEPA: A foundation model for collider physics,Jai Bardhan; Radhikesh Agrawal; Abhiram Tilak; Cyrin Neeraj; Subhadip Mitra,,,agentscience2025.txt
+1,2025,paper,AgenticHypothesis: A Survey on Hypothesis Generation Using LLM Systems,Adib Bazgir; Rama Madugula; Yuwen Zhang,,,agentscience2025.txt
+1,2025,paper,"Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",Mourad Gridach; Jay Nanavati; Christina Mack; Khaldoun Abidine; Lenon Mendes,,,agentscience2025.txt
+1,2025,paper,Automated Machine Learning Research via Agentic Exploration with Human Oversight,Shervin Ardeshir; Navid Azizan,,,agentscience2025.txt
+1,2025,paper,LLM AGENTS FOR LITERATURE TO CODE CONVERSION:CASE STUDY OF HEAT EXCHANGER DESIGN,Sandeep Mishra; Vishal Jadhav; Shirish Karande; Venkataramana Runkana,,,agentscience2025.txt
+1,2025,paper,MDCROW: AUTOMATING MOLECULAR DYNAMICS WORKFLOWS WITH LARGE LANGUAGE MODELS,Sam Cox; Quintina Campbell; Jorge Medina; Brittany Watterson; Andrew White,,,agentscience2025.txt
+1,2025,paper,Evolving RL: Discovering New Activation Functions using LLMs,Kalyan V Nadimpalli; Shashank Reddy Chirra; Pradeep Varakantham; Stefan Bauer,,,agentscience2025.txt
+1,2025,paper,ProteinHypothesis: A Physics-Aware Chain of Multi-Agent RAG LLM for Hypothesis Generation in Protein Science,Adib Bazgir; Rama Madugula; Yuwen Zhang,,,agentscience2025.txt
+1,2025,paper,Dynamic Knowledge Integration in Multi-Agent Systems for Content Inference,Atsushi Yamamoto; Takumi Iida; Taito Naruki; Akihiko Katagiri; Yudai Koike; Ryuta Shimogauchi; Kota Shimomura; Eri Onami; Koki Inoue; Osamu Ito,,,agentscience2025.txt
+1,2025,paper,APPA : Agentic Preformulation Pathway Assistant,Julius Lange; Leonid Komissarov; Nicole Wyttenbach; Andrea Anelli,,,agentscience2025.txt
+1,2025,session,Talks and panels,,,,agentscience2025.txt
+1,2025,invited,"Empowering Biomedical Discovery with ""AI Scientists",Marinka Zitnik,Talks and panels,,agentscience2025.txt
+1,2025,invited,Toward Agentic AI Systems for Interpretable Scientific Equation Discovery,Chandan Reddy,Talks and panels,,agentscience2025.txt
+1,2025,invited,Exploitation vs. Exploration in Sequential Decision Making,Jingrui He,Talks and panels,,agentscience2025.txt
+1,2025,invited,Preference-Guided Multi-Objective Optimization for Scientific Discovery,Sanmi Koyejo,Talks and panels,,agentscience2025.txt
+1,2025,invited,Physics-Aware AI: Bridging Science Through Multi-Agent Reasoning Systems,Markus J. Buehler,Talks and panels,,agentscience2025.txt
+1,2025,talk,A Simplified a priori Theory of Meaning; Nature Based AI 'First Principles',Marcus Abundis,Talks and panels,,agentscience2025.txt
+1,2025,panel,Panel Discussion,Sanmi Koyejo; Marinka Zitnik; Yujun Yan; Beatrice Soh; Yarin Gal,Talks and panels,,agentscience2025.txt
+1,2025,session,Organizers,,,,agentscience2025.txt
+1,2025,talk,Organizing committee,Danai Koutra (organizer); Lifu Huang (organizer); Adithya Kulkarni (organizer); Temiloluwa Prioleau (organizer); Beatrice Soh (organizer); Qingyun Wu (organizer); Yujun Yan (organizer); Yaoqing Yang (organizer); Dawei Zhou (organizer); James Y Zou (organizer),Organizers,,agentscience2025.txt

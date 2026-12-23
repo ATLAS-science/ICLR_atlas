@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Disentanglement and Generalization Under Correlation Shifts,Christina Funke; Paul Vicol; Kuan-Chieh Wang; Matthias Kümmerer; Richard Zemel; Matthias Bethge,,,osc2022.txt
+1,2022,paper,Learning Fourier-Sparse Functions on DAGs,Bastian Seifert; Chris Wendler; Markus Püschel,,,osc2022.txt
+1,2022,paper,Object Representations as Fixed Points: Training Iterative Inference Algorithms with Implicit Differentiation,Michael Chang; Thomas L. Griffiths; Sergey Levine,,,osc2022.txt
+1,2022,paper,On the Identifiability of Nonlinear ICA with Unconditional Priors,Yujia Zheng; Zhi Yong Ignavier Ng; Kun Zhang,,,osc2022.txt
+1,2022,paper,LogicInference: A new Datasaet for Teaching Logical Inference to seq2seq Models,Santiago Ontanon; Joshua Ainslie; Vaclav Cvicek; Zachary Fisher,,,osc2022.txt
+1,2022,paper,Finding Structure and Causality in Linear Programs,Matej Zečević; Florian Peter Busch; Devendra Dhami; Kristian Kersting,,,osc2022.txt
+1,2022,paper,Weakly supervised causal representation learning,Johann Brehmer; Pim De Haan; Phillip Lippe; Taco Cohen,,,osc2022.txt
+1,2022,paper,CITRIS: Causal Identifiability from Temporal Intervened Sequences,Phillip Lippe; Sara Magliacane; Sindy Löwe; Yuki Asano; Taco Cohen; Efstratios Gavves,,,osc2022.txt
+1,2022,paper,Learning Articulated Rigid Body Dynamics Simulations From Video,Eric Heiden; Ziang Liu; Vibhav Vineet; Erwin Coumans; Gaurav Sukhatme,,,osc2022.txt
+1,2022,paper,Towards self-supervised learning of global and object-centric representations,Federico Baldassarre; Hossein Azizpour,,,osc2022.txt
+1,2022,paper,DAG Learning on the Permutahedron,Valentina Zantedeschi; Jean Kaddour; Luca Franceschi; Matt Kusner; Vlad Niculae,,,osc2022.txt
+1,2022,paper,Factorized World Models for Learning Causal Relationships,Artem Zholus; Yaroslav Ivchenkov; Aleksandr Panov,,,osc2022.txt
+1,2022,paper,Compositional Multi-object Reinforcement Learning with Linear Relation Networks,Davide Mambelli; Frederik Träuble; Stefan Bauer; Bernhard Schoelkopf; Francesco Locatello,,,osc2022.txt
+1,2022,paper,Object-Centric Learning as Nested Optimization,Michael Chang; Sergey Levine; Thomas L. Griffiths,,,osc2022.txt
+1,2022,paper,Action-Sufficient State Representation Learning for Control with Structural Constraints,Biwei Huang; Chaochao Lu; Liu Leqi; José Miguel Hernández Lobato; Clark Glymour; Bernhard Schoelkopf; Kun Zhang,,,osc2022.txt
+1,2022,paper,Invariant Causal Representation Learning for Generalization in Imitation and Reinforcement Learning,Chaochao Lu; José Miguel Hernández Lobato; Bernhard Schoelkopf,,,osc2022.txt
+1,2022,paper,Object-centric Compositional Imagination for Visual Abstract Reasoning,Rim Assouel; Pau Rodriguez Lopez; Perouz Taslakian; David Vazquez; Yoshua Bengio,,,osc2022.txt
+1,2022,paper,Recognizing Actions using Object States,Nirat Saini; Bo He; Gaurav Shrivastava; Sai Saketh Rambhatla; Abhinav Shrivastava,,,osc2022.txt
+1,2022,paper,Inductive Biases for Relational Tasks,Giancarlo Kerg; Sarthak Mittal; David Rolnick; Yoshua Bengio; Blake A Richards; Guillaume Lajoie,,,osc2022.txt
+1,2022,paper,Discovering Generalizable Spatial Goal Representations via Graph-based Active Reward Learning,Aviv Netanyahu; Tianmin Shu; Joshua B Tenenbaum; Pulkit Agrawal,,,osc2022.txt
+1,2022,paper,Align-Deform-Subtract: An interventional framework for explaining object differences,Cian Eastwood; Li Nanbo; Chris Williams,,,osc2022.txt
+1,2022,paper,Continuous Relaxation For The Multivariate Non-Central Hypergeometric Distribution,Thomas Sutter; Laura Manduchi; Alain Ryser; Julia E Vogt,,,osc2022.txt
+1,2022,paper,Binding Actions to Objects in World Models,Ondrej Biza; Robert Platt; Jan-Willem van de Meent; Lawson Wong; Thomas Kipf,,,osc2022.txt
+1,2022,paper,Learning to reason about and to act on physical cascading events,Yuval Atzmon; Eli Meirom; Shie Mannor; Gal Chechik,,,osc2022.txt
+1,2022,paper,Learning Two-Step Hybrid Policy for Graph-Based Interpretable Reinforcement Learning,Tongzhou Mu; Kaixiang Lin; Feiyang Niu; Govind Thattai,,,osc2022.txt
+1,2022,paper,A CAUSAL VIEWPOINT ON MOTOR-IMAGERY BRAINWAVE DECODING,Konstantinos Barmpas; Yannis Panagakis; Dimitrios Adamos; Nikolaos Laskaris; Stefanos Zafeiriou,,,osc2022.txt
+1,2022,paper,Improving Generalization with Approximate Factored Value Functions,Shagun Sodhani; Sergey Levine; Amy Zhang,,,osc2022.txt
+1,2022,paper,INFERNO: Inferring Object-Centric 3D Scene Representations without Supervision,Lluis Castrejon; Nicolas Ballas; Aaron Courville,,,osc2022.txt
+1,2022,paper,Coherence Evaluation of Visual Concepts With Objects and Language,Tobias Leemann; Yao Rong; Stefan Kraft; Enkelejda Kasneci; Gjergji Kasneci,,,osc2022.txt
+1,2022,paper,Causal Policy Ranking,Daniel McNamee; Hana Chockler,,,osc2022.txt
+1,2022,paper,ReMixer: Object-aware Mixing Layer for Vision Transformers and Mixers,Hyunwoo Kang; Sangwoo Mo; Jinwoo Shin,,,osc2022.txt
+1,2022,session,Talks and panels,,,,osc2022.txt
+1,2022,invited,Bernhard Schölkopf: Towards Causal Representation Learning,Bernhard Schoelkopf,Talks and panels,,osc2022.txt
+1,2022,invited,Invariant Learning from Insufficient Data,Qianru Sun,Talks and panels,,osc2022.txt
+1,2022,invited,3D Geometry: The Latent Variable We Can Touch,Karl Stelzner,Talks and panels,,osc2022.txt
+1,2022,invited,"Resource-rational vision: data, time, and space for perception and learning",Nikolaus Kriegeskorte,Talks and panels,,osc2022.txt
+1,2022,invited,Rosemary Ke: From “what” to “why”: Towards causal deep learning,Nan Rosemary Ke,Talks and panels,,osc2022.txt
+1,2022,invited,Causal Learning in Children and Computers,Alison Gopnik,Talks and panels,,osc2022.txt
+1,2022,panel,Panel Discussion,Nikolaus Kriegeskorte; Nan Rosemary Ke; Wilka Carvalho; Karl Stelzner; Sjoerd van Steenkiste; Sara Magliacane; Sindy Löwe,Talks and panels,,osc2022.txt
+1,2022,session,Organizers,,,,osc2022.txt
+1,2022,talk,Organizing committee,Sungjin Ahn (organizer); Wilka Carvalho (organizer); Klaus Greff (organizer); Tong He (organizer); Thomas Kipf (organizer); Francesco Locatello (organizer); Sindy Löwe (organizer),Organizers,,osc2022.txt

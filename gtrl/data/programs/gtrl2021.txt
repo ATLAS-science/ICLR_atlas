@@ -1,0 +1,20 @@
+# GTRL 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2137 (read 2026-12-23)
+Directional Graph Networks | Dominique Beaini {Dominique Beaini Dblpcabxifcg}; Saro Passaro {Saro Passaro Dblpchgxagcj}; Vincent Létourneau {Vincent Létourneau Dblpchgxbcch}; William Hamilton {William Hamilton Dblpbdhxddbe}; Gabriele Corso {Gabriele Corso Dblpcgcxgejj}; Pietro Liò {Pietro Lio Dblplxpietrolio}
+Don't Stack Layers in Graph Neural Networks, Wire Them Randomly | Diego Valsesia {Diego Valsesia Dblpbdgxejii}; Giulia Fracastoro {Giulia Fracastoro Dblpbfcxddag}; Enrico Magli {Enrico Magli Dblpibxfgah}
+Geometry Encoding for Numerical Simulations | Amir Maleki {Amir Maleki Dblpdcxbbbc}; Jan F Heyse {Jan F Heyse Dblpcjaxbdch}; Rishikesh Ranade {Rishikesh Ranade Dblpcgfxgdce}; Haiyang He {Haiyang He Dblpbcixagag}; Priya Kasimbeg {Priya Kasimbeg Dblpcfbxjgbb}; Jay Pathak {Jay Pathak Dblpcebxaghb}
+On Linear Interpolation in the Latent Space of Deep Generative Models | Mike Yan Michelis {Mike Yan Michelis Dblpcjcxdhbc}; Quentin Becker {Quentin Becker Dblpcjcxebcj}
+Weisfeiler and Lehman Go Topological: Message Passing Simplicial Networks | Cristian Bodnar {Cristian Bodnar Dblpccaxdcde}; Fabrizio Frasca {Fabrizio Frasca Dblpccixbiea}; Yuguang Wang {Yuguang Wang Dblpadxbaacdyb}; Nina Otter {Nina Otter Dblpbgexfidh}; Guido Montufar {Guido Montufar Dblpehxjehd}; Pietro Liò {Pietro Lio Dblplxpietrolio}; Michael Bronstein {Michael Bronstein Dblpahxcggi}
+@session Talks and panels |
+@talk Geometric Deep Learning | Fernando Gama {Fernando Gama Dblpbefxbccb}
+@talk Topological Data Analysis | Théo Lacombe {Théo Lacombe Dblpccaxffej}
+@talk Interpretable Recommender System With Heterogeneous Information: A Geometric Deep Learning Perspective | Yan Leng {Yan Leng Dblpjixbbge}
+@talk Few-Shot Learning for Network Biology | Marinka Zitnik {Marinka Zitnik Dblpfdxbbchh}
+@talk LambdaZero— Exascale Search of Molecules | Maksym Korablyov {Maksym Korablyov Dblpcbixgeef}
+@talk Topological Representations in Functional Neuroimaging | Tristan Yates {Tristan Yates Dblpcghxfech}
+@talk Topological Analysis of Cancer Genomes | Javier Arsuaga {Javier Arsuaga Dblpfdxgab}
+@talk Visualizing the PHATE of deep neural networks | Gal Mishne {Gal Mishne Dblpbcfxdcbe}
+@talk MALDI-TOF Mass Spectrometry for Antimicrobial Resistance Prediction | Caroline Weis {Caroline Weis Dblpchhxbahh}
+@talk Prot-A-GAN: Automatic Functional Annotation of Proteins | Bishnu Sarker {Bishnu Sarker Dblpiixbaice}
+@session Organizers |
+@talk Organizing committee | Guy Wolf {Guy Wolf Dblpbcaxbdai} [organizer]; Xiuyuan Cheng {Xiuyuan Cheng Dblphjxjheh} [organizer]; Smita Krishnaswamy {Smita Krishnaswamy Dblphexcefh} [organizer]; Jure Leskovec {Jure Leskovec Dblplxjureleskovec} [organizer]; Bastian Rieck {Bastian Rieck Dblpbbjxiiga} [organizer]; Soledad Villar {Soledad Villar Dblpbfaxgfcc} [organizer]

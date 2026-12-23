@@ -57445,6 +57445,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:rupesh-kumar-srivastava-dblpgjxihhi",
+   "name": "Rupesh Kumar Srivastava",
+   "aliases": [
+    "Rupesh Srivastava"
+   ],
+   "dblp": [
+    "69/8778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:rustem-islamov-dblpcifxfbci",
    "name": "Rustem Islamov",
    "aliases": [],
@@ -92333,18 +92347,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:rupesh-kumar-srivastava-dblpgjxihhi",
-   "name": "Rupesh Kumar Srivastava",
-   "aliases": [],
-   "dblp": [
-    "69/8778"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:ryan-lowe-dblpbccxdfgd",
    "name": "Ryan Lowe",
    "aliases": [],
@@ -95250,6 +95252,20 @@
    "aliases": [],
    "dblp": [
     "158/5809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-t-radev-dblpcgaxgjhf",
+   "name": "Stefan T. Radev",
+   "aliases": [
+    "Stefan Radev"
+   ],
+   "dblp": [
+    "260/6975"
    ],
    "orcid": "",
    "affiliations": [],
@@ -145640,6 +145656,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:junbo-jake-zhao-dblpbjbxgggf",
+   "name": "Junbo Jake Zhao",
+   "aliases": [
+    "Junbo Zhao"
+   ],
+   "dblp": [
+    "191/6665"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:junbo-zhang-dblphfxiehb",
    "name": "Junbo Zhang",
    "aliases": [],
@@ -162400,6 +162430,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:oleg-o-sushkov-dblpccixggdg",
+   "name": "Oleg Olegovich Sushkov",
+   "aliases": [
+    "Oleg O Sushkov"
+   ],
+   "dblp": [
+    "228/6636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:olga-fink-dblpbdaxibja",
    "name": "Olga Fink",
    "aliases": [],
@@ -177380,18 +177424,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stefan-t-radev-dblpcgaxgjhf",
-   "name": "Stefan T. Radev",
-   "aliases": [],
-   "dblp": [
-    "260/6975"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:stefan-winkler-dblpfhxebhg",
    "name": "Stefan Winkler",
    "aliases": [],
@@ -189461,6 +189493,20 @@
    "aliases": [],
    "dblp": [
     "06/2622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:owen-he-dblpddexahgb",
+   "name": "Xu Owen He",
+   "aliases": [
+    "Owen He"
+   ],
+   "dblp": [
+    "334/0761"
    ],
    "orcid": "",
    "affiliations": [],
@@ -240748,10 +240794,12 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:campbell-watson",
+   "id": "name:campbell-watson-dblpchgxgcji",
    "name": "Campbell Watson",
    "aliases": [],
-   "dblp": [],
+   "dblp": [
+    "276/6298"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -320426,10 +320474,12 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jan-drgona",
+   "id": "name:jan-drgona-dblpbedxfhfa",
    "name": "Jan Drgona",
    "aliases": [],
-   "dblp": [],
+   "dblp": [
+    "143/5750"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -341460,10 +341510,12 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:johannes-kastner",
+   "id": "name:johannes-kastner-dblpicxbadfg",
    "name": "Johannes Kästner",
    "aliases": [],
-   "dblp": [],
+   "dblp": [
+    "82/10356"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -348034,18 +348086,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:junbo-jake-zhao-dblpbjbxgggf",
-   "name": "Junbo Jake Zhao",
-   "aliases": [],
-   "dblp": [
-    "191/6665"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:junbo-li-dblphexieih",
    "name": "Junbo Li",
    "aliases": [],
@@ -348088,16 +348128,6 @@
    "dblp": [
     "192/2867"
    ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:junbo-zhao",
-   "name": "Junbo Zhao",
-   "aliases": [],
-   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -409972,30 +410002,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:oleg-o-sushkov-dblpadxjefg",
-   "name": "Oleg O Sushkov",
-   "aliases": [],
-   "dblp": [
-    "03/9456"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:oleg-olegovich-sushkov-dblpccixggdg",
-   "name": "Oleg Olegovich Sushkov",
-   "aliases": [],
-   "dblp": [
-    "228/6636"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:oleg-platonov-dblpdcjxfeei",
    "name": "Oleg Platonov",
    "aliases": [],
@@ -411977,18 +411983,6 @@
    "aliases": [],
    "dblp": [
     "382/3920"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:owen-he-dblpdjaxbbji",
-   "name": "Owen He",
-   "aliases": [],
-   "dblp": [
-    "390/1198"
    ],
    "orcid": "",
    "affiliations": [],
@@ -419534,10 +419528,12 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:pierre-andre-maugis",
+   "id": "name:pierre-andre-maugis-dblpbjexdbgg",
    "name": "Pierre-André Maugis",
    "aliases": [],
-   "dblp": [],
+   "dblp": [
+    "194/3166"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -440237,18 +440233,6 @@
    "aliases": [],
    "dblp": [
     "446/5799"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:rupesh-srivastava-dblpiexhhjg",
-   "name": "Rupesh Srivastava",
-   "aliases": [],
-   "dblp": [
-    "84/7796"
    ],
    "orcid": "",
    "affiliations": [],
@@ -467725,18 +467709,6 @@
    "aliases": [],
    "dblp": [
     "136/4343"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:stefan-radev-dblpefxggaf",
-   "name": "Stefan Radev",
-   "aliases": [],
-   "dblp": [
-    "45/6605"
    ],
    "orcid": "",
    "affiliations": [],
@@ -513517,18 +513489,6 @@
    "aliases": [],
    "dblp": [
     "211/7098"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:xu-owen-he-dblpddexahgb",
-   "name": "Xu Owen He",
-   "aliases": [],
-   "dblp": [
-    "334/0761"
    ],
    "orcid": "",
    "affiliations": [],
@@ -579185,7 +579145,7 @@
      "as_printed": "Klaus Greff"
     },
     {
-     "id": "name:rupesh-srivastava-dblpiexhhjg",
+     "id": "name:rupesh-kumar-srivastava-dblpgjxihhi",
      "as_printed": "Rupesh Srivastava"
     },
     {
@@ -581346,7 +581306,7 @@
    "track": "Workshop Track",
    "people": [
     {
-     "id": "name:junbo-zhao",
+     "id": "name:junbo-jake-zhao-dblpbjbxgggf",
      "as_printed": "Junbo Zhao"
     },
     {
@@ -671953,7 +671913,7 @@
      "as_printed": "Todor Davchev"
     },
     {
-     "id": "name:oleg-olegovich-sushkov-dblpccixggdg",
+     "id": "name:oleg-o-sushkov-dblpccixggdg",
      "as_printed": "Oleg Olegovich Sushkov"
     },
     {
@@ -796708,7 +796668,7 @@
      "as_printed": "Arslan Chaudhry"
     },
     {
-     "id": "name:owen-he-dblpdjaxbbji",
+     "id": "name:owen-he-dblpddexahgb",
      "as_printed": "Owen He"
     },
     {
@@ -796783,7 +796743,7 @@
      "as_printed": "Lee M. Gunderson"
     },
     {
-     "id": "name:pierre-andre-maugis",
+     "id": "name:pierre-andre-maugis-dblpbjexdbgg",
      "as_printed": "Pierre-André Maugis"
     },
     {
@@ -796826,7 +796786,7 @@
      "as_printed": "Daniela Szwarcman"
     },
     {
-     "id": "name:campbell-watson",
+     "id": "name:campbell-watson-dblpchgxgcji",
      "as_printed": "Campbell Watson"
     },
     {
@@ -796898,7 +796858,7 @@
      "as_printed": "Viktor Zaverkin"
     },
     {
-     "id": "name:johannes-kastner",
+     "id": "name:johannes-kastner-dblpicxbadfg",
      "as_printed": "Johannes Kästner"
     },
     {
@@ -851488,7 +851448,7 @@
      "as_printed": "Evgenii Nikishin"
     },
     {
-     "id": "name:xu-owen-he-dblpddexahgb",
+     "id": "name:owen-he-dblpddexahgb",
      "as_printed": "Xu Owen He"
     },
     {
@@ -919454,7 +919414,7 @@
      "as_printed": "Ullrich Koethe"
     },
     {
-     "id": "name:stefan-radev-dblpefxggaf",
+     "id": "name:stefan-t-radev-dblpcgaxgjhf",
      "as_printed": "Stefan Radev"
     }
    ]
@@ -920101,7 +920061,7 @@
    "track": "Journal Track",
    "people": [
     {
-     "id": "name:jan-drgona",
+     "id": "name:jan-drgona-dblpbedxfhfa",
      "as_printed": "Jan Drgona"
     },
     {
@@ -920864,7 +920824,7 @@
      "as_printed": "Todor Davchev"
     },
     {
-     "id": "name:oleg-o-sushkov-dblpadxjefg",
+     "id": "name:oleg-o-sushkov-dblpccixggdg",
      "as_printed": "Oleg O Sushkov"
     },
     {

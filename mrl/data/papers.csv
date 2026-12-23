@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Analyzing Multimodal Objectives Through the Lens of Generative Diffusion Guidance,Chaerin Kong; Nojun Kwak,,,mrl2023.txt
+1,2023,paper,Hyperbolic Image-Text Representations,Karan Desai; Maximilian Nickel; Tanmay Rajpurohit; Justin Johnson; Shanmukha Ramakrishna Vedantam,,,mrl2023.txt
+1,2023,paper,Interpreting Multimodal Video Transformers Using Brain Recordings,Tianai Dong; Mariya Toneva,,,mrl2023.txt
+1,2023,paper,A Picture is Worth a Thousand Words: Language Models Plan from Pixels,Anthony Z Liu; Lajanugen Logeswaran; Sungryull Sohn; Honglak Lee,,,mrl2023.txt
+1,2023,paper,Dynamic Pretraining of Vision-Language Models,AJ Piergiovanni; Weicheng Kuo; Wei Li; Anelia Angelova,,,mrl2023.txt
+1,2023,paper,CHiLS: Zero-shot Image Classification with Hierarchical Label Sets,Zachary Novack; Saurabh Garg; Julian McAuley; Zachary Lipton,,,mrl2023.txt
+1,2023,paper,Towards understanding the modality gap in CLIP,Peiyang Shi; Michael Welle; Mårten Björkman; Danica Kragic,,,mrl2023.txt
+1,2023,paper,Using Multimodal DNNs to Localize Vision-Language Integration in the Brain,Vighnesh Subramaniam; Colin Conwell; Christopher Wang; Gabriel Kreiman; Boris Katz; Ignacio Cases; Andrei Barbu,,,mrl2023.txt
+1,2023,paper,The Role of Pre-training Data in Transfer Learning,Rahim Entezari; Mitchell Wortsman; Olga Saukh; Moein Shariatnia; Hanie Sedghi; Ludwig Schmidt,,,mrl2023.txt
+1,2023,paper,Multimodal Subtask Graph Generation from Instructional Videos,Yunseok Jang; Sungryull Sohn; Tiange Luo; Lajanugen Logeswaran; Moontae Lee; Honglak Lee,,,mrl2023.txt
+1,2023,paper,Exploiting Category Names for Few-Shot Classification with Vision-Language Models,Taihong Xiao; Zirui Wang; Liangliang Cao; Jiahui Yu; Shengyang Dai; Ming-Hsuan Yang,,,mrl2023.txt
+1,2023,paper,Classifier-free guidance makes image captioning models more descriptive,Simon Kornblith; Lala Li; Zirui Wang; Thao Nguyen,,,mrl2023.txt
+1,2023,paper,Impossibility of Collective Intelligence,Krikamol Muandet,,,mrl2023.txt
+1,2023,paper,Instruction-Finetuned Foundation Models for Multimodal Web Navigation,Hiroki Furuta; Ofir Nachum; Kuang-Huei Lee; Yutaka Matsuo; Shixiang Gu; Izzeddin Gur,,,mrl2023.txt
+1,2023,paper,SemDeDup: Data-efficient learning at web-scale through semantic deduplication,Amro Kamal; Kushal Tirumala; Daniel Simig; Surya Ganguli; Ari Morcos,,,mrl2023.txt
+1,2023,paper,The Perks and Pitfalls of MRL,Arsha Nagrani; Luca Moschella; Paul Pu Liang; Siddharth N; Valentino Maiorca,,,mrl2023.txt
+1,2023,paper,Text-to-Image Diffusion Models are Zero-Shot Classifiers,Kevin Clark; Priyank Jaini,,,mrl2023.txt
+1,2023,session,Talks and panels,,,,mrl2023.txt
+1,2023,talk,"Foundations of Multimodal Machine Learning: Principles, Challenges, and Open Questions",Paul Pu Liang,Talks and panels,,mrl2023.txt
+1,2023,talk,Compositionality and Abstraction in Multimodal Learning,Zeynep Akata,Talks and panels,,mrl2023.txt
+1,2023,talk,Learning Visual Features Enriched by Audio or Language,Kristen Grauman,Talks and panels,,mrl2023.txt
+1,2023,talk,Injecting large models with new modalities for Video Understanding,Arsha Nagrani,Talks and panels,,mrl2023.txt
+1,2023,talk,Towards Structured Multimodal Representations,Siddharth N,Talks and panels,,mrl2023.txt
+1,2023,session,Organizers,,,,mrl2023.txt
+1,2023,talk,Organizing committee,Adrián Javaloy (organizer); Miguel Vasco (organizer); Imant Daunhawer (organizer); Petra Poklukar (organizer); Yuge Shi (organizer); Danica Kragic (organizer); Isabel Valera (organizer),Organizers,,mrl2023.txt

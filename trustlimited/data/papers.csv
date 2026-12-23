@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Beyond Confidence: Reliable Models Should Also Quantify Atypicality,Mert Yuksekgonul; Linjun Zhang; James Y Zou; Carlos Guestrin,,,trustlimited2023.txt
+1,2023,paper,On the Efficacy of Differentially Private Few-shot Image Classification,Marlon Tobaben; Aliaksandra Shysheya; John Bronskill; Andrew Paverd; Shruti Tople; Santiago Zanella-Beguelin; Richard E Turner; Antti Honkela,,,trustlimited2023.txt
+1,2023,paper,Practical Differentially Private Hyperparameter Tuning with Subsampling,Antti Koskela; Tejas Kulkarni,,,trustlimited2023.txt
+1,2023,paper,Error Discovery by Clustering Influence Embeddings,Fulton Wang; Julius Adebayo; Sarah Tan; Diego Garcia-Olano; Narine Kokhlikyan,,,trustlimited2023.txt
+1,2023,paper,"Project with Source, Probe with Target: Extracting Useful Features for Adaptation to Distribution Shifts",Annie Chen; Yoonho Lee; Amrith Setlur; Sergey Levine; Chelsea Finn,,,trustlimited2023.txt
+1,2023,paper,Efficient Utilization of Pre-Trained Model for Learning with Noisy Labels,Jongwoo Ko; Sumyeong Ahn; Se-Young Yun,,,trustlimited2023.txt
+1,2023,paper,DORA: Exploring outlier representations in Deep Neural Networks,Kirill Bykov; Mayukh Deb; Dennis Grinwald; Klaus R Muller; Marina Höhne,,,trustlimited2023.txt
+1,2023,paper,GeValDi: Generative Validation of Discriminative Models,Vivek Palaniappan; Matthew Ashman; Katherine Collins; Juyeon Heo; Adrian Weller; Umang Bhatt,,,trustlimited2023.txt
+1,2023,paper,On Gradients of Deep Generative Models for Representation-Invariant Anomaly Detection,Sam Dauncey; Christopher Holmes; Christopher Williams; Fabian Falck,,,trustlimited2023.txt
+1,2023,paper,"Training, Architecture, and Prior for Deterministic Uncertainty Methods",Bertrand Charpentier; Chenxiang Zhang; Stephan Günnemann,,,trustlimited2023.txt
+1,2023,paper,Fairness-Aware Data Valuation for Supervised Learning,José Pombal; Pedro Saleiro; Mario Figueiredo; Pedro Bizarro,,,trustlimited2023.txt
+1,2023,paper,Learning Unforeseen Robustness from Out-of-distribution Data Using Equivariant Domain Translator,Sicheng Zhu; Bang An; Furong Huang; Sanghyun Hong,,,trustlimited2023.txt
+1,2023,paper,ActiveLab: Active Learning with Re-Labeling by Multiple Annotators,Hui Wen Goh; Jonas Mueller,,,trustlimited2023.txt
+1,2023,paper,KNIFE: Distilling Meta-Reasoning Knowledge with Free-Text Rationales,Aaron Chan; Zhiyuan Zeng; Wyatt Lake; Brihi Joshi; Hanjie Chen; Xiang Ren,,,trustlimited2023.txt
+1,2023,paper,Privately Customizing Prefinetuning to Better Match User Data in Federated Learning,Charlie Hou; Hongyuan Zhan; Akshat Shrivastava; Sid Wang; Aleksandr Livshits; Giulia Fanti; Daniel Lazar,,,trustlimited2023.txt
+1,2023,paper,Robustifying Language Models with Test-Time Adaptation,Noah McDermott; Junfeng Yang; Chengzhi Mao,,,trustlimited2023.txt
+1,2023,paper,Pitfalls in Evaluating GNNs under Label Poisoning Attacks,Vijay Chandra Lingam; Mohammad Sadegh Akhondzadeh; Aleksandar Bojchevski,,,trustlimited2023.txt
+1,2023,paper,Enabling Calibration In The Zero-Shot Inference of Large Vision-Language Models,Will LeVine; Benjamin Pikus; Pranav Raja; Fernando Amat,,,trustlimited2023.txt
+1,2023,paper,Label Calibration for Semantic Segmentation Under Domain Shift,Ondrej Bohdal; Da Li; Timothy Hospedales,,,trustlimited2023.txt
+1,2023,paper,Feature-Interpretable Real Concept Drift Detection,Pranoy Panda; Vineeth Balasubramanian; Gaurav Sinha,,,trustlimited2023.txt
+1,2023,paper,Mark My Words: Dangers of Watermarked Images in ImageNet,Kirill Bykov; Klaus R Muller; Marina Höhne,,,trustlimited2023.txt
+1,2023,paper,Do Models see Corruption as we see? An Item Response Theory based study in Computer Vision,Charchit Sharma; Ayan Pahari; Deepak Vijaykeerthy; Vineeth Balasubramanian,,,trustlimited2023.txt
+1,2023,paper,Concept discovery and Dataset exploration with Singular Value Decomposition,Mara Graziani; An-phi Nguyen; Laura O'Mahony; Henning Müller; Vincent Andrearczyk,,,trustlimited2023.txt
+1,2023,paper,Distribution Aware Active Learning via Gaussian Mixtures,Younghyun Park; Dong-Jun Han; Jungwuk Park; Wonjeong Choi; Humaira Kousar; Jaekyun Moon,,,trustlimited2023.txt
+1,2023,paper,Understanding the class-specific effects of data augmentations,Polina Kirichenko; Randall Balestriero; Mark Ibrahim; Shanmukha Ramakrishna Vedantam; Hamed Firooz; Andrew Wilson,,,trustlimited2023.txt
+1,2023,paper,Feature Perturbation Augmentation for Reliable Evaluation of Importance Estimators,Lennart Brocki; Neo Christopher Chung,,,trustlimited2023.txt
+1,2023,paper,Identifying Incorrect Annotations in Multi-label Classification Data,Aditya Thyagarajan; Elias Snorrason; Curtis Northcutt; Jonas Mueller,,,trustlimited2023.txt
+1,2023,paper,In or Out? Fixing ImageNet Out-of-Distribution Detection Evaluation,Julian Bitterwolf; Maximilian Müller; Matthias Hein,,,trustlimited2023.txt
+1,2023,paper,A Guide for Practical Use of ADMG Causal Data Augmentation,Audrey Poinsot; Alessandro Leite,,,trustlimited2023.txt
+1,2023,paper,Robust Neural Architecture Search by Cross-Layer Knowledge Distillation,Utkarsh Nath; Yancheng Wang; Yingzhen Yang,,,trustlimited2023.txt
+1,2023,paper,Learning with Explanation Constraints,Rattana Pukdee; Dylan Sam; Zico Kolter; Nina Balcan; Pradeep K Ravikumar,,,trustlimited2023.txt
+1,2023,paper,Predicting Out-of-Distribution Error with Confidence Optimal Transport,Yuzhe Lu; Zhenlin Wang; Runtian Zhai; Soheil Kolouri; Joseph Campbell; Katia Sycara,,,trustlimited2023.txt
+1,2023,paper,Max-margin Inspired Per-sample Re-weighting for Robust Deep Learning,Ramnath Kumar; Kushal Majmundar; Dheeraj Nagaraj; Arun Suggala,,,trustlimited2023.txt
+1,2023,paper,Superhuman Fairness,Omid Memarrast; Trong Linh Vu; Brian Ziebart,,,trustlimited2023.txt
+1,2023,paper,A Case Study on Designing Evaluations of ML Explanations with Simulated User Studies,Ada Martin; Valerie Chen; Sérgio Jesus; Pedro Saleiro,,,trustlimited2023.txt
+1,2023,paper,Reconstructing Training Data from Multiclass Neural Networks,Gon Buzaglo; Niv Haim; Gilad Yehudai; Gal Vardi; michal Irani,,,trustlimited2023.txt
+1,2023,paper,Self-Consistent Chain-of-Thought Distillation,Peifeng Wang; Zhengyang Wang; Zheng Li; Yifan Gao; Bing Yin; Xiang Ren,,,trustlimited2023.txt
+1,2023,paper,FEDERATED TRAINING OF DUAL ENCODING MODELS ON SMALL NON-IID CLIENT DATASETS,Raviteja Vemulapalli; Warren Morningstar; Philip Mansfield; Hubert Eichner; Karan Singhal; Arash Afkanpour; Bradley Green,,,trustlimited2023.txt
+1,2023,paper,On Pitfalls of Test-Time Adaptation,Hao Zhao; Yuejiang Liu; Alexandre Alahi; Tao Lin,,,trustlimited2023.txt
+1,2023,paper,Conservative Prediction via Transductive Confidence Minimization,Caroline Choi; Fahim Tajwar; Yoonho Lee; Huaxiu Yao; Ananya Kumar; Chelsea Finn,,,trustlimited2023.txt
+1,2023,paper,Differentially Private Federated Few-shot Image Classification,Aliaksandra Shysheya; Marlon Tobaben; John Bronskill; Andrew Paverd; Shruti Tople; Santiago Zanella-Beguelin; Richard E Turner; Antti Honkela,,,trustlimited2023.txt
+1,2023,paper,Zero redundancy distributed learning with differential privacy,Zhiqi Bu; Justin Chiu; Ruixuan Liu; Yu-Xiang Wang; Sheng Zha; George Karypis,,,trustlimited2023.txt
+1,2023,paper,How to Make Semi-Private Learning Effective,Francesco Pinto; Yaxi Hu; Fanny Yang; Amartya Sanyal,,,trustlimited2023.txt
+1,2023,paper,Sentence Embedding Encoders are Easy to Steal but Hard to Defend,Adam Dziedzic; Franziska Boenisch,,,trustlimited2023.txt
+1,2023,session,Organizers,,,,trustlimited2023.txt
+1,2023,talk,Organizing committee,Amartya Sanyal (organizer); Alexandru Tifrea (organizer); Ankit Pensia (organizer); Franziska Boenisch (organizer); Varun Kanade (organizer); Fanny Yang (organizer); Prateek Jain (organizer); Sara Hooker (organizer); Jamie Morgenstern (organizer),Organizers,,trustlimited2023.txt

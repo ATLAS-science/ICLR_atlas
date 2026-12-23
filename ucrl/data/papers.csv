@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,On the Existence and Behavior of Secondary Attention Sinks,Jeffrey T. H. Wong; Cheng Zhang; Louis Mahon; Wayne Luk; Anton Isopoussu; Yiren Zhao,,,ucrl2026.txt
+1,2026,paper,Post-hoc Stochastic Concept Bottleneck Models,Wiktor Hoffmann; Sonia Laguna; Moritz Vandenhirtz; Emanuele Palumbo; Julia E Vogt,,,ucrl2026.txt
+1,2026,paper,Automatic Interpretation of Visual Concepts,Felix Meissen; Kenza Bouzid; Tristan Lazard; Shruthi Bannur; Daniel C. Castro; Javier Alvarez-Valle; Stephanie Hyland,,,ucrl2026.txt
+1,2026,paper,Digging Deeper: Learning Multi-Level Concept Hierarchies,Oscar Hill; Mateo Espinosa Zarlenga; Mateja Jamnik,,,ucrl2026.txt
+1,2026,paper,Diagnosing and Fixing Latent Recovery in Sparse Autoencoders,Zhenyu Zhu; Marco Fumero; Francesco Locatello; Volkan Cevher,,,ucrl2026.txt
+1,2026,paper,VLC Fusion: Vision-Language Conditioned Sensor Fusion for Robust Object Detection,Aditya Taparia; Noel Ngu; Mario Leiva; Joshua Shay Kricheli; John Corcoran; Nathaniel D. Bastian; Gerardo Simari; Paulo Shakarian; Ransalu Senanayake,,,ucrl2026.txt
+1,2026,paper,Extracting Representations in LLMs Robust to Distribution Shifts,Sweta Karlekar; Claudia Shi; Aahlad Manas Puli; Carolina Zheng; Maggie Makar; John Bowlan; Michal Kucer; David Blei,,,ucrl2026.txt
+1,2026,paper,Navigating the Concept Space of Language Models,Wilson Marcilio-Jr; Danilo Medeiros Eler,,,ucrl2026.txt
+1,2026,paper,NEUROLOGIC: From Neural Representations to Interpretable Logic Rules,Chuqin Geng; Anqi Xing; Li Zhang; Ziyu Zhao; Jingkai Xu; Yuhe Jiang; Xujie Si,,,ucrl2026.txt
+1,2026,paper,Dynamics Reveals Structure: Challenging the Linear Propagation Assumption,Hoyeon Chang; Bálint Mucsányi; Seong Joon Oh,,,ucrl2026.txt
+1,2026,paper,Syntax-Preserving Hyperbolic Visual-Semantic Embeddings,Genji Ohara; Daiki Yoshikawa; Takashi Matsubara,,,ucrl2026.txt
+1,2026,paper,Automated Concept Discovery for LLM-as-a-Judge Preference Analysis,James Wedgwood; Chhavi Yadav; Virginia Smith,,,ucrl2026.txt
+1,2026,paper,Identifiable Estimation of Causal Concept Effects under Visual Latent Confounding,Thomas Melistas; Damian Machlanski; Kurt Butler; Angelos Korakitis; Nikos Spyrou; Athanasios Vlontzos; Yannis Panagakis; Sotirios A. Tsaftaris; Giorgos Papanastasiou,,,ucrl2026.txt
+1,2026,paper,Self-Interpretable Concept Representations: Training Lightweight Adapters on Vector-Label Pairs,Keenan Pepper; Alex McKenzie; Florin Pop; Stijn Servaes; Martin Leitgab; Michael Vaiana; Judd Rosenblatt; Michael S. A. Graziano; Diogo S de Lucena,,,ucrl2026.txt
+1,2026,paper,Simulating Concept Bottlenecks with Vision-Language Models,Karim Galliamov; Ilya Pershin; Ivan Titov,,,ucrl2026.txt
+1,2026,paper,Post-hoc Self-explanation of CNNs,Ahcene Boubekki; Line H Clemmensen,,,ucrl2026.txt
+1,2026,paper,"One Language, Two Scripts: Probing Script-Invariance in LLM Concept Representations",Sripad Karne,,,ucrl2026.txt
+1,2026,paper,Gluing Local Contexts into Global Meaning: A Sheaf-Theoretic Decomposition of Transformer Representations,Bryce Grant; Peng Wang,,,ucrl2026.txt
+1,2026,paper,Do Monolingual Language Models Learn Cross-Lingual Universal Conceptual Representations?,Suchir Salhan; Ej Zhou; Paula Buttery,,,ucrl2026.txt
+1,2026,paper,An Information-Theoretic Approach to Benign Leakage in Static Concept Embedding Models,Tianchao Li; Shujian Yu; Robert Jenssen,,,ucrl2026.txt
+1,2026,paper,Continual learning and refinement of causal models through dynamic predicate invention,Enrique Crespo-Fernandez; Oliver Ray; Telmo M Silva Filho; Peter Flach,,,ucrl2026.txt
+1,2026,paper,Decomposing Representation Drift via Interventions,Thomas Y Chen; Daniel Xu,,,ucrl2026.txt
+1,2026,paper,SSCD: Sparse Semantic Concept Defense Against Semantic Adversarial Attacks to Image Classifiers,Nghia Nguyen; Darshan Thaker; Konstantinos Emmanouilidis; Tianjiao Ding; Rene Vidal,,,ucrl2026.txt
+1,2026,paper,Causality Guided Representation Learning for Cross-Style Hate Speech Detection,Chengshuai Zhao; Shu Wan; Paras Sheth; Karan Patwa; K. Selcuk Candan; Huan Liu,,,ucrl2026.txt
+1,2026,paper,Multi-shot AutoInterp: Agents Can Explain Complex Features By Refining Explanations,Kamal Maher; Simon Elias Schrader; Kola Ayonrinde,,,ucrl2026.txt
+1,2026,paper,Concept Bottleneck Diffusion for Steerable Generation,Eric Enouen; Sainyam Galhotra,,,ucrl2026.txt
+1,2026,session,Talks and panels,,,,ucrl2026.txt
+1,2026,invited,Causal effects in the eyes of the beholder,Francesco Locatello,Talks and panels,,ucrl2026.txt
+1,2026,invited,Learning Programming Abstractions for Automating Formal Verification,Jocelyn Qiaochu Chen,Talks and panels,,ucrl2026.txt
+1,2026,invited,Learning Causal Systems in the Latent Space,Biwei Huang,Talks and panels,,ucrl2026.txt
+1,2026,invited,In Defense of Concept Leakage,Mateo Espinosa Zarlenga,Talks and panels,,ucrl2026.txt
+1,2026,invited,Humans & LLMs: Two Great Systems Separated by a Common Language,Subbarao Kambhampati,Talks and panels,,ucrl2026.txt
+1,2026,invited,Expanding our concepts with help of agents,Been Kim,Talks and panels,,ucrl2026.txt
+1,2026,session,Organizers,,,,ucrl2026.txt
+1,2026,talk,Organizing committee,Amit Dhurandhar (organizer); Amir-Hossein Karimi (organizer); Sara Magliacane (organizer); Stefano Teso (organizer); Efthymia Tsamoura (organizer); Zhe Zeng (organizer),Organizers,,ucrl2026.txt

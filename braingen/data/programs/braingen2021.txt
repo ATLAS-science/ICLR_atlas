@@ -1,0 +1,11 @@
+# Brains and Machines 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2138 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Talk | Pawan Sinha {Pawan Sinha Dblpfbxgfjj}
+@talk Talk | Brenden Lake
+@talk Kimberley Stachenfeld | Kimberly Stachenfeld {Kimberly Stachenfeld Dblpebdxgcgj}
+@talk Talk | Thomas Serre {Thomas Serre Dblpcaxdfi}
+@talk Talk | Aleksander Madry {Aleksander Madry Dblpghxcefe}
+@session Organizers |
+@talk Organizing committee | Christina Funke [organizer]; Judith Borowski [organizer]; Drew Linsley {Drew Linsley Dblpbjexcdai} [organizer]; Xavier Boix {Xavier Boix Dblpihxigfc} [organizer]

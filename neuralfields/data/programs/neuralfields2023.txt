@@ -1,0 +1,14 @@
+# Neural Fields 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12837 (read 2026-12-23)
+Compressing multidimensional weather and climate data into neural networks | Langwen Huang {Langwen Huang Dblpdcdxfbaf}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+CROM: Continuous Reduced-Order Modeling of PDEs Using Implicit Neural Representations | Peter Yichen Chen {Peter Yichen Chen Dblpcdaxhiij}; Jinxu Xiang {Jinxu Xiang Dblpdcbxggdg}; Dong Heon Cho {Dong Heon Cho Dblpchcxfegh}; Yue Chang {Yue Chang Dblpcgxhggd}; G. A. Pershing {G. A. Pershing Dblpdccxbaff}; Henrique Teles Maia {Henrique Teles Maia Dblpcaexaagb}; Maurizio M. Chiaramonte {Maurizio M. Chiaramonte Dblpdcgxdfhj}; Kevin Carlberg {Kevin Carlberg Dblpbeexhhaf}; Eitan Grinspun {Eitan Grinspun Dblpcfxfdfd}
+@session Talks and panels |
+@invited Generative Models for 3D Objects and Scenes | Eric Chan {Eric Chan Dblpcixdege}
+@invited Deep neural operators can serve as accurate surrogates for shape optimization: A case study for airfoils | Khemraj Shukla {Khemraj Shukla Dblpceaxcigc}
+@invited Generalization in Neural Radiance Fields | Xiaolong Wang
+@invited Neural Radiance Fields in the Real World | Matthew Tancik {Matthew Tancik Dblpbiixgbeg}
+@invited Editing 3D Scenes with Instructions and beyond | Angjoo Kanazawa {Angjoo Kanazawa Dblpbbjxbdaf}
+@talk Simulating Physics with Implicit Neural Spatial Representations | Peter Yichen Chen {Peter Yichen Chen Dblpcdaxhiij}
+@talk Neural Time Fields for Physics-Informed Motion Planning | Ruiqi Ni {Ruiqi Ni Dblpccexahac}
+@session Organizers |
+@talk Organizing committee | Hyunjik Kim {Hyunjik Kim Dblpbiaxfdij} [organizer]; Emilien Dupont {Emilien Dupont Dblpcbixffjc} [organizer]; Jonathan Schwarz {Jonathan Schwarz Dblpcbbxhghd} [organizer]; Thu Nguyen-Phuoc {Thu Nguyen-Phuoc Dblpcccxdaaa} [organizer]; Srinath Sridhar [organizer]; Vincent Sitzmann {Vincent Sitzmann Dblpbjcxbjfi} [organizer]

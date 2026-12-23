@@ -1,0 +1,23 @@
+# Settings of the Agentic AI for Science atlas. It has no repository of its own: it lives in
+# the folder agentscience/ of this conference atlas, and its page is docs/agentscience/
+# (build: ATLAS_SUB=agentscience). Made by tools/import_workshops.py.
+id: agentscience
+short: "Agentic AI for Science"
+name: "Towards Agentic AI for Science: Hypothesis Generation, Comprehension, Quantification, and Validation"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICLR_atlas
+site: https://atlas-science.github.io/ICLR_atlas/agentscience/
+intro: >-
+  Every circle is a person who took part in Agentic AI for Science (Towards Agentic AI for Science: Hypothesis Generation, Comprehension, Quantification, and Validation).
+  It is about programs that work as young scientists.
+  It was held together with ICLR, the International Conference on Learning Representations (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

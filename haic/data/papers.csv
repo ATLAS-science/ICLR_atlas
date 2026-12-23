@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Scalably Solving Assistance Games,Cassidy Laidlaw; Eli Bronstein; Timothy Guo; Dylan Feng; Lukas Berglund; Justin Svegliato; Stuart Russell; Anca D. Dragan,,,haic2025.txt
+1,2025,paper,Learning to Lie: Reinforcement Learning Attacks Damage Human-AI Teams and Teams of LLMs,Abed K. Musaffar; Anand Gokhale; Sirui Zeng; Rasta Tadayontahmasebi; Xifeng Yan; Ambuj K Singh; Francesco Bullo,,,haic2025.txt
+1,2025,paper,Opportunities and Challenges of Frontier Data Governance With Synthetic Data,Madhavendra Thakur; Jason Hausenloy,,,haic2025.txt
+1,2025,paper,R-LLAVA: IMPROVING MED-VQA UNDERSTANDING THROUGH VISUAL REGION OF INTEREST,Xupeng Chen; Zhixin Lai; Kangrui Ruan; Shichu Chen; Jiaxiang Liu; Zuozhu Liu,,,haic2025.txt
+1,2025,paper,Toward Trustworthy Neural Program Synthesis,Wen-Ding Li; Darren Key; Kevin Ellis,,,haic2025.txt
+1,2025,paper,IS CONFIDENCE ALL YOU NEED? EXPLORING HUMAN-AI JOINT DECISION-MAKING IN SPATIOTEMPORAL ROBOTIC TASKS,An Nguyen; Raunak Pushpak Bhattacharyya; Clara Colombatto; Stephen Fleming; Ingmar Posner; Nick Hawes,,,haic2025.txt
+1,2025,paper,PATTERNS AND MECHANISMS OF CONTRASTIVE ACTIVATION ENGINEERING,Yixiong Hao; Ayush Panda; Stepan Shabalin; Sheikh Abdur Raheem Ali,,,haic2025.txt
+1,2025,paper,How Deeply Do LLMs Internalize Human Citation Practices? A Graph-Structural and Embedding-Based Evaluation,Melika Mobini; Vincent Holst; Floriano Tori; Andres Algaba; Vincent Ginis,,,haic2025.txt
+1,2025,paper,TDRI: Two-Phase Dialogue Refinement and Co-Adaptation for Interactive Image Generation,Yangfan He; Yuheng Feng; Jianhui Wang; Kun Li; Yijin Wang; Haoyuan Li; Sida Li; Yinghui XIA; Tianyu SHI; RainM,,,haic2025.txt
+1,2025,paper,Modeling Link Recommendations as a Network Growth Mechanism and their Impact on Social Contagion,Björn Komander; Jesus Cerquides; Jeffrey Chan; Azadeh Alavi,,,haic2025.txt
+1,2025,paper,Rethinking Anti-Misinformation AI,Vidya Sujaya; Kellin Pelrine; Andreea Musulan; Reihaneh Rabbany,,,haic2025.txt
+1,2025,paper,Safety Devolution in AI Agents,Cheng Yu; Orestis Papakyriakopoulos,,,haic2025.txt
+1,2025,paper,"HAIC, Robotics, and Alignment",Lindsay Sanneman; David Hsu; Fan Shi; Kokil Jaidka,,,haic2025.txt
+1,2025,paper,"The More, The Stronger? Investigating How Multi-Agent AI Shapes Human Opinions",Tianqi Song; Yugin Tan; Zicheng Zhu; Maojia Song; Feng Yibin; Yi-Chieh Lee,,,haic2025.txt
+1,2025,paper,Performative Prediction on Games and Mechanism Design,António Góis; Mehrnaz Mofakhami; Fernando Santos; Gauthier Gidel; Simon Lacoste-Julien,,,haic2025.txt
+1,2025,paper,Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback,Stephen Casper; Xander Davies; Claudia Shi; Thomas Krendl Gilbert; Jérémy Scheurer; Javier Rando; Rachel Freedman; Tomasz Korbak; David Lindner; Pedro Freire; Tony Tong Wang; Samuel Marks; Charbel-Raphaël Ségerie; Micah Carroll; Andi Peng; Phillip J. K. Christoffersen; Mehul Damani; Stewart Slocum; Usman Anwar; Anand Siththaranjan; Max Nadeau; Eric J. Michaud; Jacob Pfau; Dmitrii Krasheninnikov; Xin Chen; Lauro Langosco; Peter Hase; Erdem Biyik; Anca D. Dragan; David Krueger; Dorsa Sadigh; Dylan Hadfield-Menell,,,haic2025.txt
+1,2025,paper,Dissecting Submission Limit in Desk-Rejections: A Mathematical Analysis of Fairness in AI Conference Policies,Yuefan Cao; Xiaoyu Li; Yingyu Liang; Zhizhou Sha; Zhenmei Shi; Zhao Song; Jiahao Zhang,,,haic2025.txt
+1,2025,paper,AI Companions Are Not The Solution To Loneliness: Design Choices And Their Drawbacks,Jonas Raedler; Siddharth Swaroop; Weiwei Pan,,,haic2025.txt
+1,2025,paper,Cracking the Code: Evaluating Zero-Shot Prompting Methods for Providing Programming Feedback,Niklas Ippisch; Anna-Carolina Haensch; Markus Herklotz; Jan Simson; Jacob Beck; Malte Schierholz,,,haic2025.txt
+1,2025,paper,Preferential Multi-Objective Bayesian Optimization for Drug Discovery,Tai Dang; Long-Hung Pham; Sang Truong; Ari Glenn; Wendy Nguyen; Edward Pham; Jeffrey Glenn; Sanmi Koyejo; Thang Luong,,,haic2025.txt
+1,2025,paper,PREFERENCE OPTIMIZATION FOR CONCEPT BOTTLENECK MODELS,Emiliano Penaloza; Tianyue Zhang; Laurent Charlin; Mateo Espinosa Zarlenga,,,haic2025.txt
+1,2025,paper,How Effective Is Constitutional AI in Small LLMs? A Study on DeepSeek-R1 and Its Peers,Antonio-Gabriel Chacón Menke; Phan Tan,,,haic2025.txt
+1,2025,paper,A Simple Model for AI-Induced De-skilling,Mriganka Chowdhury; Tiffany Ding; Ezinne Nwankwo,,,haic2025.txt
+1,2025,session,Talks and panels,,,,haic2025.txt
+1,2025,talk,From Measurement to Meaning: A Validity-Centered Approach to AI Evaluation,Sanmi Koyejo,Talks and panels,,haic2025.txt
+1,2025,talk,AI Diversity NOT Alignment for Sustained Innovation in Human-AI Evolution,James Evans,Talks and panels,,haic2025.txt
+1,2025,talk,A Retrospective & Forward-Looking View of AI Safety & Security,Zhuo Li,Talks and panels,,haic2025.txt
+1,2025,talk,AI Homogenization and Human Variation,AJ Alvero,Talks and panels,,haic2025.txt
+1,2025,talk,SYNC (Synergistic Yield of Networked Co-evolution): Advancing Human–AI Teamwork for Human Well-being,Lixiao Huang,Talks and panels,,haic2025.txt
+1,2025,panel,Industry Panel,Sanmi Koyejo; Winnie Street; Cong Shen; Xuying Li,Talks and panels,,haic2025.txt
+1,2025,session,Organizers,,,,haic2025.txt
+1,2025,talk,Organizing committee,Jacy Anthis (organizer); Dylan M. Asmar (organizer); Katherine Driggs-Campbell (organizer); Amelia Hardy (organizer); Kiana Jafari (organizer); Geoff Keeling (organizer); Mykel J Kochenderfer (organizer); Houjun Liu (organizer); Shuijing Liu (organizer); Roberto Martín-Martín (organizer); Ahmad Rushdi (organizer); Marc Schlichting (organizer); Peter Stone (organizer); Hariharan Subramonyam (organizer); Diyi Yang (organizer),Organizers,,haic2025.txt

@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aisha-walcott-bryant-dblpbcdxgfch, dblp: "123/6527"}
+  - {id: name:bryan-wilder-dblpbgexbgei, dblp: "164/1648"}
+  - {id: name:emma-pierson-dblpbfjxafhc, dblp: "159/0572"}
+  - {id: name:flavio-vasella-dblpcjexijag, dblp: "294/8906"}
+  - {id: name:giulia-marchello-dblpdccxigfh, dblp: "322/8657"}
+  - {id: name:ioana-bica-dblpccjxfdja, dblp: "229/5390"}
+  - {id: name:julia-e-vogt-dblpbdxiebc, dblp: "13/8412"}
+  - {id: name:laura-manduchi-dblpcejxjcfh, dblp: "249/9257"}
+  - {id: name:marc-pfister-dblpcijxfdba, dblp: "289/5310"}
+  - {id: name:marian-c-neidert-dblpcjexijbg, dblp: "294/8916"}
+  - {id: name:marie-laure-charpignon-dblpdcgxeage, dblp: "326/4064"}
+  - {id: name:michela-carlotta-massi-dblpchaxhbde, dblp: "270/7134"}
+  - {id: name:naveen-durvasula-dblpccaxdbef, dblp: "220/3145"}
+  - {id: name:niklas-smedemark-margulies-dblpchexbddg, dblp: "274/1336"}
+  - {id: name:nuria-oliver-dblpoxnuriaoliver, dblp: "o/NuriaOliver"}
+  - {id: name:pallavi-r-dblpcjexfdbb, dblp: "294/5311"}
+  - {id: name:paolo-bertolotti-dblpcidxcbee, dblp: "283/2144"}
+  - {id: name:ricards-marcinkevics-dblpcdexiffd, dblp: "234/8553"}
+  - {id: name:rong-ching-chang-dblpcigxhhcd, dblp: "286/7723"}
+  - {id: name:sanja-scepanovic-dblpbfbxjdcc, dblp: "151/9322"}
+  - {id: name:savita-choudhary-dblpcjexbaba, dblp: "294/1010"}
+  - {id: name:susmit-agrawal-dblpchixdfhj, dblp: "278/3579"}
+  - {id: name:suvrit-sra-dblpjaxjda, dblp: "90/930"}
+  - {id: name:timothy-muller-dblpcjexiegd, dblp: "294/8463"}
+  - {id: name:verena-gotta-dblpbegxhjee, dblp: "146/7944"}
+  - {id: name:vipul-gaurav-dblpcjexbcib, dblp: "294/1281"}
+  - {id: name:vishal-vinod-dblpcjexaigh, dblp: "294/0867"}

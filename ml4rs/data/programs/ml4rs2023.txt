@@ -1,0 +1,27 @@
+# ML4RS 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12829 (read 2026-12-23)
+Towards Explainable Land Cover Mapping: a Counterfactual-based Strategy | Cassio Dantas; Diego Marcos {Diego Marcos Dblpbhbxafbi}; Dino Ienco {Dino Ienco Dblpjbxgecd}
+Enhancing Acoustic Classification using Meta-Data | Lorene Jeantet {Lorene Jeantet Dblpcghxgbhi}; Emmanuel Dufourq {Emmanuel Dufourq Dblpbfcxjggd}
+EXPLAINING MULTIMODAL DATA FUSION: OCCLUSION ANALYSIS FOR WILDERNESS MAPPING | Burak Ekim {Burak Ekim Dblpcjaxhjge}; Michael Schmitt {Michael Schmitt Dblpbibxcggiyd}
+Mask Conditional Synthetic Satellite Imagery | Zixi Chen {Zixi Chen Dblpccixiibe}; Van Anh Le {Van Anh Le Dblpbgaxabde}; Mengyuan Li {Mengyuan Li Dblpbfhxeedh}; Varshini Reddy Bogolu; Xinran Tang {Xinran Tang Dblpcecxfdcb}; Simone Fobi {Simone Fobi Dblpddjxijei}; Anthony Ortiz {Anthony Ortiz Dblpcbaxcgai}; Caleb Robinson {Caleb Robinson Dblpbjexhhcj}
+Improving ecological connectivity assessments with transfer learning and function approximation | Michael Catchen; Michelle Lin; Timothée Poisot {Timothée Poisot Dblpbhaxeghg}; David Rolnick {David Rolnick Dblpdhxbahbi}; Andrew Gonzalez {Andrew Gonzalez Dblpdegxhhjf}
+Urban-rural disparities in satellite-based poverty prediction | Emily Aiken {Emily Aiken Dblpcfcxfaed}; Esther Rolf {Esther Rolf Dblpbeexiffb}; Joshua Blumenstock {Joshua Blumenstock Dblpacxjaj}
+Linking population data to high resolution maps: a case study in Burkina Faso | Basile Rousse {Basile Rousse Dblpdejxiiha}; Sylvain Lobry {Sylvain Lobry Dblpbijxdhib}; Géraldine Duthé {Géraldine Duthé Dblpdejxjaah}; Valérie Golaz {Valérie Golaz Dblpdejxigaj}; Laurent Wendling {Laurent Wendling Dblpgfxeiff}
+Polygonizer: An auto-regressive building delineator | Maxim Khomiakov {Maxim Khomiakov Dblpddfxbgdj}; Michael Andersen {Michael Andersen Dblpbecxebib}; Jes Frellsen {Jes Frellsen Dblpidxiceh}
+Aerial View Localization with Reinforcement Learning: Towards Emulating Search-and-Rescue | Aleksis Pirinen {Aleksis Pirinen Dblpbjbxegdj}; Anton Samuelsson {Anton Samuelsson Dblpdcjxeebh}; John Backsund {John Backsund Dblpdcjxebdj}; Karl Åström {Karl Åström Dblpefxcajh}
+Improved marine debris detection in satellite imagery with an automatic refinement of coarse hand annotations | Marc Rußwurm {Marc Rußwurm Dblpcbfxdeea}; Dilge Gül; Devis Tuia {Devis Tuia Dblpjjxgag}
+Titan Cloud Identification with Deep Transfer Learning | Zachary Yahn {Zachary Yahn Dblpdfjxgehb}; Conor Nixon {Conor Nixon Dblpdfjxgief}; John Santerre {John Santerre Dblpcfexdfed}; Douglas Trent {Douglas Trent Dblpdfjxgjfb}; Ethan Duncan {Ethan Duncan Dblpdfjxgjji}
+Evaluation Challenges for Geospatial ML | Esther Rolf {Esther Rolf Dblpbeexiffb}
+Building Light Models with Competitive Performance for Remote Sensing | Olga Garces Ciemerozum; Javier Marin
+Unsupervised Domain Adaptation for semantic segmentation of dwellings with Unbalanced Optimal Transport | Pratichhya Sharma; Nicolas Courty {Nicolas Courty Dblphexecbj}; Getachew Workineh Gella {Getachew Workineh Gella Dblpdbfxhied}; Stefan Lang
+Efficient Ship Detection on Large Open Sea Areas | Aitor Jara García; Javier Marin
+Remote Control: Debiasing Remote Sensing Predictions for Causal Inference | Megan Ayers {Megan Ayers Dblpbcaxchji}; Eliana Stone {Eliana Stone Dblpeaaxeiai}
+IMPROVE STATE-LEVEL WHEAT YIELD FORECASTS IN KAZAKHSTAN ON GEOGLAM’S EO DATA BY LEVERAGING A SIMPLE SPATIAL-AWARE TECHNIQUE | Anh N. Nhu {Anh N. Nhu Dblpdeixjica}; Ritvik Sahajpal {Ritvik Sahajpal Dblpbfgxdbfh}; Christina Justice {Christina Justice Dblpcafxbdjh}; Inbal Becker-Reshef {Inbal Becker-Reshef Dblpbecxfibd}
+Pixel-wise t-test: a new algorithm for persistent building damage detection in synthetic aperture radar imagery | Ollie Ballinger {Ollie Ballinger Dblpdcexfeag}; Gennadii Donchtys
+@session Talks and panels |
+@talk WorldCereal: making global crop maps and learning from the experience”, Kristof Van Tricht (VITO) | Kristof Van Tricht {Kristof Van Tricht Dblpcdaxdbgd}
+@talk Application of Artificial Intelligence using Earth Observation for land use in Uganda | Joyce Nakatumba-Nabende {Joyce Nakatumba-Nabende Dblpaexhjhh}
+@panel Challenges & opportunities for ML + RS in Africa | Tim Brown {Tim Brown Dblpbggxfgbj}
+@panel Bridging the gap between research & deployment | Kristof Van Tricht {Kristof Van Tricht Dblpcdaxdbgd}; Gabriel Tseng {Gabriel Tseng Dblpcgixgiag}; Esther Rolf {Esther Rolf Dblpbeexiffb}; Anthony Ortiz {Anthony Ortiz Dblpcbaxcgai}
+@session Organizers |
+@talk Organizing committee | Hannah Kerner {Hannah Kerner Dblpcbixcgeg} [organizer]; Hamed Alemohammad {Hamed Alemohammad Dblpcdaxefai} [organizer]; Moise Busogi {Moise Busogi Dblpbdbxgjjg} [organizer]; Ronny Hänsch {Ronny Hänsch Dblpdgxijfh} [organizer]; Gedeon Muhawenayo {Gedeon Muhawenayo Dblpciexhifa} [organizer]; Catherine L Nakalembe {Catherine L Nakalembe Dblpcafxbfba} [organizer]; Ange Tesire [organizer]; Gabriel Tseng {Gabriel Tseng Dblpcgixgiag} [organizer]; Ivan Zvonkov {Ivan Zvonkov Dblpdbjxghdh} [organizer]

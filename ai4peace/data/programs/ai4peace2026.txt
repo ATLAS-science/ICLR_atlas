@@ -1,0 +1,21 @@
+# AI4Peace 2026, held with ICLR 2026
+# source: https://iclr.cc/virtual/2026/workshop/10000804 (read 2026-12-23)
+# source: https://openreview.net/ (the accepted papers of the workshop, read 2026-12-23)
+WHEN FAILURES TRAVEL: HOW NEGATIVE RESULTS IN OPEN AI RESEARCH ENABLE MILITARIZATION | Mahule Roy {Mahule Roy Dblpecexfffa}
+When Peace Becomes an Externality: Structural Misalignment Between AI Safety, AI Ethics, and AI for Peace | Varad Vishwarupe {Varad Vishwarupe Dblpedcxiggg}; Shwetanshu Shekhar; Ritu Kuklani; Gururaj Shinde
+Upstream Dual-Use: Modelling, Epistemic Authority, and Institutional Harm in AI Systems | Valeriano Grasso
+Public Health Under Fire: AI for Health in Conflict Zones | Juntao Jiang {Juntao Jiang Dblpdaexfcbh}
+THE UPSTREAM BLIND SPOT: PEGASUS AND SURVEILLANCE INFRASTRUCTURES AS DUAL-USE AI RISK | Rishi Mohapatra; Rahul D Ray {Rahul D Ray Dblpecexifgb}; Utkarsh Srivastava {Utkarsh Srivastava Dblpegxcfdj}
+FROM SPEECH RECOGNITION TO ALGORITHMIC TRIAGE: HOW POST-9/11 INTELLIGENCE AUTOMATION RECONFIGURED POWER, BIAS, AND ACCOUNTABILITY | Utkarsh Srivastava {Utkarsh Srivastava Dblpegxcfdj}; Rahul D Ray {Rahul D Ray Dblpecexifgb}; Rishi Mohapatra
+Ignore All Previous Instructions: Jailbreaking as a de-escalatory peace building practise to resist LLM social media bots | Huw Day {Huw Day Dblpdcfxdcad}; Adrianna Jezierska {Adrianna Jezierska Dblpdiaxjffa}; Jessica Woodgate {Jessica Woodgate Dblpdbjxjijc}
+DIAL E FOR ETHICAL ENFORCEMENT: INSTITUTIONAL VETO POWER AS A GOVERNANCE PRIMITIVE | Subramanyam Sahoo {Subramanyam Sahoo Dblpdjaxjdaf}; Vinija Jain {Vinija Jain Dblpcjixbcje}; Aman Chadha {Aman Chadha Dblpffxbadga}; Divya Chaudhary {Divya Chaudhary Dblpbigxgcjf}
+Reframing Security in the Age of Militarized AI: Patriarchal, Decolonial, and Intersectional Perspectives | Gisela Lujan Andrade
+Democratic or Authoritarian? Probing a New Dimension of Political Biases in Large Language Models | David Guzman Piedrahita {David Guzman Piedrahita Dblpdicxjibc}; Irene Strauss {Irene Strauss Dblpebaxdhjd}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Zhijing Jin {Zhijing Jin Dblpccjxecghyb}
+From Dual-Use Awareness to Dual-Use Agency: Epistemic Distance and the Structural Limits of Ethical Responsibility in AI Research | Varad Vishwarupe {Varad Vishwarupe Dblpedcxiggg}; Shwetanshu Shekhar
+SocialHarmBench: Revealing LLM Vulnerabilities to Socially Harmful Requests | Punya Syon Pandey {Punya Syon Pandey Dblpeaixcjfb}; Lê Hải Sơn {Lê Hải Sơn Dblpdhbxidic}; Devansh Bhardwaj {Devansh Bhardwaj Dblpdgfxgbjg}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Zhijing Jin {Zhijing Jin Dblpccjxecghyb}
+Toward Algorithmic Disarmament: A Socio-Technical Framework for AI Non-Proliferation and Legal Verification | Xinran Li; Yudan Zhu {Yudan Zhu Dblpbhixjfdf}; Lingjie Lyu
+Preserving Historical Truth: Detecting Historical Revisionism in Large Language Models | Francesco Ortu {Francesco Ortu Dblpdgjxfgbe}; Joeun Yook {Joeun Yook Dblpecdxfhbe}; Punya Syon Pandey {Punya Syon Pandey Dblpeaixcjfb}; Keenan Samway {Keenan Samway Dblpeaixhjjh}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Alberto Cazzaniga {Alberto Cazzaniga Dblpddjxgeed}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Zhijing Jin {Zhijing Jin Dblpccjxecghyb}
+The implicated scientist: on the role of AI researchers in the development of weapons systems | Alexandra Volokhova {Alexandra Volokhova Dblpcdixaihb}; Alex Hernández-García {Alex Hernández-García Dblpcbdxifhd}
+Dual-Use Attestations: A Verifiable Disclosure Primitive for Militarization-Risk Governance in ML Research | Murari Ambati {Murari Ambati Dblpeajxchdb}
+@session Organizers |
+@talk Organizing committee | Noa Garcia [organizer]; Leonardo Impett {Leonardo Impett Dblpbebxgaeh} [organizer]; Yannis Kalantidis {Yannis Kalantidis Dblpddxigjd} [organizer]; Matt Mahmoudi [organizer]; Evangelos Kazakos {Evangelos Kazakos Dblpcafxcgec} [organizer]; Sonia Fereidooni {Sonia Fereidooni Dblpddgxdjff} [organizer]

@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Talks and panels,,,,ebm2021.txt
+1,2021,invited,EBM inference & learning: A personal story,Yingzhen Li,Talks and panels,,ebm2021.txt
+1,2021,invited,A deep learning theory for neural networks grounded in physics,Benjamin Scellier,Talks and panels,,ebm2021.txt
+1,2021,talk,Improved Contrastive Divergence Training of EBMs,Yilun Du,Talks and panels,,ebm2021.txt
+1,2021,talk,Conjugate EBMs,Hao Wu,Talks and panels,,ebm2021.txt
+1,2021,talk,Graph EBMs for Molecular Graph Generation,Ryuichiro Hataya,Talks and panels,,ebm2021.txt
+1,2021,talk,EBMs for Continual Learning,Shuang Li,Talks and panels,,ebm2021.txt
+1,2021,talk,GraphEBM Poster,Meng Liu,Talks and panels,,ebm2021.txt
+1,2021,session,Organizers,,,,ebm2021.txt
+1,2021,talk,Organizing committee,Marc Dymetman (organizer); Adji Bousso Dieng (organizer); Hady Elsahar (organizer); Igor Mordatch (organizer); Marc'Aurelio Ranzato (organizer),Organizers,,ebm2021.txt

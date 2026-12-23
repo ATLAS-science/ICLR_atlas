@@ -1,0 +1,51 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Solving ODE with Universal Flows: Approximation Theory for Flow-Based Models,Chin-Wei Huang; Laurent Dinh; Aaron Courville,,,deepdiffeq2020.txt
+1,2020,paper,Neural Operator: Graph Kernel Network for Partial Differential Equations,Zongyi Li; Nikola Kovachki; Kamyar Azizzadenesheli; Burigede Liu; Kaushik Bhattacharya; Andrew Stuart; Anima Anandkumar,,,deepdiffeq2020.txt
+1,2020,paper,A Mean-field Analysis of Deep ResNet and Beyond: Towards Provable Optimization Via Overparameterization From Depth,Yiping Lu; Chao Ma; Yulong Lu; Jianfeng Lu; Lexing Ying,,,deepdiffeq2020.txt
+1,2020,paper,A Free-Energy Principle for Representation Learning,Pratik Chaudhari; Yansong Gao,,,deepdiffeq2020.txt
+1,2020,paper,Amortized Finite Element Analysis for Fast PDE-Constrained Optimization,Tianju Xue; Alex Beatson; Sigrid Adriaenssens; Ryan P. Adams,,,deepdiffeq2020.txt
+1,2020,paper,Nano-Material Configuration Design with Deep Surrogate Langevin Dynamics,Thanh V. Nguyen; Youssef Mroueh; Samuel Hoffman; Payel Das; Pierre Dognin; Giuseppe Romano; Chinmay Hegde,,,deepdiffeq2020.txt
+1,2020,paper,Nonlinear Differential Equations with External Forcing,Paul Pukite,,,deepdiffeq2020.txt
+1,2020,paper,On the space-time expressivity of ResNets,Johannes Christoph Müller,,,deepdiffeq2020.txt
+1,2020,paper,Enforcing Physical Constraints in CNNs through Differentiable PDE Layer,"Chiyu ""Max"" Jiang; Karthik Kashinath; Prabhat; Philip Marcus",,,deepdiffeq2020.txt
+1,2020,paper,Deep Ritz revisited,Johannes Müller; Marius Zeinhofer,,,deepdiffeq2020.txt
+1,2020,paper,Differential Equations as Model Prior for Deep Learning and Applications to Robotics,Michael Lutter; Jan Peters,,,deepdiffeq2020.txt
+1,2020,paper,Differentiable Physics Simulation,Junbang Liang; Ming C. Lin,,,deepdiffeq2020.txt
+1,2020,paper,Comparing recurrent and convolutional neural networks for predicting wave propagation,Stathi Fotiadis; Eduardo Pignatelli; Mario Lino Valencia; Chris Cantwell; Amos Storkey; Anil A. Bharath,,,deepdiffeq2020.txt
+1,2020,paper,Time Dependence in Non-Autonomous Neural ODEs,Jared Quincy Davis; Krzysztof Choromanski; Vikas Sindhwani; Jake Varley; Honglak Lee; Jean-Jacques Slotine; Valerii Likhosterov; Adrian Weller; Ameesh Makadia,,,deepdiffeq2020.txt
+1,2020,paper,Learning To Solve Differential Equations Across Initial Conditions,Shehryar Malik; Usman Anwar; Ali Ahmed; Alireza Aghasi,,,deepdiffeq2020.txt
+1,2020,paper,How Chaotic Are Recurrent Neural Networks?,Pourya Vakilipourtakalou; Lili Mou,,,deepdiffeq2020.txt
+1,2020,paper,Learning-Based Strong Solutions to Forward and Inverse Problems in PDEs,Leah Bar; Nir Sochen,,,deepdiffeq2020.txt
+1,2020,paper,Embedding Hard Physical Constraints in Convolutional Neural Networks for 3D Turbulence,Arvind T. Mohan; Nicholas Lubbers; Daniel Livescu; Michael Chertkov,,,deepdiffeq2020.txt
+1,2020,paper,Wavelet-Powered Neural Networks for Turbulence,Arvind T. Mohan; Daniel Livescu; Michael Chertkov,,,deepdiffeq2020.txt
+1,2020,paper,Can auto-encoders help with filling missing data?,Marek Śmieja; Maciej Kołomycki; Łukasz Struski; Mateusz Juda; Mário A. T. Figueiredo,,,deepdiffeq2020.txt
+1,2020,paper,Neural Differential Equations for Single Image Super-Resolution,Teven Le Scao,,,deepdiffeq2020.txt
+1,2020,paper,Understanding and Improving Transformer From a Multi-Particle Dynamic System Point of View,Yiping Lu; Zhuohan Li; Di He; Zhiqing Sun; Bin Dong; Tao Qin; Liwei Wang; Tie-Yan Liu,,,deepdiffeq2020.txt
+1,2020,paper,Neural Dynamical Systems,Viraj Mehta; Ian Char; Willie Neiswanger; Youngseog Chung; Andrew Oakleigh Nelson; Mark D Boyer; Jeff Schneider,,,deepdiffeq2020.txt
+1,2020,paper,Progressive Growing of Neural ODEs,Hammad A. Ayyubi; Yi Yao; Ajay Divakaran,,,deepdiffeq2020.txt
+1,2020,paper,Fast Convergence for Langevin with Matrix Manifold Structure,Ankur Moitra; Andrej Risteski,,,deepdiffeq2020.txt
+1,2020,paper,Bringing PDEs to JAX with forward and reverse modes automatic differentiation,Ivan Yashchuk,,,deepdiffeq2020.txt
+1,2020,paper,Urban air pollution forecasts generated from latent space representation,Cesar Quilodran Casas; Rossella Arcucci; Yike Guo,,,deepdiffeq2020.txt
+1,2020,paper,Dissipative SymODEN: Encoding Hamiltonian Dynamics with Dissipation and Control into Deep Learning,Yaofeng Desmond Zhong; Biswadip Dey; Amit Chakraborty,,,deepdiffeq2020.txt
+1,2020,paper,Neural Ordinary Differential Equation Value Networks for Parametrized Action Spaces,Michael Poli; Stefano Massaroli; Sanzhar Bakhtiyarov; Atsushi Yamashita; Hajime Asama; Jinkyoo Park,,,deepdiffeq2020.txt
+1,2020,paper,Stochasticity in Neural ODEs: An Empirical Study,Alexandra Volokhova; Viktor Oganesyan; Dmitry Vetrov,,,deepdiffeq2020.txt
+1,2020,paper,Generating Control Policies for Autonomous Vehicles Using Neural ODEs,Houston Lucas; Richard Kelley,,,deepdiffeq2020.txt
+1,2020,paper,Generative ODE Modeling with Known Unknowns,Ori Linial; Uri Shalit,,,deepdiffeq2020.txt
+1,2020,paper,Encoder-decoder neural network for solving the nonlinear Fokker-Planck-Landau collision operator in XGC,Marco Andres Miller; Randy Michael Churchill; Choong-Seock Chang; Robert Hager,,,deepdiffeq2020.txt
+1,2020,paper,Differentiable Molecular Simulations for Control and Learning,Wujie Wang; Simon Axelrod; Rafael Gómez-Bombarelli,,,deepdiffeq2020.txt
+1,2020,paper,Port-Hamiltonian Gradient Flows,Michael Poli; Stefano Massaroli; Atsushi Yamashita; Hajime Asama; Jinkyoo Park,,,deepdiffeq2020.txt
+1,2020,paper,Lagrangian Neural Networks,Miles Cranmer; Sam Greydanus; Stephan Hoyer; Peter Battaglia; David Spergel; Shirley Ho,,,deepdiffeq2020.txt
+1,2020,paper,Constrained Neural Ordinary Differential Equations with Stability Guarantees,Aaron Tuor; Jan Drgona; Draguna Vrabie,,,deepdiffeq2020.txt
+1,2020,paper,Stochastic gradient algorithms from ODE splitting perspective,Daniil Merkulov; Ivan Oseledets,,,deepdiffeq2020.txt
+1,2020,paper,The equivalence between Stein variational gradient descent and black-box variational inference,Casey Chu; Kentaro Minami; Kenji Fukumizu,,,deepdiffeq2020.txt
+1,2020,paper,Towards Understanding Normalization in Neural Ordinary Differential Equations,Julia Gusak; Larisa Markeeva; Talgat Daulbaev; Alexander Katrutsa; Andrzej Cichocki; Ivan Oseledets,,,deepdiffeq2020.txt
+1,2020,session,Talks and panels,,,,deepdiffeq2020.txt
+1,2020,invited,"Image Processing, Differential Equations, and Graph Neural Nets",Xavier Bresson,Talks and panels,,deepdiffeq2020.txt
+1,2020,invited,AI meets Dynamical Systems for the study of Climate Change,Claire Monteleoni,Talks and panels,,deepdiffeq2020.txt
+1,2020,invited,Generalization in neural nets: a perspective from science (not math),Tom Goldstein,Talks and panels,,deepdiffeq2020.txt
+1,2020,invited,Correcting the Bias in Laplacian Learning at Low Label Rates,Matthew Thorpe,Talks and panels,,deepdiffeq2020.txt
+1,2020,invited,Subtleties of Neural ODEs: Learning with Constraints,Ricky T. Q. Chen,Talks and panels,,deepdiffeq2020.txt
+1,2020,invited,Invited talk,Gavin Portwood,Talks and panels,,deepdiffeq2020.txt
+1,2020,panel,Panel discussion,Claire Monteleoni; Tom Goldstein; Matthew Thorpe; Gavin Portwood; Bao Wang,Talks and panels,,deepdiffeq2020.txt
+1,2020,session,Organizers,,,,deepdiffeq2020.txt
+1,2020,talk,Organizing committee,Richard G. Baraniuk (organizer); Stanley Osher (organizer); Anima Anandkumar (organizer); Animesh Garg (organizer); Bao Wang (organizer); Tan M. Nguyen (organizer),Organizers,,deepdiffeq2020.txt

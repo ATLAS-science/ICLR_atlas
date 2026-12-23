@@ -1,0 +1,27 @@
+{
+ "workshops_total": 2,
+ "workshops_with_programme": 2,
+ "papers": 119,
+ "posters": 0,
+ "talks": 10,
+ "talks_by_kind": {
+  "keynote": 0,
+  "invited": 7,
+  "talk": 2,
+  "panel": 1
+ },
+ "sessions": 4,
+ "sessions_with_chairs": 0,
+ "authors": 509,
+ "people_without_paper": 17,
+ "coauthor_links": 1411,
+ "groups": 78,
+ "largest_group": 35,
+ "single_people": 0,
+ "confidence": {
+  "high": 509,
+  "medium": 17,
+  "low": 0
+ },
+ "ambiguous_initials": 0
+}

@@ -1,0 +1,21 @@
+# GroundedML 2022, held with ICLR 2022
+# source: https://iclr.cc/virtual/2022/workshop/4565 (read 2026-12-23)
+Graph Attention Retrospective | Kimon Fountoulakis {Kimon Fountoulakis Dblpbejxfhjj}; Amit Levi {Amit Levi Dblpbgbxeabeyb}; Shenghao Yang {Shenghao Yang Dblpebxeeicyc}; Aseem Baranwal {Aseem Baranwal Dblpcifxfdae}; Aukosh Jagannath {Aukosh Jagannath Dblpbjxbagha}
+The CLRS Algorithmic Reasoning Benchmark | Petar Veličković {Petar Veličković Dblpbiexehig}; Adria Puigdomenech Badia {Adria Puigdomenech Badia Dblpbhgxffjh}; David Budden {David Budden Dblpcbdxhghi}; Razvan Pascanu {Razvan Pascanu Dblpgfxidgi}; Andrea Banino {Andrea Banino Dblpbjaxhfdg}; Misha Dashevskiy {Misha Dashevskiy Dblpcidxfead}; Raia Hadsell {Raia Hadsell Dblpjixfbdg}; Charles Blundell {Charles Blundell Dblpdfxidjg}
+Continuous cutting plane algorithms in integer programming | Didier Chételat {Didier Chételat Dblpbhjxeeeh}; Andrea Lodi {Andrea Lodi Dblpbjgxdhea}
+Prizes and Closing Remarks | Perouz Taslakian {Perouz Taslakian Dblpfcxbiej}; Pierre-André Noël {Pierre-André Noël Dblpehxjccg}; David Vazquez {David Vazquez Dblpjexigfd}; Jian Tang; Xavier Bresson {Xavier Bresson Dblpjfxdhi}
+K-level SLOPE: Simplified and Adaptive Variable Selection for Optimization of Estimation Risk | Zhiqi Bu {Zhiqi Bu Dblpcefxcfhd}; Rachel Wu {Rachel Wu Dblpbcixdcha}
+Learning heuristics for A* | Danilo Numeroso {Danilo Numeroso Dblpchixdcce}; Davide Bacciu {Davide Bacciu Dblpahxggcg}; Petar Veličković {Petar Veličković Dblpbiexehig}
+Meta Mirror Descent: Optimiser Learning for Fast Convergence | Boyan Gao {Boyan Gao Dblpcfbxddda}; Henry Gouk {Henry Gouk Dblpbhcxajed}; Hae Beom Lee {Hae Beom Lee Dblpcafxcdbd}; Timothy Hospedales {Timothy Hospedales Dblpdcxdfef}
+Graph Neural Networks are Dynamic Programmers | Andrew Dudzik {Andrew Dudzik Dblpchaxhihe}; Petar Veličković {Petar Veličković Dblpbiexehig}
+Continuous Neural Algorithmic Planners | Yu He {Yu He Dblpbgxdebi}; Petar Veličković {Petar Veličković Dblpbiexehig}; Pietro Lio {Pietro Lio Dblplxpietrolio}; Andreea Deac {Andreea Deac Dblpcccxdccb}
+@session Talks and panels |
+@talk Learning Algorithmic Tasks with Graph Neural Networks: Generalization and Extrapolation | Stefanie Jegelka {Stefanie Jegelka Dblpdixhaad}
+@talk Enabling Empirically and Theoretically Sound Algorithmic Alignment | Petar Veličković {Petar Veličković Dblpbiexehig}
+@talk Local Signal Adaptivity: Feature learning in Neural networks beyond kernels | Aarti Singh {Aarti Singh Dblpgexfdci}
+@talk Deep learning theory vs traditional theory of algorithms | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
+@talk Optimization Algorithms in the Large: Exact Dynamics, Average-case Analysis, and Stepsize Criticality | Courtney Paquette {Courtney Paquette Dblpcbhxedca}
+@talk Distribution-dependent generalization bounds for noisy, iterative learning algorithms | Gintare Dziugaite {Gintare Dziugaite Dblpbgdxbhhe}
+@talk Dual Conservative Policy Update for Efficient Model-Based Reinforcement Learning | Shenao Zhang {Shenao Zhang Dblpcfdxefed}
+@session Organizers |
+@talk Organizing committee | Perouz Taslakian {Perouz Taslakian Dblpfcxbiej} [organizer]; Pierre-André Noël {Pierre-André Noël Dblpehxjccg} [organizer]; David Vazquez {David Vazquez Dblpjexigfd} [organizer]; Jian Tang {Jian Tang Dblpbibxcgghyf} [organizer]; Xavier Bresson {Xavier Bresson Dblpjfxdhi} [organizer]

@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrija-djurisic-dblpdcjxfjgj, dblp: "329/5969"}
+  - {id: name:arun-raja-dblpcidxfjfg, dblp: "283/5956"}
+  - {id: name:arya-d-mccarthy-dblpcbjxfhbc, dblp: "219/5712"}
+  - {id: name:ching-lam-choi-dblpciixafac, dblp: "288/0502"}
+  - {id: name:connor-h-mccurley-dblpcdixacbh, dblp: "238/0217"}
+  - {id: name:david-ifeoluwa-adelani-dblpcdaxgjhd, dblp: "230/6973"}
+  - {id: name:edwin-arkel-rios-dblpciexafjh, dblp: "284/0597"}
+  - {id: name:emily-mcmilin-dblpbdcxiejf, dblp: "132/8495"}
+  - {id: name:en-shiun-annie-lee-dblpbaxifba, dblp: "10/8510"}
+  - {id: name:fatemeh-siar-dblpchcxhbab, dblp: "272/7101"}
+  - {id: name:krupal-shah-dblpcihxegcj, dblp: "287/4629"}
+  - {id: name:krystal-maughan-dblpchfxdfee, dblp: "275/3544"}
+  - {id: name:li-qiang-dblpgjxfdgg, dblp: "69/5366"}
+  - {id: name:mats-richter-dblpdjexheji, dblp: "394/7498"}
+  - {id: name:nuredin-ali-dblpciexajaj, dblp: "284/0909"}
+  - {id: name:peiyuan-zhou-dblpcdhxgbha, dblp: "237/6170"}
+  - {id: name:rosanne-liu-dblpcbixgefd, dblp: "218/6453"}
+  - {id: name:ruisi-su-dblpceixhfdb, dblp: "248/7531"}
+  - {id: name:sarubi-thillainathan-dblpdbgxjiid, dblp: "316/9883"}
+  - {id: name:shravan-nayak-dblpcfixbbaf, dblp: "258/1105"}
+  - {id: name:surangika-ranathunga-dblpegxbaeib, dblp: "46/10481"}
+  - {id: name:thomas-f-burns-dblpdbbxfajg, dblp: "311/5096"}
+  - {id: name:tian-huey-teh-dblpchcxffij, dblp: "272/5589"}

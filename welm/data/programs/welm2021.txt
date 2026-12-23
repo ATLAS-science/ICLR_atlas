@@ -1,0 +1,5 @@
+# WELM 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2147 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Colin Raffel {Colin Raffel Dblpbejxaaic} [organizer]; Adam Roberts {Adam Roberts Dblpjfxgfgj} [organizer]; Amanda Askell {Amanda Askell Dblpceexjiii} [organizer]; Daphne Ippolito {Daphne Ippolito Dblpbjcxcadb} [organizer]; Ethan Dyer {Ethan Dyer Dblpcdcxcadd} [organizer]; Guy Gur-Ari {Guy Gur-Ari Dblpcdcxbjjh} [organizer]; Jared Kaplan {Jared Kaplan Dblpefxeeii} [organizer]; Jascha Sohl-Dickstein {Jascha Sohl-Dickstein Dblpfbxhbbh} [organizer]; Katherine Lee {Katherine Lee Dblpbbfxfaic} [organizer]; Melanie Subbiah {Melanie Subbiah Dblpcggxdchh} [organizer]; Sam McCandlish {Sam McCandlish Dblpcdcxccba} [organizer]; Tom Brown {Tom Brown Dblpaaxeide} [organizer]; William Fedus {William Fedus Dblpcahxiecd} [organizer]; Vedant Misra {Vedant Misra Dblpcexifai} [organizer]; Ambrose Slone {Ambrose Slone Dblpchjxehae} [organizer]; Daniel Freeman {Daniel Freeman Dblpbigxeaeh} [organizer]

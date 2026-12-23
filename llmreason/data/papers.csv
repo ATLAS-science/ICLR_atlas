@@ -1,0 +1,113 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,The in-context inductive biases of vision-language models differ across modalities,Kelsey Allen; Eliza Kosoy; Ishita Dasgupta; Andrew Lampinen,,,llmreason2025.txt
+1,2025,paper,ErrorRadar: Benchmarking Complex Mathematical Reasoning of Multimodal Large Language Models Via Error Detection,Yibo Yan; Shen Wang; Jiahao Huo; Hang Li; Boyan LI; Jiamin Su; Xiong Gao; YiFan Zhang; Tianlong Xu; Zhendong Chu; Aoxiao Zhong; Kun Wang; Hui Xiong; Philip Yu; Xuming Hu; Qingsong Wen,,,llmreason2025.txt
+1,2025,paper,Scaling Inference-Time Search with Vision Value Model for Improved Visual Comprehension,Xiyao Wang; Zhengyuan Yang; Linjie Li; Hongjin Lu; Yuancheng Xu; Chung-Ching Lin; Kevin Lin; Furong Huang; Lijuan Wang,,,llmreason2025.txt
+1,2025,paper,Reasoning Effort and Problem Complexity: A Scaling Analysis in LLMs,Benjamin Estermann; Roger Wattenhofer,,,llmreason2025.txt
+1,2025,paper,Adaptive Self-improvement LLM Agentic System for ML Library Development,Genghan Zhang; Victor Weixin Liang; Olivia Hsu; Kunle Olukotun,,,llmreason2025.txt
+1,2025,paper,Evolutionary Prompt Optimization Discovers Emergent Multimodal Reasoning Strategies in Vision-Language Models,Sid Bharthulwar; John Rho; Katrina Brown,,,llmreason2025.txt
+1,2025,paper,PHYSICS: Benchmarking Foundation Models for PhD-Qualifying Exam Physics Problem Solving,Kaiyue Feng; Yilun Zhao; Yixin Liu; Tianyu Yang; Chen Zhao; John Sous; Arman Cohan,,,llmreason2025.txt
+1,2025,paper,SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning,Wanjia Zhao; Mert Yuksekgonul; Shirley Wu; James Y Zou,,,llmreason2025.txt
+1,2025,paper,Limits of Deep Learning: Sequence Modeling through the Lens of Complexity Theory,Nikola Zubic; Federico Soldà; Aurelio Sulser; Davide Scaramuzza,,,llmreason2025.txt
+1,2025,paper,Reveal the Mystery of DPO: The Connection between DPO and RL Algorithms,Xuerui Su; Yue Wang; Jinhua Zhu; Mingyang Yi; Feng Xu; Zhi-Ming Ma; Yuting Liu,,,llmreason2025.txt
+1,2025,paper,Chain-of-Timeline: Enhancing LLM Zero-Shot Temporal Reasoning with SQL-Style Timeline Formalization,Jiaying Wu; Bryan Hooi,,,llmreason2025.txt
+1,2025,paper,Self-Reasoning Language Models: Unfold Hidden Reasoning Chains with Few Reasoning Catalyst,Hongru Wang; Deng Cai; Wanjun Zhong; Shijue Huang; J Pan; Zeming Liu; Kam-Fai Wong,,,llmreason2025.txt
+1,2025,paper,Spectral Journey: How Transformers Predict the Shortest Path,Andrew Cohen; Andrey Gromov; Kaiyu Yang; Yuandong Tian,,,llmreason2025.txt
+1,2025,paper,MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models,Shengkang Wang; Hongzhan Lin; Ziyang Luo; Zhen Ye; Guang Chen; Jing Ma,,,llmreason2025.txt
+1,2025,paper,Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models,Zhanke Zhou; Xuan Li; Zhaocheng Zhu; Mikhail Galkin; Xiao Feng; Sanmi Koyejo; Jian Tang; Bo Han,,,llmreason2025.txt
+1,2025,paper,Feedback-Aware Monte Carlo Tree Search for Efficient Information Seeking in Goal-Oriented Conversations,Harshita Chopra; Chirag Shah,,,llmreason2025.txt
+1,2025,paper,Think Outside the Bot: Automating Evaluation of Creativity in LLMs for Physical Reasoning with Semantic Entropy and Efficient Multi-Agent Judge,Min Sen Tan; Zachary Choy; Swaagat Saikia; Syed Ali Redha Alsagoff; Banerjee Mohor; Nadya Wangsajaya; Alvin Chan,,,llmreason2025.txt
+1,2025,paper,RuleArena: A Benchmark for LLM Rule-Guided Reasoning in Real-World Scenarios,Ruiwen Zhou; Wenyue Hua; Liangming Pan; Sitao Cheng; Xiaobao Wu; En Yu; William Wang,,,llmreason2025.txt
+1,2025,paper,Plan$^\ast$RAG: Efficient Test-Time Planning for Retrieval Augmented Generation,Prakhar Verma; Sukruta Midigeshi; Gaurav Sinha; Arno Solin; Nagarajan Natarajan; Amit Sharma,,,llmreason2025.txt
+1,2025,paper,QLASS: Boosting Language Agent Inference via Q-Guided Stepwise Search,Zongyu Lin; Yao Tang; Xingcheng Yao; Da Yin; Ziniu Hu; Yizhou Sun; Kai-Wei Chang,,,llmreason2025.txt
+1,2025,paper,PDE-Controller: LLMs for Autoformalization and Reasoning of PDEs,Mauricio Soroco; Jialin Song; Mengzhou Xia; Kye Emond; Weiran Sun; Wuyang Chen,,,llmreason2025.txt
+1,2025,paper,Local Look-Ahead Guidance via Verifier-in-the-Loop for Automated Theorem Proving,Sara Rajaee; Kumar Pratik Kumar Pratik; Gabriele Cesa; Arash Behboodi,,,llmreason2025.txt
+1,2025,paper,MIR-Bench: Benchmarking LLM's Long-Context Intelligence via Many-Shot In-Context Inductive Reasoning,Kai Yan; Zhan Ling; Kang Liu; Yifan Yang; Ting-Han Fan; Lingfeng Shen; Zhengyin Du; Jiecao Chen,,,llmreason2025.txt
+1,2025,paper,WebWalker: Benchmarking LLMs in Web Traversal,Jialong Wu; Wenbiao Yin; Yong Jiang; Zhenglin Wang; Zekun Xi; Runnan Fang; Linhai Zhang; Yulan He; Deyu Zhou; Pengjun Xie; Fei Huang,,,llmreason2025.txt
+1,2025,paper,IGDA: INTERACTIVE GRAPH DISCOVERY THROUGH LARGE LANGUAGE MODEL AGENTS,Alexander Havrilla; David Alvarez-Melis; Nicolo Fusi,,,llmreason2025.txt
+1,2025,paper,When Debate Fails: Bias Reinforcement in Large Language Models,Jihwan Oh; Minchan Jeong; Jongwoo Ko; Se-Young Yun,,,llmreason2025.txt
+1,2025,paper,InductionBench: LLMs Fail in the Simplest Complexity Class,Wenyue Hua; Fei Sun; Liangming Pan; Adam Jardine; William Wang,,,llmreason2025.txt
+1,2025,paper,MMCode: Benchmarking Multimodal Large Language Models in Code Generation with Visually Rich Programming Problems,Kaixin Li; Yuchen Tian; Qisheng Hu; Ziyang Luo; Zhiyong Huang; Jing Ma,,,llmreason2025.txt
+1,2025,paper,Large Language Model-Enhanced Multi-Armed Bandits,Jiahang Sun; Zhiyong Wang; Runhan Yang; Chenjun Xiao; John C.S. Lui; Zhongxiang Dai,,,llmreason2025.txt
+1,2025,paper,Unraveling Arithmetic in Large Language Models: The Role of Algebraic Structures,Fu-Chieh Chang; You-Chen Lin; Pei-Yuan Wu,,,llmreason2025.txt
+1,2025,paper,FLEX-TRAVELPLANNER: A BENCHMARK FOR FLEXIBLE PLANNING WITH LANGUAGE AGENTS,Juhyun Oh; Eunsu Kim; Alice Oh,,,llmreason2025.txt
+1,2025,paper,Improving Test-Time Search for LLMs with Backtracking Against In-Context Value Verifiers,Anikait Singh; Kushal Arora; Sedrick Keh; Jean Mercat; Tatsunori Hashimoto; Chelsea Finn; Aviral Kumar,,,llmreason2025.txt
+1,2025,paper,Teaching Transformers Causal Reasoning through Axiomatic Training,Aniket Vashishtha; Abhinav Kumar; Atharva Pandey; Abbavaram Gowtham Reddy; Kabir Ahuja; Vineeth Balasubramanian; Amit Sharma,,,llmreason2025.txt
+1,2025,paper,OctoTools: An Agentic Framework with Extensible Tools for Complex Reasoning,Pan Lu; Bowen Chen; Sheng Liu; Rahul Thapa; Joseph Boen; James Y Zou,,,llmreason2025.txt
+1,2025,paper,GRAPE: Generalizing Robot Policy via Preference Alignment,Zijian Zhang; Kaiyuan Zheng; Zhaorun Chen; Joel Jang; Yi Li; Siwei Han; Chaoqi Wang; Mingyu Ding; Dieter Fox; Huaxiu Yao,,,llmreason2025.txt
+1,2025,paper,A Simple Model of Inference Scaling Laws,Noam Levi,,,llmreason2025.txt
+1,2025,paper,ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use,Kaixin Li; Meng ziyang; Hongzhan Lin; Ziyang Luo; Yuchen Tian; Jing Ma; Zhiyong Huang; Tat-Seng Chua,,,llmreason2025.txt
+1,2025,paper,Re-Imagine: Symbolic Benchmark Synthesis for Reasoning Evaluation,Xinnuo Xu; Rachel Lawrence; Kshitij Dubey; Atharva Pandey; Fabian Falck; Risa Ueno; Aditya Nori; Rahul Sharma; Amit Sharma; Javier Hernandez,,,llmreason2025.txt
+1,2025,paper,Large Language Models to Diffusion Finetuning,Edoardo Cetin; Tianyu Zhao; Yujin Tang,,,llmreason2025.txt
+1,2025,paper,Optimizing Test-Time Compute via Meta Reinforcement Finetuning,Yuxiao Qu; Matthew Yang; Amrith Setlur; Lewis Tunstall; Edward Beeching; Russ Salakhutdinov; Aviral Kumar,,,llmreason2025.txt
+1,2025,paper,When More is Less: Understanding Chain-of-Thought Length in LLMs,Yuyang Wu; Yifei Wang; Tianqi Du; Stefanie Jegelka; Yisen Wang,,,llmreason2025.txt
+1,2025,paper,FinMR: A Comprehensive Benchmark for Multimodal Financial Reasoning with Insights from Error Feedback Learning,Shuangyan Deng; Haizhou Peng; Jiachen Xu; Chunhou Liu; Ciprian Doru Giurcaneanu; Jiamou Liu,,,llmreason2025.txt
+1,2025,paper,Cutting Through the Noise: Boosting LLM Performance on Math Word Problems,Ujjwala Anantheswaran; Himanshu Gupta; Kevin Scaria; Shreyas Verma; Chitta Baral; Swaroop Mishra,,,llmreason2025.txt
+1,2025,paper,Decoupling the components of geometric understanding,Eliza Kosoy; Annya Dahmani; Andrew Lampinen; Iulia Comsa; Soojin Jeong; Ishita Dasgupta; Kelsey Allen,,,llmreason2025.txt
+1,2025,paper,Enhancing Mathematical Reasoning in Language Models Through Focused Differentiation Training,Zhiyu Zhao; Yongcheng Zeng; Ning Yang; Zihan Zhao; Haifeng Zhang; Jun Wang; Guoqing Liu,,,llmreason2025.txt
+1,2025,paper,MAS-GPT: Training LLMs To Build LLM-Based Multi-Agent Systems,Rui Ye; Shuo Tang; Rui Ge; Yaxin Du; Zhenfei Yin; Jing Shao; Siheng Chen,,,llmreason2025.txt
+1,2025,paper,ARIES: Stimulating Self-Refinement of Large Language Models with and for Iterative Preference Optimization,Yongcheng Zeng; Xuanfa Jin; Guoqing Liu; Quan He; Dong Li; Jianye HAO; Haifeng Zhang; Jun Wang,,,llmreason2025.txt
+1,2025,paper,Think to Ground: Improving Spatial Reasoning in LLMs for better Visual Grounding,Karun Sharma; Vidushee Vats,,,llmreason2025.txt
+1,2025,paper,LM2: Large Memory Models for Long Context Reasoning,Jikun Kang; Wenqi Wu; Filippos Christianos; Alex Chan; Fraser Greenlee; George Thomas; Marvin Purtorab; Andrew Toulis,,,llmreason2025.txt
+1,2025,paper,Offline Reinforcement Learning for LLM Multi-Step Reasoning,Huaijie Wang; Shibo Hao; Hanze Dong; Shenao Zhang; Yilin Bao; Ziran Yang; Yi Wu,,,llmreason2025.txt
+1,2025,paper,Can Large Language Models Reason? A Characterization via 3-SAT,Rishi Hazra; Gabriele Venturato; Pedro Zuidberg Dos Martires; Luc De Raedt,,,llmreason2025.txt
+1,2025,paper,Towards Hierarchical Multi-Agent Workflows for Zero-Shot Prompt Optimization,Yuchi Liu; Jaskirat Singh; Gaowen Liu; Ali Payani; Liang Zheng,,,llmreason2025.txt
+1,2025,paper,Rationalization Models for Text-to-SQL,Gaetano Rossiello; Nhan Pham; Michael Glass; Junkyu Lee; Dharmashankar Subramanian,,,llmreason2025.txt
+1,2025,paper,PC-Agent: A Hierarchical Agentic Framework for Complex Task Automation on PC,Haowei Liu; Xi Zhang; Haiyang Xu; Yuyang Wanyan; Junyang Wang; Ming Yan; Ji Zhang; Chunfeng Yuan; Changsheng Xu; Weiming Hu; Fei Huang,,,llmreason2025.txt
+1,2025,paper,Navigating Solution Spaces in Large Language Models through Controlled Embedding Exploration,Qinglin Zhu; Runcong Zhao; Hanqi Yan; Yulan He; Yudong Chen; Lin Gui,,,llmreason2025.txt
+1,2025,paper,Agentic Knowledgeable Self-awareness,Shuofei Qiao; Zhisong Qiu; Baochang Ren; Xiaobin Wang; Xiangyuan Ru; Ningyu Zhang; Xiang Chen; Yong Jiang; Pengjun Xie; Fei Huang; Huajun Chen,,,llmreason2025.txt
+1,2025,paper,Understanding Reasoning in Thinking Language Models via Steering Vectors,Constantin Venhoff; Iván Arcuschin; Philip Torr; Arthur Conmy; Neel Nanda,,,llmreason2025.txt
+1,2025,paper,RL-STaR: Theoretical Analysis of Reinforcement Learning Frameworks for Self-Taught Reasoner,Fu-Chieh Chang; Yu-Ting Lee; Hui-Ying Shih; Yi Tseng; Pei-Yuan Wu,,,llmreason2025.txt
+1,2025,paper,LogitGaze: Predicting Human Attention Using Semantic Information from Vision-Language Models,Dmitry Lvov; Ilya Pershin,,,llmreason2025.txt
+1,2025,paper,Resolving Ambiguity through Personalization in LLM chat systems,Sophia Sun; Abishek Sankararaman; Balakrishnan Narayanaswamy,,,llmreason2025.txt
+1,2025,paper,MATH-Perturb: Benchmarking LLMs' Math Reasoning Abilities against Hard Perturbations,Kaixuan Huang; Jiacheng Guo; Zihao Li; Xiang Ji; Jiawei Ge; Wenzhe Li; Yingqing Guo; Tianle Cai; Hui Yuan; Runzhe Wang; Yue Wu; Ming Yin; Shange Tang; Yangsibo Huang; Chi Jin; Xinyun Chen; Chiyuan Zhang; Mengdi Wang,,,llmreason2025.txt
+1,2025,paper,UNDERSTANDING INFERENCE SCALING LAWS FOR MIXTURES OF LLMS,Alexander Havrilla; Srishti Gureja,,,llmreason2025.txt
+1,2025,paper,s1: Simple test-time scaling,Niklas Muennighoff; Zitong Yang; Weijia Shi; Xiang LI; Li Fei-Fei; Hanna Hajishirzi; Luke Zettlemoyer; Percy Liang; Emmanuel Candes; Tatsunori Hashimoto,,,llmreason2025.txt
+1,2025,paper,Can Medical Vision-Language Pre-training Succeed with Purely Synthetic Data?,Che Liu; Zhongwei Wan; Haozhe Wang; Yinda Chen; Talha Qaiser; Chen Jin; Fariba Yousefi; Nikolay Burlutskiy; Rossella Arcucci,,,llmreason2025.txt
+1,2025,paper,Chain-of-Thought Reasoning in the Wild is not Always Faithful,Iván Arcuschin; Jett Janiak; Robert Krzyzanowski; Senthooran Rajamanoharan; Neel Nanda; Arthur Conmy,,,llmreason2025.txt
+1,2025,paper,Training Large Language Models to Reason in a Continuous Latent Space,Shibo Hao; Sainbayar Sukhbaatar; Andy Su; Xian Li; Zhiting Hu; Jason E Weston; Yuandong Tian,,,llmreason2025.txt
+1,2025,paper,Refining Answer Distributions for Improved Large Language Model Reasoning,Soumyasundar Pal; Didier Chételat; Yingxue Zhang; Mark Coates,,,llmreason2025.txt
+1,2025,paper,Strategic LLM Decoding through Bayesian Games,Weitong Zhang; Chengqi Zang; Bernhard Kainz,,,llmreason2025.txt
+1,2025,paper,Meta-Prompt Optimization for LLM-Based Sequential Decision Making,Mingze Kong; Zhiyong Wang; Yao Shu; Zhongxiang Dai,,,llmreason2025.txt
+1,2025,paper,Disentangling Exploration of Large Language Models by Optimal Exploitation,Tim Grams; Patrick Betz; Christian Bartelt,,,llmreason2025.txt
+1,2025,paper,TRIG-Bench: A Benchmark for Text-Rich Image Grounding,Ming Li; Ruiyi Zhang; Jian Chen; Tianyi Zhou,,,llmreason2025.txt
+1,2025,paper,EcoAct: Economic Agent Determines When to Register What Action,Shaokun Zhang; Jieyu Zhang; Dujian Ding; Jiale Liu; Mirian Hipolito Garcia; Ankur Mallick; Daniel Madrigal; Menglin Xia; Victor Rühle; Qingyun Wu; Chi Wang,,,llmreason2025.txt
+1,2025,paper,Revealing chemical reasoning in LLMs through search on complex planning tasks,Andres M Bran; Théo Neukomm; Daniel Armstrong; Zlatko Jončev; Philippe Schwaller,,,llmreason2025.txt
+1,2025,paper,Language Models Use Trigonometry to Do Addition,Subhash Kantamneni; Max Tegmark,,,llmreason2025.txt
+1,2025,paper,MastermindEval: A Simple But Scalable Reasoning Benchmark,Jonas Golde; Patrick Haller; Fabio Barth; Alan Akbik,,,llmreason2025.txt
+1,2025,paper,Multi-Agent Verification: Scaling Test-Time Compute with Goal Verifiers,Shalev Lifshitz; Sheila McIlraith; Yilun Du,,,llmreason2025.txt
+1,2025,paper,Think Smarter not Harder: Adaptive Reasoning with Inference Aware Optimization,Zishun Yu; Tengyu Xu; Di Jin; Karthik Abinav Sankararaman; Yun He; Wenxuan Zhou; Zhouhao Zeng; Eryk Helenowski; Chen Zhu; Sinong Wang; Hao Ma; Han Fang,,,llmreason2025.txt
+1,2025,paper,AutoToM: Automated Bayesian Inverse Planning and Model Discovery for Open-ended Theory of Mind,Zhining Zhang; Chuanyang Jin; Mung Jia; Tianmin Shu,,,llmreason2025.txt
+1,2025,paper,CodeSteer: Symbolic-Augmented Language Models via Code/Text Guidance,Yongchao Chen; Yilun Hao; Yueying Liu; Yang Zhang; Chuchu Fan,,,llmreason2025.txt
+1,2025,paper,StochasTok: Improving Fine-Grained Subword Understanding in LLMs,Anya Sims; Cong Lu; Klara Kaleb; Jakob Foerster; Yee Whye Teh,,,llmreason2025.txt
+1,2025,paper,LightTransfer: Your Long-Context LLM is Secretly a Hybrid Model with Effortless Adaptation,Xuan Zhang; Fengzhuo Zhang; Cunxiao Du; Chao Du; Tianyu Pang; Wei Gao; Min Lin,,,llmreason2025.txt
+1,2025,paper,Can 1B LLM Surpass 405B LLM? Rethinking Compute-Optimal Test-Time Scaling,Runze Liu; Junqi Gao; Jian Zhao; Kaiyan Zhang; Xiu Li; Biqing Qi; Wanli Ouyang; Bowen Zhou,,,llmreason2025.txt
+1,2025,paper,MINDSTORES: Memory-Informed Neural Decision Synthesis for Task-Oriented Reinforcement in Embodied Systems,Anirudh Chari; Suraj Reddy; Aditya Tiwari; Richard Lian; Brian Zhou,,,llmreason2025.txt
+1,2025,paper,Reasoning3D - Grounding and Reasoning in 3D: Fine-Grained Zero-Shot Open-Vocabulary 3D Reasoning Part Segmentation via Large Vision-Language Models,Tianrun Chen; Chunan Yu; Jing Li; Jianqi Zhang; Lanyun Zhu; Deyi Ji; Yong Zhang; Ying Zang; Lingyun Sun; Zejian Li,,,llmreason2025.txt
+1,2025,paper,Multi-modal Agent Tuning: Building a VLM-Driven Agent for Efficient Tool Usage,Zhi Gao; Bofei Zhang; Pengxiang Li; Xiaojian Ma; Tao Yuan; Yue Fan; Yuwei Wu; Yunde Jia; Song-Chun Zhu; Qing Li,,,llmreason2025.txt
+1,2025,paper,Learning to Defer for Causal Discovery with Imperfect Experts,Oscar Clivio; Divyat Mahajan; Perouz Taslakian; Sara Magliacane; Ioannis Mitliagkas; Valentina Zantedeschi; Alexandre Drouin,,,llmreason2025.txt
+1,2025,paper,Multi-Turn Code Generation Through Single-Step Rewards,Arnav Kumar Jain; Gonzalo Gonzalez-Pumariega; Wayne Chen; Alexander Rush; Wenting Zhao; Sanjiban Choudhury,,,llmreason2025.txt
+1,2025,paper,LookPlanGraph: Embodied instruction following method with VLM graph augmentation,Anatolii Onishchenko; Aleksey Kovalev; Aleksandr Panov,,,llmreason2025.txt
+1,2025,paper,Diving into Self-Evolve Training for Multimodal Reasoning,Wei Liu; Junlong Li; Xiwen Zhang; FAN Zhou; Yu Cheng; Junxian He,,,llmreason2025.txt
+1,2025,paper,On the Language of Thoughts in Large Language Models,Chenxi Liu; Yongqiang Chen; Tongliang Liu; James Cheng; Bo Han; Kun Zhang,,,llmreason2025.txt
+1,2025,paper,Scaling Flaws of Verifier-guided Search in Mathematical Reasoning,Fei Yu; Yingru Li; Wang Benyou,,,llmreason2025.txt
+1,2025,paper,DEDUCE: DEDUCTIVE CONSISTENCY AS A FRAMEWORK TO EVALUATE LLM REASONING,Atharva Pandey; Kshitij Dubey; Rahul Sharma; Amit Sharma,,,llmreason2025.txt
+1,2025,paper,BOLT: Bootstrap Long Chain-of-Thought in Language Models without Distillation,Bo Pang; Hanze Dong; Jiacheng Xu; Silvio Savarese; Yingbo Zhou; Caiming Xiong,,,llmreason2025.txt
+1,2025,paper,Rethinking Fine-tuning when Scaling Test-Time Compute: Limiting Confidence Improves Mathematical Reasoning,Feng Chen; Allan Raventos; Nan Cheng; Surya Ganguli; Shaul Druckmann,,,llmreason2025.txt
+1,2025,paper,DetectiveQA: Evaluating Long-Context Reasoning on Detective Novels,Zhe Xu; Jiasheng Ye; Xiaoran Liu; Xiangyang Liu; Tianxiang Sun; Zhigeng Liu; Qipeng Guo; Linlin Li; Qun Liu; Xuanjing Huang; Xipeng Qiu,,,llmreason2025.txt
+1,2025,paper,TACO: Learning Multi-modal Models to Reason and Act with Synthetic Chains-of-Thought-and-Action,Zixian Ma; Jianguo Zhang; Zhiwei Liu; Jieyu Zhang; Juntao Tan; Manli Shu; Juan Carlos Niebles; Shelby Heinecke; Huan Wang; Caiming Xiong; Ranjay Krishna; Silvio Savarese,,,llmreason2025.txt
+1,2025,paper,Reinforcement Learning in Inference Time: A Perspective from Successive Policy Iterations,Xinnan Zhang; Chenliang Li; Siliang Zeng; Jiaxiang Li; Zhongruo Wang; Songtao Lu; Alfredo Garcia; Mingyi Hong,,,llmreason2025.txt
+1,2025,paper,"Divide, Reweight, and Conquer: A Logit Arithmetic Approach for In-Context Learning",Chengsong Huang; Langlin Huang; Jiaxin Huang,,,llmreason2025.txt
+1,2025,paper,Implicit Language Models are RNNs: Balancing Parallelization and Expressivity,Mark Schoene; Babak Rahmani; Heiner Kremer; Fabian Falck; Hitesh Ballani; Jannes Gladrow,,,llmreason2025.txt
+1,2025,paper,Clock and Calendar Understanding Challenges in Multimodal Large Language Models,Rohit Saxena; Aryo Pradipta Gema; Pasquale Minervini,,,llmreason2025.txt
+1,2025,paper,Aguvis: Unified Pure Vision Agents for Autonomous GUI Interaction,Yiheng Xu; Zekun Wang; Junli Wang; Dunjie Lu; Tianbao Xie; Amrita Saha; Doyen Sahoo; Tao Yu; Caiming Xiong,,,llmreason2025.txt
+1,2025,paper,Assessing Dialect Fairness and Robustness of Large Language Models in Reasoning Tasks,Fangru Lin; Shaoguang Mao; Emanuele La Malfa; Valentin Hofmann; Adrian de Wynter; Xun Wang; Si-Qing Chen; Michael Wooldridge; Janet Pierrehumbert; Furu Wei,,,llmreason2025.txt
+1,2025,paper,"LLMs Aren't Good Strategists, Yet Can Accumulate Episodes for Improved Planning",Yi Wu; Zhimin Hu,,,llmreason2025.txt
+1,2025,paper,Value-Based Deep RL Scales Predictably,Oleh Rybkin; Michal Nauman; Preston Fu; Charlie Snell; Pieter Abbeel; Sergey Levine; Aviral Kumar,,,llmreason2025.txt
+1,2025,paper,Benchmarking Agentic Workflow Generation,Shuofei Qiao; Runnan Fang; Zhisong Qiu; Xiaobin Wang; Ningyu Zhang; Yong Jiang; Pengjun Xie; Fei Huang; Huajun Chen,,,llmreason2025.txt
+1,2025,paper,A Benchmark for In-Context Imitation Learning with Long Multimodal Demonstrations,Anian Ruoss; Fabio Pardo; Harris Chan; Bonnie Li; Volodymyr Mnih; Tim Genewein,,,llmreason2025.txt
+1,2025,paper,ReVISE: Learning to Refine at Test-Time via Intrinsic Self-Verification,Hyunseok Lee; Seunghyuk Oh; Jihoon Tack; Jaehyung Kim; Jinwoo Shin,,,llmreason2025.txt
+1,2025,paper,"Thinking Slow, Fast: Scaling Inference Compute with Distilled Reasoners",Daniele Paliotta; Junxiong Wang; Matteo Pagliardini; Kevin Li; Aviv Bick; Albert Gu; François Fleuret; Tri Dao,,,llmreason2025.txt
+1,2025,session,Talks and panels,,,,llmreason2025.txt
+1,2025,talk,Unveiling and Enhancing Multimodal In-context Learning of Large Vision-language Models,Yanshu Li,Talks and panels,,llmreason2025.txt
+1,2025,session,Organizers,,,,llmreason2025.txt
+1,2025,talk,Organizing committee,Zhiyuan Hu (organizer); Yilun Zhao (organizer); Xidong Feng (organizer); Min-Yen Kan (organizer); Nouha Dziri (organizer); Yali Du (organizer); Pang Wei Koh (organizer); Bryan Hooi (organizer); Arman Cohan (organizer),Organizers,,llmreason2025.txt

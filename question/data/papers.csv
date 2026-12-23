@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Uncertainty-Aware PPG-2-ECG for Enhanced Cardiovascular Diagnosis using Diffusion Models,Omer Belhasin; Idan Kligvasser; George Leifman; Regev Cohen; Erin Rainaldi; Li-Fang Cheng; Nishant Verma; Paul Varghese; Ehud Rivlin; Michael Elad,,,question2025.txt
+1,2025,paper,Can Your Uncertainty Scores Detect Hallucinated Entity?,Min-Hsuan Yeh; Max Kamachee; Seongheon Park; Yixuan Li,,,question2025.txt
+1,2025,paper,Sample-Focused Approach for Robust Uncertainty Quantification in LLMs,Roman Vashurin; Maiya Goloburda; Preslav Nakov; Artem Shelmanov; Maxim Panov,,,question2025.txt
+1,2025,paper,Uncertainty Quantification for MLLMs,Gregory Kang Ruey Lau; Hieu Dao; Bryan Kian Hsiang Low,,,question2025.txt
+1,2025,paper,Monte Carlo Temperature: a robust sampling strategy for LLM's uncertainty quantification methods,Nicola Cecere; Andrea Bacciu; Ignacio Fernández-Tobías; Amin Mantrach,,,question2025.txt
+1,2025,paper,TINY: Rethinking Selection Bias in LLMs: Quantification and Mitigation using Efficient Majority Voting,Lawrence Francis; Gabrial Ashungafac; Carlee Joe-Wong; Moise Busogi,,,question2025.txt
+1,2025,paper,TINY LongProLIP: A Probabilistic Vision-Language Model with Long Context Text,Sanghyuk Chun; Sangdoo Yun,,,question2025.txt
+1,2025,paper,How to Steer LLM Latents for Hallucination Detection?,Seongheon Park; Xuefeng Du; Min-Hsuan Yeh; Haobo Wang; Yixuan Li,,,question2025.txt
+1,2025,paper,Rethinking Uncertainty Estimation in Natural Language Generation,Lukas Aichberger; Kajetan Schweighofer; Sepp Hochreiter,,,question2025.txt
+1,2025,paper,Addressing Pitfalls in the Evaluation of Uncertainty Estimation Methods for Natural Language Generation,Mykyta Ielanskyi; Kajetan Schweighofer; Lukas Aichberger; Sepp Hochreiter,,,question2025.txt
+1,2025,paper,Prune 'n Predict: Optimizing LLM Decision-making with Conformal Prediction,Harit Vishwakarma; Alan Mishler; Thomas Cook; Niccolo Dalmasso; Natraj Raman; Sumitra Ganesh,,,question2025.txt
+1,2025,paper,Conformal Structured Prediction,Botong Zhang; Shuo Li; Osbert Bastani,,,question2025.txt
+1,2025,paper,Finetuning Language Models to Emit Linguistic Expressions of Uncertainty,Arslan Chaudhry; Sridhar Thiagarajan; Dilan Gorur,,,question2025.txt
+1,2025,paper,Understanding Multimodal LLMs Under Distribution Shifts: An Information-Theoretic Approach,Changdae Oh; Zhen Fang; Shawn Im; Xuefeng Du; Yixuan Li,,,question2025.txt
+1,2025,paper,Understanding the Relationship between Prompts and Response Uncertainty in Large Language Models,Ze Yu Zhang; Arun Verma; Finale Doshi-Velez; Bryan Kian Hsiang Low,,,question2025.txt
+1,2025,paper,OUTLIER-AWARE PREFERENCE OPTIMIZATION FOR LARGE LANGUAGE MODELS,Pragya Srivastava; Sai Nalli; Amit Jayant Deshpande; Amit Sharma,,,question2025.txt
+1,2025,paper,Hybrid Preference Optimization for Alignment: Provably Faster Convergence Rates by Combining Offline Preferences with Online Exploration,Avinandan Bose; Zhihan Xiong; Aadirupa Saha; Simon Du; Maryam Fazel,,,question2025.txt
+1,2025,paper,Learning on LLM Output Signatures for Gray Box LLM Behavior Analysis,Guy Bar-Shalom; Fabrizio Frasca; Derek Lim; Yoav Gelberg; Yftah Ziser; Ran El-Yaniv; Gal Chechik; Haggai Maron,,,question2025.txt
+1,2025,paper,Uncertainty quantification in fine-tuned LLMs using LoRA ensembles,Oleksandr Balabanov; Hampus Linander,,,question2025.txt
+1,2025,paper,Training-Free Bayesianization for Low-Rank Adapters of Large Language Models,Haizhou Shi; Yibin Wang; Ligong Han; Huan Zhang; Hao Wang,,,question2025.txt
+1,2025,paper,Generative Uncertainty in Diffusion Models,Metod Jazbec; Eliot Wong-Toi; Guoxuan Xia; Dan Zhang; Eric Nalisnick; Stephan Mandt,,,question2025.txt
+1,2025,paper,Scalable Thompson Sampling via Ensemble++,Yingru Li; Jiawei Xu; Baoxiang Wang; Zhi-Quan Luo,,,question2025.txt
+1,2025,paper,Predictive Inference Is Really Free with In-Context Learning,Sohom Mukherjee; Ivane Antonov; Kai Günder; Magnus Maichle,,,question2025.txt
+1,2025,paper,Assessing Confidence in Large Language Models by Classifying Task Correctness using Similarity Features,Debarun Bhattacharjya; Balaji Ganesan; Junkyu Lee; Radu Marinescu,,,question2025.txt
+1,2025,paper,Toward Trustworthy Neural Program Synthesis,Wen-Ding Li; Darren Key; Kevin Ellis,,,question2025.txt
+1,2025,paper,[TINY] Building Bridges of Thought: Using the Power of Association to Inspire Creativity in Large Language Models,Fang-Yi Su; Ching Chieh Tsao; Jung-Hsien Chiang,,,question2025.txt
+1,2025,paper,On Verbalized Confidence Scores for LLMs,Daniel Yang; Yao-Hung Hubert Tsai; Makoto Yamada,,,question2025.txt
+1,2025,paper,[TINY] Vision language models can implicitly quantify aleatoric uncertainty,Xi Wang; Eric Nalisnick,,,question2025.txt
+1,2025,paper,Uncertainty of Vision Medical Foundation Models,Haoxu Huang; Narges Razavian,,,question2025.txt
+1,2025,paper,FastRM: An efficient and automatic explainability framework for multimodal generative models,Gabriela Ben-Melech Stan; Estelle Aflalo; Man Luo; Shachar Rosenman; Tiep Le; Sayak Paul; Shao-Yen Tseng; Vasudev Lal,,,question2025.txt
+1,2025,paper,Uncertainty-Aware Step-wise Verification with Generative Reward Models,Zihuiwen Ye; Luckeciano Melo; Younesse Kaddar; Phil Blunsom; Sam Staton; Yarin Gal,,,question2025.txt
+1,2025,paper,Adaptive Elicitation of Latent Information Using Natural Language,Jimmy Wang; Thomas Zollo; Richard Zemel; Hongseok Namkoong,,,question2025.txt
+1,2025,paper,Understanding the Sources of Uncertainty for Large Language and Multimodal Models,Ziran Yang; Shibo Hao; Hao Sun; Lai Jiang; Qiyue Gao; Yian Ma; Zhiting Hu,,,question2025.txt
+1,2025,paper,TINY: Semantic-based Uncertainty Quantification in LLMS: A Case Study on Medical Explanation Generation Task,Nicholas Kian Boon Tan; Mehul Motani,,,question2025.txt
+1,2025,paper,Towards Lighter and Robust Evaluation for Retrieval Augmented Generation,Alex-Răzvan Ispas; Charles-Elie Simon; Fabien Caspani; Vincent Guigue,,,question2025.txt
+1,2025,paper,DETECTING UNRELIABLE RESPONSES IN GEN- ERATIVE VISION-LANGUAGE MODELS VIA VISUAL UNCERTAINTY,Kiana Avestimehr; Emily Aye; Zalan Fabian; Erum Mushtaq,,,question2025.txt
+1,2025,paper,Semantic Calibration of LLMs Through the Lens of Temperature Scaling,Tom A. Lamb; Desi R Ivanova; Philip Torr; Tim G. J. Rudner,,,question2025.txt
+1,2025,session,Talks and panels,,,,question2025.txt
+1,2025,talk,To Retrieve or Not to Retrieve? Uncertainty Detection for Dynamic Retrieval Augmented Generation,Kaustubh Dhole,Talks and panels,,question2025.txt
+1,2025,session,Organizers,,,,question2025.txt
+1,2025,talk,Organizing committee,Grigorios Chrysos (organizer); Yixuan Li (organizer); Anastasios Angelopoulos (organizer); Stephen Bates (organizer); Barbara Plank (organizer); Mohammad Emtiyaz Khan (organizer),Organizers,,question2025.txt

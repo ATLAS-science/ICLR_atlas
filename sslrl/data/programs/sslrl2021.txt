@@ -1,0 +1,5 @@
+# SSL-RL 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2126 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Ankesh Anand {Ankesh Anand Dblpbjcxbhba} [organizer]; Bogdan Mazoure {Bogdan Mazoure Dblpcajxhgga} [organizer]; Amy Zhang [organizer]; Thang Doan {Thang Doan Dblpcbbxgida} [organizer]; Khurram Javed {Khurram Javed Dblpbjixfidc} [organizer]; R Devon Hjelm {R Devon Hjelm Dblpbjfxfjci} [organizer]; Martha White {Martha White Dblpgaxhafh} [organizer]

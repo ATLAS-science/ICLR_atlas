@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,VACT: A Video Automatic Causal Testing System and a Benchmark,Haotong Yang; Qingyuan Zheng; Yunjian Gao; Yongkun Yang; Yangbo He; Zhouchen Lin; Muhan Zhang,,,scsl2025.txt
+1,2025,paper,Order Independence With Finetuning,Katrina Brown; Reid McIlroy-Young,,,scsl2025.txt
+1,2025,paper,Diagnosing the Effects of Pre-training Data on Fine-tuning and Subgroup Robustness for Occupational NER in Clinical Notes,Dana Moukheiber; Saurabh Mahindre; Mingchen Gao,,,scsl2025.txt
+1,2025,paper,Inducing Group Fairness in Prompt-Based Language Model Decisions,James Atwood; Nino Scherrer; Preethi Lahoti; Ananth Balashankar; Flavien Prost; Ahmad Beirami,,,scsl2025.txt
+1,2025,paper,"Bias-Resilient Preference Optimization: Addressing Content-Aware, Multi-Source Biases in Preference Learning",Amirabbas Afzali; Amirhossein Afsharrad; Seyed Mousavi; Sanjay Lall,,,scsl2025.txt
+1,2025,paper,Object-Centric Representations Generalize Better Compositionally with Less Compute,Ferdinand Kapl; Amir Mohammad Karimi Mamaghan; Max Horn; Carsten Marr; Stefan Bauer; Andrea Dittadi,,,scsl2025.txt
+1,2025,paper,LAION-C: An Out-of-Distribution Benchmark for Web-Scale Vision Models,Fanfei Li; Thomas Klein; Wieland Brendel; Robert Geirhos; Roland Zimmermann,,,scsl2025.txt
+1,2025,paper,"Spurious Correlations in High Dimensional Regression: The Roles of Regularization, Simplicity Bias and Over-Parameterization",Simone Bombari; Marco Mondelli,,,scsl2025.txt
+1,2025,paper,Distinct Computations Emerge From Compositional Curricula in In-Context Learning,Jin Hwa Lee; Andrew Lampinen; Aaditya Singh; Andrew Saxe,,,scsl2025.txt
+1,2025,paper,Spurious Correlations in Diffusion Models and How to Fix Them,Sachit Gaudi; Gautam Sreekumar; Vishnu Boddeti,,,scsl2025.txt
+1,2025,paper,BAYESIAN INVARIANCE ENVIRONMENT DATA,Luhuan Wu; Mingzhang Yin; Yixin Wang; John Cunningham; David Blei,,,scsl2025.txt
+1,2025,paper,Meta Learning not to Learn: Robustly Informing Meta-Learning under Nuisance-Varying Families,Louis McConnell,,,scsl2025.txt
+1,2025,paper,Spurious Equilibrium in Segmentation Models and Recurrent Processing in Human Vision,Kailas Dayanandan; Brejesh Lall,,,scsl2025.txt
+1,2025,paper,Rethinking Object-Centric Representations in the Era of Foundational Segmentation Models,Alexander Rubinstein; Ameya Prabhu; Matthias Bethge; Seong Joon Oh,,,scsl2025.txt
+1,2025,paper,Fine-Tuning Pretrained Models with NVIB for Improved Generalisation,Fabio Fehr; Alina Elena Baia; Xiaoguang Chang; Andrei Catalin Coman; Karl El Hajal; Dina Zein; Shashi Kumar; Juan Pablo Zuluaga Gomez; Andrea Cavallaro; Damien Teney; James Henderson,,,scsl2025.txt
+1,2025,paper,Shortcut Learning Susceptibility in Vision Classifiers,Pirzada Suhail; Amit Sethi,,,scsl2025.txt
+1,2025,paper,Rich feature learning via diversification,XI Leng; Yongqiang Chen; Xiaoying Tang; Yatao Bian,,,scsl2025.txt
+1,2025,paper,On the Emergence of Position Bias in Transformers,Xinyi Wu; Yifei Wang; Stefanie Jegelka; Ali Jadbabaie,,,scsl2025.txt
+1,2025,paper,A Unifying Framework for Causal Imitation Learning with Hidden Confounders,Daqian Shao; Thomas Kleine Buening; Marta Kwiatkowska,,,scsl2025.txt
+1,2025,paper,LACER: Loss-Aware Clustering for Effective Reweighting,Saksham Rastogi; Polina Kirichenko,,,scsl2025.txt
+1,2025,paper,Can Transformers Learn Tasks of Varying Complexity In-context?,Puneesh Deora; Bhavya Vasudeva; Tina Behnia; Christos Thrampoulidis,,,scsl2025.txt
+1,2025,paper,GradTune: Last-layer Fine-tuning for Group Robustness Without Group Annotation,Patrik Kenfack; Ulrich Aïvodji; Samira Ebrahimi Kahou,,,scsl2025.txt
+1,2025,paper,Beyond ID Bias: PCA-Guided Dropout for Robust Fine-tuning,Bo Fei; Xiaocheng Li; Zhang Zhiqi; Youchen Qing; Yancong Deng,,,scsl2025.txt
+1,2025,paper,SpurLens: Spurious Correlations in Multimodal LLMs,Parsa Hosseini; Sumit Nawathe; Mazda Moayeri; Sriram Balasubramanian; Soheil Feizi,,,scsl2025.txt
+1,2025,paper,Mitigating Shortcut Learning with Diffusion Counterfactuals and Diverse Ensembles,Luca Scimeca; Alexander Rubinstein; Damien Teney; Seong Joon Oh; Yoshua Bengio,,,scsl2025.txt
+1,2025,paper,Generalizing to any diverse distribution: uniformity & rebalancing,Andreas Loukas; Karolis Martinkus; Edward Wagstaff; Kyunghyun Cho,,,scsl2025.txt
+1,2025,paper,ReSL: Enhancing Deep Clustering Through Reset-based Self-Labeling,Andrii Shkabrii; Timo Klein; Lukas Miklautz; Sebastian Tschiatschek; Claudia Plant,,,scsl2025.txt
+1,2025,paper,"Mitigating Simplicity Bias in Neural Networks: A Feature Sieve Modification, Regularization, and Self-Supervised Augmentation Approach",Gaurav Joshi; Parth Shah; Rachit Verma,,,scsl2025.txt
+1,2025,paper,Efficient Differentiable Discovery of Causal Order,Mathieu Chevalley; Arash Mehrjou; Patrick Schwab,,,scsl2025.txt
+1,2025,paper,Context Heterogeneity Makes In-Context Knowledge Conflicts Harder to Detect,Chen Wu; Neil Kale; Aditi Raghunathan,,,scsl2025.txt
+1,2025,paper,Debugging Concept Bottlenecks through Intervention: Shortcut Removal + Retraining,Eric Enouen; Sainyam Galhotra,,,scsl2025.txt
+1,2025,paper,Exploring Ordinal Bias in Action Recognition for Instructional Videos,Joochan Kim; Minjoon Jung; Byoung-Tak Zhang,,,scsl2025.txt
+1,2025,paper,Causal Lifting of Neural Representations: Zero-Shot Generalization for Causal Inferences,Riccardo Cadei; Ilker Demirel; Piersilvio De Bartolomeis; Lukas Lindorfer; Sylvia Cremer; Cordelia Schmid; Francesco Locatello,,,scsl2025.txt
+1,2025,paper,BEYOND DECODABILITY: LINEAR FEATURE SPACES ENABLE VISUAL COMPOSITIONAL GENERALIZATION,Arnas Uselis; Andrea Dittadi; Seong Joon Oh,,,scsl2025.txt
+1,2025,paper,In Search of Forgotten Domain Generalization,Prasanna Mayilvahanan; Roland Zimmermann; Thaddäus Wiedemer; Evgenia Rusak; Attila Juhos; Matthias Bethge; Wieland Brendel,,,scsl2025.txt
+1,2025,paper,"Trust Me, I Know the Way: Predictive Uncertainty in the Presence of Shortcut Learning",Lisa Wimmer; Bernd Bischl; Ludwig Bothmann,,,scsl2025.txt
+1,2025,paper,Language-Guided Diffusion for Domain Generalization,Haolin Ren; Xinyi Li; Yancong Deng,,,scsl2025.txt
+1,2025,paper,Mitigating Spurious Correlations in Image Recognition Models using Performance-Based Feature Sampling,Aarav Monga; Sonia Zhang; Rajakrishnan Somou; Antonio Ortega,,,scsl2025.txt
+1,2025,paper,Towards personalized healthcare without harm via bias modulation,Frank Ngaha; Patrik Kenfack; Ulrich Aïvodji; Samira Ebrahimi Kahou,,,scsl2025.txt
+1,2025,paper,Privacy Risks and Memorization of Spurious Correlated Data,Chenxiang Zhang; Jun Pang; Sjouke Mauw,,,scsl2025.txt
+1,2025,paper,Towards Brain Inspired Design for Addressing the Shortcomings of ANNs,Fahad Sarfraz; Bahram Zonooz; Elahe Arani,,,scsl2025.txt
+1,2025,paper,On the Unreasonable Effectiveness of Last-Layer Retraining,John Hill; Tyler LaBonte; Xinchen Zhang; Vidya Muthukumar,,,scsl2025.txt
+1,2025,paper,Evaluating Multi-modal Language Models Through Concept Hacking,Yijiang Li; Bingyang Wang; Tianwei Zhao; Qingying Gao; Hokin Deng; Dezhi Luo,,,scsl2025.txt
+1,2025,paper,Multi-token prediction boosts creativity in algorithmic tasks,Vaishnavh Nagarajan; Chen Wu; Charles Ding; Aditi Raghunathan,,,scsl2025.txt
+1,2025,paper,Assessing the Capabilities of Large Brainwave Foundation Models,Na Lee; Stylianos Bakas; Konstantinos Barmpas; Yannis Panagakis; Dimitrios Adamos; Nikolaos Laskaris; Stefanos Zafeiriou,,,scsl2025.txt
+1,2025,paper,Cross-Instance Contrastive Masking in Vision Transformers for Self-Supervised Hyperspectral Image Classification,Abhiroop Chatterjee; Susmita Ghosh; Ashish Ghosh,,,scsl2025.txt
+1,2025,paper,A Guide to Misinformation Detection Datasets,Camille Thibault; Jacob-Junqi Tian; Gabrielle Péloquin-Skulski; Taylor Curtis; James Zhou; Florence Laflamme; Yuxiang Guan; Reihaneh Rabbany; Jean-François Godbout; Kellin Pelrine,,,scsl2025.txt
+1,2025,paper,Exploiting What Trained Models Learn for Making Them Robust to Spurious Correlations without Group Annotations,Mahdi Ghaznavi; Hesam Asadollahzadeh; Fahimeh Hosseini Noohdani; Soroush Vafaie Tabar; Hosein Hasani; Taha Alvanagh; Mohammad Hossein Rohban; Mahdieh Baghshah,,,scsl2025.txt
+1,2025,paper,Measuring the Layer-Wise Impact of Image Shortcuts on Deep Model Features,Nikita Tsoy; Nikola Konstantinov,,,scsl2025.txt
+1,2025,paper,ASSESSING ROBUSTNESS TO SPURIOUS CORRELATIONS IN POST-TRAINING LANGUAGE MODELS,Julia Shuieh; Prasann Singhal; Apaar Shanker; John Heyer; George Pu; Samuel Denton,,,scsl2025.txt
+1,2025,paper,Structured Robustness for Distribution Shifts,Erfan Darzi; Alexander Marx,,,scsl2025.txt
+1,2025,paper,Spawrious: A Benchmark for Fine Control of Spurious Correlation Biases,Aengus Lynch; Gbetondji Dovonon; Jean Kaddour; Ricardo Silva,,,scsl2025.txt
+1,2025,session,Talks and panels,,,,scsl2025.txt
+1,2025,talk,Knowledge Distillation for Random Data: Soft Labels and Similarity Scores May Contain Memorized Information,Freya Behrens,Talks and panels,,scsl2025.txt
+1,2025,talk,Excessive Supervision and Shortcuts Prevent In-domain Learning of Trivial Graph Search,Arvid Frydenlund,Talks and panels,,scsl2025.txt
+1,2025,talk,Unveiling and Mitigating Short-Cut Learning in Multimodal In-Context Learning,Yanshu Li,Talks and panels,,scsl2025.txt
+1,2025,session,Organizers,,,,scsl2025.txt
+1,2025,talk,Organizing committee,Hesam Asadollahzadeh (organizer); Mahdi Ghaznavi (organizer); Polina Kirichenko (organizer); Parsa Hosseini (organizer); Arash Marioriyad (organizer); Nahal Mirzaie (organizer); Aahlad Manas Puli (organizer); Mohammad Hossein Rohban (organizer); Mahdieh Baghshah (organizer); Shikai Qiu (organizer),Organizers,,scsl2025.txt

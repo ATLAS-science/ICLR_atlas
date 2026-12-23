@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Collective Discussion,Ted Chiang; Christine Caldwell; Michael Mozer; Jessica Flack,,,cells2soc2022.txt
+1,2022,paper,HyperNCA: Growing Developmental Networks with Neural Cellular Automata,Elias Najarro; Shyam Sudhakaran; Claire Glanois; Sebastian Risi,,,cells2soc2022.txt
+1,2022,paper,Collective control of modular soft robots via embodied Spiking Neural Cellular Automata,Giorgia Nadizar; Eric Medvet; Stefano Nichele; Sidney Pontes-Filho,,,cells2soc2022.txt
+1,2022,paper,A Unified Substrate for Body-Brain Co-evolution,Sidney Pontes-Filho; Kathryn Walker; Elias Najarro; Stefano Nichele; Sebastian Risi,,,cells2soc2022.txt
+1,2022,paper,Learning to Share in Multi-Agent Reinforcement Learning,Yuxuan Yi; Ge Li; Yaowei Wang; Zongqing Lu,,,cells2soc2022.txt
+1,2022,paper,Non-linear dynamics of collective learning in uncertain environments,Wolfram Barfuss; Richard Mann,,,cells2soc2022.txt
+1,2022,paper,Summarizing Societies: Agent Abstraction in Multi-Agent Reinforcement Learning,Matt Riemer; Maximilian Puelma Touzel; Amin Memarian; Rupali Bhati; Irina Rish,,,cells2soc2022.txt
+1,2022,paper,Efficiently Evolving Swarm Behaviors Using Grammatical Evolution With PPA-style Behavior Trees,Aadesh Neupane; Michael Goodrich,,,cells2soc2022.txt
+1,2022,paper,Toward Evolutionary Autocurricula: Emergent Sociality from Inclusive Rewards,Andries Rosseau; Raphael Avalos Martinez de Escobar; Ann Nowe,,,cells2soc2022.txt
+1,2022,paper,Continual Learning with Deep Artificial Neurons,Blake Camp; Jaya Krishna Mandivarapu; Rolando Estrada,,,cells2soc2022.txt
+1,2022,paper,Local Learning with Neuron Groups,Adeetya Patel; Michael Eickenberg; Eugene Belilovsky,,,cells2soc2022.txt
+1,2022,paper,Know Thy Student: Interactive Learning with Gaussian Processes,Rose Wang; Mike Wu; Noah Goodman,,,cells2soc2022.txt
+1,2022,paper,Goal-Guided Neural Cellular Automata: Learning to Control Self-Organising Systems,Shyam Sudhakaran; Elias Najarro; Sebastian Risi,,,cells2soc2022.txt
+1,2022,paper,Designing Neural Network Collectives,Namid Stillman; Zohar Neu,,,cells2soc2022.txt
+1,2022,session,Talks and panels,,,,cells2soc2022.txt
+1,2022,talk,Assisting scientific discovery in complex systems,Mayalen Etcheverry,Talks and panels,,cells2soc2022.txt
+1,2022,talk,Differentiable self-organizing systems,Alexander Mordvintsev,Talks and panels,,cells2soc2022.txt
+1,2022,talk,Natural Induction: Conditions for spontaneous adaptation in dynamical systems,Richard Watson,Talks and panels,,cells2soc2022.txt
+1,2022,talk,Open-Ended Evolution as an Emergent Self-Organizing Search Process,Germàn Kruszewski,Talks and panels,,cells2soc2022.txt
+1,2022,talk,Digient education: how might we teach artificial lifeforms?,Ted Chiang,Talks and panels,,cells2soc2022.txt
+1,2022,talk,The accumulation of intelligence in societies via cumulative cultural evolution,Christine Caldwell,Talks and panels,,cells2soc2022.txt
+1,2022,talk,Human and machine learning across time scales,Michael Mozer,Talks and panels,,cells2soc2022.txt
+1,2022,talk,Hourglass Emergence,Jessica Flack,Talks and panels,,cells2soc2022.txt
+1,2022,talk,The Wisdom of the Body: evolutionary origins and implications of multi-scale intelligence,Michael Levin,Talks and panels,,cells2soc2022.txt
+1,2022,talk,The Singularity will occur - and be collective,David Wolpert,Talks and panels,,cells2soc2022.txt
+1,2022,talk,A multiscale social model of intelligence,Blaise Aguera y Arcas,Talks and panels,,cells2soc2022.txt
+1,2022,panel,Panel Discussion,Mayalen Etcheverry; Alexander Mordvintsev; Richard Watson; Olaf Witkowski,Talks and panels,,cells2soc2022.txt
+1,2022,panel,Panel Discussion,Ted Chiang; Christine Caldwell; Michael Mozer; Jessica Flack; Mark Sandler,Talks and panels,,cells2soc2022.txt
+1,2022,panel,Panel Discussion,Michael Levin; David Wolpert; Blaise Aguera y Arcas; Jan Feyereisl,Talks and panels,,cells2soc2022.txt
+1,2022,session,Organizers,,,,cells2soc2022.txt
+1,2022,talk,Organizing committee,Jan Feyereisl (organizer); Olga Afanasjeva (organizer); Jitka Cejkova (organizer); Martin Poliak (organizer); Mark Sandler (organizer); Max Vladymyrov (organizer),Organizers,,cells2soc2022.txt

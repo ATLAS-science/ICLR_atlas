@@ -1,0 +1,24 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:peter-yichen-chen-dblpcdaxhiij,Peter Yichen Chen,,1,0,0,0,0,1,0,2023,2023,2023,8,0,high,one spelling of the name
+name:dong-heon-cho-dblpchcxfegh,Dong Heon Cho,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:eitan-grinspun-dblpcfxfdfd,Eitan Grinspun,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:g-a-pershing-dblpdccxbaff,G. A. Pershing,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:henrique-teles-maia-dblpcaexaagb,Henrique Teles Maia,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:jinxu-xiang-dblpdcbxggdg,Jinxu Xiang,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:kevin-carlberg-dblpbeexhhaf,Kevin Carlberg,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:langwen-huang-dblpdcdxfbaf,Langwen Huang,,1,0,0,0,0,0,0,2023,2023,2023,1,1,high,one spelling of the name
+name:maurizio-m-chiaramonte-dblpdcgxdfhj,Maurizio M. Chiaramonte,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:torsten-hoefler-dblpbgxdigj,Torsten Hoefler,,1,0,0,0,0,0,0,2023,2023,2023,1,1,high,one spelling of the name
+name:yue-chang-dblpcgxhggd,Yue Chang,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:angjoo-kanazawa-dblpbbjxbdaf,Angjoo Kanazawa,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:emilien-dupont-dblpcbixffjc,Emilien Dupont,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:eric-chan-dblpcixdege,Eric Chan,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:hyunjik-kim-dblpbiaxfdij,Hyunjik Kim,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:jonathan-schwarz-dblpcbbxhghd,Jonathan Schwarz,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:khemraj-shukla-dblpceaxcigc,Khemraj Shukla,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:matthew-tancik-dblpbiixgbeg,Matthew Tancik,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:ruiqi-ni-dblpccexahac,Ruiqi Ni,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:srinath-sridhar,Srinath Sridhar,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:thu-nguyen-phuoc-dblpcccxdaaa,Thu Nguyen-Phuoc,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:vincent-sitzmann-dblpbjcxbjfi,Vincent Sitzmann,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:xiaolong-wang,Xiaolong Wang,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"

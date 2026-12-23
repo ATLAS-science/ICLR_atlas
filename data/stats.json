@@ -13,14 +13,14 @@
  },
  "sessions": 241,
  "sessions_with_chairs": 116,
- "authors": 47516,
+ "authors": 47511,
  "people_without_paper": 43,
- "coauthor_links": 361677,
+ "coauthor_links": 361667,
  "groups": 1418,
- "largest_group": 42228,
+ "largest_group": 42223,
  "single_people": 187,
  "confidence": {
-  "high": 47516,
+  "high": 47511,
   "medium": 43,
   "low": 0
  },

@@ -1,0 +1,91 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Deep sharpening of topological features for de novo protein design,Zander Harteveld; Joshua Southern; Michaël Defferrard; Andreas Loukas; Pierre Vandergheynst; Micheal Bronstein; Bruno Correia,,,mldd2022.txt
+1,2022,paper,EquiBind: Geometric Deep Learning for Drug Binding Structure Prediction,Hannes Stärk; Octavian Ganea; Lagnajit Pattanaik; Regina Barzilay; Tommi Jaakkola,,,mldd2022.txt
+1,2022,paper,Predicting single-cell perturbation responses for unseen drugs,Leon Hetzel; Simon Boehm; Niki Kilbertus; Stephan Günnemann; Mohammad Lotfollahi; Fabian Theis,,,mldd2022.txt
+1,2022,paper,GRPE: Relative Positional Encoding for Graph Transformer,Wonpyo Park; Woong-Gi Chang; Donggeon Lee; Juntae Kim; Seung-won Hwang,,,mldd2022.txt
+1,2022,paper,SystemMatch: optimizing preclinical drug models to human clinical outcomes via generative latent-space matching,Scott Gigante; Varsha Raghavan; Amanda Robinson; Rob Barton; Adeeb Rahman; Drausin Wulsin; Jacques Banchereau; Noam Solomon; Luis Voloch; Fabian Theis,,,mldd2022.txt
+1,2022,paper,Physics-informed deep neural network for rigid-body protein docking,Freyr Sverrisson; Jean Feydy; Joshua Southern; Michael Bronstein; Bruno Correia,,,mldd2022.txt
+1,2022,paper,Multi-Segment Preserving Sampling for Deep Manifold Sampler,Dan Berenberg; Jae Hyeon Lee; Simon Kelow; Ji Won Park; Andrew Watkins; Richard Bonneau; Vladimir Gligorijevic; Stephen Ra; Kyunghyun Cho,,,mldd2022.txt
+1,2022,paper,Regression Transformer: Concurrent Conditional Generation and Regression by Blending Numerical and Textual Tokens,Jannis Born; Matteo Manica,,,mldd2022.txt
+1,2022,paper,Auto-regressive WaveNet Variational Autoencoders for Alignment-free Generative Protein Design and Fitness Prediction,Niksa Praljak; Andrew Ferguson,,,mldd2022.txt
+1,2022,paper,Learning multi-scale functional representations of proteins from single-cell microscopy data,Anastasia Razdaibiedina; Alexander Brechalov,,,mldd2022.txt
+1,2022,paper,Variational Interpretable Deep Canonical Correlation Analysis,Lin Qiu; Lynn Lin; Vernon Chinchilli,,,mldd2022.txt
+1,2022,paper,Graph Anisotropic Diffusion for Molecules,Ahmed Elhag; Gabriele Corso; Hannes Stärk; Michael Bronstein,,,mldd2022.txt
+1,2022,paper,Evaluating Generalization in GFlowNets for Molecule Design,Andrei Nica; Moksh Jain; Emmanuel Bengio; Cheng-Hao Liu; Maksym Korablyov; Michael Bronstein; Yoshua Bengio,,,mldd2022.txt
+1,2022,paper,"Data-Driven Optimization for Protein Design: Workflows, Algorithms and Metrics",Sathvik Kolli; Amy Lu; Xinyang Geng; Aviral Kumar; Sergey Levine,,,mldd2022.txt
+1,2022,paper,Fragment-based ligand generation guided by geometric deep learning on protein-ligand structures,Alexander Powers; Helen Yu; Patricia Suriana; Ron Dror,,,mldd2022.txt
+1,2022,paper,Decoding Surface Fingerprints for Protein-Ligand Interactions,Ilia Igashov; Arian Jamasb; Ahmed Sadek; Freyr Sverrisson; Arne Schneuing; Tom Blundell; Pietro Lio; Michael Bronstein; Bruno Correia,,,mldd2022.txt
+1,2022,paper,Torsional Diffusion for Molecular Conformer Generation,Bowen Jing; Gabriele Corso; Regina Barzilay; Tommi Jaakkola,,,mldd2022.txt
+1,2022,paper,Machine Learning to Hunt for Phage Proteins to Catch Klebsiella,George Wright; Fayyaz ul Amir Minhas; Slawomir Michniewski; Eleanor Jameson,,,mldd2022.txt
+1,2022,paper,High-Content Similarity-Based Virtual Screening Using a Distance Aware Transformer Model,Manuel Sellner; Amr Mahmoud; Markus Lill,,,mldd2022.txt
+1,2022,paper,De novo design of protein target specific scaffold-based Inhibitors via Reinforcement Learning,Andrew McNaughton; Carter Knutson; Mridula Bontha; Jenna Pope; Neeraj Kumar,,,mldd2022.txt
+1,2022,paper,Partial Product Aware Machine Learning on DNA-Encoded Libraries,Polina Binder; Meghan Lawler; LaShadric Grady; Neil Carlson; Svetlana Belyanskaya; Joe Franklin; Nicolas Tilmans; Henri Palacci,,,mldd2022.txt
+1,2022,paper,DebiasedDTA: Model Debiasing to Boost Drug-Target Affinity Prediction,Rıza Özçelik; Alperen Bağ; Berk Atıl; Arzucan Özgür; Elif Ozkirimli,,,mldd2022.txt
+1,2022,paper,Improving the assessment of deep learning models in the context of drug-target interaction prediction,Mirko Torrisi; Antonio De la Vega de Leon; Guillermo Climent; Remco Loos; Alejandro Panjkovich,,,mldd2022.txt
+1,2022,paper,Deep Learning Model for Flexible and Efficient Protein-Ligand Docking,Matthew Masters; Amr Mahmoud; Yao Wei; Markus Lill,,,mldd2022.txt
+1,2022,paper,Contrastive learning of image- and structure-based representations in drug discovery,Ana Sanchez-Fernandez; Elisabeth Rumetshofer; Sepp Hochreiter; Günter Klambauer,,,mldd2022.txt
+1,2022,paper,The Rosenbluth sampling Calculation of Hydrophobic-Polar Model,Marcin Wierzbinski; Alessandro Crimi,,,mldd2022.txt
+1,2022,paper,MetaDTA: Meta-learning-based drug-target binding affinity prediction,Eunjoo Lee; Jiho Yoo; Huisun Lee; Seunghoon Hong,,,mldd2022.txt
+1,2022,paper,An evaluation framework for the objective functions of de novo drug design benchmarks,Austin Tripp; Wenlin Chen; José Miguel Hernández Lobato,,,mldd2022.txt
+1,2022,paper,PREDICTION OF MOLECULAR FIELD POINTS USING SE(3)-TRANSFORMER MODEL,Florian Hinz; Amr Mahmoud; Markus Lill,,,mldd2022.txt
+1,2022,paper,Convolutions are competitive with transformers for protein sequence pretraining,Kevin K Yang; Alex Lu; Nicolo Fusi,,,mldd2022.txt
+1,2022,paper,Glolloc: Mixture of Global and Local Experts for Molecular Activity Prediction,Héléna A. Gaspar; Matthew Seddon,,,mldd2022.txt
+1,2022,paper,Benchmarking Uncertainty Quantification for Protein Engineering,Kevin P Greenman; Ava Soleimany; Kevin K Yang,,,mldd2022.txt
+1,2022,paper,ChemSpacE: Toward Steerable and Interpretable Chemical Space Exploration,Yuanqi Du; Xian Liu; Shengchao Liu; Jieyu Zhang; Bolei Zhou,,,mldd2022.txt
+1,2022,paper,Isolating salient variations of interest in single-cell transcriptomic data with contrastiveVI,Ethan Weinberger; Chris Lin; Su-In Lee,,,mldd2022.txt
+1,2022,session,Organizers,,,,mldd2022.txt
+1,2022,talk,Organizing committee,Pascal Notin (organizer); Stefan Bauer (organizer); Andrew Jesson (organizer); Yarin Gal (organizer); Patrick Schwab (organizer); Debora Marks (organizer); Sonali Parbhoo (organizer); Ece Ozkan (organizer); Clare Lyle (organizer); Ashkan Soleymani (organizer); Júlia Domingo (organizer); Arash Mehrjou (organizer); Melanie Fernandez Pradier (organizer); Anna Bauer-Mehren (organizer); Max Shen (organizer),Organizers,,mldd2022.txt
+2,2023,paper,Do deep learning models really outperform traditional approaches in molecular docking?,Yuejiang Yu; Shuqi Lu; Zhifeng Gao; Hang Zheng; Guolin Ke,,,mldd2023.txt
+2,2023,paper,Differentiable Multi-Target Causal Bayesian Experimental Design,Panagiotis Tigas; Yashas Annadani; Desi Ivanova; Andrew Jesson; Yarin Gal; Adam Foster; Stefan Bauer,,,mldd2023.txt
+2,2023,paper,Do Deep Learning Methods Really Perform Better in Molecular Conformation Generation?,Gengmo Zhou; Zhifeng Gao; Zhewei Wei; Hang Zheng; Guolin Ke,,,mldd2023.txt
+2,2023,paper,Exploring Chemical Space with Score-based Out-of-distribution Generation,Seul Lee; Jaehyeong Jo; Sung Ju Hwang,,,mldd2023.txt
+2,2023,paper,IMPROVING PROTEIN-PEPTIDE INTERFACE PREDIC- TIONS IN THE LOW DATA REGIME,Justin Diamond; Markus Lill,,,mldd2023.txt
+2,2023,paper,MiDi: Mixed Graph and 3D Denoising Diffusion for Molecule Generation,Clément Vignac; Nagham Osman; Laura Toni; Pascal Frossard,,,mldd2023.txt
+2,2023,paper,Uni-Fold MuSSe: De Novo Protein Complex Prediction with Protein Language Models,Jinhua Zhu; Zhenyu He; Ziyao Li; Guolin Ke; Linfeng Zhang,,,mldd2023.txt
+2,2023,paper,Probing Graph Representations,Mohammad Sadegh Akhondzadeh; Vijay Chandra Lingam; Aleksandar Bojchevski,,,mldd2023.txt
+2,2023,paper,A Multi-Omics Visible Deep Network for Drug Activity Prediction,Luigi Ferraro; Giovanni Scala; Luigi Cerulo; Emanuele Carosati; Michele Ceccarelli,,,mldd2023.txt
+2,2023,paper,Flexible Small-Molecule Design and Optimization with Equivariant Diffusion Models,Charles Harris; Kieran Didi; Arne Schneuing; Yuanqi Du; Arian Jamasb; Michael Bronstein; Bruno Correia; Pietro Lio; Tom Blundell,,,mldd2023.txt
+2,2023,paper,PF-ABGen: A Reliable and Efficient Antibody Generator via Poisson Flow,Chutian Huang; Zijing Liu; Shengyuan Bai; Linwei Zhang; Chencheng Xu; ZHE Wang; Yang Xiang; Yuanpeng Xiong,,,mldd2023.txt
+2,2023,paper,DiffDock-PP: Rigid Protein-Protein Docking with Diffusion Models,Mohamed Amine Ketata; Cedrik Laue; Ruslan Mammadov; Hannes Stärk; Rachel Wu; Gabriele Corso; Céline Marquet; Regina Barzilay; Tommi Jaakkola,,,mldd2023.txt
+2,2023,paper,PocketNet: Ligand-Guided Pocket Prediction for Blind Docking,Matthew Masters; Amr Mahmoud; Markus Lill,,,mldd2023.txt
+2,2023,paper,Accurate Free Energy Estimations of Molecular Systems Via Flow-based Targeted Free Energy Perturbation,Soo Jung Lee; Amr Mahmoud; Markus Lill,,,mldd2023.txt
+2,2023,paper,Domain-aware representation of small molecules for explainable property prediction models,Sarveswara Rao Vangala; Sowmya Ramaswamy Krishnan; Navneet Bung; Rajgopal Srinivasan; Arijit Roy,,,mldd2023.txt
+2,2023,paper,LEA: Latent Eigenvalue Analysis in application to high-throughput phenotypic drug screening,Jiqing Wu; Viktor Koelzer,,,mldd2023.txt
+2,2023,paper,Graph Generation with Destination-Driven Diffusion Mixture,Jaehyeong Jo; Dongki Kim; Sung Ju Hwang,,,mldd2023.txt
+2,2023,paper,SmilesFormer: Language Model for Molecular Design,Joshua Owoyemi; Nazim Medzhidov,,,mldd2023.txt
+2,2023,paper,RetroG: Retrosynthetic Planning with Tree Search and Graph Learning,Stephen Obonyo; Nicolas Jouandeau; Dickson Owuor,,,mldd2023.txt
+2,2023,paper,An Exploration of Conditioning Methods in Graph Neural Networks,Yeskendir Koishekenov; Erik Bekkers,,,mldd2023.txt
+2,2023,paper,GCI: A (G)raph (C)oncept (I)nterpretation Framework,Dmitry Kazhdan; Botty Dimanov; Lucie Charlotte Magister; Pietro Barbiero; Mateja Jamnik; Pietro Lio,,,mldd2023.txt
+2,2023,paper,Structure-Based Drug Design via Semi-Equivariant Conditional Normalizing Flows,Eyal Rozenberg; Ehud Rivlin; Daniel Freedman,,,mldd2023.txt
+2,2023,paper,Multi-scale Sinusoidal Embeddings Enable Learning on High Resolution Mass Spectrometry Data,Gennady Voronov; Rose Lightheart; Joe Davison; Christoph Krettler; David Healey; Thomas Butler,,,mldd2023.txt
+2,2023,paper,The Power of Motifs as Inductive Bias for Learning Molecular Distributions,Johanna Sommer; Leon Hetzel; David Lüdke; Fabian Theis; Stephan Günnemann,,,mldd2023.txt
+2,2023,paper,Predicting protein stability changes under multiple amino acid substitutions using equivariant graph neural networks,Sebastien Boyer; Sam Money-Kyrle; Oliver Bent,,,mldd2023.txt
+2,2023,paper,DOG: Discriminator-only Generation,Franz Rieger; Joergen Kornfeld,,,mldd2023.txt
+2,2023,paper,Epigenomic Language Models Powered By Cerebras,Meredith Trotter; Cuong Nguyen; Stephen Young; Rob Woodruff; Kim Branson,,,mldd2023.txt
+2,2023,paper,Holographic-(V)AE: an end-to-end SO(3)-Equivariant (Variational) Autoencoder in Fourier Space,Gian Marco Visani; Michael Pun; Arman Angaji; Armita Nourmohammad,,,mldd2023.txt
+2,2023,paper,MoDTI: Modular Framework For Evaluating Inductive Biases in DTI Modeling,Roy Pavel Samuel Henha Eyono; Prudencio Tossou; Cas Wognum; Emmanuel Noutahi,,,mldd2023.txt
+2,2023,paper,Evaluating Prompt Tuning for Conditional Protein Sequence Generation,Andrea Nathansen; Kevin Klein; Bernhard Renard; Melania Nowicka; Jakub Bartoszewicz,,,mldd2023.txt
+2,2023,paper,HiGeN: HIERARCHICAL MULTI-RESOLUTION GRAPH GENERATIVE NETWORK,Mahdi Karami; Jun Luo,,,mldd2023.txt
+2,2023,paper,Generating Multi-Step Chemical Reaction Pathways with Black-Box Optimization,Danny Reidenbach; Connor Coley; Kevin Yang,,,mldd2023.txt
+2,2023,paper,Molecular Fragment-based Diffusion Model for Drug Discovery,Daniel Levy; Jarrid Rector-Brooks,,,mldd2023.txt
+2,2023,paper,LEP-AD: Language Embeddings of Proteins and Attention to Drugs predicts drug target interactions,Anuj Daga; Sumeer Khan; David Cabrero; Robert Hoehndorf; Narsis Kiani; Jesper Tegnér,,,mldd2023.txt
+2,2023,paper,EigenFold: Generative Protein Structure Prediction with Diffusion Models,Bowen Jing; Ezra Erives; Peter Pao-Huang; Gabriele Corso; Bonnie Berger; Tommi Jaakkola,,,mldd2023.txt
+2,2023,paper,Accelerating Antimicrobial Peptide Discovery with Latent Sequence-Structure Model,Danqing Wang; Zeyu Wen; Fei YE; Lei Li; Hao Zhou,,,mldd2023.txt
+2,2023,paper,FlexVDW: A machine learning approach to account for protein flexibility in ligand docking,Patricia Suriana; Joseph Paggi; Ron Dror,,,mldd2023.txt
+2,2023,paper,Improving Graph Generation by Restricting Graph Bandwidth,Nathaniel Diamant; Alex M Tseng; Kangway Chuang; Tommaso Biancalani; Gabriele Scalia,,,mldd2023.txt
+2,2023,paper,Task-Agnostic Graph Neural Network Evaluation via Adversarial Collaboration,Xiangyu Zhao; Hannes Stärk; Dominique Beaini; Yiren Zhao; Pietro Lio,,,mldd2023.txt
+2,2023,paper,SupSiam: Non-contrastive Auxiliary Loss for Learning from Molecular Conformers,Michael Maser; Joshua Yao-Yu Lin; Ji Won Park; Jae Hyeon Lee; Nathan Frey; Andrew Watkins,,,mldd2023.txt
+2,2023,paper,Improving Small Molecule Generation using Mutual Information Machine,Danny Reidenbach; Micha Livne; Rajesh Ilango; Michelle Gill; Johnny Israeli,,,mldd2023.txt
+2,2023,paper,LEARNING PROTEIN FAMILY MANIFOLDS WITH SMOOTHED ENERGY-BASED MODELS,Nathan Frey; Dan Berenberg; Joseph Kleinhenz; Stephen Ra; Isidro Hotzel; Julien Lafrance-Vanasse; Ryan Kelly; Yan Wu; Arvind Rajpal; Richard Bonneau; Kyunghyun Cho; Andreas Loukas; Vladimir Gligorijevic; Saeed Saremi,,,mldd2023.txt
+2,2023,paper,Multiparameter Persistent Homology for Molecular Property Prediction,Andac Demir; Bulent Kiziltan,,,mldd2023.txt
+2,2023,paper,Geometry-Complete Diffusion for 3D Molecule Generation,Alex Morehead; Jianlin Cheng,,,mldd2023.txt
+2,2023,paper,GraphGUIDE: interpretable and controllable conditional graph generation with discrete Bernoulli diffusion,Alex M Tseng; Nathaniel Diamant; Tommaso Biancalani; Gabriele Scalia,,,mldd2023.txt
+2,2023,paper,Enhancing Protein Language Model with Structure-based Encoder and Pre-training,Zuobai Zhang; Minghao Xu; Aurelie Lozano; Vijil Chenthamarakshan; Payel Das; Jian Tang,,,mldd2023.txt
+2,2023,paper,EurNet: Efficient Multi-Range Relational Modeling of Protein Structure,Minghao Xu; Yuanfan Guo; Yi Xu; Jian Tang; Xinlei Chen; Yuandong Tian,,,mldd2023.txt
+2,2023,session,Talks and panels,,,,mldd2023.txt
+2,2023,invited,Michael Bronstein,Micheal Bronstein,Talks and panels,,mldd2023.txt
+2,2023,invited,Rafa Bombarelli,Rafael Gomez-Bombarelli,Talks and panels,,mldd2023.txt
+2,2023,invited,Caroline Ulher,Caroline Uhler,Talks and panels,,mldd2023.txt
+2,2023,talk,Towards antigenic peptide discovery with better MHC-I binding prediction and improved benchmark methodology,Grzegorz Preibisch,Talks and panels,,mldd2023.txt
+2,2023,session,Organizers,,,,mldd2023.txt
+2,2023,talk,Organizing committee,Pascal Notin (organizer); Sonali Parbhoo (organizer); Patrick Schwab (organizer); Ece Özkan Elsen (organizer); Stefan Bauer (organizer); Debora Marks (organizer); Yarin Gal (organizer); Ashkan Soleymani (organizer); Clare Lyle (organizer); Max Shen (organizer); Ehsan Hajiramezanali (organizer),Organizers,,mldd2023.txt

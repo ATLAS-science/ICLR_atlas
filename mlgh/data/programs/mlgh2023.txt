@@ -1,0 +1,16 @@
+# MLGH 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12841 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Sekou Lionel Remy | Sekou L Remy {Sekou L Remy Dblpcdxgdfd}
+@talk Talk | Ewan Cameron {Ewan Cameron Dblpccaxfdee}
+@talk Talk | Chris Fourie {Chris Fourie Dblpdjdxdgcg}
+@talk Talk | Teodora Pandeva {Teodora Pandeva Dblpcfexbajb}
+@talk Talk | Rumi Chunara {Rumi Chunara Dblpbdaxaeha}
+@talk Ipsit Mantri | Krishna Sri Ipsit Mantri {Krishna Sri Ipsit Mantri Dblpdeaxijag}
+@talk Talk | Anshul Thakur {Anshul Thakur Dblpbhgxcfjb}
+@talk Talk | Lorin Crawford {Lorin Crawford Dblpcdexijdb}
+@talk Neil Clow | Neil Scheidwasser-Clow {Neil Scheidwasser-Clow Dblpdaexccib}
+@talk Joseph Bullock | Joseph Aylett-Bullock {Joseph Aylett-Bullock Dblpcdcxcdab}
+@session Organizers |
+@talk Organizing committee | Elizaveta Semenova {Elizaveta Semenova Dblpcagxcjca} [organizer]; Seth Flaxman {Seth Flaxman Dblpghxhiib} [organizer]; Swapnil Mishra {Swapnil Mishra Dblpbfbxdbfd} [organizer]; Abraham Owodunni [organizer]; Timothy Wolock [organizer]; Juliette Unwin {Juliette Unwin Dblpbdcxahef} [organizer]; Emmanuelle Dankwa [organizer]; Adam Howes {Adam Howes Dblpdaexheje} [organizer]

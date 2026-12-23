@@ -1,0 +1,92 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Di3PO - Diptych Diffusion DPO for Targeted Improvements in Image,Sanjana Reddy; Ishaan Malhi; Sally Ma; Praneet Dutta,,,realmgen2026.txt
+1,2026,paper,Adaptive Order Policies for Masked Diffusion,Mohsin Hasan; Jama Hussein Mohamud; Mirco Ravanelli; Yoshua Bengio,,,realmgen2026.txt
+1,2026,paper,GlyphFashion: Fine-Grained Text-Aware Fashion Image Editing via Diffusion Models,Yanting Zhang; Jingyi Guo; Huanwen Zheng; Cairong Yan; Yonggang Qi; Gaoang Wang,,,realmgen2026.txt
+1,2026,paper,Diffusion-Driven Latent Guided Sampling for Neural Combinatorial Optimization,Sobihan Surendran; Adeline Fermanian; Sylvain Le Corff,,,realmgen2026.txt
+1,2026,paper,DDNO: Discrete Diffusion Noise Optimization,Luca Eyring; Vincent Pauline; Stefan Bauer; Alexey Dosovitskiy; Zeynep Akata,,,realmgen2026.txt
+1,2026,paper,Guided Transfer Learning for Discrete Diffusion Models,Julian Kleutgens; Claudio Battiloro; Lingkai Kong; Benjamin F Grewe; Francesca Dominici; Mauricio Tec,,,realmgen2026.txt
+1,2026,paper,Diamond Maps: Efficient Reward Alignment via Stochastic Flow Maps,Peter Holderrieth; Douglas Chen; Luca Eyring; Ishin Shah; Giri Anantharaman; Yutong He; Zeynep Akata; Tommi Jaakkola; Nicholas Matthew Boffi; Max Simchowitz,,,realmgen2026.txt
+1,2026,paper,Diffusion Priors for Lightweight Personal- ized Image Generation,Gabriel A. Patron; Zhiwei Xu; Ishan Kapnadak; Felipe Maia Polo,,,realmgen2026.txt
+1,2026,paper,Efficient Tail-Aware Generative Optimization via Flow Model Fine-Tuning,Zifan Wang; Riccardo De Santi; Xiaoyu Mo; Michael M. Zavlanos; Andreas Krause; Karl Henrik Johansson,,,realmgen2026.txt
+1,2026,paper,Rex: A Family of Reversible Exponential (Stochastic) Runge-Kutta Solvers,Zander W. Blasingame; Chen Liu,,,realmgen2026.txt
+1,2026,paper,BlockGen: Flexible Blockwise Sequence Modeling with Hybrid Samplers,Justin Deschenaux; Caglar Gulcehre,,,realmgen2026.txt
+1,2026,paper,Understanding Sampler Stochasticity in Training Diffusion Models for RLHF,Jiayuan Sheng; Hanyang Zhao; Haoxian Chen; David Yao; Wenpin Tang,,,realmgen2026.txt
+1,2026,paper,CupOFMoCA: Coupled Objective-Guided Discrete Flows for Molecular Conjugate Assembly,Ruoxi Zhang; Jiatao Gu; Pranam Chatterjee,,,realmgen2026.txt
+1,2026,paper,From Diffusion to Flow: Efficient Motion Generation in MotionGPT3,Jaymin Bhan; JiHong Jeon; SangYeop Jeong,,,realmgen2026.txt
+1,2026,paper,MMD Guidance: Training-Free Distribution Adaptation for Diffusion Models via Maximum Mean Discrepancy Guidance,Matina Mahdizadeh Sani; Nima Jamali; Mohammad Jalali; Farzan Farnia,,,realmgen2026.txt
+1,2026,paper,Q-Sched: Pushing the Boundaries of Few-Step Diffusion Models with Quantization-Aware Scheduling,Natalia Frumkin; Diana Marculescu,,,realmgen2026.txt
+1,2026,paper,Disentangled Compositional Diffusion for Controllable Scientific Data Generation,Nandan Madhuj; Meet Hemant Parikh; Anirban Samaddar; Yixuan Sun; Sandeep Madireddy; Jian-Xun Wang,,,realmgen2026.txt
+1,2026,paper,MOOSE: Targeted Small Molecule Generation via Multi-Objective-Guided Discrete Diffusion,Elizabeth H Mahood; William Pattie; Ethan M Jones; Sophia Vincoff; Adi Mashiach; Pranam Chatterjee,,,realmgen2026.txt
+1,2026,paper,Protein generation with embedding learning for motif diversification,Kevin Michalewicz; Chen Jin; Philip Alexander Teare; Tom Diethe; Mauricio Barahona; Barbara Bravi; Asher Mullokandov,,,realmgen2026.txt
+1,2026,paper,CausalSliders: Graph-Guided LoRA Interventions for Causally Consistent Image Editing,Aditi Tiwari; Akshit Bhalla; Darshan Ganesh Prasad; Heng Ji,,,realmgen2026.txt
+1,2026,paper,Activation Steering for Masked Diffusion Language Models,Adi Shnaidman; Erin Feiglin; Osher Yaari; Efrat Mentel; Amit LeVi; Raz Lapid,,,realmgen2026.txt
+1,2026,paper,A2D2: Finetuning Any-Length Discrete Diffusion for Adaptive Decoding,Sophia Tang; Yuchen Zhu; Molei Tao; Pranam Chatterjee,,,realmgen2026.txt
+1,2026,paper,Diffusion Policy Optimization without Drifting Apart,Haozhe Jiang; Haiwen Feng; Jiantao Jiao; Angjoo Kanazawa; Nika Haghtalab,,,realmgen2026.txt
+1,2026,paper,Action-Informed Belief via Latent Flow Matching for Memory-Intensive Robotic Tasks,Dawei Wang; Xingrui Yu; Zhenglin Wan; Ivor Tsang,,,realmgen2026.txt
+1,2026,paper,Generative Control as Optimization: Time Unconditional Flow Matching for Adaptive and Robust Robotic Control,Zunzhe Zhang; Runhan Huang; Yicheng Liu; Shaoting Zhu; Linzhan Mou; Hang Zhao,,,realmgen2026.txt
+1,2026,paper,pCoMole: Pareto-Constrained Molecule Editing with Discrete Flows,Tong Chen; Maximilian Holsman; Lin Zhao; Yinuo Zhang; Pranam Chatterjee,,,realmgen2026.txt
+1,2026,paper,Hamiltonian-Guided Diffusion Fields for Variable-Length Rigid-Arm Trajectory Generation,Guorui Sang; Pedram Rooshenas,,,realmgen2026.txt
+1,2026,paper,Adapting Diffusion Policies to Novel Environments via Policy-Steered Optimization,Skye Thompson; Sergio Orozco; Eric Rosen; Karl Schmeckpeper; George Konidaris,,,realmgen2026.txt
+1,2026,paper,Function-Space Decoupled Diffusion for Forward and Inverse Modeling in Carbon Capture and Storage,Xin Ju; Jiachen Yao; Anima Anandkumar; Sally M Benson; Gege Wen,,,realmgen2026.txt
+1,2026,paper,When Guidance Breaks: A Schrödinger Bridge Perspective on Inference-Time Alignment in Diffusion Models,Mahule Roy; Subhas Roy,,,realmgen2026.txt
+1,2026,paper,Decoupling Tilting from Transport: Stable Online Alignment of Flow and Diffusion Policies,Chubin Zhang; Zhenglin Wan; Feng Chen; Fuchao Yang; Lang Feng; Yaxin Zhou; Xingrui Yu; Yang You; Ivor Tsang; Bo An,,,realmgen2026.txt
+1,2026,paper,Accelerating Diffusion Language Models via Inverse Distillation,David Li; Nikita Gushchin; Dmitry Abulkhanov; Eric Moulines; Ivan Oseledets; Maxim Panov; Alexander Korotin,,,realmgen2026.txt
+1,2026,paper,Reward-Guided Discrete Diffusion via Clean-Sample Markov Chain,Prin Phunyaphibarn; Minhyuk Sung,,,realmgen2026.txt
+1,2026,paper,Categorical Reparameterization with Denoising Diffusion models,Samson Gourevitch; Eric Moulines; Alain Oliviero Durmus; Jimmy Olsson; Yazid Janati,,,realmgen2026.txt
+1,2026,paper,Guidance Is Not a Hyperparameter: Learning Dynamic Control in Diffusion Language Models,Fan Zhou; Tim Van de Cruys,,,realmgen2026.txt
+1,2026,paper,Discrete Diffusion Inference-Time Control With Nested Sequential Monte Carlo,Lohithsai Yadala Chanchu; Hany Abdulsamad; Christian A. Naesseth,,,realmgen2026.txt
+1,2026,paper,Constraint-Aware Flow Matching via Randomized Exploration,Zhengyan Huan; Jacob Boerma; Liping Liu; Shuchin Aeron,,,realmgen2026.txt
+1,2026,paper,Diffuse and Steer: Corrective Sampling for Stable 3D Molecular Diffusion,Fang Wan; Wenhan Gao; Jingxiang Qu; Yi Liu,,,realmgen2026.txt
+1,2026,paper,A Unified Density Operator View of Flow Control and Merging,Riccardo De Santi; Malte Franke; Ya-Ping Hsieh; Andreas Krause,,,realmgen2026.txt
+1,2026,paper,Flow-Factory: A unified framework for easy reinforcement learning in Flow-Matching models,Bowen Ping; Chengyou Jia; Minnan Luo; Hangwei Qian; Ivor Tsang,,,realmgen2026.txt
+1,2026,paper,Rethinking the Design Space of Reinforcement Learning for Diffusion Models: On the Importance of Likelihood Estimation Beyond Loss Design,Jaemoo Choi; Yuchen Zhu; Wei Guo; Petr Molodyk; Bo Yuan; Jinbin Bai; Yi Xin; Molei Tao; Yongxin Chen,,,realmgen2026.txt
+1,2026,paper,Variational Entropic Optimal Transport,Roman Dyachenko; Nikita Gushchin; Kirill Sokolov; Petr Mokrov; Evgeny Burnaev; Alexander Korotin,,,realmgen2026.txt
+1,2026,paper,Learning Illumination Control in Diffusion Models,Nishit Anand; Manan Suri; Christopher Metzler; Dinesh Manocha; Ramani Duraiswami,,,realmgen2026.txt
+1,2026,paper,Diffusion Alignment Beyond KL: Variance Minimisation as Effective Policy Optimiser,Zijing Ou; Jacob Si; Junyi Zhu; Ondrej Bohdal; Mete Ozay; Taha Ceritli; Yingzhen Li,,,realmgen2026.txt
+1,2026,paper,CMAD: Cooperative Multi-Agent Diffusion via Stochastic Optimal Control,Riccardo Barbano; Alexander Denker; Runchang Li; Zeljko Kereta; Francisco Vargas,,,realmgen2026.txt
+1,2026,paper,Where and How to Perturb: On the Design of Perturbation Guidance in Diffusion and Flow Models,Donghoon Ahn; Jiwon Kang; Sanghyun Lee; Minjae Kim; Jaewon Min; Wooseok Jang; Sangwu Lee; Sayak Paul; Susung Hong; Seungryong Kim,,,realmgen2026.txt
+1,2026,paper,Energy-Guided Diffusion for Valid SMILES Generation,Ivan Gurev; Nikolay Nikitin,,,realmgen2026.txt
+1,2026,paper,RFG: Test-Time Scaling for Diffusion Large Language Model Reasoning with Reward-Free Guidance,Tianlang Chen; Minkai Xu; Jure Leskovec; Stefano Ermon,,,realmgen2026.txt
+1,2026,paper,Inference-Time CLIP Embedding Manipulation for Compositional Text-to-Image Alignment,Sujung Hong; Tae Eun Choi; Youngjun Jun; Chanyong Yoon; Seong Jae Hwang,,,realmgen2026.txt
+1,2026,paper,Flexible Locomotion Learning with Diffusion Model Predictive Control,Runhan Huang; Haldun Balim; Heng Yang; Yilun Du,,,realmgen2026.txt
+1,2026,paper,Bad-OOD: Discovering Harmful Synthetic Diffusion Outliers via Confidence Calibration,Donglin Ni; Zhixin Feng; Ke Li; Yue Zhang; Yonggang Qi,,,realmgen2026.txt
+1,2026,paper,When Test-Time Guidance Is Enough: Fast Image and Video Editing with Diffusion Guidance,Ahmed Ghorbel; Badr Moufad; Navid Bagheri Shouraki; Alain Oliviero Durmus; Thomas Hirtz; Eric Moulines; Jimmy Olsson; Yazid Janati,,,realmgen2026.txt
+1,2026,paper,EntRGi: Entropy Aware Reward Guidance for Diffusion Language Models,Atula Tejaswi; Litu Rout; Constantine Caramanis; Sanjay Shakkottai; Sujay Sanghavi,,,realmgen2026.txt
+1,2026,paper,Time-to-Move: Training-Free Motion-Controlled Video Generation via Dual-Clock Denoising,Assaf Singer; Noam Rotstein; Amir Mann; Ron Kimmel; Or Litany,,,realmgen2026.txt
+1,2026,paper,TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation,Hanqun Cao; Aastha Pal; Sophia Tang; Yinuo Zhang; Jingjie Zhang; Pheng-Ann Heng; Pranam Chatterjee,,,realmgen2026.txt
+1,2026,paper,Guess & Guide: Gradient-Free Zero-Shot Diffusion Guidance,Abduragim Shtanchaev; Albina Ilina; Yazid Janati; Arip Asadulaev; Martin Takáč; Eric Moulines,,,realmgen2026.txt
+1,2026,paper,Aligning Diffusion Language Models via Unpaired Preference Optimization,Vaibhav Jindal; Hejian Sang; Chun-Mao Lai; Yanning Chen; Zhipeng Wang,,,realmgen2026.txt
+1,2026,paper,Stochastic Few-step Models,Romeo Passaro; Zander W. Blasingame; Michael M. Bronstein; Alexander Tong,,,realmgen2026.txt
+1,2026,paper,HardFlow: Hard-Constrained Sampling for Flow-Matching Models via Trajectory Optimization,Zeyang Li; Kaveh Alim; Navid Azizan,,,realmgen2026.txt
+1,2026,paper,Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions,Van Khoa Nguyen; Lionel Blondé; Alexandros Kalousis,,,realmgen2026.txt
+1,2026,paper,DiffAntiSeq: Target-Steered Diffusion in Latent Sequence Space for Antibody Library Design,Fang Wu,,,realmgen2026.txt
+1,2026,paper,Verifier-Threshold: An Efficient Test-Time Scaling Approach for Image Generation,Vignesh Sundaresha; Akash Haridas; Vikram Appia; Lav R. Varshney,,,realmgen2026.txt
+1,2026,paper,Stratified Hazard Sampling: Minimal-Variance Event Scheduling for CTMC/DTMC Discrete Diffusion and Flow Models,Seunghwan Jang; SooJean Han,,,realmgen2026.txt
+1,2026,paper,From Noise to Control: Parameterized Diffusion Policies,Renhao Zhang; Haotian Fu; Mingxi Jia; George Konidaris; Yilun Du; Bruno Castro da Silva,,,realmgen2026.txt
+1,2026,paper,AReUReDi: Annealed Rectified Updates for Refining Discrete Flows with Multi-Objective Guidance,Tong Chen; Yinuo Zhang; Sophia Vincoff; Pranam Chatterjee,,,realmgen2026.txt
+1,2026,paper,Corruption-Aware Training of Latent Video Diffusion Models for Robust Text-to-Video Generation,Chika Maduabuchi; Hao Chen; Yujin Han; Jindong Wang,,,realmgen2026.txt
+1,2026,paper,MacroGuide: Topological Guidance for Macrocycle Generation,Alicja Maksymiuk; Alexandre Duplessis; Michael M. Bronstein; Alexander Tong; Fernanda Duarte; Ismail Ilkan Ceylan,,,realmgen2026.txt
+1,2026,paper,Representation Alignment for Inverse Problems with Diffusion and Flow-Based Models,Loukas Sfountouris; Giannis Daras; Paris Giampouras,,,realmgen2026.txt
+1,2026,paper,MolHIT: Advancing Molecular-Graph Generation with Hierarchical Discrete Diffusion Models,Hojung Jung; Rodrigo Hormazabal; Jaehyeong Jo; Youngrok Park; Kyunggeun Roh; Se-Young Yun; Sehui Han; Dae-Woong Jeong,,,realmgen2026.txt
+1,2026,paper,Minimal-Action Discrete Schrödinger Bridge Matching for Peptide Sequence Design,Shrey Goel; Pranam Chatterjee,,,realmgen2026.txt
+1,2026,paper,Optimizing Remasking Schedules for Reasoning in Discrete Diffusion Models,Radostin Cholakov; Zeyneb N. Kaya; Nicole H. Ma,,,realmgen2026.txt
+1,2026,paper,Imitation from Observations with Trajectory-Level Generative Embeddings,Yongtao Qu; Shangzhe Li; Weitong Zhang,,,realmgen2026.txt
+1,2026,paper,Enhancing Reasoning for Diffusion LLMs via Distribution Matching Policy Optimization,Yuchen Zhu; Wei Guo; Jaemoo Choi; Petr Molodyk; Bo Yuan; Molei Tao; Yongxin Chen,,,realmgen2026.txt
+1,2026,paper,Unifying Autoregressive and Discrete Diffusion Language Modeling via Cross-Regressive Decoding,Dmitry Abulkhanov; Daniil Strizhakov; Maxim Panov,,,realmgen2026.txt
+1,2026,paper,Divide-and-Denoise: A Game-Theoretic Method for Fairly Composing Diffusion Models,Abhi Gupta; Polina Barabanshchikova; Vikas K Garg; Samuel Kaski; Tommi Jaakkola,,,realmgen2026.txt
+1,2026,paper,Full-length mRNA Design with Reward-Guided Masked Diffusion Model Fine-Tuning,Sawan Patel; Sophia Tang; Pranam Chatterjee; Sherwood Yao,,,realmgen2026.txt
+1,2026,paper,WIND: Weather Inverse Diffusion for Zero-Shot Atmospheric Modeling,Michael Aich; Andreas Fürst; Florian Sestak; Carlos Ruiz-Gonzalez; Niklas Boers; Johannes Brandstetter,,,realmgen2026.txt
+1,2026,paper,Accelerated Sequential Flow Matching: A Bayesian Filtering Perspective,Yinan Huang; Hans Hao-Hsun Hsu; Junran Wang; Bo Dai; Pan Li,,,realmgen2026.txt
+1,2026,paper,Guided Star-Shaped Masked Diffusion,Viacheslav Meshchaninov; Egor Shibaev; Artem Makoian; Ivan Klimov; Nikita Balagansky; Daniil Gavrilov; Aibek Alanov; Dmitry Vetrov,,,realmgen2026.txt
+1,2026,paper,LieFlower: Controlling Target Protein Dynamics via Lie-Guided Discrete Flows,Manvitha Ponnapati; Tong Chen; Yinuo Zhang; Pranam Chatterjee,,,realmgen2026.txt
+1,2026,paper,Inference-Time Attribute Distribution Alignment for Unconditional Diffusion,Hao Luan; See-Kiong Ng; Chun Kai Ling,,,realmgen2026.txt
+1,2026,paper,Self-Improving Vision-Language-Action Models with Data Generation via Residual RL,Wenli Xiao; Haotian Lin; Andy Peng; Haoru Xue; Tairan He; Zhengyi Luo; Yuqi Xie; Fengyuan Hu; Linxi Fan; Guanya Shi; Yuke Zhu,,,realmgen2026.txt
+1,2026,paper,UniGuide: Learning Guidance Policies for Multi-Objective Diffusion Sampling,Mahmoud Hegazy; Navid Bagheri Shouraki; Eric Moulines; Aymeric Dieuleveut; Michael I. Jordan; Yazid Janati,,,realmgen2026.txt
+1,2026,paper,Trust-Region Noise Search for Black-Box Alignment of Diffusion and Flow Models,Niklas Schweiger; Karnik Ram; Daniel Cremers,,,realmgen2026.txt
+1,2026,session,Talks and panels,,,,realmgen2026.txt
+1,2026,talk,Discrete Diffusion Language Models,Volodymyr Kuleshov,Talks and panels,,realmgen2026.txt
+1,2026,talk,"Reward Alignment for Flow and Diffusion Models: Fine-Tuning, Trajectory Control, and a Unifying Perspective",Jong Chul YE,Talks and panels,,realmgen2026.txt
+1,2026,talk,GLASS Flows and Diamond Maps: Efficient Alignment via Stochastic Flows and Flow Maps,Peter Holderrieth,Talks and panels,,realmgen2026.txt
+1,2026,talk,Steering Biomolecular Generative Models at Inference Time,Marta Skreta,Talks and panels,,realmgen2026.txt
+1,2026,session,Organizers,,,,realmgen2026.txt
+1,2026,talk,Organizing committee,Paris Giampouras (organizer); Morteza Mardani (organizer); Yingzhen Li (organizer); Giannis Daras (organizer); Johann Wenckstern (organizer); Charlotte Bunne (organizer),Organizers,,realmgen2026.txt

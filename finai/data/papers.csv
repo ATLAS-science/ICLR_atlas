@@ -1,0 +1,149 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Compound AI Systems for Hedge Funds: Evolving from Single AI Models to Integrated Architectures,Chanyeol Choi; Joo Lee,,,finai2025.txt
+1,2025,paper,Empirical Asset Pricing with Large Language Model Agents,Junyan Cheng; Peter Chin,,,finai2025.txt
+1,2025,paper,Timing is important: Risk-aware Fund Allocation based on Time-Series Forcasting,Fuyuan Lyu; Linfeng Du; Yunpeng Weng; Qiufang Ying; Zhiyan Xu; wenzou; Haolun Wu; xiuqiang He; Xing Tang,,,finai2025.txt
+1,2025,paper,"Extract, Match, and Score: An Evaluation Paradigm for Long Question-context-answer Triplets in Financial Analysis",BO HU; Han Yuan; Vlad Pandelea; Wuqiong Luo; Yingzhu Zhao; Zheng Ma,,,finai2025.txt
+1,2025,paper,Option Market Making via Reinforcement Learning,Zhou Fang; Haiqing Xu,,,finai2025.txt
+1,2025,paper,SMALL BUT MIGHTY: UNLOCKING FINANCIAL SENTI- MENT ANALYSIS WITH COMPACT LANGUAGE MODELS,Gaurav Sarma; Vikalp Srivastava; Manoj Kumar,,,finai2025.txt
+1,2025,paper,Monte Carlo Calibration via Deep Learning,Lukas Gonon; Wolfgang Stockinger,,,finai2025.txt
+1,2025,paper,A Set-Sequence Model for Time Series,Elliot Epstein; Apaar Sadhwani; Kay Giesecke,,,finai2025.txt
+1,2025,paper,TradExpert: Revolutionizing Trading with Mixture of Expert LLMs,Qianggang Ding; Haochen Shi; Jiadong Guo; Bang Liu,,,finai2025.txt
+1,2025,paper,CryptoMamba: Leveraging State Space Models for Accurate Bitcoin Price Prediction,Mohammad Shahab Sepehri; Asal Mehradfar; Mahdi Soltanolkotabi; Salman Avestimehr,,,finai2025.txt
+1,2025,paper,SIMP: A Simulator for Interactive Market Phenomena studies,Patrick Liston; Charles Gretton; Artem Lensky,,,finai2025.txt
+1,2025,paper,WHOMP: OPTIMIZING RANDOMIZED CONTROLLED TRIALS VIA WASSERSTEIN HOMOGENEITY,Shizhou Xu; Thomas Strohmer,,,finai2025.txt
+1,2025,paper,TWICE: What Advantages Can Low-Resource Domain-Specific Embedding Model Bring?— A Case Study on Korea Financial Texts,Yewon hwang; Sungbum Jung; Hanwool Lee; Sara Yu,,,finai2025.txt
+1,2025,paper,Integrating LLM-generated views into the Black-Litterman model,Yejin Kim; Yongjae Lee,,,finai2025.txt
+1,2025,paper,Variational Bayes Portfolio Construction,Nicolas Nguyen; James Ridgway; Claire Vernade,,,finai2025.txt
+1,2025,paper,FinDER: Financial Dataset for Question Answering and Evaluating Retrieval-Augmented Generation,Chanyeol Choi; Jihoon Kwon; Jaeseon Ha; Hojun Choi; Chaewoon Kim; Yongjae Lee; Jy-yong Sohn; Alejandro Lopez-Lira,,,finai2025.txt
+1,2025,paper,Accelerated Portfolio Optimization and Option Pricing with Reinforcement Learning,Hadi Keramati; Samaneh Jazayeri,,,finai2025.txt
+1,2025,paper,DTAM: Dynamic Task-Adaptive Meta-learning for Nonstationary Distribution Shifts,Erfan Darzi; Aldo Pareja; Castor Comploj,,,finai2025.txt
+1,2025,paper,Data-driven Portfolio Optimization with Signatures,Sungwon Park; Hongjoong Kim,,,finai2025.txt
+1,2025,paper,IVE: Enhanced Probabilistic Forecasting of Intraday Volume Ratio with Transformers,Hanwool Lee; Heehwan Park,,,finai2025.txt
+1,2025,paper,Fair Feature Importance Scores via Feature Occlusion and Permutation,Camille Little; Madeline Navarro; Santiago Segarra; Genevera Allen,,,finai2025.txt
+1,2025,paper,Exploring LLM Cryptocurrency Trading Through Fact-Subjectivity Aware Reasoning,Qian Wang; Yuchen GAO; Zhenheng Tang; Bingqiao Luo; Nuo Chen; Bingsheng He,,,finai2025.txt
+1,2025,paper,Privacy Amplification by Structured Subsampling for Deep Differentially Private Time Series Forecasting,Jan Schuchardt; Mina Dalirrooyfard; Jed Guzelkabaagac; Anderson Schneider; Yuriy Nevmyvaka; Stephan Günnemann,,,finai2025.txt
+1,2025,paper,HyperIV: Real-time Implied Volatility Smoothing,Yongxin Yang; Wenqi Chen; Chao Shu; Timothy Hospedales,,,finai2025.txt
+1,2025,paper,A Black Swan Hypothesis: The Role of Human Irrationality in AI Safety,Hyunin Lee; Chanwoo Park; David Abel; Ming Jin,,,finai2025.txt
+1,2025,paper,Fine-Tuned Multi-Task Learning for Credit Risk and Loan Selection in Unsecured Personal Loans,Jihwan Kim; Ji Yoo; Hyunwoo Jeung; Byunggyu Ahn; Jaekyoon Lee; Kyunghwa Yoon; Jiyun seo; Nayoung Kwak,,,finai2025.txt
+1,2025,paper,AlphaQuant: LLM-Driven Automated Robust Feature Engineering for Quantitative Finance,Kamer Ali Yuksel; Hassan Sawaf,,,finai2025.txt
+1,2025,paper,AlphaPortfolio: Discovery of Portfolio Optimization and Allocation Methods Using LLMs,Kamer Ali Yuksel; Hassan Sawaf,,,finai2025.txt
+1,2025,paper,Enhancing Investment Decisions Through Social Media Driven Communities,Seonghyun Kim; Hyeongyu Jeong; Minkyu Kim; Hoeik Hwang; Hansol Park; Taekyu Eom,,,finai2025.txt
+1,2025,paper,Rethinking tabular synthetic data generation for improving financial fraud detection: new challenges in the banking scenarios,Dae-Young Park; In-Young Ko,,,finai2025.txt
+1,2025,paper,Exploring the Reliability of Self-explanation and its Relationship with Classification in Language Model-driven Financial Analysis,Han Yuan; Li Zhang; Zheng Ma,,,finai2025.txt
+1,2025,paper,Optimizing Retrieval Strategies for Financial Question Answering Documents in Retrieval-Augmented Generation Systems,Sejong Kim; Hyunseo Song; Hyunwoo Seo; Hyunjun Kim,,,finai2025.txt
+1,2025,paper,Enhancing Startup Success Predictions in Venture Capital: A GraphRAG Augmented Multivariate Time Series Method,Zitian Gao; Yihao Xiao,,,finai2025.txt
+1,2025,paper,Wasserstein Robust Market Making via Entropy Regularization,Zhou Fang; Arie Israel,,,finai2025.txt
+1,2025,paper,ExpProof : Operationalizing Explanations for Confidential Models with ZKPs,Chhavi Yadav; Evan Laufer; Dan Boneh; Kamalika Chaudhuri,,,finai2025.txt
+1,2025,paper,MARTs : Moving Average Randomized Trees,Vinay Giri; Rahul Goswami; Vimlesh Kumar,,,finai2025.txt
+1,2025,paper,Distributed AutoML of Incremental Machine Learning Algorithms,Seshu Tirupathi; Dhaval Salwala,,,finai2025.txt
+1,2025,paper,"Bridging Efficiency, Stability, and Fairness: Self-Supervised GNN-to-MLP Knowledge Distillation for Financial Networks",Vipul Kumar Singh; Jyotismita Barman; Sandeep Kumar; Jayadeva Jayadeva,,,finai2025.txt
+1,2025,paper,Enhancing Fair Representation of Multiple Sensitive Categories Using Adversarial Machine Learning Approach,Mohammad Hassan Khatami; Alexander Khrulev; Alexey Rubtsov,,,finai2025.txt
+1,2025,paper,Decoding Federal Reserve Communications with LLM Embeddings for Enhanced Market Return Predictions,Mingjun Sun; Beier Liu; Haiyun Zhu,,,finai2025.txt
+1,2025,paper,Are Large Language Models Good In-context Learners for Financial Sentiment Analysis?,Xinyu Wei; Luojia Liu,,,finai2025.txt
+1,2025,paper,Continual Domain Adaptation in Time Series via Parameter-Efficient Dual Adapters and Prompt Tuning,Ashish Mishra; Suparna Bhattacharya; Martin Foltin,,,finai2025.txt
+1,2025,paper,SEMI-DECISION-FOCUSED LEARNING WITH DEEP ENSEMBLES: A PRACTICAL FRAMEWORK FOR ROBUST PORTFOLIO OPTIMIZATION,Juhyeong Kim,,,finai2025.txt
+1,2025,paper,Sparse Counterfactual Explanation for Financial Predictions,Mahesh Reddy; Jianhui Chen; Hossein Hajimirsadeghi,,,finai2025.txt
+1,2025,paper,Can We Catch the Two Birds of Fairness and Privacy?,Arjun Nichani; Hsiang Hsu; Haewon Jeong,,,finai2025.txt
+1,2025,paper,FAR-FD: Feature Augmented Retrieval for Fraud Detection,Aniruddha Mukherjee; Bhaskar Lalwani; Aditya Singh,,,finai2025.txt
+1,2025,paper,FinTSBridge: A New Evaluation Suite for Real-world Financial Prediction with Advanced Time Series Models,Yanlong Wang; Jian Xu; Tiantian Gao; Hongkang Zhang; Shao-Lun Huang; Danny Sun; Xiao-Ping Zhang,,,finai2025.txt
+1,2025,paper,Multi-modal Large Language Model for Financial Activities: A Case Study on Hotel Budgeting,Yan Ai; Shengchao Liu,,,finai2025.txt
+1,2025,paper,Deep Reinforcement Learning for Investor-Specific Portfolio Optimization: A Volatility-Guided Asset Selection Approach,Arishi Orra; Aryan Bhambu; Himanshu Choudhary; Manoj Thakur,,,finai2025.txt
+1,2025,paper,TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets,Yuzhe Yang; Yifei Zhang; Minghao Wu; Kaidi Zhang; Yunmiao Zhang; Honghai Yu; Yan Hu; Wang Benyou,,,finai2025.txt
+1,2025,paper,Secure and Scalable Horizontal Federated Learning for Bank Fraud Detection,Nnaemeka Obiefuna; Iremide Oyelaja; Similoluwa Odunaiya; Samuel Oyeneye,,,finai2025.txt
+1,2025,paper,LEVERAGING LLMS FOR TOP-DOWN SECTOR ALLOCATION IN AUTOMATED TRADING,Ryan Wei Heng Quek; Edoardo Vittori; Keane Ong; Rui Mao; Erik Cambria; Gianmarco Mengaldo,,,finai2025.txt
+1,2025,paper,LLM Trading: Analysis of LLM Agent Behavior in Experimental Asset Markets,Thomas Henning; Siddhartha Ojha; Ross Spoon; Jiatong Han; Colin Camerer,,,finai2025.txt
+1,2025,session,Talks and panels,,,,finai2025.txt
+1,2025,talk,Deep Learning algorithm for solving high-dimensional nonlinear PDEs in finance,Ariel Neufeld,Talks and panels,,finai2025.txt
+1,2025,talk,Overcoming Distribution Shifts: Towards More Flexible and Adaptive Approaches,Masashi Sugiyama,Talks and panels,,finai2025.txt
+1,2025,talk,MarS: A Financial Market Simultation Engine Powered By Generative Foundation Model,Weiqing Liu,Talks and panels,,finai2025.txt
+1,2025,talk,LLMs for Complex Insight Generation: Possibilities and Challenges,Chung-Chi Chen,Talks and panels,,finai2025.txt
+1,2025,talk,What Distributional Reinforcement Learning is Learning?,Chi Seng Pun,Talks and panels,,finai2025.txt
+1,2025,talk,EAGLE: A Multi-Agent Generative AI System for Personalized Banking Recommendation and Risk-Aware Financial Planning,Varad Srivastava,Talks and panels,,finai2025.txt
+1,2025,session,Organizers,,,,finai2025.txt
+1,2025,talk,Organizing committee,Jiawei He (organizer); Yongjae Lee (organizer); Bo An (organizer); Yixuan Li (organizer); Alberto Pozanco (organizer),Organizers,,finai2025.txt
+2,2026,paper,When Do We Need LLMs? A Diagnostic for Language-Driven Bandits,Uljad Berdica; Fernando Acero; Anton Ipsen; Parisa Zehtabi; Michael Cashmore; Manuela Veloso,,,finai2026.txt
+2,2026,paper,TimeSeek: Temporal Reliability of Agentic Forecasters,Om Shastri; Hamza Mostafa; Dennis Lee,,,finai2026.txt
+2,2026,paper,Towards Representation Learning for Cross-Sectional Portfolio Construction,Grant Johnson; Chan Hyuk Yoon,,,finai2026.txt
+2,2026,paper,CoPilot-Finance: Graduated Autonomy for Human-AI Collaboration in Investment Advisory,Mysore supreeth; Manish Mehta,,,finai2026.txt
+2,2026,paper,Evaluating LLM Simulators as Differentially Private Data Generators,Nassima M. Bouzid; Dehao Yuan; Nam H Nguyen; Mayana Pereira,,,finai2026.txt
+2,2026,paper,Probabilistic Multivariate Time Series Forecasting with Diffusion Copulas,David Huk; Dongshan Wang; Miha Brešar,,,finai2026.txt
+2,2026,paper,Dynamic Taxonomy Construction and Thematic Filtering for Financial Knowledge Graphs,Atousa Assadihaghi; Reza Amini; Daniel Schiemert; Ewan Mackie; Zhiwen Xu,,,finai2026.txt
+2,2026,paper,Adversarial Robustness in LLM-Based Multi-Agent Trading Systems: A Systematic Vulnerability Analysis,CheolWon Na; Suyoung Bae; Jaehoon Lee; Jee-Hyong Lee,,,finai2026.txt
+2,2026,paper,LLM-Driven Active Listwise Tournaments for Portfolio Selection in Large Asset Universes,Kamer Ali Yuksel; João Pedro Maia; Thiago Castro Ferreira; Mohamed Al-Badrashiny,,,finai2026.txt
+2,2026,paper,Epistemic Accountability for Agentic Financial AI: The Transformer Mandate and Evidence Lifecycle Management,Sankalp Gilda; Shlok Gilda,,,finai2026.txt
+2,2026,paper,"Homogeneous AI Traders, Endogenous Liquidity, and Phase Reversals in Tail Risk",Hanyu Yu,,,finai2026.txt
+2,2026,paper,Risk-Adjusted Harm Scoring for Automated Red Teaming for LLMs in Financial Services,Fabrizio Dimino; Bhaskarjit Sarmah; Stefano Pasquali,,,finai2026.txt
+2,2026,paper,Evaluating Frontier Agents on End-to-End Investment Banking Workflows,Elaine Lau; Rosemary Wei; Guram Gogia; Ronak Chaudhary; Yi Liu; Samuel Eshun Danquah; Punit Arani; Ray Epps; Markus Dücker; Abdullah Arif; Asrith Devalaraju; Varsha Sandadi; Scott Millslagle; Haemi Nam; Skyler Wang; Sahil Bhaiwala; Anish Athalye; Jonas Mueller; Francisco Guzmán,,,finai2026.txt
+2,2026,paper,An Industrial-Scale Insurance LLM Achieving Verifiable Domain Mastery and Hallucination Control without Competence Trade-offs,Qian Zhu; Xinnan Guo; Jingjing Huo; Jun Li; Pan Liu; Wenyan Yang; Wanqing Xu; Xuan Lin,,,finai2026.txt
+2,2026,paper,Information Homogenization Induces Herding in Retrieval-Augmented LLM Agent Markets,Zichen Song,,,finai2026.txt
+2,2026,paper,Finch: Benchmarking Finance & Accounting across Spreadsheet-Centric Enterprise Workflows,Haoyu Dong; Pengkun Zhang; Yan Gao; Xuanyu Dong; Yilin Cheng; Mingzhe Lu; Adina Yakefu; Shuxin Zheng,,,finai2026.txt
+2,2026,paper,SafeFinAgent: Guardrail-Augmented Multi-Agent Framework for Responsible Financial Decision-Making,Mysore supreeth; Manish Mehta,,,finai2026.txt
+2,2026,paper,From Text to Alpha: Can LLMs Track Evolving Signals in Corporate Disclosures?,Chanyeol Choi; Yoon Kim; Yu Yu; Zach Golkhou; Igor Halperin; Georgios Papaioannou; Minkyu Kim; Zhangyang Wang; Jihoon Kwon; Minjae Kim; Alejandro Lopez-Lira; Yongjae Lee,,,finai2026.txt
+2,2026,paper,FARE: Deep Reinforcement Learning for Fair Exposure Constrained Uncertainty-Aware Financial Content Personalization,Arundeep Chinta; Lucas Vinh Tran; Jay Katukuri,,,finai2026.txt
+2,2026,paper,Benchmarking Large Language Models for Quebec Insurance: From Closed-Book to Retrieval-Augmented Generation,David Beauchemin; Richard Khoury,,,finai2026.txt
+2,2026,paper,Conditionally Identifiable Latent Representation for Multivariate Time Series with Structural Dynamics,Minkey Chang; Jae-Young Kim,,,finai2026.txt
+2,2026,paper,Does Explicit Reasoning Help in Finance? A Study of Chain-of-Thought for Financial NLP,Ziyue Wang; Zhiyu Xu; Yi Liu; Yuxiang Wang; Ruihan Bao; Keiko Harimoto; Xu Sun,,,finai2026.txt
+2,2026,paper,Entropically Regularized Martingale Optimal Transport with $L_1$ Relaxation,Ethan Chen,,,finai2026.txt
+2,2026,paper,Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents,Raffi Khatchadourian,,,finai2026.txt
+2,2026,paper,Balancing Performance and Inclusion: A Novel Reject Inference Framework for Credit Scoring,Athyrson Machado Ribeiro; Marcos M. Raimundo,,,finai2026.txt
+2,2026,paper,Developing an ESG-Oriented Large Language Model through ESG Practices,Gabriel Assis; Ayrton Surica; Pedro Kroll; Gabriela Aires; Darian Rabbani; Edson Bollis; Lucas Pellicer; Aline Paes,,,finai2026.txt
+2,2026,paper,When Quotes Crumble: Detecting Transient Mechanical Liquidity Erosion in Limit Order Books,Haohan Xu; Jason Bohne; Pawel Polak; Yurij Baransky; Ajay Alva; Violetta Fedotova; Gary Kazantsev; David S Rosenberg,,,finai2026.txt
+2,2026,paper,LLM-Driven Correlation-Aware Tournaments,Kamer Ali Yuksel; João Pedro Maia; Thiago Castro Ferreira; Mohamed Al-Badrashiny,,,finai2026.txt
+2,2026,paper,"Quantifying Automation Risk in Financial AI: A Probabilistic Decomposition of Failure, Harm, and Severity",Vishal Srivastava; Tanmay Sah,,,finai2026.txt
+2,2026,paper,SpreadsheetArena: Decomposing Preference in LLM Generation of Spreadsheet Workbooks,Srivatsa R Kundurthy; Clara Na; Michael Handley; Zach Kirshner; Chen Bo Calvin Zhang; Manasi Sharma; John Ling,,,finai2026.txt
+2,2026,paper,BEYOND VECTOR SEARCH: HALLUCINATION-FREE FINANCIAL REASONING WITH CHUNK-CENTRIC KNOWLEDGE GRAPHS,Rithvik Kasarla,,,finai2026.txt
+2,2026,paper,RobustFTS: Defending Financial Time-Series Models Against Adversarial Manipulation,Mysore supreeth; Manish Mehta,,,finai2026.txt
+2,2026,paper,Dynamic Objective Selection with Safeguards and LLM Oversight for Financial Decision-Making,Keigo Sakurai; Takahiro Ogawa; Miki Haseyama; Anjyu Anan; Kei Nakagawa,,,finai2026.txt
+2,2026,paper,Regime-aware Financial Volatility Forecasting via In-Context Learning,Saba Asaad; Shayan Mohajer Hamidi; Ali Bereyhi,,,finai2026.txt
+2,2026,paper,A VLM-Based Framework For Technical Analysis,Akshata Tiwari; Jillian Ross; Benjamin S. Manning; Andrew Lo,,,finai2026.txt
+2,2026,paper,From Natural Language to Executable Option Strategies via Large Language Models,Haochen Luo; Zhengzhao Lai; Junjie Xu; Yifan LI; Tang Pok Hin; Yuan Zhang; Chen Liu,,,finai2026.txt
+2,2026,paper,Toward An Agentic Approach in Anti-Money Laundering Investigation for Typology Classification,Rémi Grzeczkowicz; Ouguenoune Amine; Mariam Barry; Aude Rousseau; Mehdi Mouayad; Yanlei Diao,,,finai2026.txt
+2,2026,paper,Forecasting Future Language: Context Design for Mention Markets,Sumin Kim; Jihoon Kwon; Yoon Kim; Nicole Kagan; Raffi Khatchadourian; Wonbin Ahn; Alejandro Lopez-Lira; Jaewon Lee; Yoontae Hwang; Oscar Levy; Yongjae Lee; Chanyeol Choi,,,finai2026.txt
+2,2026,paper,IMPACT OF LLMS NEWS SENTIMENT ANALYSIS ON STOCK PRICE MOVEMENT PREDICTION,Walid Siala; Ahmed Khanfir; Mike Papadakis,,,finai2026.txt
+2,2026,paper,INTERACTIVE CO-CRAFTER: TEMPLATIZED DOCUMENT GENERATION,Eshani Agrawal; Reza Amini,,,finai2026.txt
+2,2026,paper,SynQubi: A Quantum-Optimized Multi-Agent For Risk-Aware Financial Decision-Making,Chevin Jeon; Soyeon Jun,,,finai2026.txt
+2,2026,paper,Computational Arbitrage in AI Model Markets,Ricardo Olmedo; Bernhard Schölkopf; Moritz Hardt,,,finai2026.txt
+2,2026,paper,Uncertainty-Gated Generative Modeling,Xingrui Gu; Haixi Zhang,,,finai2026.txt
+2,2026,paper,AutoQA: An Interpretable Automation Framework for CDD Quality Assurance in Financial Services,Iman Zafar; Andrea Bassani; Alexandros Anatolakis; Greig A Cowan; Raad Khraishi,,,finai2026.txt
+2,2026,paper,Portfolio Optimization under Recursive Utility via Reinforcement Learning,Minkey Chang,,,finai2026.txt
+2,2026,paper,LLM-as-a-Prophet: Understanding Predictive Intelligence with Prophet Arena,Qingchuan Yang; Simon Mahns; Sida Li; Anri Gu; Jibang Wu; Haifeng Xu,,,finai2026.txt
+2,2026,paper,Decoupling Identity from Utility: Privacy-by-Design Frameworks for Financial Ecosystems,Ifayoyinsola Ibikunle; Tyler Farnan; Senthil Kumar; Mayana Pereira,,,finai2026.txt
+2,2026,paper,A financial agent for fundamental analysis: an empirical investigation in the Brazilian stock market,Thiago Castro Ferreira; Gabriel Assis; Aline Paes,,,finai2026.txt
+2,2026,paper,Modal Logical Neural Networks for Financial AI,Antonin Sulc,,,finai2026.txt
+2,2026,paper,THE SYSTEMIC FRAGILITY OF DISTILLED GRAPH MODELS IN FINANCIAL MARKETS,Abhaya Trivedi; Avni Jain,,,finai2026.txt
+2,2026,paper,TIRA: Technical Indicator-based Retrieval Augmentation for Large Language Model-driven Stock Trading,Minje Kim; Keeheon Lee; Chi-Guhn Lee,,,finai2026.txt
+2,2026,paper,Stress-Adaptive Belief Control for Agentic Decision Systems,Gabriel Nixon,,,finai2026.txt
+2,2026,paper,Latent Velocity Spikes as Label-Free Market Instability Alerts,Jimin Yeom,,,finai2026.txt
+2,2026,paper,AI-BAAM: AI-Driven Bank Statement Analytics as Alternative Data for Malaysian MSME Credit Scoring,Chun Chet Ng; Zhen Hao Chu; Jia Yu Lim; Boon Yin Yin; Low Wei Zeng; Jin Khye Tan,,,finai2026.txt
+2,2026,paper,Winner Stock Prediction as Decision-Aligned Multiclass Classification,Blanca Elvira Fernández Méndez; Jairo Diaz-Rodriguez; Pavlos Gkasis,,,finai2026.txt
+2,2026,paper,BIASMIX-FINANCE: POST-GENERATION KYC GUARDRAILS FOR LLM PORTFOLIO ADVICE,Gaurav kukreja; Mohammed Abraar; Raj Dandekar; Rajat Dandekar; Sreedath Panat; Parul Kukreja,,,finai2026.txt
+2,2026,paper,Federated Agent Reinforcement Learning,Canyu Chen; Kangyu Zhu; Zhaorun Chen; Zhanhui Zhou; Shizhe Diao; Yiping Lu; Tian Li; Manling Li; Dawn Song,,,finai2026.txt
+2,2026,paper,Large-Scale Chatbot Validation Through Customer Digital Twin Simulations,Cristovão Iglesias Jr; Devesh Batra; Alankar Atreya; Stefan Sylvius Wagner; Robert Hankache; Patrick Sinclair; Giulio Pelosio; Michael McMillan; Greig A Cowan; Raad Khraishi,,,finai2026.txt
+2,2026,paper,PRISM: Prompt-Refined In-Context System Modeling for Financial Retrieval,Chun Chet Ng; Jia Yu Lim; Low Wei Zeng,,,finai2026.txt
+2,2026,paper,The Price of Agreement: Measuring LLM Sycophancy in Agentic Financial Applications,Zhenyu Zhao; Aparna Balagopalan; Adi Agrawal; Dilshoda Yergasheva; Waseem Alshikh; Daniel M. Bikel,,,finai2026.txt
+2,2026,paper,Unsupervised Detection of Speculative Regimes and the Empirical Audit of Agentic Responsibility in Financial Markets,Soham Batra; Tanush Ajay Shastry,,,finai2026.txt
+2,2026,paper,Detecting Information Channels in Congressional Trading via Temporal Graph Learning,Benjamin Pham Roodman; Eugene Sy; J. Xavier Atero Vázquez; Yu-Shiang Huang; Che Lin; Chuan-Ju Wang,,,finai2026.txt
+2,2026,paper,Reformulating Imitation Learning as Return Distribution Matching,Filippo Lazzati; Alberto Maria Metelli,,,finai2026.txt
+2,2026,paper,LLM as a Risk Manager: LLM Semantic Filtering for Lead–Lag Trading in Prediction Markets,Sumin Kim; Minjae Kim; Jihoon Kwon; Yoon Kim; Nicole Kagan; Joo Won Lee; Oscar Levy; Alejandro Lopez-Lira; Yongjae Lee; Chanyeol Choi,,,finai2026.txt
+2,2026,paper,The Agentic Regulator: Risks for AI in Finance and a Proposed Agent-Based Framework for Governance,Eren Kurshan; Tucker Balch; David Byrd,,,finai2026.txt
+2,2026,paper,A Learnable Wavelet Transformer for Long-Short Equity Trading and Risk-Adjusted Return Optimization,Shuozhe Li; Du Cheng; Amy Zhang; Liu Leqi,,,finai2026.txt
+2,2026,paper,One Size Fits None: Do LLMs Provide Suitable Financial Advice?,Jillian Ross; Andrew Lo,,,finai2026.txt
+2,2026,paper,Towards Expert Financial QA via Self-Improving RAG,Junjie Xiong; Shawheen Ghezavat; Aum Hirpara; Sean Wu,,,finai2026.txt
+2,2026,paper,When AI Adds No Signal: LLM Embeddings versus Price-Based Stock Clusters,Bingyang Wang; Grant Johnson; Maria Hybinette; Tucker Balch,,,finai2026.txt
+2,2026,paper,LEARNING REGULATORY-AWARE AGENTIC POLICIES VIA ENDOGENOUS CONSTRAINT DISCOVERY,Mahule Roy; Subhas Roy,,,finai2026.txt
+2,2026,paper,Can Blindfolded LLMs Still Trade? An Anonymization-First Framework for Portfolio Optimization,Joohyoung Jeon; Hongchul Lee,,,finai2026.txt
+2,2026,paper,A Modular LLM Framework for Explainable Price Outlier Detection,Shadi Sartipi; John Wu; Sina Ghotbi; Nikhita Vedula; Shervin Malmasi,,,finai2026.txt
+2,2026,paper,Stable Decision Routing in Agentic Financial AI via Self-Reported Uncertainty Signals,Taehun Kim; Mingzhe Wu,,,finai2026.txt
+2,2026,paper,Relational Probing: LM-to-Graph Adaptation for Financial Prediction,Yingjie Niu; Changhong Jin; Rian Dolphin; Ruihai Dong,,,finai2026.txt
+2,2026,paper,BENCHMARKING OPEN-SOURCE SAFETY GUARD MODELS: A COMPREHENSIVE EVALUATION,Reetu Raj Harsh; Joseph Thomas Thachil; Bhaskarjit Sarmah; Stefano Pasquali,,,finai2026.txt
+2,2026,paper,The Curse of Rationality in Dynamic Public Goods Games: How LLM Agents Navigate Phase Transitions,Ruofei Wang; Daohan Zhu; Tao Wan; Zengchang Qin,,,finai2026.txt
+2,2026,paper,FinSight: Multi-Agent and Multi-Modal System for Equity Research and Reasoning,Varad Srivastava,,,finai2026.txt
+2,2026,paper,Towards a more efficient bias detection in Financial Language Models,Firas Hadj Kacem; Ahmed Khanfir; Mike Papadakis,,,finai2026.txt
+2,2026,paper,AlphaLoss: LLM-Driven Evolution of Robust and Interpretable Portfolio Optimization Objectives,Kamer Ali Yuksel; João Pedro Maia; Thiago Castro Ferreira; Mohamed Al-Badrashiny,,,finai2026.txt
+2,2026,paper,Belief State: Interpreting Temporal Belief Dynamics in Agentic Financial Systems,Sarvesh Tiku,,,finai2026.txt
+2,2026,paper,"Helping Customers In Distress: An LLM-Powered Agent That Converses, Probes, and Routes",Alankar Atreya; Stefan Sylvius Wagner; Devesh Batra; Robert Hankache; Cristovão Iglesias Jr; Patrick Sinclair; Giulio Pelosio; Michael McMillan; Greig A Cowan; Raad Khraishi,,,finai2026.txt
+2,2026,paper,Exploring the Synergy of Quantitative Factors and Newsflow Representations from Large Language Models for Stock Return Prediction,Tian Guo; Emmanuel Hauptmann,,,finai2026.txt
+2,2026,session,Talks and panels,,,,finai2026.txt
+2,2026,invited,Autonomous Research for Finance and Economics,Alejandro Lopez-Lira,Talks and panels,,finai2026.txt
+2,2026,session,Organizers,,,,finai2026.txt
+2,2026,talk,Organizing committee,Nazanin Mehrasa (organizer); Ioana Boier (organizer); Chanyeol Choi (organizer); Yongjae Lee (organizer); Salwa Alamir (organizer); Simon Lucey (organizer),Organizers,,finai2026.txt

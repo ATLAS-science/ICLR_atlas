@@ -1,0 +1,80 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Mixture-of-Mamba: Enhancing Multi-Modal State-Space Models with Modality-Aware Sparsity,Victor Weixin Liang; Junhong Shen; Genghan Zhang; Ning Dong; Luke Zettlemoyer; Lili Yu,,,sllm2025.txt
+1,2025,paper,ChamaleonLLM: Batch-Aware Dynamic Low-Rank Adaptation via Inference-Time Clusters,Kamer Yuksel; Hassan Sawaf,,,sllm2025.txt
+1,2025,paper,Exploring the dual lottery ticket hypothesis in finetuning through specialised sparsification,Sampreeth R S; Arindam Biswas; Pabitra Mitra; Biswajit Basu,,,sllm2025.txt
+1,2025,paper,Low-rank Adapting Models for Sparse Autoencoders,Matthew Chen; Josh Engels; Max Tegmark,,,sllm2025.txt
+1,2025,paper,Scaling Sparse Feature Circuits For Studying In-Context Learning,Dmitrii Kharlapenko; Stepan Shabalin; Arthur Conmy; Neel Nanda,,,sllm2025.txt
+1,2025,paper,Sparse Spectral Training and Inference on Euclidean and Hyperbolic Neural Networks,Jialin Zhao; Yingtao Zhang; Xinghang Li; Huaping Liu; Carlo Vittorio Cannistraci,,,sllm2025.txt
+1,2025,paper,LLMs Know What to Drop: Self-Attention Guided KV Cache Eviction for Efficient Long-Context Inference,Guangtao Wang; Shubhangi Upasani; Chen Wu; Darshan Gandhi; Jonathan Li; Changran Hu; Bo Li; Urmish Thakker,,,sllm2025.txt
+1,2025,paper,Zeroth-Order Adaptive Neuron Alignment Based Pruning without Re-Training,Elia Cunegatti; Leonardo Lucio Custode; Giovanni Iacca,,,sllm2025.txt
+1,2025,paper,"FASTER, CHEAPER, JUST AS GOOD: COST- AND LATENCY-CONSTRAINED ROUTING FOR LLMS",Javid Lakha; Minlan Yu; Rana Shahout,,,sllm2025.txt
+1,2025,paper,LEXICO: Extreme KV Cache Compression via Sparse Coding over Universal Dictionaries,Junhyuck Kim; Jongho Park; Jaewoong Cho; Dimitris Papailiopoulos,,,sllm2025.txt
+1,2025,paper,RLMedusa: Reinforcement Learning for Multiple Decoding Heads to Accelerate LLM Inference,Aadit Juneja; Parsa Idehpour,,,sllm2025.txt
+1,2025,paper,Matryoshka Quantization,Pranav Nair; Puranjay Datta; Jeff Dean; Prateek Jain; Aditya Kusupati,,,sllm2025.txt
+1,2025,paper,Antipodal Pairing and Mechanistic Signals in Dense SAE Latents,Alessandro Stolfo; Ben Wu; Mrinmaya Sachan,,,sllm2025.txt
+1,2025,paper,Unveiling Simplicities of Attention: Adaptive Long-Context Head Identification,Konstantin Donhauser; Charles Arnal; Mohammad Pezeshki; Vivien Cabannes; David Lopez-Paz; Kartik Ahuja,,,sllm2025.txt
+1,2025,paper,2SSP: A Two-Stage Framework for Structured Pruning of LLMs,Fabrizio Sandri; Elia Cunegatti; Giovanni Iacca,,,sllm2025.txt
+1,2025,paper,Compressed sparse tiles for memory-efficient unstructured and semi-structured sparsity,Mike Lasby; Max Zimmer; Sebastian Pokutta; Erik Schultheis,,,sllm2025.txt
+1,2025,paper,Symmetric Pruning for Large Language Models,Kai Yi; Peter Richtarik,,,sllm2025.txt
+1,2025,paper,PRUNING AS A DEFENSE: REDUCING MEMORIZATION IN LARGE LANGUAGE MODELS,Mansi Gupta; Nikhar Waghela; Sarthak Gupta; Shourya Goel; Sanjif Shanmugavelu,,,sllm2025.txt
+1,2025,paper,Scaling Laws and Efficient Inference for Ternary Language Models,Tejas Vaidhya; Ayush Kaushal; Vineet Jain; Francis Couture-Harpin; Prashant Shishodia; Majid Behbahani; Irina Rish; Yuriy Nevmyvaka,,,sllm2025.txt
+1,2025,paper,How can representation dimension dominate structurally pruned LLMs?,Mingxue Xu; Lisa Alazraki; Danilo Mandic,,,sllm2025.txt
+1,2025,paper,On multi-token prediction for efficient LLM inference,Somesh Mehra; Javier Alonso Garcia; Lukas Mauch,,,sllm2025.txt
+1,2025,paper,Steering Fine Tuning with Targeted Concept Ablation,Helena Casademunt; Caden Juang; Senthooran Rajamanoharan; Neel Nanda,,,sllm2025.txt
+1,2025,paper,Understanding the Difficulty of Low-Precision Post-Training Quantization for LLMs,Zifei Xu; Sayeh Sharify; Wanzin Yazar; Tristan Webb; Xin Wang,,,sllm2025.txt
+1,2025,paper,Low-Rank is Required for Pruning LLMs,Stephen Zhang; Vardan Papyan,,,sllm2025.txt
+1,2025,paper,QJL: 1-Bit Quantized JL Transform for KV Cache Quantization with Zero Overhead,Amir Zandieh; Majid Daliri; Insu Han,,,sllm2025.txt
+1,2025,paper,Brain-inspired sparse training enables Transformers and LLMs to perform as fully connected,Yingtao Zhang; Jialin Zhao; Wenjing Wu; Ziheng Liao; Umberto Michieli; Carlo Vittorio Cannistraci,,,sllm2025.txt
+1,2025,paper,LoRA Without Forgetting: Freezing and Sparse Masking for Low-Rank Adaptation,Juzheng Zhang; Jiacheng You; Ashwinee Panda; Tom Goldstein,,,sllm2025.txt
+1,2025,paper,CAMEx: Curvature-aware Merging of Experts,Dung Viet Nguyen; Minh Nguyen; Luc Nguyen; Rachel Teo; Tan Nguyen; Duy Linh Tran,,,sllm2025.txt
+1,2025,paper,The Surprising Effectiveness of Randomness in LLM Pruning,Shuyao Xu; Liu Jiayao; Zhenfeng He; Cheng Peng; Weidi Xu,,,sllm2025.txt
+1,2025,paper,Grokking Beyond the Euclidean Norm of Model Parameters,Tikeng Notsawo Pascal Junior; Guillaume Dumas; Guillaume Rabusseau,,,sllm2025.txt
+1,2025,paper,Wanda++: Pruning Large Language Models via Regional Gradients,Yifan Yang; Kai Zhen; Bhavana Ganesh; Aram Galstyan; Goeric Huybrechts; Markus Müller; Jonas Kübler; Rupak Swaminathan; Athanasios Mouchtaris; Sravan Babu Bodapati; Nathan Susanj; Zheng Zhang; Jack FitzGerald; Abhishek Kumar,,,sllm2025.txt
+1,2025,paper,SpargeAttn: Training-Free Sparse Attention Accelerating Any Model Inference,Jintao Zhang; Chendong Xiang; Haofeng Huang; Jia wei; Haocheng Xi; Jun Zhu; Jianfei Chen,,,sllm2025.txt
+1,2025,paper,SPEX: Scaling Feature Interaction Explanations for LLMs,Justin Kang; Landon Butler; Abhineet Agarwal; Yigit Efe Erginbas; Ramtin Pedarsani; Bin Yu; Kannan Ramchandran,,,sllm2025.txt
+1,2025,paper,Contextual Sparsity as a Tool for Mechanistic Understanding of Retrieval in Hybrid Foundation Models,Davide Zani; Felix Michalak; Steven Abreu,,,sllm2025.txt
+1,2025,paper,Efficient Transformers via MPO-Based Low-Rank Factorization and Pruning,Sam Mikhak; Venkata Sai Gummidi; Praneeth Medepalli; Kevin Zhu,,,sllm2025.txt
+1,2025,paper,Scalable Continual Learning: Adaptive MoEs for Expanding Task Sets,Adrian Candocia; Omer Inan; Raaghav Agarwal; Aamod Varma; Mark Davenport,,,sllm2025.txt
+1,2025,paper,ClusterGen: Token Generation in Sublinear Time and Memory with Clustering KV Cache,Amir Zandieh; Insu Han; Amin Karbasi; Vahab Mirrokni,,,sllm2025.txt
+1,2025,paper,EvoPress: Accurate Dynamic Model Compression via Evolutionary Search,Oliver Sieberling; Denis Kuznedelev; Dan Alistarh,,,sllm2025.txt
+1,2025,paper,Recovery-on-the-line: Linear trends in post-quantization performance recovery,Shashata Sawmya; Shuvom Sadhuka; Ragulan Sivakumar; Nir Shavit; Dan Alistarh; Bonnie Berger,,,sllm2025.txt
+1,2025,paper,Accelerating Transformer Inference and Training with 2:4 Activation Sparsity,Daniel Haziza; Timothy Chou; Dhruv Choudhary; Jesse Cai; Luca Wehrstedt; Francisco Massa; Jiecao Yu; Geonhwa Jeong; Supriya Rao; Patrick Labatut,,,sllm2025.txt
+1,2025,paper,On the Spatial Structure of Mixture-of-Experts in Transformers,Daniel Bershatsky; Ivan Oseledets,,,sllm2025.txt
+1,2025,paper,Sparse and Wide Linear RNNs Are at the Efficiency-Performance Pareto Front,Alessandro Pierro; Steven Abreu; Jonathan Timcheck; Philipp Stratmann; Sumit Shrestha,,,sllm2025.txt
+1,2025,paper,Latent Scaling Robustly Identifies Chat-Specific Latents in Crosscoders,Julian Minder; Clément Dumas; Bilal Chughtai; Neel Nanda,,,sllm2025.txt
+1,2025,paper,Evaluating LLM Memorization Using Soft Token Sparsity,Zhili Feng; Yixuan Xu; Alexander Robey; Avi Schwarzschild; Zico Kolter,,,sllm2025.txt
+1,2025,paper,"High Frequency Latents Are Features, Not Bugs",Xiaoqing Sun; Josh Engels; Max Tegmark,,,sllm2025.txt
+1,2025,paper,Differentiable Attention Sparsity via Structured $D$-Gating,Chris Kolb; Bernd Bischl; David Rügamer,,,sllm2025.txt
+1,2025,paper,From Dense to Dynamic: Token-Difficulty Driven MoEfication of Pre-Trained LLMs,Kumari Nishu; Sachin Mehta; Samira Abnar; Mehrdad Farajtabar; Maxwell Horton; Mahyar Najibi; Moin Nabi; Minsik Cho; Devang Naik,,,sllm2025.txt
+1,2025,paper,KURTAIL : KURTOSIS-BASED LLM QUANTIZATION,Mohammad Sadegh Akhondzadeh; Aleksandar Bojchevski; Evangelos Eleftheriou; Martino Dazzi,,,sllm2025.txt
+1,2025,paper,MoE Lens - An Expert Is All You Need,Marmik Chaudhari; Idhant Gulati; Nishkal Naresh Hundia; Pranav Karra; Shivam Raval,,,sllm2025.txt
+1,2025,paper,Joint MoE Scaling Laws: Mixture of Experts Can Be Memory Efficient,Jan Ludziejewski; Maciej Pióro; Jakub Krajewski; Michał Krutul; Jan Małaśnicki; Maciej Stefaniak; Piotr Sankowski; Marek Cygan; Kamil Adamczewski; Piotr Miłoś; Sebastian Jaszczur,,,sllm2025.txt
+1,2025,paper,LEWIS (LayEr WIse Sparsity) - A Training Free Guided Model Merging Approach,Hetarth Chopra; Vidhi Rambhia; Vikram Adve,,,sllm2025.txt
+1,2025,paper,DeltaMoE: Memory-Efficient Inference for Merged Mixture of Experts with Delta Compression,Boyko Borisov; Xiaozhe Yao; Nezihe Merve Gürel; Ana Klimovic,,,sllm2025.txt
+1,2025,paper,QuEST: Training Accurate LLMs over Highly-Compressed Weights and Activation,Andrei Panferov; Jiale Chen; Soroush Tabesh; Roberto Castro; Mahdi Nikdan; Dan Alistarh,,,sllm2025.txt
+1,2025,paper,ReALLM: a general framework for LLM compression and fine-tuning,Lisa Bedin; Louis Leconte; Van Minh Nguyen; Eric Moulines,,,sllm2025.txt
+1,2025,paper,LogQuant: Log-Distributed 2-Bit Quantization of KV Cache with Superior Accuracy Preservation,Chen HAN; Zicong Jiang; Zining Zhang; Bingsheng He; Luo Pingyi; Mian Lu; Yuqiang Chen,,,sllm2025.txt
+1,2025,paper,Prefix and Output Length-Aware Scheduling for Efficient Online LLM Inference,Iñaki Arango; Ayush Noori; Yepeng Huang; Rana Shahout; Minlan Yu,,,sllm2025.txt
+1,2025,paper,S2-ATTENTION: HARDWARE-AWARE CONTEXT SHARDING AMONG ATTENTION HEADS,Xihui Lin; Yunan Zhang; Suyu Ge; Liliang Ren; Barun Patra; Vishrav Chaudhary; Hao Peng; Xia Song,,,sllm2025.txt
+1,2025,paper,InhibiDistilbert: Knowledge Distillation for a ReLU and Addition-based Transformer,Tony Zhang; Rickard Nakamura Brännvall,,,sllm2025.txt
+1,2025,paper,Pivoting Factorization: A Compact Meta Low-Rank Representation of Sparsity for Efficient Inference in Large Language Models,Jialin Zhao; Yingtao Zhang; Carlo Vittorio Cannistraci,,,sllm2025.txt
+1,2025,paper,"Divide, Reweight, and Conquer: A Logit Arithmetic Approach for In-Context Learning",Chengsong Huang; Langlin Huang; Jiaxin Huang,,,sllm2025.txt
+1,2025,paper,LoRAM: Low-Rank Adaptation of Large Language Models on Manifold,Xiaowen Jiang; Xun Wang; Sebastian Stich,,,sllm2025.txt
+1,2025,paper,Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models,Samira Abnar; Harshay Shah; Dan Busbridge; Alaaeldin Ali; Joshua Susskind; Vimal Thilak,,,sllm2025.txt
+1,2025,paper,A UNIFIED FRAMEWORK FOR SHAPE PRESERVING COMPRESSION OF LARGE LANGUAGE MODELS,Lawrence Liu; Inesh Chakrabarti; Yixiao Li; Mengdi Wang; Tuo Zhao; Lin Yang,,,sllm2025.txt
+1,2025,paper,Post-LoRA Restoration: Utilizing Transferability of Low-Rank Adapter in Quantized Foundation Models,Yuto Kanda; Kenji Hatano,,,sllm2025.txt
+1,2025,paper,Sparse Gradient Compression for Fine-Tuning Large Language Models,David Yang; Mohammad Mohammadi Amiri; Tejaswini Pedapati; Subhajit Chaudhury; Pin-Yu Chen,,,sllm2025.txt
+1,2025,paper,How Sparse Attention Approximates Exact Attention?Your Attention is Naturally $n^C$-Sparse,Zhao Song; Jing Xiong; Chiwun Yang,,,sllm2025.txt
+1,2025,paper,MobiLlama: Towards Accurate & Lightweight Fully Transparent GPT,Omkar Thawakar; Ashmal Vayani; Salman Khan; Hisham Cholakkal; Rao Anwer; Michael Felsberg; Timothy Baldwin; Eric P Xing; Fahad Khan,,,sllm2025.txt
+1,2025,paper,Q-Filters: Leveraging Query-Key Geometry for Efficient Key-Value Cache Compression,Nathan Godey; Alessio Devoto; Yu Zhao; Simone Scardapane; Pasquale Minervini; Éric Clergerie; Benoît Sagot,,,sllm2025.txt
+1,2025,paper,TASP: Preserving Training Dynamics in Transformers via NTK-Aware Structured Pruning,Mengting Ai; Tianxin Wei; Jingrui He,,,sllm2025.txt
+1,2025,paper,ResQ: Mixed-Precision Quantization of Large Language Models with Low-Rank Residuals,Utkarsh Saxena; Sayeh Sharify; Kaushik Roy; Xin Wang,,,sllm2025.txt
+1,2025,session,Talks and panels,,,,sllm2025.txt
+1,2025,invited,Talk,Dan Alistarh,Talks and panels,,sllm2025.txt
+1,2025,invited,Talk,Yuandong Tian,Talks and panels,,sllm2025.txt
+1,2025,invited,Talk,Shane Bergsma,Talks and panels,,sllm2025.txt
+1,2025,invited,Talk,Amir Yazdanbakhsh,Talks and panels,,sllm2025.txt
+1,2025,talk,One Must Imagine Experts Happy: Rebalancing Neural Routers via Constrained Optimization,Kushal Thaman,Talks and panels,,sllm2025.txt
+1,2025,panel,Panel Discussion,Karolina Dzugiate; Pavlo Molchanov; Amir Yazdanbakhsh,Talks and panels,,sllm2025.txt
+1,2025,session,Organizers,,,,sllm2025.txt
+1,2025,talk,Organizing committee,Tianlong Chen (organizer); Utku Evci (organizer); Yani Ioannou (organizer); Berivan Isik (organizer); Shiwei Liu (organizer); Mohammed Adnan (organizer); Aleksandra I. Nowak (organizer); Ashwinee Panda (organizer),Organizers,,sllm2025.txt

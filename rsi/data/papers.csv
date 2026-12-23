@@ -1,0 +1,125 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?,Thibaud Gloaguen; Niels Mündler; Mark Niklas Mueller; Veselin Raychev; Martin Vechev,,,rsi2026.txt
+1,2026,paper,Reference-Guided Machine Unlearning,Jonas Mirlach; Sonia Laguna; Julia E Vogt,,,rsi2026.txt
+1,2026,paper,Unlocking Intrinsic Self-Reflection for LLM Preference Policy Optimization,Yu Li; Tian Lan; Zhengling Qi,,,rsi2026.txt
+1,2026,paper,CausalEvolve: Towards Open-Ended Discovery with Causal Scratchpad,Yongqiang Chen; Chenxi Liu; Zhenhao Chen; Tongliang Liu; Bo Han; Kun Zhang,,,rsi2026.txt
+1,2026,paper,MimicAgent: Learning Quadruped Skills via Text-to-Trajectory Generation,Narayanan Palghat Parameswaran; Lucky Kant Nayak; Neehar Peri; Deva Ramanan,,,rsi2026.txt
+1,2026,paper,Depth vs Recursion: Outperforming Transformers in Jigsaw Reconstruction,Artemii Miasoedov; Timofey Brayko; Rustam A. Lukmanov,,,rsi2026.txt
+1,2026,paper,Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation,Peter Baile Chen; Yi Zhang; Dan Roth; Samuel Madden; Jacob Andreas; Mike Cafarella,,,rsi2026.txt
+1,2026,paper,Duel-Evolve: Reward-Free Test-Time Scaling via LLM Self-Preferences,Sweta Karlekar; Carolina Zheng; Nicolas Beltran-Velez; Magnus Saebo; Shuyang Yu; Michal Kucer; John Bowlan; David Blei,,,rsi2026.txt
+1,2026,paper,OMEGA: Optimizing Machine learning by Evaluating Generated Algorithms,Annika Kaul Singh; Jeremy Nixon,,,rsi2026.txt
+1,2026,paper,SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning,Peng Xia; Jianwen Chen; Hanyang Wang; Jiaqi Liu; Kaide Zeng; Yu Wang; Siwei Han; Yiyang Zhou; Xujiang Zhao; Haifeng Chen; Zeyu Zheng; Cihang Xie; Huaxiu Yao,,,rsi2026.txt
+1,2026,paper,Emergent temporal abstractions in autoregressive models enable hierarchical reinforcement learning,Seijin Kobayashi; Yanick Schimpf; Maximilian Schlegel; Angelika Steger; Maciej Wolczyk; Johannes von Oswald; Nino Scherrer; Kaitlin Maile; Guillaume Lajoie; Blake Aaron Richards; Rif A. Saurous; James Manyika; Blaise Aguera y Arcas; Alexander Meulemans; Joao Sacramento,,,rsi2026.txt
+1,2026,paper,TangramSR: A Benchmark for Recursive Self-Improvement In Continuous Geometric Reasoning,Yikun Zong; Cheston Tan,,,rsi2026.txt
+1,2026,paper,Interestingness as an Inductive Heuristic for Future Compression Progress,Vincent Herrmann; Jürgen Schmidhuber,,,rsi2026.txt
+1,2026,paper,Cross-Family Speculative Prefill: Training-Free Long-Context Compression with Small Draft Models,Shubhangi Upasani; Guangtao Wang; Ravi Shanker Raju; Bo Li; Urmish Thakker; Mengmeng Ji; John Long; Chen Wu,,,rsi2026.txt
+1,2026,paper,Adaptive Decoding via Test-Time Policy Learning for Self-Improving Generation,Asmita Bhardwaj; Yuya Jeremy Ong; Eelaaf Zahid; Basel Shbita,,,rsi2026.txt
+1,2026,paper,Refining Large Language Models with Self-Generated Data Through Iterative Training,Xiao Hu; Muxi Diao; Jizhi Zhang; Xin Chen; Xianyuan Zhan,,,rsi2026.txt
+1,2026,paper,Self-CriTeach: LLM Self-Teaching and Self-Critiquing for Improving Robotic Planning via Automated Domain Generation,Jinbang Huang; Zhiyuan Li; Yuanzhao Hu; Zhanguang Zhang; Mark Coates; Xingyue Quan; Yingxue Zhang,,,rsi2026.txt
+1,2026,paper,Self-Improving VLM Judges Without Human Annotations,Inna Wanyin Lin; Yushi Hu; Shuyue Stella Li; Scott Geng; Pang Wei Koh; Luke Zettlemoyer; Tim Althoff; Marjan Ghazvininejad,,,rsi2026.txt
+1,2026,paper,Residual Off-Policy RL for Finetuning Behavior Cloning Policies,Lars Ankile; Zhenyu Jiang; Rocky Duan; Guanya Shi; Pieter Abbeel; Anusha Nagabandi,,,rsi2026.txt
+1,2026,paper,Feedback Descent: Open-Ended Text Optimization via Pairwise Comparison,Yoonho Lee; Joseph Boen; Chelsea Finn,,,rsi2026.txt
+1,2026,paper,Can Current Language Models Close the Discovery to Application Loop?,Zhou Ziheng; Huacong Tang; Jinyuan Zhang; Haowei Lin; Bangcheng Yang; Qian Long; Fang Sun; Yizhou Sun; Yitao Liang; Ying Nian Wu; Demetri Terzopoulos; Xiaofeng Gao,,,rsi2026.txt
+1,2026,paper,CoT-Seg: Rethinking Segmentation with Chain-of-Thought Reasoning and Self-Correction,Huaiqian Liu; Chak Ho Huang; Shiu-hong Kao; Yu-Wing Tai; Chi-Keung Tang,,,rsi2026.txt
+1,2026,paper,Knowledge is Not Enough: Injecting RL Skills for Continual Adaptation,Pingzhi Tang; Yiding Wang; Muhan Zhang,,,rsi2026.txt
+1,2026,paper,Reasoning Cache: Learning to Extrapolate to Long Lengths via Short-Length RL,Ian Wu; Yuxiao Qu; Amrith Setlur; Aviral Kumar,,,rsi2026.txt
+1,2026,paper,ESDAE: Evaluating Synthetic Data for Agent Evaluation,Shuaiqi Wang; Aadyaa Maddi; Zinan Lin; Giulia Fanti,,,rsi2026.txt
+1,2026,paper,A Task-Centric Theory for Iterative Self-Improvement with Easy-to-Hard Curricula,Chenruo Liu; Yijun Dong; Yiqiu Shen; Qi Lei,,,rsi2026.txt
+1,2026,paper,Do Depth-Grown Models Overcome the Curse of Depth? An In-Depth Analysis,Ferdinand Kapl; Emmanouil Angelis; Tobias Höppe; Kaitlin Maile; Johannes von Oswald; Nino Scherrer; Stefan Bauer,,,rsi2026.txt
+1,2026,paper,PostTrainBench: Can LLM Agents Automate LLM Post-Training?,Ben Rank; Hardik Bhatnagar; Ameya Prabhu; Shira Eisenberg; Karina Nguyen; Matthias Bethge; Maksym Andriushchenko,,,rsi2026.txt
+1,2026,paper,"Build, Judge, Optimize: A Blueprint for Continuous Improvement of Multi-Agent Consumer Assistants",Alejandro Breen Herrera; Aayush Sheth; Steven Guanxing Xu; Zhucheng Zhan; Charles Wright; Hong Tai Wei; Marcus Yearwood; Sudeep Das; Danny Nightingale; Meg Watson; Charles Pollnow V,,,rsi2026.txt
+1,2026,paper,Test-Time Meta-Adaptation with Self-Synthesis,Zeyneb N. Kaya; Nick Rui,,,rsi2026.txt
+1,2026,paper,Adaptive Meta-Curriculum for Test-Time Self-Improvement,Kaustubh S. Bukkapatnam; Aarav Lala; Laksh Patel,,,rsi2026.txt
+1,2026,paper,Teaching Models to Teach Themselves: Reasoning at the Edge of Learnability,Shobhita Sundaram; John Quan; Ariel Kwiatkowski; Kartik Ahuja; Yann Ollivier; Julia Kempe,,,rsi2026.txt
+1,2026,paper,Beyond Solving: A Closer Look at LLMs as Solution Verifiers,Jack Lu; Ryan Teehan; Jinran Jin; Mengye Ren,,,rsi2026.txt
+1,2026,paper,Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning,Jiaqi Liu; Kaiwen Xiong; Peng Xia; Yiyang Zhou; Haonian Ji; Lu Feng; Siwei Han; Mingyu Ding; Huaxiu Yao,,,rsi2026.txt
+1,2026,paper,CircuitBuilder: From Polynomials to Circuits via Reinforcement Learning,Weikun Zhang; Rohan Pandey; Bhaumik Mehta; Kaijie Jin; Naomi Morato; Archit Ganapule; Michael Ruofan Zeng; Jarod Alper,,,rsi2026.txt
+1,2026,paper,Actor-Curator: Scalable Policy-driven Curriculum Learning for RL Post-Training,Zhengyao Gu; Jonathan Light; Raul Astudillo; Ziyu Ye; Langzhou He; Wei Cheng; Santiago Paternain; Philip S. Yu; Yisong Yue,,,rsi2026.txt
+1,2026,paper,Self-EvolveRec: Self-Evolving Recommender Systems with LLM-based Directional Feedback,Sein Kim; Sangwu Park; HongSeok Kang; Wonjoong Kim; Jimin Seo; Yeonjun In; Kanghoon Yoon; Chanyoung Park,,,rsi2026.txt
+1,2026,paper,LLM-FE: Automated Feature Engineering for Tabular Data with LLMs as Evolutionary Optimizers,Nikhil Abhyankar; Parshin Shojaee; Chandan K. Reddy,,,rsi2026.txt
+1,2026,paper,Improved Iterative Refinement for Chart-to-Code Generation via Structured Instruction,Chengzhi Xu; Yuyang Wang; Lai Wei; Weiran Huang; Lichao Sun,,,rsi2026.txt
+1,2026,paper,Real-Time Procedural Learning From Experience for AI Agents,Dasheng Bi; Yubin Hu; Mohammed N Nasir,,,rsi2026.txt
+1,2026,paper,GASP: Guided Asymmetric Self-Play For Coding LLMs,Swadesh Jana; Cansu Sancaktar; Tomáš Daniš; Georg Martius; Antonio Orvieto; Pavel Kolev,,,rsi2026.txt
+1,2026,paper,"Test-Time Adaptation via Many-Shot Prompting: Benefits, Limits, and Pitfalls",Shubhangi Upasani; Chen Wu; Jay Rainton; Changran Hu; Qizheng Zhang; Bo Li; Urmish Thakker,,,rsi2026.txt
+1,2026,paper,Language-Guided Expertise Evolution for Protein Optimization,Xingyue Liu; Zijie Xing; Runze Wang; Luoming Hu; Yanming Shen,,,rsi2026.txt
+1,2026,paper,Can Language Models Discover Scaling Laws?,Haowei Lin; Haotian Ye; Wenzheng Feng; Quzhe Huang; Yujun Li; Hubert Lim; Zhengrui Li; Jianzhu Ma; Yitao Liang; James Zou,,,rsi2026.txt
+1,2026,paper,SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement,Subramanyam Sahoo; Aman Chadha; Vinija Jain; Divya Chaudhary,,,rsi2026.txt
+1,2026,paper,Shape of Thought: When Distribution Matters More than Correctness in Reasoning Tasks,Abhranil Chandra; Ayush Agrawal; Arian Hosseini; Sebastian Fischmeister; Rishabh Agarwal; Navin Goyal; Aaron Courville,,,rsi2026.txt
+1,2026,paper,Correct Reasoning Paths Visit Shared Decision Pivots,Dongkyu Cho; Amy B.Z. Zhang; Bilel Fehri; Sheng Wang; Rumi Chunara; Hengrui Cai; Rui Song,,,rsi2026.txt
+1,2026,paper,Simple Baselines are Competitive with Code Evolution,Yonatan Gideoni; Sebastian Risi; Yarin Gal,,,rsi2026.txt
+1,2026,paper,Structure Enables Effective Self-Localization of Errors in LLMs,Ankur Samanta; Akshayaa Magesh; Ayush Jain; Kavosh Asadi; Youliang Yu; Daniel Jiang; Boris Vidolov; Kaveh Hassani; Paul Sajda; Jalaj Bhandari; Yonathan Efroni,,,rsi2026.txt
+1,2026,paper,Inference-Time Scaling in Diffusion Models through Iterative Partial Refinement,Taegu Kang; Jaesik Yoon; Sungjin Ahn,,,rsi2026.txt
+1,2026,paper,VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model,Yanjiang Guo; Tony Lee; Lucy Xiaoyang Shi; Jianyu Chen; Percy Liang; Chelsea Finn,,,rsi2026.txt
+1,2026,paper,Aligned but Stereotypical? Understanding and Mitigating Social Bias in LLM-Driven Text-to-Image Models,NaHyeon Park; Na Min An; Kunhee Kim; Soyeon Yoon; Jiahao Huo; Hyunjung Shim,,,rsi2026.txt
+1,2026,paper,Soft Mellowmax Monte Carlo Planning,Danilo Vucetic; Gauthier Gidel,,,rsi2026.txt
+1,2026,paper,Learning What to Learn: Curriculum Curation for Test-Time Agent Learning,Qizheng Zhang; Sherry Ruan; Shubhangi Upasani; Fenglu Hong; Changxiu Ji; Changran Hu; Bo Li; Hanchen Li; Kunle Olukotun,,,rsi2026.txt
+1,2026,paper,Reasoning as Gradient: Scaling MLE Agents Beyond Tree Search,Yifei Zhang; Xu Yang; Xiao Yang; Bowen Xian; Qizheng Li; Shikai Fang; Jingyuan Li; Jian Wang; Minrui Xu; Yuge Zhang; Weiqing Liu; Jiang Bian,,,rsi2026.txt
+1,2026,paper,AlphaApollo: A System for Deep Agentic Reasoning,Zhanke Zhou; Chentao Cao; Xiao Feng; Xuan Li; Zongze Li; Xiangyu Lu; Jiangchao Yao; Weikai Huang; Tian Cheng; Jianghangfan Zhang; Tangyu Jiang; Linrui Xu; Yiming Zheng; Brando Miranda; Tongliang Liu; Sanmi Koyejo; Masashi Sugiyama; Bo Han,,,rsi2026.txt
+1,2026,paper,Self-Improving Clinical Reasoning via Textual Gradients,Sean Wu; Fabien Scalzo; Ira Kurtz,,,rsi2026.txt
+1,2026,paper,Generative Recursive Reasoning Models,Junyeob Baek; Mingyu Jo; Minsu Kim; Yoshua Bengio; Sungjin Ahn,,,rsi2026.txt
+1,2026,paper,Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision,Dulhan Jayalath; Shashwat Goel; Thomas Foster; Parag Jain; Suchin Gururangan; Cheng Zhang; Anirudh Goyal; Alan Schelten,,,rsi2026.txt
+1,2026,paper,Learning to Evolve: Scaling Open-Ended Discovery with Relative-Progress RL,Xuan Li; Zhanke Zhou; Zongze Li; Jiangchao Yao; Bo Han,,,rsi2026.txt
+1,2026,paper,Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence,Bingji Yi; Qiyuan Liu; Yuwei Cheng; Haifeng Xu,,,rsi2026.txt
+1,2026,paper,Self-Evolving Language Models through Co-evolved Discriminative Rubrics,Shuyue Stella Li; Rui Xin; Yike Wang; Teng Xiao; Rulin Shao; Zoey Hao; Melanie Sclar; Faeze Brahman; Pang Wei Koh; Yulia Tsvetkov,,,rsi2026.txt
+1,2026,paper,Tiny Autoregressive Recursive Models,Paulius Rauba; Claudio Fanconi; Mihaela van der Schaar,,,rsi2026.txt
+1,2026,paper,World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry,Yuejiang Liu; Fan Feng; Lingjing Kong; Weifeng Lu; Jinzhou Tang; XiangCheng Zhang; Kun Zhang; Kevin Murphy; Chelsea Finn; Yilun Du,,,rsi2026.txt
+1,2026,paper,SAGE: Self-play Adversarial Games Enhance Large Language Model Reasoning Capabilities,Saraswathy Amjith; Michael X. Wang; Jayson Lynch; Hans Gundlach; Neil Thompson,,,rsi2026.txt
+1,2026,paper,Presenting a Paper is an Art: Self-Improvement Aesthetic Agents for Academic Presentations,Chengzhi Liu; Yuzhe Yang; Kaiwen Zhou; Zhen Zhang; Yue Fan; Yanan Xie; Peng Qi; Xin Eric Wang,,,rsi2026.txt
+1,2026,paper,Theory-Driven Modeling and LLM-Guided Evolution for Power System Scheduling,Zhangwushuaijun; Yikun Zong; Yue Yishuang; Kun Yuan,,,rsi2026.txt
+1,2026,paper,ACE: Self-Evolving LLM Coding Framework Adversarial Unit Test Generation and Preference Optimization,Yixu Huang; Xinglei Yu; Zhongyu Wei,,,rsi2026.txt
+1,2026,paper,Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models,Qizheng Zhang; Changran Hu; Shubhangi Upasani; Boyuan Ma; Fenglu Hong; Vamsidhar Kamanuru; Jay Rainton; Chen Wu; Mengmeng Ji; Hanchen Li; Urmish Thakker; James Zou; Kunle Olukotun,,,rsi2026.txt
+1,2026,paper,In-Context Adaptation,Yongqiang Chen; Chenxi Liu; Qingyi Guo; Bo Han; Kun Zhang,,,rsi2026.txt
+1,2026,paper,Reasoning Within the Mind: Dynamic Multimodal Interleaving in Latent Space,Chengzhi Liu; Yuzhe Yang; Yue Fan; Qingyue Wei; Sheng Liu; Xin Eric Wang,,,rsi2026.txt
+1,2026,paper,AUTOHARNESS: IMPROVING LLM AGENTS BY AUTOMATICALLY SYNTHESIZING A CODE HARNESS,Xinghua Lou; Miguel Lazaro-Gredilla; Antoine Dedieu; Carter Wendelken; Wolfgang Lehrach; Kevin Murphy,,,rsi2026.txt
+1,2026,paper,Vision-Guided Iterative Refinement for Frontend Code Generation,Hannah Sansford; Derek H.C. Law; Wei Liu; Abhishek Tripathi; Niresh Agarwal; Gerrit J.J. Van den Burg,,,rsi2026.txt
+1,2026,paper,Rethinking Machine Unlearning: Models Designed to Forget via Key Deletion,Sonia Laguna; Jorge da Silva Gonçalves; Moritz Vandenhirtz; Alain Ryser; Irene Cannistraci; Julia E Vogt,,,rsi2026.txt
+1,2026,paper,A Framework for Prompt Optimization and Translation Across Foundation Models,Abhinav Shankaranarayanan Venkataraman; Athanasios Nikolakopoulos; Vishwanath Kumaraswamy; Tao Zhang; Sarath Chander; Rohit Saboo; Suleiman A. Khan,,,rsi2026.txt
+1,2026,paper,Federation over Text,Dixi Yao; Tahseen Rabbani; Tian Li,,,rsi2026.txt
+1,2026,paper,Towards Execution-Grounded Automated AI Research,Chenglei Si; Zitong Yang; Yejin Choi; Emmanuel Candes; Diyi Yang; Tatsunori Hashimoto,,,rsi2026.txt
+1,2026,paper,TextBO: Bayesian Optimization in Language Space for Eval-Efficient Self-Improving AI,Enoch H. Kang; Hema Yoganarasimhan,,,rsi2026.txt
+1,2026,paper,Federated Agent Reinforcement Learning,Canyu Chen; Kangyu Zhu; Zhaorun Chen; Zhanhui Zhou; Shizhe Diao; Yiping Lu; Tian Li; Manling Li; Dawn Song,,,rsi2026.txt
+1,2026,paper,Intelligent Robot Manipulation Requires Self-Directed Learning,Li Chen; Chonghao Sima; Kashyap Chitta; Antonio Loquercio; Ping Luo; Yi Ma; Hongyang Li,,,rsi2026.txt
+1,2026,paper,Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning,Peng Xia; Kaide Zeng; Jiaqi Liu; Can Qin; Fang Wu; Yiyang Zhou; Caiming Xiong; Huaxiu Yao,,,rsi2026.txt
+1,2026,paper,Test-Time Self-Distillation,Jonas Hübotter; Frederike Lübeck; Lejs Deen Behric; Anton Baumann; Marco Bagatella; Daniel Marta; Ido Hakimi; Idan Shenfeld; Thomas Kleine Buening; Carlos Guestrin; Andreas Krause,,,rsi2026.txt
+1,2026,paper,Verifying the Verifiers: Failure Attribution for Agentic Benchmark Diagnostics and Training Data Curation,Jesse Hu; Pratyush Shukla; Ke Huang,,,rsi2026.txt
+1,2026,paper,Self-Adapting Agents for Automating Research Coding Workflows,Balaji Dinesh Gangireddi; Aniketh Garikaparthi; Manasi Patwardhan; Arman Cohan,,,rsi2026.txt
+1,2026,paper,Reward Hacking in Self-Improving Code Agents,Bingchen Zhao; Dhruv Srikanth; Yuxiang Wu; Zhengyao Jiang,,,rsi2026.txt
+1,2026,paper,Leveraging Suboptimal and Noisy Trajectories for Goal-Conditional Offline RL,Ningze Zhong; Yi Wang; Bo Wu,,,rsi2026.txt
+1,2026,paper,Just Enough Learning: GRPO-Guided Controllers for Hyperparameter Sweeps,Justin H Lee; Henry Ndubuaku,,,rsi2026.txt
+1,2026,paper,VerlTool: Towards Holistic Agentic Reinforcement Learning with Tool Use,Dongfu Jiang; Yi Lu; Zhuofeng Li; Zhiheng Lyu; Ping Nie; Haozhe Wang; Alex Su; Hui Chen; Kai Zou; Chao Du; Tianyu Pang; Wenhu Chen,,,rsi2026.txt
+1,2026,paper,Anchored Self-Play for Code Repair,Caroline Choi; Zeyneb N. Kaya; Shirley Wu; Tengyu Ma; Tatsunori Hashimoto; Ludwig Schmidt,,,rsi2026.txt
+1,2026,paper,Orthogonal Gradient Projection for Continual LLM Unlearning,Juan Belieni; Ana Carolina Erthal; Eliezer de Souza da Silva; Diego Mesquita,,,rsi2026.txt
+1,2026,paper,RFTF: Reinforcement Fine-tuning for Vision-language-action Models with Temporal Feedback,Junyang Shu; Zhiwei Lin; Yongtao Wang,,,rsi2026.txt
+1,2026,paper,Dynamic Noise Preference Optimization: Self-Improvement of Large Language Models with Self-Synthetic Data,Haoyan Yang; Le Huy Khiem; Ting Hua; Shangqian Gao; Binfeng Xu; Zheng Tang; Jie Xu; Nitesh V. Chawla; Hongxia Jin; Vijay Srinivasan,,,rsi2026.txt
+1,2026,paper,SimpleMem: Efficient Lifelong Memory for LLM Agents,Jiaqi Liu; Yaofeng Su; Peng Xia; Siwei Han; Zeyu Zheng; Cihang Xie; Mingyu Ding; Huaxiu Yao,,,rsi2026.txt
+1,2026,paper,Lang-PINN: From Language to Physics-Informed Neural Networks via a Multi-Agent Framework,Xin He; Liangliang You; Hongduan Tian; Bo Han; Ivor Tsang; Yew-Soon Ong,,,rsi2026.txt
+1,2026,paper,Unrolled Policy Iteration for Tiny Recursive Models,Bahram Behzadian; Brett Daley; Gopeshh Subbaraj; Houssam Nassif,,,rsi2026.txt
+1,2026,paper,Your Self-Play Algorithm is Secretly an Adversarial Imitator: Understanding LLM Self-Play through the Lens of Imitation Learning,Shangzhe Li; Xuchao Zhang; Chetan Bansal; Weitong Zhang,,,rsi2026.txt
+1,2026,paper,MAPPA: Scaling Multiagent Systems with Process Rewards,Ed Li; Junyu Ren; Cat Yan,,,rsi2026.txt
+1,2026,paper,Learning to Continually Learn via Meta-learning Agentic Memory Designs,Yiming Xiong; Shengran Hu; Jeff Clune,,,rsi2026.txt
+1,2026,paper,Constructive Distortion: Improving MLLMs with Attention-Guided Image Warping,Dwip Dalal; Gautam Vashishtha; Utkarsh Mishra; Jeonghwan Kim; Madhav Kanda; Hyeonjeong Ha; Svetlana Lazebnik; Heng Ji; Unnat Jain,,,rsi2026.txt
+1,2026,paper,Self-Improving Vision-Language-Action Models with Data Generation via Residual RL,Wenli Xiao; Haotian Lin; Andy Peng; Haoru Xue; Tairan He; Zhengyi Luo; Yuqi Xie; Fengyuan Hu; Linxi Fan; Guanya Shi; Yuke Zhu,,,rsi2026.txt
+1,2026,paper,TamperBench: A Systematic Framework to Stress-Test LLM Safety Under Fine-Tuning and Tampering,Saad Hossain; Tom Tseng; Punya Syon Pandey; Samanvay Vajpayee; Matthew Kowal; Nayeema Nonta; Samuel Simko; Stephen Casper; Zhijing Jin; Kellin Pelrine; Sirisha Rambhatla,,,rsi2026.txt
+1,2026,paper,Contrastive Self-Refinement for Low-Cost Adaptation in Real-World Text-to-SQL,Yuyang Wu; Xin Shi; Wei Long; Cam-Tu Nguyen; Xiaoliang Wang,,,rsi2026.txt
+1,2026,paper,Language Self-Play For Data-Free Training,Jakub Grudzien Kuba; Mengting Gu; Qi Ma; Yuandong Tian; Vijai Mohan; Chun-cheng Jason Chen,,,rsi2026.txt
+1,2026,paper,Differentiable Evolutionary Reinforcement Learning,Sitao Cheng; Tianle Li; Xuhan Huang; Xunjian Yin; Difan Zou,,,rsi2026.txt
+1,2026,paper,One-Step Video Depth Estimation via Self-Distillation,Wenqing Cui; Zhenyu Li; Jian Shi; Shariq Farooq Bhat; Peter Wonka,,,rsi2026.txt
+1,2026,paper,Self-Improvement via Fast Tree-search,Xinghong Fu; Aravinth Kulanthaivelu; Yutaro Yamada,,,rsi2026.txt
+1,2026,paper,POLARIS: A GODEL AGENT FRAMEWORK FOR SMALL LANGUAGE MODELS THROUGH EXPERIENCE ABSTRACTED POLICY REPAIR,Aditya Namdev Kakade; Vivek Srivastava; Shirish Karande,,,rsi2026.txt
+1,2026,paper,From Growing to Looping: A Unified View of Iterative Computation in LLMs,Ferdinand Kapl; Emmanouil Angelis; Kaitlin Maile; Johannes von Oswald; Stefan Bauer,,,rsi2026.txt
+1,2026,paper,Discover the distinguishing and effective reasoning patterns among LLMs via an LLM,Yida Chen; Yuning Mao; Xianjun Yang; Suyu Ge; Shengjie Bi; Lijuan Liu; Saghar Hosseini; Liang Tan; Yixin Nie; Shaoliang Nie,,,rsi2026.txt
+1,2026,paper,Contextual Drag: How Errors in the Context Affect LLM Reasoning,Yun Cheng; Xingyu Zhu; Haoyu Zhao; Sanjeev Arora,,,rsi2026.txt
+1,2026,paper,Super Stars Panel (13:10 - 14:00),Julian Schrittwieser; Richard Socher; Yuandong Tian; Matej Balog; Ming-Hsuan Yang; Vladlen Koltun; Jürgen Schmidhuber,,,rsi2026.txt
+1,2026,paper,Open-Talk Panel (15:50 - 16:40),Philipp Krähenbühl; Devon Hjelm; Ran Xu; Yi Lu; Yilun Du; Dmitrii Khizbullin,,,rsi2026.txt
+1,2026,paper,Self-Improving World Models via Asymmetric Forward-Inverse Consistency,Yuejiang Liu; Lingjing Kong; Fan Feng; Weifeng Lu; Jinzhou Tang; XiangCheng Zhang; Kun Zhang; Kevin Murphy; Yilun Du; Chelsea Finn,,,rsi2026.txt
+1,2026,session,Talks and panels,,,,rsi2026.txt
+1,2026,invited,Talk,Louis Kirsch,Talks and panels,,rsi2026.txt
+1,2026,invited,Talk,Chelsea Finn,Talks and panels,,rsi2026.txt
+1,2026,invited,Talk,Bing Liu,Talks and panels,,rsi2026.txt
+1,2026,invited,Talk,Sergey Levine,Talks and panels,,rsi2026.txt
+1,2026,invited,Talk,Jeff Clune,Talks and panels,,rsi2026.txt
+1,2026,invited,Talk,Bang Liu,Talks and panels,,rsi2026.txt
+1,2026,invited,Talk,Yu Su,Talks and panels,,rsi2026.txt
+1,2026,invited,Talk,Yuandong Tian,Talks and panels,,rsi2026.txt
+1,2026,session,Organizers,,,,rsi2026.txt
+1,2026,talk,Organizing committee,Mingchen Zhuge (organizer); Ailing Zeng (organizer); Deyao Zhu (organizer); Rong Zou (organizer); Yan Hu (organizer); Sherry Yang (organizer); Vikas Chandra (organizer); Jürgen Schmidhuber (organizer),Organizers,,rsi2026.txt

@@ -1,0 +1,32 @@
+# PAIR2Struct 2022, held with ICLR 2022
+# source: https://iclr.cc/virtual/2022/workshop/4555 (read 2026-12-23)
+Rethinking Stability for Attribution-based Explanations | Chirag Agarwal {Chirag Agarwal Dblpbhdxiicb}; Nari Johnson {Nari Johnson Dblpdacxdjef}; Martin Pawelczyk {Martin Pawelczyk Dblpcfbxdccj}; Satyapriya Krishna {Satyapriya Krishna Dblpcfbxjccf}; Eshika Saxena {Eshika Saxena Dblpdbfxijei}; Marinka Zitnik {Marinka Zitnik Dblpfdxbbchh}; Hima Lakkaraju {Hima Lakkaraju Dblpgixjdhg}
+Invariant Causal Representation Learning for Generalization in Imitation and Reinforcement Learning | Chaochao Lu {Chaochao Lu Dblpbecxchja}; José Miguel Hernández Lobato {José Miguel Hernández Lobato Dblpeaxgafi}; Bernhard Schoelkopf {Bernhard Schoelkopf Dblpjhxbbj}
+Maximizing Entropy on Adversarial Examples Can Improve Generalization | Amrith Setlur {Amrith Setlur Dblpcfbxfehg}; Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}
+Node-Level Differentially Private Graph Neural Networks | Ameya Daigavane {Ameya Daigavane Dblpdahxghfi}; Gagan Madan {Gagan Madan Dblpbhhxijde}; Aditya Sinha {Aditya Sinha Dblpbdxhhdj}; Abhradeep Guha Thakurta {Abhradeep Guha Thakurta Dblpdbxidbf}; Gaurav Aggarwal {Gaurav Aggarwal Dblpbexfcbi}; Prateek Jain {Prateek Jain Dblpdcxegfyc}
+REVERSING ADVERSARIAL ATTACKS WITH MULTIPLE SELF SUPERVISED TASKS | Matthew Lawhon {Matthew Lawhon Dblpdbixbahc}; Chengzhi Mao {Chengzhi Mao Dblpbijxefcj}; Gustave Ducrest; Junfeng Yang {Junfeng Yang Dblphbxdhceyc}
+Global Counterfactual Explanations: Investigations, Implementations and Improvements | Dan Ley {Dan Ley Dblpcjaxbdgj}; Saumitra Mishra {Saumitra Mishra Dblpcaixbdih}; Daniele Magazzeni {Daniele Magazzeni Dblpbexeghc}
+Saliency Maps Contain Network "Fingerprints | Amy Widdicombe {Amy Widdicombe Dblpccgxbfhh}; Been Kim {Been Kim Dblphhxidgf}; Simon Julier {Simon Julier Dblpjcxbidd}
+Geometrically Guided Saliency Maps | Md Mahfuzur Rahman {Md Mahfuzur Rahman Dblpidxhceg}; Noah Lewis {Noah Lewis Dblpcacxgdch}; Sergey Plis {Sergey Plis Dblpahxcch}
+ConceptDistil: Model-Agnostic Distillation of Concept Explanations | João Pedro Sousa {João Pedro Sousa Dblpdbjxjgcc}; Ricardo Moreira {Ricardo Moreira Dblpfcxbabje}; Vladimir Balayan {Vladimir Balayan Dblpciaxaaeg}; Pedro Saleiro {Pedro Saleiro Dblpbefxjihb}; Pedro Bizarro {Pedro Bizarro Dblpbxpedrobizarro}
+Data Poisoning Attacks on Off-Policy Policy Evaluation Algorithms | Elita Lobo {Elita Lobo Dblpchjxgcfb}; Harvineet Singh {Harvineet Singh Dblpbgbxjjig}; Marek Petrik {Marek Petrik Dblpebxgfeg}; Cynthia Rudin {Cynthia Rudin Dblpgcxgjdg}; Hima Lakkaraju {Hima Lakkaraju Dblpgixjdhg}
+Efficient Privacy-Preserving Inference for Convolutional Neural Networks | Han Xuanyuan {Han Xuanyuan Dblpdaexddei}; Francisco Vargas; Stephen Cummins {Stephen Cummins Dblpjixhhid}
+Post-hoc Concept Bottleneck Models | Mert Yuksekgonul {Mert Yuksekgonul Dblpcejxfffi}; Maggie Wang {Maggie Wang Dblpcibxieigyc}; James Y Zou {James Y Zou Dblphcxidjj}
+CLIP-Dissect: Automatic description of neuron representations in deep vision networks | Tuomas Oikarinen {Tuomas Oikarinen Dblpcedxdfdc}; Tsui-Wei Weng {Tsui-Wei Weng Dblpbhhxjbjh}
+Robust Randomized Smoothing via Two Cost-Effective Approaches | Linbo Liu {Linbo Liu Dblpbhhxidhc}; Trong Hoang {Trong Hoang Dblpgcxfea}; Lam Nguyen; Tsui-Wei Weng {Tsui-Wei Weng Dblpbhhxjbjh}
+Graphical Clusterability and Local Specialization in Deep Neural Networks | Stephen Casper {Stephen Casper Dblpcffxfcjf}; Shlomi Hod {Shlomi Hod Dblpcgaxgdji}; Daniel Filan {Daniel Filan Dblpbhjxcdai}; Cody Wild {Cody Wild Dblpcbixgcfj}; Andrew Critch {Andrew Critch Dblpbcixfigb}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+Sparse Logits Suffice to Fail Knowledge Distillation | Haoyu Ma {Haoyu Ma Dblpbeexbgde}; Yifan Huang {Yifan Huang Dblpfcxeeigyc}; Hao Tang; Chenyu You {Chenyu You Dblpbjbxjedc}; Deying Kong {Deying Kong Dblpbhgxbagf}; Xiaohui Xie {Xiaohui Xie Dblpfaxdjgj}
+User-Level Membership Inference Attack against Metric Embedding Learning | Guoyao Li {Guoyao Li Dblpdbfxahbc}; Shahbaz Rezaei {Shahbaz Rezaei Dblpcahxjdhj}; Xin Liu {Xin Liu Dblphgxbicayc}
+Towards Differentially Private Query Release for Hierarchical Data | Terrance Liu {Terrance Liu Dblpcfgxajca}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Sparse Neural Additive Model: Interpretable Deep Learning with Feature Selection via Group Sparsity | Shiyun Xu {Shiyun Xu Dblpadxibdb}; Zhiqi Bu {Zhiqi Bu Dblpcefxcfhd}; Pratik A Chaudhari {Pratik A Chaudhari Dblpcbxjdcc}; Ian Barnett {Ian Barnett Dblpdbexheda}
+Neural Logic Analogy Learning | Yujia Fan {Yujia Fan Dblpdbdxbhci}; Yongfeng Zhang {Yongfeng Zhang Dblpicxhicj}
+@session Talks and panels |
+@talk On the Foundations of Causal Artificial Intelligence | Elias Bareinboim {Elias Bareinboim Dblpifxjaaf}
+@talk Trustworthy Machine Learning via Logic Reasoning | Bo Li
+@talk Quantifying Privacy Risks of Machine Learning Models | Yang Zhang
+@talk Interpretable AI for Medical Imaging | Lei Xing {Lei Xing Dblpicxcaccyb}
+@talk Learning Structured Dynamics Models for Physical Reasoning and Robot Manipulation | Jiajun Wu {Jiajun Wu Dblpbbhxehgi}
+@talk Adapting Deep Predictors Under Causally Structured Shifts | Zachary Lipton {Zachary Lipton Dblpbecxcidj}
+@talk Explainable AI in Practice: Challenges and Opportunities | Himabindu Lakkaraju {Hima Lakkaraju Dblpgixjdhg}
+@session Organizers |
+@talk Organizing committee | Hao Wang {Hao Wang Dblpwxhaowangybe} [organizer]; Wanyu LIN {Wanyu LIN Dblpbfcxbhbe} [organizer]; Hao He {Hao He Dblpbixibdybb} [organizer]; Di Wang [organizer]; Chengzhi Mao {Chengzhi Mao Dblpbijxefcj} [organizer]; Muhan Zhang {Muhan Zhang Dblpbfhxffbi} [organizer]

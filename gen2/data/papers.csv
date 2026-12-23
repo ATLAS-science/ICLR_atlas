@@ -1,0 +1,64 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Scaling Laws and Architectural Frontiers in Metagenomic Foundation Models,Geraldene Munsamy; Gavin Ayres; Jérémie Dona; Carla Greco; Daniel Anderson; Srijani Sridhar; William Chow; Aaron W Kollasch; Robert J. Pecoraro; Tanggis Bohnuud; Keith Kam; Gus Minto-Cowcher; Marcus H Y Leung; Hassan Sirelkhatim; John St. John; Ali Taghibakhshi; Tyler C. Shimko; Jared Wilber; Timur Rvachov; Saee Gopal Paliwal; Eddie Calleja; Noelia Ferruz; Kevin K Yang; Philipp Lorenz; Francesco Farina,,,gen22026.txt
+1,2026,paper,Beyond Edge Prediction: Residual Set Modeling for Combinatorial Gene Regulation,Maryam Rahimimovassagh; Siddhi Kanta Mishra; Ivan Garibay; Niloofar Yousefi,,,gen22026.txt
+1,2026,paper,Modern Gene Finders: ab initio gene discovery benchmark with DNA language models,Aleksei Shmelev; Artem Shadskiy; Yuri Kuratov; Mikhail Burtsev; Olga Kardymon; Veniamin Fishman,,,gen22026.txt
+1,2026,paper,Sequence Generation and Phylogenetic Inference with Generative Flow Networks,Qichen Huang; Carlos Michel Mourra-Diaz; Xiaozhen Wen; David Payette,,,gen22026.txt
+1,2026,paper,Toward Generative Virtual Cells: Co-Evolving World Models and Perturbation Planners,David Scott Lewis; Enrique Zueco,,,gen22026.txt
+1,2026,paper,Genomic heterogeneity inflates the performance of variant pathogenicity predictions,Baiyu Lu; Xueshen Liu; Po-Yu Lin; Nadav Brandes,,,gen22026.txt
+1,2026,paper,From sequence to strength: prediction and design of intrinsic transcription terminators,Guilherme Engelberto Kundlatsch; Almiro Pires da Silva Neto; Gabriela Barbosa de Paiva; Elibio Leopoldo Rech Filho; Leonardo Tomazeli Duarte; Danielle Biscaro Pedrolli,,,gen22026.txt
+1,2026,paper,"Optimizing Genomic Language Models for Efficient Training, Fine-Tuning, and Inference",Ali Saadat; Jacques Fellay,,,gen22026.txt
+1,2026,paper,Trajectory-conditioned reconstruction of single-cell expression suggests regulatory programs,Wenjie Fan; Antonio Orvieto; Manfred Claassen,,,gen22026.txt
+1,2026,paper,Generative Modeling of Spatial Transcriptomics via Gaussian Mixture Flow Matching,Lisa Schunke; Soroor Hediyeh-zadeh; Sergio Marco Salas; Ali Oğuz Can; Fabian J Theis,,,gen22026.txt
+1,2026,paper,Generating and decoding methylated DNA with a Human Epigenetic Foundation Model,Pouya Niki; Christoforos Nalmpantis; Javkhlan-Ochir Ganbat; Donal Byrne; Husam Babikir; Anjeet Jhutty; Andrey Karailiev; Pooja Kathail; Luca Giacomoni; Francisco M Martín-Zamora; Netanel Loyfer; Khaled Kamal Saab; Hannah Madan; Jonathan C M Wan; Ravi Solanki,,,gen22026.txt
+1,2026,paper,"Benchmarking COX1 Embeddings across Genomic Foundation Models, kmers, and Imbalance-Aware Losses",Luis Valenzuela; Sebastian Aguilera Madrid; Luis Martí; Nayat Sánchez Pi,,,gen22026.txt
+1,2026,paper,GPC: Deep generative model of genetic variation data improves imputation accuracy in private populations,Prateek Anand; Anji Liu; Meihua Dang; Boyang Fu; Xinzhu Wei; Guy Van den Broeck; Sriram Sankararaman,,,gen22026.txt
+1,2026,paper,Generative modeling reveals the connection between cellular morphology and gene expression,Shuo Wen; Ramon Viñas Torné; Johannes Bues; Camille Lambert; Nadia Grenningloh; Timothee Ferrari; Elisa Bugani; Joern Pezoldt; Jillian Love; Wouter Karthaus; Bart Deplancke; Maria Brbic,,,gen22026.txt
+1,2026,paper,DALI Learns Rules Generating Spatiotemporal Transcriptomics,Salil S Bhate; Sandeep Kambhampati; Mehrtash Babadi; Fei Chen; Caroline Uhler,,,gen22026.txt
+1,2026,paper,ON THE IMPACT OF EMBEDDING ANISOTROPY IN GENOMIC LANGUAGE MODELS FOR BACTERIAL TAXONOMY,Mike Leske; Francesca Bottacini; Rafael Ricardo de Castro Cuadrat; Haithem Afli; Bruno Gabriel Nascimento Andrade,,,gen22026.txt
+1,2026,paper,Continuous Diffusion Transformers for Designing Synthetic Regulatory Elements,Jonathan Liu; Kia Ghods,,,gen22026.txt
+1,2026,paper,DREAM-DNA: Controlled Design via Reasoning and Matched-flows for DNA,Weimin Wu; Jiunhau Chen; Xuefeng Song; Jerry Yao-Chieh Hu; Han Liu,,,gen22026.txt
+1,2026,paper,CONSTRAINED LANGUAGE-GUIDED REFINEMENT FOR ZERO-SHOT SPATIAL ANNOTATION,Sajib Acharjee Dip; Liqing Zhang,,,gen22026.txt
+1,2026,paper,On the role of drug representations in single-cell perturbation modeling,Marco Pegoraro; Sanketh Vedula; Lion Halika; Michael M Danziger; Alexander Bronstein; Michal Rosen-Zvi,,,gen22026.txt
+1,2026,paper,Rethinking Perturbation Prediction Baselines,Junwei Sun; Ouyang Zhu; Yiqun T. Chen,,,gen22026.txt
+1,2026,paper,Sparse Autoencoders Reveal Interpretable Features in Single-Cell Foundation Models,Flavia Pedrocchi; Florian Barkmann; Amir Joudaki; Valentina Boeva,,,gen22026.txt
+1,2026,paper,mRNABench: A curated benchmark for mature mRNA property and function prediction,Ruian Shi; Taykhoom Dalal; Philip Fradkin; Divya Koyyalagunta; Simran Chhabria; Andrew J Jung; Cyrus L. Tam; Defne Ceyhan; Jessica Lin; Kaitlin U Laverty; Ilyes Baali; BO Wang; Quaid Morris,,,gen22026.txt
+1,2026,paper,Large-Scale Benchmarking of Gene and Expression Encoding Strategies for Single-Cell Foundation Models,Igor Sadalski,,,gen22026.txt
+1,2026,paper,Mimyr: Generative Modeling of Missing Tissue in Spatial Transcriptomics,Ajinkya Pankaj Deshpande; Zhilei Bei; Jian Ma; Spencer Krieger,,,gen22026.txt
+1,2026,paper,PD-scWorld: Pathway-Guided Disentanglement for Single-Cell Perturbation World Models,Azmine Toushik Wasi,,,gen22026.txt
+1,2026,paper,Identifying Donor-Robust Perturbation Targets via Sparse Manifold Control,Adithya Madduri; Chirag Patel,,,gen22026.txt
+1,2026,paper,Genes Are Not Words: Dependency-Aware Masking for Single-Cell Foundation Models,Alon Hacohen; Joseph Charles Bingham; Binyamin Perets; Dvir Aran,,,gen22026.txt
+1,2026,paper,Structured and interpretable patient embeddings from Single-Cell Foundation Models,Gonçalo Rei Pinto; Su Han Cho; Selman Yasin Özleyen; Eva Fast; Soroor Hediyeh-zadeh; Jie Quan; Fabian J Theis,,,gen22026.txt
+1,2026,paper,"Back to BERT in 2026: ModernGENA as a Strong, Efficient Baseline for DNA Foundation Models",Alena Aspidova; Yuri Kuratov; Artem Shadskiy; Mikhail Burtsev; Veniamin Fishman,,,gen22026.txt
+1,2026,paper,Dissecting and Steering Cell Identity in a Single-Cell Foundation Model Using Sparse Autoencoders,Nicolas Yanovsky; Ariel Chernomoretz,,,gen22026.txt
+1,2026,paper,DISCRETE FLOW MATCHING FOR REGULATORY DNA SEQUENCE DESIGN,Muhammad Hashaam; Maria Poptsova,,,gen22026.txt
+1,2026,paper,Graph Attention Network generates Super-resolution Spatial Transcriptomic data,Luis Alonso; Idoia Ochoa; Mikel Hernaez,,,gen22026.txt
+1,2026,paper,TRUST-REGION SALIENCY-GUIDED LOCAL SEARCH FOR INTERPRETABLE SEQUENCE DESIGN AT FIXED EDIT BUDGETS,Sara E. Pour,,,gen22026.txt
+1,2026,paper,A Standardized Framework For Evaluating Gene Expression Generative Models,Andrea Rubbi; Andrea Giuseppe Di Francesco; Mohammad Lotfollahi; Pietro Lio,,,gen22026.txt
+1,2026,paper,SplicedVAE: Learning Splicing Ratios from scRNA-seq to Enhance RNA Velocity and Cellular Trajectories,Sahil Gupta; Andrew Ni; Jiaqi Zhang,,,gen22026.txt
+1,2026,paper,Hierarchical Disease-State Generators for Neurodegenerative Genomics: A Benchmark Proposal for Intervention-Conditioned Multi-omic Generation,David Scott Lewis; Enrique Zueco,,,gen22026.txt
+1,2026,paper,Tensorised Modular Architectures for Multi-Omics Generation,Arinbjörn Kolbeinsson; Benedikt Kolbeinsson,,,gen22026.txt
+1,2026,paper,CellTarNet: Single-Cell Perturbation Prediction using Transformer based Normalizing Flow,Shiv Shankar,,,gen22026.txt
+1,2026,paper,LLM-Guided Retrieval for Prediction of Molecular Perturbation Responses,Betty Xiong; Jan-Christian Huetter; Gabriele Scalia; Tommaso Biancalani; Sepideh Maleki,,,gen22026.txt
+1,2026,paper,MapPFN: Learning Causal Perturbation Maps in Context,Marvin Sextro; Weronika Kłos; Gabriel Dernbach,,,gen22026.txt
+1,2026,paper,ELISA: A Generative AI Agent for Expression Grounded Discovery in Single-Cell Genomics,Omar Coser,,,gen22026.txt
+1,2026,paper,Enigma: An Efficient Model for Deciphering Regulatory Genomics,Andrew J Jung; Alice J. GAO; Vivian Chu; Leo J Lee; Brendan Frey,,,gen22026.txt
+1,2026,paper,Retrieval-Augmented Generation for Predicting Cellular Responses to Gene Perturbation,Andrea Giuseppe Di Francesco; Andrea Rubbi; Pietro Lio,,,gen22026.txt
+1,2026,paper,Deep Learning-Based Prediction of Variant Effects on Chromatin Accessibility During Dynamic Neuronal Activation,Zicheng Wang; Xin He,,,gen22026.txt
+1,2026,paper,Reward-Guided Discrete Diffusion via Clean-Sample Markov Chain for Molecule and Biological Sequence Design,Prin Phunyaphibarn; Minhyuk Sung,,,gen22026.txt
+1,2026,paper,CausalOmics-10T: An Evolving Foundational Dataset to Enable Causal Modeling of Microbial Ecosystems,Arvid E. Gollwitzer; David de Gruijl,,,gen22026.txt
+1,2026,paper,Effects of Distance Metrics and Scaling on the Perturbation Discrimination Score,Qiyuan Liu; Qirui Zhang; Jin-Hong Du; Siming Zhao; Jingshu Wang,,,gen22026.txt
+1,2026,paper,Attractome: From Theory to Generative Models for Cancer Dynamics and Control,Arash Mehrjou,,,gen22026.txt
+1,2026,paper,Protein Counterfactuals via Diffusion-Guided Latent Optimization,Weronika Kłos; Sidney Bender; Lukas Kades,,,gen22026.txt
+1,2026,paper,Distilling Genomic Models for Efficient mRNA Representation Learning via Embedding Matching,Rasched Haidari; Sam Martin; Maxime Allard,,,gen22026.txt
+1,2026,paper,Contact-Guided 3D Genome Structure Generation of E. coli via Diffusion Transformers,Mingxin Zhang; Xiaofeng Dai; Yu Yao; Ziqi Yin,,,gen22026.txt
+1,2026,paper,MechPert: Mechanistic Consensus as an Inductive Bias for Unseen Perturbation Prediction,Marc Boubnovski Martell; Josefa Lia Stoisser; Lawrence Phillips; Aditya Misra; Robert Kitchen; Jesper Ferkinghoff-Borg; Jialin Yu; Philip Torr; Kaspar Märtens,,,gen22026.txt
+1,2026,paper,BiomedSQL: Text-to-SQL for Scientific Reasoning on Biomedical Knowledge Bases,Mathew J. Koretsky; Maya Willey; Owen Bianchi; Chelsea X Alvarado; Tanay Nayak; Nicole Kuznetsov; Sungwon Kim; Michael Nalls; Daniel Khashabi; Faraz Faghri,,,gen22026.txt
+1,2026,paper,Motif-Gen: Learning the Compositional Logic of Gene Regulation for De Novo DNA Design,Shentong Mo,,,gen22026.txt
+1,2026,paper,Accelerating Scientific Discovery with Autonomous Goal-evolving Agents,Yuanqi Du; Botao Yu; Tianyu Liu; Tony Shen; Junwu Chen; Jan G. Rittig; Kunyang Sun; Yikun Zhang; Cassandra Masschelein; Yingze Wang; Haorui Wang; Haojun Jia; Chao Zhang; Hongyu Zhao; Martin Ester; Teresa Head-Gordon; Carla P Gomes; Huan Sun; Chenru Duan; Philippe Schwaller; Wengong Jin,,,gen22026.txt
+1,2026,paper,D3LM: A Discrete DNA Diffusion Language Model for Bidirectional DNA Understanding and Generation,Zhao Yang; Hengchang Liu; Chuan Cao; Bing Su,,,gen22026.txt
+1,2026,session,Talks and panels,,,,gen22026.txt
+1,2026,invited,"Keynote 1 (Sarah Teichmann, Ph.D.): ""Mapping the Human Body One Cell at a Time",Sarah Teichmann,Talks and panels,,gen22026.txt
+1,2026,invited,"Invited Keynote 2 (Maria Brbic,Ph.D): ""Generative AI for Multiscale Biology",Maria Brbic,Talks and panels,,gen22026.txt
+1,2026,invited,"Invited Keynote 3 (Nic Fishman): ""Generative Distribution Embeddings",Nic Fishman,Talks and panels,,gen22026.txt
+1,2026,session,Organizers,,,,gen22026.txt
+1,2026,talk,Organizing committee,Pinar Demetci (organizer); Maria Skoularidou (organizer); Dongshunyi Li (organizer); Renzo Soatto (organizer); Valentin De Bortoli (organizer); Tamara Broderick (organizer); Max Welling (organizer); Arnaud Doucet (organizer),Organizers,,gen22026.txt

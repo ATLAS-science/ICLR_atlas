@@ -1,0 +1,17 @@
+# RAI 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2132 (read 2026-12-23)
+Talk | Daniel J Wu {Daniel J Wu Dblpchfxdhbd}; Andrew Chuming Yang
+@session Talks and panels |
+@invited Talk | Dorsa Sadigh {Dorsa Sadigh Dblpbbhxdbhe}
+@invited Talk | Been Kim {Been Kim Dblphhxidgf}
+@invited Talk | Motahhare Eslami {Motahhare Eslami Dblpejxbaibh}
+@invited Talk | Richard Zemel {Richard Zemel Dblpbgxgdgg}
+@invited Talk | Cynthia Rudin {Cynthia Rudin Dblpgcxgjdg}
+@invited Talk | Hima Lakkaraju {Hima Lakkaraju Dblpgixjdhg}
+@invited Talk | Eric Rice {Eric Rice Dblpdcxdhgi}
+@invited Talk | Joaquin Quiñonero Candela {Joaquin Quiñonero Candela Dblpdaxcdha}
+@invited Talk | Moritz Hardt {Moritz Hardt Dblpcgxegid}
+@invited Talk | Priya Donti {Priya Donti Dblpbjixafaa}
+@invited Talk | Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+@session Organizers |
+@talk Organizing committee | Ahmad Beirami {Ahmad Beirami Dblpebxjdgh} [organizer]; Emily Black {Emily Black Dblpbjhxcjhh} [organizer]; Krishna Gummadi {Krishna Gummadi Dblpgxpkrishnagummadi} [organizer]; Hoda Heidari {Hoda Heidari Dblpahxjdhh} [organizer]; Baharan Mirzasoleiman {Baharan Mirzasoleiman Dblpfcxbaahf} [organizer]; Meisam Razaviyayn {Meisam Razaviyayn Dblpedxifhh} [organizer]; Joshua Williams {Joshua Williams Dblpgixdeefyb} [organizer]

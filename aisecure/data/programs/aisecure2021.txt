@@ -1,0 +1,66 @@
+# Security & Safety in ML 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2127 (read 2026-12-23)
+Ditto: Fair and Robust Federated Learning Through Personalization | Tian Li {Tian Li Dblpjbxhieeyf}; Shengyuan Hu {Shengyuan Hu Dblpccgxgfieyb}; Ahmad Beirami {Ahmad Beirami Dblpebxjdgh}; Virginia Smith {Virginia Smith Dblpbcaxajcb}
+RobustBench: a standardized adversarial robustness benchmark | Francesco Croce {Francesco Croce Dblpfcxecii}; Maksym Andriushchenko {Maksym Andriushchenko Dblpcaaxiigf}; Vikash Sehwag {Vikash Sehwag Dblpbihxfgbd}; Nicolas Flammarion {Nicolas Flammarion Dblpbgexhebh}; Mung Chiang {Mung Chiang Dblpgbxfdaj}; Prateek Mittal {Prateek Mittal Dblpdjxgcgg}; Matthias Hein {Matthias Hein Dblpjhxbcbdyb}
+Hidden Backdoor Attack against Semantic Segmentation Models | Yiming Li {Yiming Li Dblplxyimingliye}; Yanjie Li {Yanjie Li Dblphaxefdi}; Yalei Lv {Yalei Lv Dblpcihxecdj}; Yong Jiang {Yong Jiang Dblphexbffcyb}; Shu-Tao Xia {Shu-Tao Xia Dblpdexdbhd}
+PatchGuard++: Efficient Provable Attack Detection against Adversarial Patches | Chong Xiang {Chong Xiang Dblpbddxfddgyb}; Prateek Mittal {Prateek Mittal Dblpdjxgcgg}
+Simple Transparent Adversarial Examples | Jaydeep Borkar {Jaydeep Borkar Dblpcjdxggda}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}
+Reliably fast adversarial training via latent adversarial perturbation | Geon Yeong Park {Geon Yeong Park Dblpcijxfjce}; Sang Wan Lee {Sang Wan Lee Dblphhxggfa}
+Safe Exploration Method for Reinforcement Learning under Existence of Disturbance | Yoshihiro Okawa {Yoshihiro Okawa Dblpbgjxjaib}; Tomotake Sasaki {Tomotake Sasaki Dblpgdxbaeje}; Hitoshi Yanami {Hitoshi Yanami Dblpabxebfd}; Toru Namerikawa {Toru Namerikawa Dblpddxhbed}
+Mind the box: $l_1$-APGD for sparse adversarial attacks on image classifiers | Francesco Croce {Francesco Croce Dblpfcxecii}; Matthias Hein {Matthias Hein Dblpjhxbcbdyb}
+Measuring Adversarial Robustness using a Voronoi-Epsilon Adversary | Hyeongji Kim {Hyeongji Kim Dblpcejxfedi}; Pekka Parviainen {Pekka Parviainen Dblpdcxiddg}; Ketil Malde {Ketil Malde Dblpjjxdigj}
+Low Curvature Activations Reduce Overfitting in Adversarial Training | Vasu Singla {Vasu Singla Dblpchaxjcde}; Sahil Singla {Sahil Singla Dblpffxijbbyc}; David Jacobs {David Jacobs Dblpjxdavidwjacobs}; Soheil Feizi {Soheil Feizi Dblpfhxcbdc}
+Sparse Coding Frontend for Robust Neural Networks | Can Bakiskan {Can Bakiskan Dblpcfjxdbcg}; Metehan Cekic {Metehan Cekic Dblpcebxhajf}; Ahmet Dundar Sezer {Ahmet Dundar Sezer Dblpbeexadee}; Upamanyu Madhow {Upamanyu Madhow Dblpmxupamanyumadhow}
+What is Wrong with One-Class Anomaly Detection? | Junekyu Park {Junekyu Park Dblpcigxhedf}; Jeong-Hyeon Moon {Jeong-Hyeon Moon Dblpchaxddji}; Namhyuk Ahn {Namhyuk Ahn Dblpcbhxbjji}; Kyung-Ah Sohn {Kyung-Ah Sohn Dblpgfxdidfyb}
+Subnet Replacement: Deployment-stage backdoor attack against deep neural networks in gray-box setting | Xiangyu Qi {Xiangyu Qi Dblpchexcdcb}; Jifeng Zhu {Jifeng Zhu Dblpgfxjefe}; Chulin Xie {Chulin Xie Dblpcefxecie}; Yong Yang {Yong Yang Dblpbbxdfh}
+Bridging the Gap Between Adversarial Robustness and Optimization Bias | Fartash Faghri {Fartash Faghri Dblpbbfxhjcc}; Cristina Nader Vasconcelos {Cristina Nader Vasconcelos Dblpdhxbdf}; David J. Fleet {David J. Fleet Dblpahxcajj}; Fabian Pedregosa {Fabian Pedregosa Dblpbbxjhge}; Nicolas Le Roux {Nicolas Le Roux Dblpjbxjfe}
+High-Robustness, Low-Transferability Fingerprinting of Neural Networks | Siyue Wang {Siyue Wang Dblpcadxggfc}; Xiao Wang {Xiao Wang Dblpejxghyci}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}; Pu Zhao {Pu Zhao Dblphfxiehfyb}; Xue Lin {Xue Lin Dblpjexhcdgyb}
+SHIFT INVARIANCE CAN REDUCE ADVERSARIAL ROBUSTNESS | Songwei Ge {Songwei Ge Dblpccixcfib}; Vasu Singla {Vasu Singla Dblpchaxjcde}; Ronen Basri {Ronen Basri Dblpbxronenbasri}; David Jacobs {David Jacobs Dblpjxdavidwjacobs}
+Data Augmentation Can Improve Robustness | Sylvestre-Alvise Rebuffi {Sylvestre-Alvise Rebuffi Dblpbjaxhibb}; Sven Gowal {Sven Gowal Dblphfxidgi}; Dan A. Calian {Dan A. Calian Dblpbcjxidgj}; Florian Stimberg {Florian Stimberg Dblpfhxbbbah}; Olivia Wiles {Olivia Wiles Dblpbjexdbjb}; Timothy A. Mann {Timothy A. Mann Dblpcbhxddcc}
+DP-InstaHide: Provably Defusing Poisoning and Backdoor Attacks with Differentially Private Data Augmentations | Eitan Borgnia {Eitan Borgnia Dblpchjxdcdf}; Jonas Geiping {Jonas Geiping Dblpbjaxhccj}; Valeriia Cherepanova {Valeriia Cherepanova Dblpcfjxbhai}; Liam Fowl {Liam H Fowl Dblpcebxgjea}; Arjun Gupta {Arjun Gupta Dblpcfbxeicd}; Amin Ghiasi {Amin Ghiasi Dblpcdjxidbd}; Furong Huang {Furong Huang Dblphcxifbd}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+Efficient Disruptions of Black-box Image Translation Deepfake Generation Systems | Nataniel Ruiz {Nataniel Ruiz Dblpcafxdccc}; Sarah A Bargal {Sarah A Bargal Dblpbggxeici}; Stanley Sclaroff
+Poisoned classifiers are not only backdoored, they are fundamentally broken | Mingjie Sun {Mingjie Sun Dblpfexdjbd}; Siddhant Agarwal {Siddhant Agarwal Dblpbjhxfiha}; Zico Kolter {Zico Kolter Dblpghxcfcg}
+Imbalanced Gradients: A New Cause of Overestimated Adversarial Robustness | Linxi Jiang {Linxi Jiang Dblpcdjxeigg}; James Bailey {James Bailey Dblpbxjamesbailey}
+Safe Model-based Reinforcement Learning with Robust Cross-Entropy Method | Zuxin Liu {Zuxin Liu Dblpcchxdbdh}; Hongyi Zhou {Hongyi Zhou Dblpabxgchd}; Baiming Chen {Baiming Chen Dblpbjfxfjie}; Sicheng Zhong {Sicheng Zhong Dblpchgxgebj}; Martial Hebert {Martial Hebert Dblphxmartialhebert}; Ding Zhao {Ding Zhao Dblpbdfxhcac}
+Non-Singular Adversarial Robustness of Neural Networks | Chia-Yi Hsu {Chia-Yi Hsu Dblpcchxcbfe}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}
+Adversarial Examples Make Stronger Poisons | Liam H Fowl {Liam H Fowl Dblpcebxgjea}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; Ping-yeh Chiang {Ping-yeh Chiang Dblpcdgxecii}; Jonas Geiping {Jonas Geiping Dblpbjaxhccj}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+What Doesn't Kill You Makes You Robust(er): Adversarial Training against Poisons and Backdoors | Jonas Geiping {Jonas Geiping Dblpbjaxhccj}; Liam H Fowl {Liam H Fowl Dblpcebxgjea}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; Michael Moeller {Michael Moeller Dblpaixfieayb}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+Baseline Pruning-Based Approach to Trojan Detection in Neural Networks | Peter Bajcsy {Peter Bajcsy Dblpeaxbcfa}; Michael Majurski {Michael Majurski Dblpbfhxbgcb}
+Regularization Can Help Mitigate Poisoning Attacks... with the Right Hyperparameters | Javier Carnerero-Cano {Javier Carnerero-Cano Dblpbjjxgbjd}; Luis Muñoz-González {Luis Muñoz-González Dblpbgjxjgih}; Phillippa Spencer {Phillippa Spencer Dblpcgaxacfc}; Emil C. Lupu {Emil C. Lupu Dblplxeclupu}
+$\delta$-CLUE: Diverse Sets of Explanations for Uncertainty Estimates | Dan Ley {Dan Ley Dblpcjaxbdgj}; Umang Bhatt {Umang Bhatt Dblpcahxhjff}; Adrian Weller {Adrian Weller Dblphdxidce}
+On Improving Adversarial Robustness Using Proxy Distributions | Vikash Sehwag {Vikash Sehwag Dblpbihxfgbd}; Chong Xiang {Chong Xiang Dblpbddxfddgyb}; Mung Chiang {Mung Chiang Dblpgbxfdaj}; Prateek Mittal {Prateek Mittal Dblpdjxgcgg}
+Preventing Unauthorized Use of Proprietary Data: Poisoning for Secure Dataset Release | Liam H Fowl {Liam H Fowl Dblpcebxgjea}; Ping-yeh Chiang {Ping-yeh Chiang Dblpcdgxecii}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; Jonas Geiping {Jonas Geiping Dblpbjaxhccj}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+Robustness from Perception | Saeed Mahloujifar {Saeed Mahloujifar Dblpcaixaicf}; Chong Xiang {Chong Xiang Dblpbddxfddgyb}; Vikash Sehwag {Vikash Sehwag Dblpbihxfgbd}; Prateek Mittal {Prateek Mittal Dblpdjxgcgg}
+Fighting Gradients with Gradients: Dynamic Defenses against Adversarial Attacks | Dequan Wang {Dequan Wang Dblpbgixehbb}; David Wagner {David Wagner Dblpecxfgcg}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+Moral Scenarios for Reinforcement Learning Agents | Dan Hendrycks {Dan Hendrycks Dblpbicxcfae}; Mantas Mazeika {Mantas Mazeika Dblpcbfxeeeh}; Andy Zou {Andy Zou Dblpchexcdgc}; Bo Li {Bo Li Dblpfaxdeacycg}; Dawn Song {Dawn Song Dblpsxdxsong}
+@session Talks and panels |
+@invited Talk | Alina Oprea {Alina Oprea Dblpdfxdecf}
+@invited Talk | David Wagner {David Wagner Dblpecxfgcg}
+@invited Talk | Zico Kolter {Zico Kolter Dblpghxcfcg}
+@invited Talk | Alan Yuille {Alan Yuille Dblpyxalanlyuille}
+@invited Talk | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@invited Talk | Ben Zhao {Ben Zhao Dblpedxhebc}
+@invited Talk | Aleksander Madry {Aleksander Madry Dblpghxcefe}
+@invited Talk | Christopher Re {Christopher Re Dblprxchristopherre}
+@invited Talk | Aditi Raghunathan {Aditi Raghunathan Dblpbggxbeaj}
+@talk FIRM: Detecting Adversarial Audios by Recursive Filters with Randomization | Guanhong Tao {Guanhong Tao Dblpiixbadhayb}
+@talk Accelerated Policy Evaluation with Adaptive Importance Sampling | Mengdi Xu {Mengdi Xu Dblpihxigjdyb}
+@talk Extracting Hyperparameter Constraints From Code | Ingkarat Rak-amnouykit {Ingkarat Rak-amnouykit Dblpcigxedba}
+@talk Incorporating Label Uncertainty in Intrinsic Robustness Measures | Xiao Zhang {Xiao Zhang Dblpejxeehiybg}
+@talk Covariate Shift Adaptation for Adversarially Robust Classifier | Sudipan Saha {Sudipan Saha Dblpbcexciaa}
+@talk Coordinated Attacks Against Federated Learning: A Multi-Agent Reinforcement Learning Approach | Wen Shen {Wen Shen Dblpffxibigyc}
+@talk DEEP GRADIENT ATTACK WITH STRONG DP-SGD LOWER BOUND FOR LABEL PRIVACY | Sen Yuan {Sen Yuan Dblpcaaxaidj}
+@talk Byzantine-Robust and Privacy-Preserving Framework for FedML | Seyedeh Hanieh Hashemi {Seyedeh Hanieh Hashemi Dblpbjbxgiie}
+@talk Doing More with Less: Improving Robustness using Generated Data | Sven Gowal {Sven Gowal Dblphfxidgi}
+@talk Speeding Up Neural Network Verification via Automated Algorithm Configuration | Matthias König
+@talk Poisoning Deep Reinforcement Learning Agents with In-Distribution Triggers | Clayton C Ashcraft {Clayton C Ashcraft Dblpbjexgejh}
+@talk Mitigating Adversarial Training Instability with Batch Normalization | Arvind Sridhar {Arvind Sridhar Dblpjjxhfha}
+@talk Provable defense by denoised smoothing with learned score function | Kyungmin Lee {Kyungmin Lee Dblpfhxfbbi}
+@talk Detecting Adversarial Attacks through Neural Activations | Graham Annett {Graham Annett Dblpdhdxfabg}
+@talk GateNet: Bridging the gap between Binarized Neural Network and FHE evaluation | Cheng Fu {Cheng Fu Dblpejxchfjyd}
+@talk Examining Trends in Out-of-Domain Confidence | Richard Liaw {Richard Liaw Dblpbhjxccbe}
+@talk Boosting black-box adversarial attack via exploiting loss smoothness | Hoang Tran {Hoang Tran Dblphjxbbcig}
+@panel Panel Discussion #1 | Alina Oprea {Alina Oprea Dblpdfxdecf}; David Wagner {David Wagner Dblpecxfgcg}; Adam Kortylewski {Adam Kortylewski Dblpbgbxahhc}; Christopher Re {Christopher Re Dblprxchristopherre}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+@panel Panel Discussion #2 | Ben Zhao {Ben Zhao Dblpedxhebc}; Aleksander Madry {Aleksander Madry Dblpghxcefe}; Aditi Raghunathan {Aditi Raghunathan Dblpbggxbeaj}; Catherine Olsson {Catherine Olsson Dblpbdcxfhfh}
+@session Organizers |
+@talk Organizing committee | Xinyun Chen {Xinyun Chen Dblpadxiejf} [organizer]; Cihang Xie {Cihang Xie Dblpbhfxddgg} [organizer]; Ali Shafahi {Ali Shafahi Dblpbdgxacdf} [organizer]; Bo Li {Bo Li Dblpfaxdeacycg} [organizer]; Ding Zhao {Ding Zhao Dblpbdfxhcac} [organizer]; Tom Goldstein {Tom Goldstein Dblpcfxibie} [organizer]; Dawn Song {Dawn Song Dblpsxdxsong} [organizer]

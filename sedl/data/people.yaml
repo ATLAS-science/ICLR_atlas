@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:a-feder-cooper-dblpcgaxafbe, dblp: "260/0514"}
+  - {id: name:adina-williams-dblpbjjxcbae, dblp: "199/2104"}
+  - {id: name:adriana-romero-soriano-dblpcdfxfiif, dblp: "235/5885"}
+  - {id: name:adyasha-maharana-dblpcaexgjgc, dblp: "204/6962"}
+  - {id: name:alex-hanna-dblpcffxeiag, dblp: "255/4806"}
+  - {id: name:caglar-gulcehre-dblpbcfxcbdc, dblp: "125/2132"}
+  - {id: name:danielle-belgrave-dblpcbdxbgih, dblp: "213/1687"}
+  - {id: name:emily-denton-dblpbbhxecce, dblp: "117/4224"}
+  - {id: name:emily-dinan-dblpcbdxhjch, dblp: "213/7927"}
+  - {id: name:harshay-shah-dblpcbbxhjef, dblp: "211/7945"}
+  - {id: name:inioluwa-raji-dblpccixhjbj, dblp: "228/7919"}
+  - {id: name:jessica-forde-dblpcdjxiejg, dblp: "239/8496"}
+  - {id: name:joelle-pineau-dblppxjoellepineau, dblp: "p/JoellePineau"}
+  - {id: name:jonathan-frankle-dblpbgjxjhhg, dblp: "169/9776"}
+  - {id: name:lenka-zdeborova-dblpchxgage, dblp: "27/6064"}
+  - {id: name:levent-sagun-dblpbffxjigg, dblp: "155/9866"}
+  - {id: name:michela-paganini-dblpcbaxcgaj, dblp: "210/2609"}
+  - {id: name:nafissa-yakubova-dblpcdaxeegh, dblp: "230/4467"}
+  - {id: name:negar-rostamzadeh-dblpbcgxajic, dblp: "126/0982"}
+  - {id: name:praneeth-netrapalli-dblpfexihhf, dblp: "54/8775"}
+  - {id: name:prateek-jain-dblpdcxegfyc, dblp: "32/465-2"}
+  - {id: name:pushmeet-kohli-dblpjexcei, dblp: "94/248"}
+  - {id: name:samuel-j-bell-dblpcjaxhhbf, dblp: "290/7715"}
+  - {id: name:samy-bengio-dblpbxsamybengio, dblp: "b/SamyBengio"}
+  - {id: name:sandra-wachter-dblpcajxjici, dblp: "209/9828"}
+  - {id: name:shakir-mohamed-dblpadxgagd, dblp: "03/6063"}
+  - {id: name:silvia-chiappa-dblpegxhaaa, dblp: "46/7000"}
+  - {id: name:stefano-sarao-mannelli-dblpcdcxdded, dblp: "232/3343"}
+  - {id: name:vicente-ordonez-dblphexhfie, dblp: "74/7584"}

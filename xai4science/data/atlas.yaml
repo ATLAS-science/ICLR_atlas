@@ -1,0 +1,23 @@
+# Settings of the XAI4Science atlas. It has no repository of its own: it lives in
+# the folder xai4science/ of this conference atlas, and its page is docs/xai4science/
+# (build: ATLAS_SUB=xai4science). Made by tools/import_workshops.py.
+id: xai4science
+short: "XAI4Science"
+name: "From Understanding Model Behavior to Discovering New Scientific Knowledge"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICLR_atlas
+site: https://atlas-science.github.io/ICLR_atlas/xai4science/
+intro: >-
+  Every circle is a person who took part in XAI4Science (From Understanding Model Behavior to Discovering New Scientific Knowledge).
+  It is about explanations of a model that teach us science.
+  It was held together with ICLR, the International Conference on Learning Representations (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

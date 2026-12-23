@@ -1,0 +1,67 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,The END: An Equivariant Neural Decoder for Quantum Error Correction,Evgenii Egorov; Roberto Bondesan; Max Welling,,,physics4ml2023.txt
+1,2023,paper,Physics-driven machine learning models coupling PyTorch and Firedrake,Nacime Bouziani; David Ham,,,physics4ml2023.txt
+1,2023,paper,E($3$) Equivariant Graph Neural Networks for Particle-Based Fluid Mechanics,Artur Toshev; Gianluca Galletti; Johannes Brandstetter; Stefan Adami; Nikolaus Adams,,,physics4ml2023.txt
+1,2023,paper,$\mathrm{SE}(3)$ Frame Equivariance in Dynamics Modeling and Reinforcement Learning,Linfeng Zhao; Jung Yeon Park; Xupeng Zhu; Robin Walters; Lawson Wong,,,physics4ml2023.txt
+1,2023,paper,Learning the Dynamics of Physical Systems with Hamiltonian Graph Neural Networks,Suresh Bishnoi; Ravinder Bhattoo; Jayadeva Jayadeva; Sayan Ranu; N. M. Anoop Krishnan,,,physics4ml2023.txt
+1,2023,paper,Latent Sequence Generation of Steered Molecular Dynamics,John Kevin Cava; Ankita Shukla; John Vant; Shubhra Kanti Karmaker Santu; Pavan Turaga; Ross Maciejewski; Abhishek Singharoy,,,physics4ml2023.txt
+1,2023,paper,Geometric constraints improve inference of sparsely observed stochastic dynamics,Dimitra Maoutsa,,,physics4ml2023.txt
+1,2023,paper,Fast computation of permutation equivariant layers with the partition algebra,Charles Godfrey; Michael Rawson; Davis Brown; Henry Kvinge,,,physics4ml2023.txt
+1,2023,paper,Predicting Fluid Dynamics in Physical-informed Mesh-reduced Space,Yeping Hu; Bo Lei; Victor Castillo,,,physics4ml2023.txt
+1,2023,paper,Scientific Computing Algorithms to Learn Enhanced Scalable Surrogates for Mesh Physics,Brian Bartoldson; Yeping Hu; Amar Saini; Jose Cadena; Yucheng Fu; Jie Bao; Zhijie Xu; Brenda Ng; Phan Nguyen,,,physics4ml2023.txt
+1,2023,paper,Latent Stochastic Differential Equations for Modeling Quasar Variability and Inferring Black Hole Properties,Joshua Fagin; Ji Won Park; Henry Best; Matt O'Dowd,,,physics4ml2023.txt
+1,2023,paper,Multilevel Approach to Efficient Gradient Calculation in Stochastic Systems,Joohwan Ko; Michael Poli; Stefano Massaroli; Woo Chang Kim,,,physics4ml2023.txt
+1,2023,paper,Studying Phase Transitions in Contrastive Learning With Physics-Inspired Datasets,Ali Cy; Anugrah Chemparathy; Michael Han; Rumen R Dangovski; Peter Lu; Marin Soljacic,,,physics4ml2023.txt
+1,2023,paper,Self-Supervised Learning with Lie Symmetries for Partial Differential Equations,Grégoire Mialon; Quentin Garrido; Hannah Lawrence; Danyal Rehman; Yann LeCun; Bobak Kiani,,,physics4ml2023.txt
+1,2023,paper,Lorentz Group Equivariant Autoencoders,Zichun Hao; Raghav Kansal; Javier Duarte; Nadya Chernyavskaya,,,physics4ml2023.txt
+1,2023,paper,Relational Macrostate Theory Guides Artificial Intelligence to Learn Macro and Design Micro,Yanbo Zhang; Sara Walker,,,physics4ml2023.txt
+1,2023,paper,Emulating Radiation Transport on Cosmological Scales using a Denoising U-Net,Mosima Masipa; Hassan; Mario Santos; Kyunghyun Cho; Gabriella Contardo,,,physics4ml2023.txt
+1,2023,paper,Learning to Suggest Breaks: Sustainable Optimization of Long-Term User Engagement,Eden Saig; Nir Rosenfeld,,,physics4ml2023.txt
+1,2023,paper,Learning protein family manifolds with smoothed energy-based models,Nathan Frey; Dan Berenberg; Joseph Kleinhenz; Isidro Hotzel; Julien Lafrance-Vanasse; Ryan Kelly; Yan Wu; Arvind Rajpal; Stephen Ra; Richard Bonneau; Kyunghyun Cho; Andreas Loukas; Vladimir Gligorijevic; Saeed Saremi,,,physics4ml2023.txt
+1,2023,paper,Nature's Cost Function: Simulating Physics by Minimizing the Action,Samuel Greydanus; Timothy Strang; Isabella Caruso,,,physics4ml2023.txt
+1,2023,paper,Symbolic Regression for PDEs using Pruned Differentiable Programs,Ritam Majumdar; Vishal Jadhav; Anirudh Deodhar; Shirish Karande; Lovekesh Vig; Venkataramana Runkana,,,physics4ml2023.txt
+1,2023,paper,Gaussian processes at the Helm(holtz): A more fluid model for ocean currents,Renato Berlinghieri; Brian Trippe; David Burt; Ryan Giordano; Kaushik Srinivasan; Tamay Özgökmen; Junfei Zia; Tamara Broderick,,,physics4ml2023.txt
+1,2023,paper,Grounding Graph Network Simulators using Physical Sensor Observations,Jonas Linkerhägner; Niklas Freymuth; Paul Maria Scheikl; Franziska Mathis-Ullrich; Gerhard Neumann,,,physics4ml2023.txt
+1,2023,paper,MetaPhysiCa: OOD Robustness in Physics-informed Machine Learning,S Chandra Mouli; Muhammad Alam; Bruno Ribeiro,,,physics4ml2023.txt
+1,2023,paper,Learning to Initiate and Reason in Event-Driven Cascading Processes,Yuval Atzmon; Eli Meirom; Shie Mannor; Gal Chechik,,,physics4ml2023.txt
+1,2023,paper,Expressive Sign Equivariant Networks for Spectral Geometric Learning,Derek Lim; Joshua Robinson; Stefanie Jegelka; Yaron Lipman; Haggai Maron,,,physics4ml2023.txt
+1,2023,paper,Invertible mapping between fields in CAMELS,Sambatra Andrianomena; Hassan; Francisco Villaescusa-Navarro,,,physics4ml2023.txt
+1,2023,paper,Swarm Reinforcement Learning for Adaptive Mesh Refinement,Niklas Freymuth; Philipp Dahlinger; Tobias Würth; Luise Kärger; Gerhard Neumann,,,physics4ml2023.txt
+1,2023,paper,Stability of implicit neural networks for long-term forecasting in dynamical systems,Léon Migus; Julien Salomon; Patrick Gallinari,,,physics4ml2023.txt
+1,2023,paper,Practical implications of equivariant and invariant graph neural networks for fluid flow modeling,Varun Shankar; Shivam Barwey; Romit Maulik; Venkat Viswanathan,,,physics4ml2023.txt
+1,2023,paper,Model-based Unknown Input Estimation via Partially Observable Markov Decision Processes,Wei Liu; Zhilu Lai; Charikleia Stoura; Kiran Bacsa; Eleni Chatzi,,,physics4ml2023.txt
+1,2023,paper,Probing optimisation in physics-informed neural networks,Nayara Fonseca; Veronica Guidetti; Will Trojak,,,physics4ml2023.txt
+1,2023,paper,How Deep Convolutional Neural Networks lose Spatial Information with training,Umberto Tomasini; Leonardo Petrini; Francesco Cagnetta; Matthieu Wyart,,,physics4ml2023.txt
+1,2023,paper,OPERATOR LEARNING ON FREE-FORM GEOMETRIES,Louis Serrano; Jean-Noël Vittaut; Patrick Gallinari,,,physics4ml2023.txt
+1,2023,paper,Neural Integral Functionals,Zheyuan Hu; Tianbo Li; Zekun Shi; Kunhao Zheng; Giovanni Vignale; Kenji Kawaguchi; shuicheng YAN; Min Lin,,,physics4ml2023.txt
+1,2023,paper,Projections of Model Spaces for Latent Graph Inference,Haitz Sáez de Ocáriz Borde; Alvaro Arroyo; Ingmar Posner,,,physics4ml2023.txt
+1,2023,paper,Quantum Feature Maps for Graph Machine Learning on a Neutral Atom Quantum Processor,Boris Albrecht; Constantin Dalyac; Lucas Leclerc; Luis Ortiz-Gutiérrez; Slimane Thabet; Mauro D'Arcangelo; Vincent Elfving; Lucas Lassablière; Henrique Silvério; Bruno Ximenez; Louis-Paul Henry; Adrien Signoles; Loic Henriet,,,physics4ml2023.txt
+1,2023,paper,Multi-Scale Message Passing Neural PDE Solvers,Léonard Equer; T. Konstantin Rusch; Siddhartha Mishra,,,physics4ml2023.txt
+1,2023,paper,Noise Injection as a Probe of Deep Learning Dynamics,Noam Levi; Itay Bloch; Marat Freytsis; Tomer Volansky,,,physics4ml2023.txt
+1,2023,paper,Discovering drag reduction strategies in wall-bounded turbulent flows using deep reinforcement learning,Luca Guastoni; Jean Rabault; Philipp Schlatter; Ricardo Vinuesa; Hossein Azizpour,,,physics4ml2023.txt
+1,2023,paper,A Machine Learning Approach to Generate Quantum Light,Eyal Rozenberg; Aviv Karnieli; Ofir Yesharim; Joshua Foley-Comer; Sivan Trajtenberg-Mills; Sarika Mishra; Shashi Prabhakar; Ravindra Singh; Daniel Freedman; Alex Bronstein; Ady Arie,,,physics4ml2023.txt
+1,2023,paper,THE RL PERCEPTRON: DYNAMICS OF POLICY LEARNING IN HIGH DIMENSIONS,Nishil Patel; Sebastian Lee; Stefano Mannelli; Sebastian Goldt; Andrew Saxe,,,physics4ml2023.txt
+1,2023,paper,Towards an inductive bias for quantum statistics in GANs,Hugo Wallner; William Clements,,,physics4ml2023.txt
+1,2023,paper,Stationary Deep Reinforcement Learning with Quantum K-spin Hamiltonian Regularization,Xiao-Yang Liu; Zechu Li; Shixun Wu; Xiaodong Wang,,,physics4ml2023.txt
+1,2023,paper,PDEBENCH: AN EXTENSIVE BENCHMARK FOR SCI- ENTIFIC MACHINE LEARNING,Makoto Takamoto; Timothy Praditia; Raphael Leiteritz; Dan MacKinlay; Francesco Alesiani; Dirk Pflüger; Mathias Niepert,,,physics4ml2023.txt
+1,2023,paper,Neural-prior stochastic block model,O. Duranthon; Lenka Zdeborova,,,physics4ml2023.txt
+1,2023,paper,Convolutional Neural Operators,Bogdan Raonic; Roberto Molinaro; Tobias Rohner; Siddhartha Mishra; Emmanuel de Bézenac,,,physics4ml2023.txt
+1,2023,paper,Neural Networks Learn Representation Theory: Reverse Engineering how Networks Perform Group Operations,Bilal Chughtai; Lawrence Chan; Neel Nanda,,,physics4ml2023.txt
+1,2023,paper,Semi-Equivariant Conditional Normalizing Flows,Eyal Rozenberg; Daniel Freedman,,,physics4ml2023.txt
+1,2023,paper,Invariant preservation in machine learned PDE solvers via error correction,Nick McGreivy; Ammar Hakim,,,physics4ml2023.txt
+1,2023,paper,Denoising Diffusion Probabilistic Models to Predict the Number Density of Molecular Clouds in Astronomy,Duo Xu; Jonathan Tan; Chia-Jung Hsu; Ye Zhu,,,physics4ml2023.txt
+1,2023,paper,PDExplain: Contextual Modeling of PDEs in the Wild,Ori Linial; Orly Avner; Dotan Di Castro,,,physics4ml2023.txt
+1,2023,paper,Learning Physical Models that Can Respect Conservation Laws,Derek Hansen; Danielle Maddix; Shima Alizadeh; Gaurav Gupta; Michael W Mahoney,,,physics4ml2023.txt
+1,2023,paper,Physics-constrained neural differential equations for learning multi-ionic transport,Danyal Rehman; John Lienhard,,,physics4ml2023.txt
+1,2023,paper,Non-equispaced Fourier Neural Solvers for PDEs,Haitao Lin; Lirong Wu; Yongjie Xu; Yufei Huang; Siyuan Li; Guojiang Zhao; Stan Z Li,,,physics4ml2023.txt
+1,2023,paper,Learning Deformation Trajectories of Boltzmann Densities,Bálint Máté; François Fleuret,,,physics4ml2023.txt
+1,2023,paper,PHYSICS-INSPIRED INTERPRETABILITY OF MACHINE LEARNING MODELS,Maximilian Niroomand; David Wales,,,physics4ml2023.txt
+1,2023,session,Talks and panels,,,,physics4ml2023.txt
+1,2023,talk,Physics-inspired learning on graphs,Michael Bronstein,Talks and panels,,physics4ml2023.txt
+1,2023,talk,Learned Models for Physical Simulation and Design,Kimberly Stachenfeld,Talks and panels,,physics4ml2023.txt
+1,2023,talk,Physics Inspired Machine Learning,Siddhartha Mishra,Talks and panels,,physics4ml2023.txt
+1,2023,talk,Bridging Biophysics and AI to Optimize Biology,Ava Soleimany,Talks and panels,,physics4ml2023.txt
+1,2023,talk,Latent SDEs for Modelling Quasar Variability and Inferring Black Hole Properties,Joshua Fagin,Talks and panels,,physics4ml2023.txt
+1,2023,talk,Scaling laws for deep neural networks: driving theory and understanding through experimental insights,Yasaman Bahri,Talks and panels,,physics4ml2023.txt
+1,2023,session,Organizers,,,,physics4ml2023.txt
+1,2023,talk,Organizing committee,T. Konstantin Rusch (organizer); Aditi Krishnapriyan (organizer); Emmanuel de Bézenac (organizer); Ben Chamberlain (organizer); Elise van der Pol (organizer); Patrick Kidger (organizer),Organizers,,physics4ml2023.txt

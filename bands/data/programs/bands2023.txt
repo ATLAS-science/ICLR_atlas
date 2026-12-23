@@ -1,0 +1,19 @@
+# BANDS 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12825 (read 2026-12-23)
+How to Backdoor Diffusion Models? | Sheng-Yen Chou {Sheng-Yen Chou Dblpddgxdbcf}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}; Tsung-Yi Ho {Tsung-Yi Ho Dblpgdxebib}
+Removing Backdoor Behaviors with Unlabeled Data | Lu Pang {Lu Pang Dblpddexcafd}; Tao Sun {Tao Sun Dblphexdfjayj}; Haibin Ling {Haibin Ling Dblpjdxdeii}; Chao Chen {Chao Chen Dblpggxdabjybc}
+BITE: Textual Backdoor Attacks with Iterative Trigger Injection | Jun Yan {Jun Yan Dblpijxfjabybc}; Vansh Gupta {Vansh Gupta Dblpcjhxjahc}; Xiang Ren {Xiang Ren Dblpdgxdgayb}
+Learning the Wrong Lessons: Inserting Trojans During Knowledge Distillation | Leonard Tang {Leonard Tang Dblpdagxhjea}; Tom Shlomi {Tom Shlomi Dblpdecxcjeg}; Alexander Cai {Alexander Cai Dblpdcfxijbh}
+Learning to Backdoor Federated Learning | Henger Li {Henger Li Dblpcebxjdie}; Chen Wu {Chen Wu Dblphixdcbd}; Sencun Zhu {Sencun ZHU Dblpeaxccdb}; Zizhan Zheng {Zizhan Zheng Dblpcdxcig}
+Secure Federated Learning against Model Poisoning Attacks via Client Filtering | Duygu Nur Yaldiz {Duygu Nur Yaldiz Dblpdeexdjcj}; Tuo Zhang {Tuo Zhang Dblphixdehj}; Salman Avestimehr {Salman Avestimehr Dblpgdxbjeg}
+Unlearning Backdoor Attacks in Federated Learning | Chen Wu {Chen Wu Dblphixdcbd}; Sencun ZHU {Sencun ZHU Dblpeaxccdb}; Prasenjit Mitra {Prasenjit Mitra Dblpbjxddai}
+Rethinking the Necessity of Labels in Backdoor Removal | Zidi Xiong {Zidi Xiong Dblpdbexgiai}; Dongxian Wu {Dongxian Wu Dblpcfjxbhff}; Yifei Wang {Yifei Wang Dblpaaxfffyb}; Yisen Wang {Yisen Wang Dblpbhcxbdegyb}
+Backdoor Attacks Against Transformers with Attention Enhancement | Weimin Lyu {Weimin Lyu Dblpcebxgajh}; Songzhu Zheng {Songzhu Zheng Dblpccgxejcf}; Haibin Ling {Haibin Ling Dblpjdxdeii}; Chao Chen {Chao Chen Dblpggxdabjybc}
+BackdoorBox: A Python Toolbox for Backdoor Learning | Yiming Li {Yiming Li Dblplxyimingliye}; Mengxi Ya {Mengxi Ya Dblpdcgxifij}; Yang Bai {Yang Bai Dblpdjxgicfybb}; Yong Jiang {Yong Jiang Dblphexbffcyb}; Shu-Tao Xia {Shu-Tao Xia Dblpdexdbhd}
+On the Existence of a Trojaned Twin Model | Songzhu Zheng {Songzhu Zheng Dblpccgxejcf}; Yikai Zhang {Yikai Zhang Dblpcbfxdjgcyd}; Lu Pang {Lu Pang Dblpddexcafd}; Weimin Lyu {Weimin Lyu Dblpcebxgajh}; Mayank Goswami {Mayank Goswami Dblpjaxjggb}; Anderson Schneider {Anderson Schneider Dblpddbxbggc}; Yuriy Nevmyvaka {Yuriy Nevmyvaka Dblpjcxbifj}; Haibin Ling {Haibin Ling Dblpjdxdeii}; Chao Chen {Chao Chen Dblpggxdabjybc}
+DABS: Data-Agnostic Backdoor attack at the Server in Federated Learning | Wenqiang Sun {Wenqiang Sun Dblpcabxefha}; Sen Li {Sen Li Dblphgxfjgf}; Yuchang Sun {Yuchang Sun Dblpceixecjayb}; Jun Zhang {Jun Zhang Dblpzxjunzhange}
+Exploring Vulnerabilities of Semi-Supervised Learning to Simple Backdoor Attacks | Marissa Connor {Marissa Connor Dblpcffxhida}; Vincent Emanuele {Vincent Emanuele Dblpddfxbfjj}
+Augmentation Backdoors | Joseph Rance {Joseph Rance Dblpddaxdcii}; Yiren Zhao {Yiren Zhao Dblpcaaxchfe}; I Shumailov {I Shumailov Dblpcbdxifih}; Robert Mullins {Robert Mullins Dblpdbxhij}
+Salient Conditional Diffusion for Backdoors | Brandon May {Brandon May Dblpdiexjeja}; Joseph Tatro; Piyush Kumar {Piyush Kumar Dblpggxbefh}; Nathan Shnidman {Nathan Shnidman Dblpjjxhaaf}
+@session Organizers |
+@talk Organizing committee | Guanhong Tao {Guanhong Tao Dblpiixbadhayb} [organizer]; Kaiyuan Zhang {Kaiyuan Zhang Dblpbehxggeeyc} [organizer]; Shawn Shan {Shawn Shan Dblpcbhxjdai} [organizer]; Emily Wenger {Emily Wenger Dblpcfjxbfbi} [organizer]; Rui Zhu [organizer]; Eugene Bagdasaryan {Eugene Bagdasaryan Dblpcbdxjbfa} [organizer]; Naren Sarayu Manoj {Naren Sarayu Manoj Dblpcdgxfgji} [organizer]; Taylor Kulp-McDowall {Taylor Kulp-McDowall Dblpedaxciga} [organizer]; Yousra Aafer {Yousra Aafer Dblpbdixgdfg} [organizer]; Shiqing Ma {Shiqing Ma Dblpbhcxihef} [organizer]; Xiangyu Zhang [organizer]

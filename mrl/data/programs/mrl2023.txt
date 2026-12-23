@@ -1,0 +1,27 @@
+# MRL 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12836 (read 2026-12-23)
+Analyzing Multimodal Objectives Through the Lens of Generative Diffusion Guidance | Chaerin Kong {Chaerin Kong Dblpdahxchge}; Nojun Kwak {Nojun Kwak Dblpejxciag}
+Hyperbolic Image-Text Representations | Karan Desai {Karan Desai Dblpcdcxdbba}; Maximilian Nickel {Maximilian Nickel Dblpidxbagcc}; Tanmay Rajpurohit {Tanmay Rajpurohit Dblpbbjxjhbe}; Justin Johnson {Justin Johnson Dblpaexddjgyb}; Shanmukha Ramakrishna Vedantam {Shanmukha Ramakrishna Vedantam Dblpbfexghei}
+Interpreting Multimodal Video Transformers Using Brain Recordings | Tianai Dong {Tianai Dong Dblpddaxgahe}; Mariya Toneva {Mariya Toneva Dblpbgaxeghh}
+A Picture is Worth a Thousand Words: Language Models Plan from Pixels | Anthony Z Liu {Anthony Z Liu Dblpcgexcgfc}; Lajanugen Logeswaran {Lajanugen Logeswaran Dblpbfhxdgad}; Sungryull Sohn {Sungryull Sohn Dblpbhcxjiie}; Honglak Lee {Honglak Lee Dblpfixcfgc}
+Dynamic Pretraining of Vision-Language Models | AJ Piergiovanni; Weicheng Kuo {Weicheng Kuo Dblpbgdxccad}; Wei Li; Anelia Angelova {Anelia Angelova Dblpegxdagf}
+CHiLS: Zero-shot Image Classification with Hierarchical Label Sets | Zachary Novack {Zachary Novack Dblpddexhggc}; Saurabh Garg {Saurabh Garg Dblpiaxcai}; Julian McAuley {Julian McAuley Dblpcjxdeid}; Zachary Lipton {Zachary Lipton Dblpbecxcidj}
+Towards understanding the modality gap in CLIP | Peiyang Shi {Peiyang Shi Dblpchjxdjaa}; Michael Welle {Michael Welle Dblpbjxbdee}; Mårten Björkman {Mårten Björkman Dblpffxghib}; Danica Kragic {Danica Kragic Dblpicxbcbb}
+Using Multimodal DNNs to Localize Vision-Language Integration in the Brain | Vighnesh Subramaniam {Vighnesh Subramaniam Dblpdebxdhfe}; Colin Conwell {Colin Conwell Dblpdajxgbch}; Christopher Wang {Christopher Wang Dblpbcjxcgee}; Gabriel Kreiman {Gabriel Kreiman Dblpbcxbdgh}; Boris Katz {Boris Katz Dblpkxboriskatz}; Ignacio Cases {Ignacio Cases Dblpbcgxgcgd}; Andrei Barbu {Andrei Barbu Dblpfixidgf}
+The Role of Pre-training Data in Transfer Learning | Rahim Entezari {Rahim Entezari Dblpbjdxhadh}; Mitchell Wortsman {Mitchell Wortsman Dblpcdcxcchd}; Olga Saukh {Olga Saukh Dblpdhxchcf}; Moein Shariatnia {Moein Shariatnia Dblpdcgxbhcc}; Hanie Sedghi {Hanie Sedghi Dblpggxiddc}; Ludwig Schmidt {Ludwig Schmidt Dblpbebxchca}
+Multimodal Subtask Graph Generation from Instructional Videos | Yunseok Jang {Yunseok Jang Dblpbcxcbagyb}; Sungryull Sohn {Sungryull Sohn Dblpbhcxjiie}; Tiange Luo {Tiange Luo Dblpcchxcdig}; Lajanugen Logeswaran {Lajanugen Logeswaran Dblpbfhxdgad}; Moontae Lee {Moontae Lee Dblpbdcxbhgb}; Honglak Lee {Honglak Lee Dblpfixcfgc}
+Exploiting Category Names for Few-Shot Classification with Vision-Language Models | Taihong Xiao {Taihong Xiao Dblpcaaxiajj}; Zirui Wang {Zirui Wang Dblpbeaxiffh}; Liangliang Cao {Liangliang Cao Dblpjfxgjbf}; Jiahui Yu {Jiahui Yu Dblpbifxbagayc}; Shengyang Dai {Shengyang Dai Dblpbcxfidd}; Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb}
+Classifier-free guidance makes image captioning models more descriptive | Simon Kornblith {Simon Kornblith Dblpccaxeafj}; Lala Li {Lala Li Dblpejxhfgd}; Zirui Wang; Thao Nguyen {Thao Nguyen Dblphhxcjcc}
+Impossibility of Collective Intelligence | Krikamol Muandet {Krikamol Muandet Dblpdexbcea}
+Instruction-Finetuned Foundation Models for Multimodal Web Navigation | Hiroki Furuta {Hiroki Furuta Dblpcghxcagf}; Ofir Nachum {Ofir Nachum Dblpbjaxhcfj}; Kuang-Huei Lee {Kuang-Huei Lee Dblpggxbbegg}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}; Shixiang Gu {Shixiang Gu Dblpbcbxaffa}; Izzeddin Gur {Izzeddin Gur Dblpbiixjach}
+SemDeDup: Data-efficient learning at web-scale through semantic deduplication | Amro Kamal; Kushal Tirumala {Kushal Tirumala Dblpchgxajdh}; Daniel Simig {Daniel Simig Dblpdajxggae}; Surya Ganguli {Surya Ganguli Dblpfgxbaefd}; Ari Morcos {Ari Morcos Dblpcbhxdhca}
+The Perks and Pitfalls of MRL | Arsha Nagrani {Arsha Nagrani Dblpcacxbjcc}; Luca Moschella {Luca Moschella Dblpcafxdgdj}; Paul Pu Liang {Paul Pu Liang Dblpcahxjhej}; Siddharth N {Siddharth N Dblpdcgxhcfh}; Valentino Maiorca {Valentino Maiorca Dblpdafxjhij}
+Text-to-Image Diffusion Models are Zero-Shot Classifiers | Kevin Clark {Kevin Clark Dblphixgggb}; Priyank Jaini {Priyank Jaini Dblpbiexefhj}
+@session Talks and panels |
+@talk Foundations of Multimodal Machine Learning: Principles, Challenges, and Open Questions | Paul Pu Liang {Paul Pu Liang Dblpcahxjhej}
+@talk Compositionality and Abstraction in Multimodal Learning | Zeynep Akata {Zeynep Akata Dblpbbhxeidi}
+@talk Learning Visual Features Enriched by Audio or Language | Kristen Grauman {Kristen Grauman Dblpfhxeffd}
+@talk Injecting large models with new modalities for Video Understanding | Arsha Nagrani {Arsha Nagrani Dblpcacxbjcc}
+@talk Towards Structured Multimodal Representations | Siddharth N {Siddharth N Dblpdcgxhcfh}
+@session Organizers |
+@talk Organizing committee | Adrián Javaloy {Adrián Javaloy Dblpcfjxcabb} [organizer]; Miguel Vasco {Miguel Vasco Dblpcdhxjhdh} [organizer]; Imant Daunhawer {Imant Daunhawer Dblpcfjxafeb} [organizer]; Petra Poklukar {Petra Poklukar Dblpcfaxfgec} [organizer]; Yuge Shi {Yuge Shi Dblpcchxegie} [organizer]; Danica Kragic {Danica Kragic Dblpicxbcbb} [organizer]; Isabel Valera {Isabel Valera Dblpbcgxbhgi} [organizer]

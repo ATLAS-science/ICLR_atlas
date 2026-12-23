@@ -1,0 +1,39 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:dan-alistarh-dblpdgxdcfb,Dan Alistarh,,2,0,0,0,0,1,0,2023,2023,2023,5,2,high,one spelling of the name
+name:zhangyang-wang-dblpbbjxeacg,Zhangyang Wang,,2,0,0,0,0,1,0,2023,2023,2023,8,0,high,one spelling of the name
+name:mykola-pechenizkiy-dblpdhxegej,Mykola Pechenizkiy,,2,0,0,0,0,0,0,2023,2023,2023,14,0,high,one spelling of the name
+name:shiwei-liu-dblpcdexigjhyd,Shiwei Liu,,2,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:decebal-constantin-mocanu-dblpbddxhhge,Decebal Constantin Mocanu,Decebal Mocanu,1,0,0,0,0,1,0,2023,2023,2023,6,0,high,one spelling of the name
+name:elena-mocanu-dblpaixbbcb,Elena Mocanu,,1,0,0,0,0,1,0,2023,2023,2023,6,0,high,one spelling of the name
+name:ghada-sokar-dblpceexhidd,Ghada Sokar,,1,0,0,0,0,1,0,2023,2023,2023,6,0,high,one spelling of the name
+name:adam-sanders-dblpcafxeeib,Adam Sanders,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:bram-grooten-dblpdbhxbcbf,Bram Grooten,,1,0,0,0,0,0,0,2023,2023,2023,6,0,high,one spelling of the name
+name:deniz-beker-dblpcghxjfgh,Deniz Beker,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:dominic-masters-dblpcbixgeed,Dominic Masters,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:douglas-orr-dblpddxifdf,Douglas Orr,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:eldar-kurtic-dblpcjhxdhbd,Eldar Kurtic,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:elias-frantar-dblpcfjxccba,Elias Frantar,,1,0,0,0,0,0,0,2023,2023,2023,1,2,high,one spelling of the name
+name:eugenia-iofinova-dblpcjfxjfdj,Eugenia Iofinova,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:gen-li-dblpcixfdiybc,Gen Li,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:godfrey-da-costa-dblpcghxcdai,Godfrey Da Costa,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:li-shen-dblpjbxdgiayi,Li Shen,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:lu-yin-dblpihxcfciyg,Lu Yin,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:mahdi-nikdan-dblpcjixcjcj,Mahdi Nikdan,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:matthew-e-taylor-dblpegxecih,Matthew E. Taylor,,1,0,0,0,0,0,0,2023,2023,2023,6,0,high,one spelling of the name
+name:meng-fang-dblpghxegdyd,Meng Fang,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:shibhansh-dohare-dblpcacxbhda,Shibhansh Dohare,,1,0,0,0,0,0,0,2023,2023,2023,6,0,high,one spelling of the name
+name:tianjin-huang-dblpbijxdjhc,Tianjin Huang,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:tom-murray-dblpdbfxaibh,Tom Murray,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:tommaso-pegolotti-dblpddexdhdi,Tommaso Pegolotti,,1,0,0,0,0,0,0,2023,2023,2023,4,2,high,one spelling of the name
+name:valeriu-ohan-dblpcaixibeh,Valeriu Ohan,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:xiaolong-ma-dblpehxfhbe,Xiaolong Ma,,1,0,0,0,0,0,0,2023,2023,2023,8,0,high,one spelling of the name
+name:zhiyi-li-dblphdxcjbh,Zhiyi Li,,1,0,0,0,0,0,0,2023,2023,2023,7,1,high,one spelling of the name
+name:aakanksha-chowdhery-dblpebxhfdc,Aakanksha Chowdhery,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:aleksandra-nowak-dblpdexbabagyb,Aleksandra Nowak,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:baharan-mirzasoleiman-dblpfcxbaahf,Baharan Mirzasoleiman,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:ce-zhang,Ce Zhang,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:jeff-dean-dblpdxjeffreydean,Jeff Dean,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:pavlo-molchanov-dblpbgfxibgj,Pavlo Molchanov,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:trevor-gale-dblpbjaxhbee,Trevor Gale,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:utku-evci-dblpbhjxibeg,Utku Evci,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:zahra-atashgahi-dblpcgixfhdd,Zahra Atashgahi,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"

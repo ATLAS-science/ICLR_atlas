@@ -1,0 +1,103 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,A Flexible Large Language Models Guardrail Development Methodology Applied to Off-Topic Prompt Detection,Gabriel Chua; Chan Yee; Shaun Khoo,,,buildtrust2025.txt
+1,2025,paper,On the Role of Prompt Multiplicity in LLM Hallucination Evaluation,Prakhar Ganesh; Reza Shokri; Golnoosh Farnadi,,,buildtrust2025.txt
+1,2025,paper,UNLEARNING GEO-CULTURAL STEREOTYPES IN MULTILINGUAL LLMS,Alireza Dehghanpour Farashah; Aditi Khandelwal; Negar Rostamzadeh; Golnoosh Farnadi,,,buildtrust2025.txt
+1,2025,paper,Measuring In-Context Computation Complexity via Hidden State Prediction,Vincent Herrmann; Róbert Csordás; Jürgen Schmidhuber,,,buildtrust2025.txt
+1,2025,paper,Prune 'n Predict: Optimizing LLM Decision-making with Conformal Prediction,Harit Vishwakarma; Thomas Cook; Alan Mishler; Niccolo Dalmasso; Natraj Raman; Sumitra Ganesh,,,buildtrust2025.txt
+1,2025,paper,Why Do Multiagent Systems Fail?,Melissa Pan; Mert Cemri; Lakshya A Agrawal; Shuyi Yang; Bhavya Chopra; Rishabh Tiwari; Kurt Keutzer; Aditya Parameswaran; Kannan Ramchandran; Dan Klein; Joseph E Gonzalez; Matei Zaharia; Ion Stoica,,,buildtrust2025.txt
+1,2025,paper,Enhancing CBMs Through Binary Distillation with Applications to Test-Time Intervention,Matthew Shen; Aliyah Hsu; Abhineet Agarwal; Bin Yu,,,buildtrust2025.txt
+1,2025,paper,Disentangling Linguistic Features with Dimension-Wise Analysis of Vector Embeddings,Saniya Karwa; Navpreet Singh,,,buildtrust2025.txt
+1,2025,paper,Fast Proxies for LLM Robustness Evaluation,Tim Beyer; Jan Schuchardt; Leo Schwinn; Stephan Günnemann,,,buildtrust2025.txt
+1,2025,paper,On-Premises LLM Deployment Demands a Middle Path: Preserving Privacy Without Sacrificing Model Confidentiality,Hanbo Huang; Yihan Li; Bowen Jiang; Lin Liu; Bo Jiang; Ruoyu Sun; Zhuotao Liu; Shiyu Liang,,,buildtrust2025.txt
+1,2025,paper,Token-Level Adversarial Prompt Detection Based on Perplexity Measures and Contextual Information,Zhengmian Hu; Gang Wu; Saayan Mitra; Ruiyi Zhang; Tong Sun; Heng Huang; Viswanathan Swaminathan,,,buildtrust2025.txt
+1,2025,paper,Interpretable Steering of Large Language Models with Feature Guided Activation Additions,Samuel Soo; Wesley Teng; Balaganesh Chandrasekaran; Guoxian TAN; Ming YAN,,,buildtrust2025.txt
+1,2025,paper,HaluEval-Wild: Evaluating Hallucinations of Language Models in the Wild,Zhiying Zhu; Yiming Yang; Zhiqing Sun,,,buildtrust2025.txt
+1,2025,paper,Analyzing Memorization in Large Language Models through the Lens of Model Attribution,Tarun Menta; Susmit Agrawal; Chirag Agarwal,,,buildtrust2025.txt
+1,2025,paper,Towards Effective Discrimination Testing for Generative AI,Thomas Zollo; Nikita Rajaneesh; Richard Zemel; Talia Gillis; Emily Black,,,buildtrust2025.txt
+1,2025,paper,Automated Capability Discovery via Model Self-Exploration,Cong Lu; Shengran Hu; Jeff Clune,,,buildtrust2025.txt
+1,2025,paper,TEMPEST: Multi-Turn Jailbreaking of Large Language Models with Tree Search,Andy Zhou; Ron Arel,,,buildtrust2025.txt
+1,2025,paper,Dynaseal: A Backend-Controlled LLM API Key Distribution Scheme with Constrained Invocation Parameters,Jiahao Zhao; Fan Wu; Jiayi Nan; Lai Wei; Yang YiChen,,,buildtrust2025.txt
+1,2025,paper,A False Sense of Privacy: Evaluating Textual Data Sanitization Beyond Surface-level Privacy Leakage,Rui Xin; Niloofar Mireshghallah; Shuyue Stella Li; Michael Duan; Hyunwoo Kim; Yejin Choi; Yulia Tsvetkov; Sewoong Oh; Pang Wei Koh,,,buildtrust2025.txt
+1,2025,paper,Temporally Sparse Attack for Fooling Large Language Models in Time Series Forecasting,Fuqiang Liu; Sicong Jiang,,,buildtrust2025.txt
+1,2025,paper,Finding Sparse Autoencoder Representations Of Errors In CoT Prompting,Justin Theodorus; V Swaytha; Shivani Gautam; Adam Ward; Mahir Shah; Cole Blondin; Kevin Zhu,,,buildtrust2025.txt
+1,2025,paper,AI Companions Are Not The Solution To Loneliness: Design Choices And Their Drawbacks,Jonas Raedler; Siddharth Swaroop; Weiwei Pan,,,buildtrust2025.txt
+1,2025,paper,Hidden No More: Attack and Defending Private Third-Party LLM Inference,Arka Pal; Rahul Thomas; Louai Zahran; Erica Choi; Akilesh Potti; Micah Goldblum,,,buildtrust2025.txt
+1,2025,paper,Conformal Structured Prediction,Botong Zhang; Shuo Li; Osbert Bastani,,,buildtrust2025.txt
+1,2025,paper,An Empirical Study on Prompt Compression for Large Language Models,Zheng Zhang; Jinyi Li; Yihuai Lan; Xiang Wang; Hao Wang,,,buildtrust2025.txt
+1,2025,paper,Evaluating and Mitigating the Safety Awareness-Execution Gaps of LM Agents,Yuzhi Tang; Tianxiao Li; Elizabeth Li; Chris Maddison; Honghua Dong; Yangjun Ruan,,,buildtrust2025.txt
+1,2025,paper,SPEX: Scaling Feature Interaction Explanations for LLMs,Justin Kang; Landon Butler; Abhineet Agarwal; Yigit Efe Erginbas; Ramtin Pedarsani; Bin Yu; Kannan Ramchandran,,,buildtrust2025.txt
+1,2025,paper,ExpProof : Operationalizing Explanations for Confidential Models with ZKPs,Chhavi Yadav; Evan Laufer; Dan Boneh; Kamalika Chaudhuri,,,buildtrust2025.txt
+1,2025,paper,"Learning Automata from Demonstrations, Examples, and Natural Language",Karim Elmaaroufi; Marcell Vazquez-Chanlatte; Stefan Witwicki; Matei Zaharia; Sanjit Seshia,,,buildtrust2025.txt
+1,2025,paper,A Missing Testbed for LLM Pre-Training Membership Inference Attacks,Mingjian Jiang; Ken Liu; Sanmi Koyejo,,,buildtrust2025.txt
+1,2025,paper,MALIBU Benchmark: Multi-Agent LLM Implicit Bias Uncovered,Ishwara Vasista; Imran Mirza; Cole Huang; Rohan Patil; Aslihan Akalin; Kevin Zhu; Sean OBrien,,,buildtrust2025.txt
+1,2025,paper,"Maybe I Should Not Answer That, but... Do LLMs Understand The Safety of Their Inputs?",Maciej Chrabaszcz; Filip Szatkowski; Bartosz Wójcik; Jan Dubiński; Tomasz Trzcinski,,,buildtrust2025.txt
+1,2025,paper,"Building Bridges, Not Walls: Advancing Interpretability by Unifying Feature, Data, and Model Component Attribution",Shichang Zhang; Tessa Han; Usha Bhalla; Hima Lakkaraju,,,buildtrust2025.txt
+1,2025,paper,VideoJail: Exploiting Video-Modality Vulnerabilities for Jailbreak Attacks on Multimodal Large Language Models,Wenbo Hu; Shishen Gu; Youze Wang; Richang Hong,,,buildtrust2025.txt
+1,2025,paper,BaxBench: Can LLMs Generate Correct and Secure Backends?,Mark Vero; Niels Mündler; Victor Chibotaru; Veselin Raychev; Maximilian Baader; Nikola Jovanović; Jingxuan He; Martin Vechev,,,buildtrust2025.txt
+1,2025,paper,SafeMERGE: Preserving Safety Alignment in Fine-Tuned Large Language Models via Selective Layer-Wise Model Merging,Aladin Djuhera; Swanand Kadhe; Farhan Ahmed; Syed Zawad; Holger Boche,,,buildtrust2025.txt
+1,2025,paper,LLM Neurosurgeon: Targeted Knowledge Removal in LLMs using Sparse Autoencoders,Dylan Zhou; Kunal Patil; Yifan Sun; Karthik lakshmanan; Senthooran Rajamanoharan; Arthur Conmy,,,buildtrust2025.txt
+1,2025,paper,Enhancing LLM Robustness to Perturbed Instructions: An Empirical Study,Aryan Agrawal; Lisa Alazraki; Shahin Honarvar; Thomas Mensink; Marek Rei,,,buildtrust2025.txt
+1,2025,paper,A Generative Approach to LLM Harmfulness Detection with Red Flag Tokens,Sophie Xhonneux; David Dobre; Mehrnaz Mofakhami; Leo Schwinn; Gauthier Gidel,,,buildtrust2025.txt
+1,2025,paper,MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models,Shengkang Wang; Hongzhan Lin; Ziyang Luo; Zhen Ye; Guang Chen; Jing Ma,,,buildtrust2025.txt
+1,2025,paper,Antipodal Pairing and Mechanistic Signals in Dense SAE Latents,Alessandro Stolfo; Ben Wu; Mrinmaya Sachan,,,buildtrust2025.txt
+1,2025,paper,FiDeLiS: Faithful Reasoning in Large Language Models for Knowledge Graph Question Answering,Yuan Sui; Yufei He; Nian Liu; Xiaoxin He; Kun Wang; Bryan Hooi,,,buildtrust2025.txt
+1,2025,paper,Towards Understanding Fine-Tuning Mechanisms of LLMs via Circuit Analysis,Xu Wang; Yan Hu; Wenyu Du; Reynold Cheng; Wang Benyou; Difan Zou,,,buildtrust2025.txt
+1,2025,paper,Mind the Gap: A Practical Attack on GGUF Quantization,Kazuki Egashira; Robin Staab; Mark Vero; Jingxuan He; Martin Vechev,,,buildtrust2025.txt
+1,2025,paper,Model Evaluations Need Rigorous and Transparent Human Baselines,Kevin Wei; Patricia Paskov; Sunishchal Dev; Michael Byun; Anka Reuel; Xavier Roberts-Gaal; Rachel Calcott; Evie Coxon; Chinmay Deshpande,,,buildtrust2025.txt
+1,2025,paper,The Jailbreak Tax: How Useful are Your Jailbreak Outputs?,Kristina Nikolić; Luze Sun; Jie Zhang; Florian Tramer,,,buildtrust2025.txt
+1,2025,paper,Towards Understanding Distilled Reasoning Models: A Representational Approach,David Baek; Max Tegmark,,,buildtrust2025.txt
+1,2025,paper,AntifakePrompt: Prompt-Tuned Vision-Language Models are Fake Image Detectors,You Ming Chang; Chen Yeh; Wei-Chen Chiu; Ning Yu,,,buildtrust2025.txt
+1,2025,paper,Reliable and Efficient Amortized Model-based Evaluation,Sang Truong; Yuheng Tu; Percy Liang; Bo Li; Sanmi Koyejo,,,buildtrust2025.txt
+1,2025,paper,Integrated Gradients Provides Faithful Language Model Attributions for In-Context Learning,Theo Datta; Erik Wang; Kayla Huang; Finale Doshi-Velez,,,buildtrust2025.txt
+1,2025,paper,Red Teaming for Trust: Evaluating Multicultural and Multilingual AI Systems in Asia-Pacific,Akash Kundu; Adrianna Tan; Theodora Skeadas; Rumman Chowdhury; Sarah Amos,,,buildtrust2025.txt
+1,2025,paper,Top of the CLASS: Benchmarking LLM Agents on Real-World Enterprise Tasks,Michael Wornow; Vaishnav Garodia; Vasilis Vassalos; Utkarsh Contractor,,,buildtrust2025.txt
+1,2025,paper,"Self-Ablating Transformers: More Interpretability, Less Sparsity",Jeremias Ferrao; Luhan Mikaelson; Keenan Pepper; Natalia Perez-Campanero,,,buildtrust2025.txt
+1,2025,paper,PATTERNS AND MECHANISMS OF CONTRASTIVE ACTIVATION ENGINEERING,Yixiong Hao; Ayush Panda; Stepan Shabalin; Sheikh Abdur Raheem Ali,,,buildtrust2025.txt
+1,2025,paper,StochasTok: Improving Fine-Grained Subword Understanding in LLMs,Anya Sims; Cong Lu; Klara Kaleb; Jakob Foerster; Yee Whye Teh,,,buildtrust2025.txt
+1,2025,paper,LLMS LOST IN TRANSLATION: M-ALERT UNCOVERS CROSS-LINGUISTIC SAFETY GAPS,Felix Friedrich; Simone Tedeschi; Patrick Schramowski; Manuel Brack; Roberto Navigli; Huu Nguyen; Bo Li; Kristian Kersting,,,buildtrust2025.txt
+1,2025,paper,"No, Of Course I Can! Refusal Mechanisms Can Be Exploited Using Harmless Data",Joshua Kazdan; Lisa Yu; Rylan Schaeffer; Chris Cundy; Sanmi Koyejo; Krishnamurthy Dvijotham,,,buildtrust2025.txt
+1,2025,paper,Black-Box Adversarial Attacks on LLM-Based Code Completion,Slobodan Jenko; Niels Mündler; Jingxuan He; Mark Vero; Martin Vechev,,,buildtrust2025.txt
+1,2025,paper,Has My System Prompt Been Used? Large Language Model Prompt Membership Inference,Roman Levin; Valeriia Cherepanova; Abhimanyu Hans; Avi Schwarzschild; Tom Goldstein,,,buildtrust2025.txt
+1,2025,paper,Unnatural Languages Are Not Bugs but Features for LLMs,Keyu Duan; Yiran Zhao; Zhili Feng; Jinjie Ni; Tianyu Pang; Qian Liu; Tianle Cai; Longxu Dou; Kenji Kawaguchi; Anirudh Goyal; Zico Kolter; Michael Qizhe Shieh,,,buildtrust2025.txt
+1,2025,paper,MASAN: Enhancing Attack Stealth and Efficacy on Vision-Language Models via Smart Noise,Shuaiqi Wang; Sayali Deshpande; Rajesh Kudupudi; Alireza Mehrtash; Danial Dashti,,,buildtrust2025.txt
+1,2025,paper,In-Context Meta Learning Induces Multi-Phase Circuit Emergence,Gouki Gouki; Hiroki Furuta; Shohei Taniguchi; Yusuke Iwasawa; Yutaka Matsuo,,,buildtrust2025.txt
+1,2025,paper,Monitoring LLM Agents for Sequentially Contextual Harm,Chen Yueh-Han; Nitish Joshi; Yulin Chen; He He; Rico Angell,,,buildtrust2025.txt
+1,2025,paper,"Mechanistic Anomaly Detection for ""Quirky'' Language Models",David Johnston; Arkajyoti Chakraborty; Nora Belrose,,,buildtrust2025.txt
+1,2025,paper,The Steganographic Potentials of Language Models,Artem Karpov; Tinuade Adeleke; Seong Hah Cho; Natalia Perez-Campanero,,,buildtrust2025.txt
+1,2025,paper,How Does Entropy Influence Modern Text-to-SQL Systems?,Varun Kausika; Chris Lazar; Satya Mishra; Saurabh Jha; Priyanka Pathak,,,buildtrust2025.txt
+1,2025,paper,Understanding (Un)Reliability of Steering Vectors in Language Models,Joschka Braun; Carsten Eickhoff; David Krueger; Seyed Ali Bahrainian; Dmitrii Krasheninnikov,,,buildtrust2025.txt
+1,2025,paper,Working Memory Attack on LLMs,Bibek Upadhayay; Vahid Behzadan; Amin Karbasi,,,buildtrust2025.txt
+1,2025,paper,Do Multilingual LLMs Think In English?,Lisa Schut; Yarin Gal; Sebastian Farquhar,,,buildtrust2025.txt
+1,2025,paper,GASP: Efficient Black-Box Generation of Adversarial Suffixes for Jailbreaking LLMs,Advik Raj Basani; Xiao Zhang,,,buildtrust2025.txt
+1,2025,paper,ASIDE: Architectural Separation of Instructions and Data in Language Models,Egor Zverev; Evgenii Kortukov; Alexander Panfilov; Soroush Tabesh; Sebastian Lapuschkin; Wojciech Samek; Christoph Lampert,,,buildtrust2025.txt
+1,2025,paper,Latent Adversarial Training Improves the Representation of Refusal,Alexandra Abbas; Nora Petrova; Hélios Lyons; Natalia Perez-Campanero,,,buildtrust2025.txt
+1,2025,paper,Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study Over Open-ended Question Answering,Yuan Sui; Yufei He; Zifeng Ding; Bryan Hooi,,,buildtrust2025.txt
+1,2025,paper,Evaluation of Large Language Models via Coupled Token Generation,Nina Corvelo Benz; Stratis Tsirtsis; Eleni Straitouri; Ivi Chatzi; Ander Artola Velasco; Suhas Thejaswi; Manuel Gomez Rodriguez,,,buildtrust2025.txt
+1,2025,paper,The Differences Between Direct Alignment Algorithms are a Blur,Alexey Gorbatovski; Boris Shaposhnikov; Viacheslav Sinii; Alexey Malakhov; Daniil Gavrilov,,,buildtrust2025.txt
+1,2025,paper,Diagnostic Uncertainty: Teaching Language Models to Describe Open-Ended Uncertainty,Brian Sui; Jessy Lin; Michelle Li; Anca Dragan; Dan Klein; Jacob Steinhardt,,,buildtrust2025.txt
+1,2025,paper,Language Models Use Trigonometry to Do Addition,Subhash Kantamneni; Max Tegmark,,,buildtrust2025.txt
+1,2025,paper,Systematic Evaluation of LLM-as-a-Judge in LLM Alignment Tasks: Explainable Metrics and Diverse Prompt Templates,Hui Wei; Shenghua He; Tian Xia; Fei Liu; Andy Wong; Jingyang Lin; Mei Han,,,buildtrust2025.txt
+1,2025,paper,Endive: A Cross-Dialect Benchmark for Fairness and Performance in Large Language Models,Abhay Gupta; Jacob Cheung; Philip Meng; Shayan Sayyed; Austen Liao; Kevin Zhu; Sean OBrien,,,buildtrust2025.txt
+1,2025,paper,Rethinking LLM Bias Probing Using Lessons from the Social Sciences,Kirsten Morehouse; Siddharth Swaroop; Weiwei Pan,,,buildtrust2025.txt
+1,2025,paper,Privately Learning from Graphs with Applications in Fine-tuning Large Pretrained Models,Haoteng Yin; Rongzhe Wei; Eli Chien; Pan Li,,,buildtrust2025.txt
+1,2025,paper,Justified Trust in AI Fairness Assessment using Existing Metadata Entities,Alpay Sabuncuoglu; Carsten Maple,,,buildtrust2025.txt
+1,2025,paper,Boosting Adversarial Robustness of Vision-Language Pre-training Models against Multimodal Adversarial attacks,Youze Wang; Wenbo Hu; Qin Li; Richang Hong,,,buildtrust2025.txt
+1,2025,paper,AdvBDGen: A Robust Framework for Generating Adaptive and Stealthy Backdoors in LLM Alignment Attacks,Pankayaraj Pathmanathan; Udari Sehwag; Michael-Andrei Panaitescu-Liess; Furong Huang,,,buildtrust2025.txt
+1,2025,paper,MKA: Leveraging Cross-Lingual Consensus for Model Abstention,Sharad Duwal,,,buildtrust2025.txt
+1,2025,paper,Automated Red Teaming with GOAT: the Generative Offensive Agent Tester,Maya Pavlova; Erik Brinkman; Krithika Iyer; Vítor Albiero; Joanna Bitton; Hailey Nguyen; Cristian Ferrer; Ivan Evtimov; Aaron Grattafiori,,,buildtrust2025.txt
+1,2025,paper,Differentially Private Retrieval Augmented Generation with Random Projection,Dixi Yao; Tian Li,,,buildtrust2025.txt
+1,2025,paper,PRUNING AS A DEFENSE: REDUCING MEMORIZATION IN LARGE LANGUAGE MODELS,Mansi Gupta; Nikhar Waghela; Sarthak Gupta; Shourya Goel; Sanjif Shanmugavelu,,,buildtrust2025.txt
+1,2025,paper,Harmful Helper: Perform malicious tasks? Web AI agents might help,Yang Fan Chiang; Seungjae Lee; Jia-Bin Huang; Furong Huang; Yizheng Chen,,,buildtrust2025.txt
+1,2025,paper,CleanGen: Mitigating Backdoor Attacks for Generation Tasks in Large Language Models,Yuetai Li; Zhangchen Xu; Fengqing Jiang; Luyao Niu; Dinuka Sahabandu; Bhaskar Ramasubramanian; Radha Poovendran,,,buildtrust2025.txt
+1,2025,paper,Steering Fine-Tuning Generalization with Targeted Concept Ablation,Helena Casademunt; Caden Juang; Samuel Marks; Senthooran Rajamanoharan; Neel Nanda,,,buildtrust2025.txt
+1,2025,paper,Disentangling Sequence Memorization and General Capability in Large Language Models,Gaurav Ghosal; Pratyush Maini; Aditi Raghunathan,,,buildtrust2025.txt
+1,2025,paper,Automated Feature Labeling with Token-Space Gradient Descent,Julian Schulz; Seamus Fallows,,,buildtrust2025.txt
+1,2025,paper,Scalable Fingerprinting of Large Language Models,Anshul Hemant Nasery; Jonathan Hayase; Creston Brooks; Peiyao Sheng; Himanshu Tyagi; Pramod Viswanath; Sewoong Oh,,,buildtrust2025.txt
+1,2025,paper,ToolScan: A Benchmark For Characterizing Errors In Tool-Use LLMs,Shirley Kokane; Ming Zhu; Tulika Awalgaonkar; Jianguo Zhang; Akshara Prabhakar; Thai Hoang; Zuxin Liu; Rithesh Ramapura Narasimha Murthy; Liangwei Yang; Weiran Yao; Juntao Tan; Zhiwei Liu; Shelby Heinecke; Huan Wang; Juan Carlos Niebles; Caiming Xiong; Silvio Savarese,,,buildtrust2025.txt
+1,2025,paper,AegisLLM: Scaling Agentic Systems for Self-Reflective Defense in LLM Security,Zikui Cai; Shayan Shabihi; Bang An; Zora Che; Brian Bartoldson; Bhavya Kailkhura; Tom Goldstein; Furong Huang,,,buildtrust2025.txt
+1,2025,paper,UNLOCKING HIERARCHICAL CONCEPT DISCOVERY IN LANGUAGE MODELS THROUGH GEOMETRIC REGULARIZATION,Tianxiao Li; Junyu Ren,,,buildtrust2025.txt
+1,2025,session,Talks and panels,,,,buildtrust2025.txt
+1,2025,talk,THE FUNDAMENTAL LIMITS OF LLM UNLEARNING: COMPLEXITY-THEORETIC BARRIERS AND PROVABLY OPTIMAL PROTOCOLS,Aviral Srivastava,Talks and panels,,buildtrust2025.txt
+1,2025,talk,Evaluating Text Humanlikeness via Self-Similarity Exponent,Ilya Pershin,Talks and panels,,buildtrust2025.txt
+1,2025,session,Organizers,,,,buildtrust2025.txt
+1,2025,talk,Organizing committee,Micah Goldblum (organizer); Ramasuri Narayanam (organizer); Bang An (organizer); Soumyabrata Pal (organizer); Martin Pawelczyk (organizer); Hima Lakkaraju (organizer); Shiv Saini (organizer),Organizers,,buildtrust2025.txt

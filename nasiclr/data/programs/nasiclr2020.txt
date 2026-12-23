@@ -1,0 +1,25 @@
+# NAS 2020, held with ICLR 2020
+# source: https://sites.google.com/view/nas2020 (read 2026-12-23)
+Reinforcement Learning with Chromatic Networks for Compact Architecture Search | Xingyou Song {Xingyou Song Dblpcbbxhgcd}; Krzysztof Choromanski {Krzysztof Choromanski Dblphixbbebb}; Jack Parker-Holder {Jack Parker-Holder Dblpcdhxjhjd}; Yunhao Tang {Yunhao Tang Dblpcbaxcccj}; Wenbo Gao {Wenbo Gao Dblpcadxeeib}; Aldo Pacchiano {Aldo Pacchiano Dblpbcjxgddi}; Tamas Sarlos {Tamas Sarlos Dblpeixjfj}; Deepali Jain {Deepali Jain Dblpiexiaba}; Yuxiang Yang {Yuxiang Yang Dblpfjxfhhiyh}
+AOWS: adaptive and optimal network width search with latency constraints | Maxim Berman {Maxim Berman Dblpbjaxcbed}; Leonid Pishchulin {Leonid Pishchulin Dblpgbxjgag}; Ning Xu {Ning Xu Dblpaexfifg}; Matthew Blaschko {Matthew Blaschko Dblpbcxfcdd}; Gerard Medioni {Gerard Medioni Dblpacxdabg}
+Towards Modular Neural Architecture Search | Lars Boecking {Lars Boecking Dblpchixfeae}; Patrick Philipp; Cedric Kulbach {Cedric Kulbach Dblpcfcxabfe}
+schuBERT: Optimizing Elements of BERT | Ashish Khetan {Ashish Khetan Dblpbhfxbhhf}; Zohar Karnin {Zohar Karnin Dblpbgxeafb}
+Variational Depth Search in ResNets | Javier Antoran {Javier Antoran Dblpcdexiibi}; James Urquhart Allingham {James Urquhart Allingham Dblpcfixahja}; José Miguel Hernández-Lobato {José Miguel Hernández-Lobato Dblpeaxgafi}
+A Constructive Prediction of the Generalization Error Across Scales | Jonathan Rosenfeld {Jonathan Rosenfeld Dblpcejxgjad}; Amir Rosenfeld {Amir Rosenfeld Dblpjhxfcbb}; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+Transfer Neural Architecture Search | Martin Wistuba {Martin Wistuba Dblpbccxibdb}
+A Closer Look at Reinforcement Learning for Neural Network Architecture Search | James A. Preiss {James A. Preiss Dblpbhjxcfgb}; Eugen Hotaj {Eugen Hotaj Dblpcebxfadj}; Hanna Mazzawi {Hanna Mazzawi Dblpiexfeib}
+DARC: Differentiable ARchitecture Compression | Shashank Singh {Shashank Singh Dblpgdxjgajyf}; Ashish Khetan {Ashish Khetan Dblpbhfxbhhf}; Zohar Karnin {Zohar Karnin Dblpbgxeafb}
+PruneNet: Channel Pruning via Global Importance | Ashish Khetan {Ashish Khetan Dblpbhfxbhhf}; Zohar Karnin {Zohar Karnin Dblpbgxeafb}
+FG-SAS: Fine-Grained Stochastic Architecture Search | Shraman Ray Chaudhuri {Shraman Ray Chaudhuri Dblpbjaxhdha}; Yair Movshovitz-Attias {Yair Movshovitz-Attias Dblpjgxiied}; Elad Eban {Elad Eban Dblpdgxifda}; Max Moroz {Max Moroz Dblpcghxjfdf}; Hanhan Li {Hanhan Li Dblpcbhxbiic}
+DMS: Differentiable Dimension Search for Binary Neural Networks | Yuhang Li {Yuhang Li Dblphcxcfaiyb}; Ruihao Gong {Ruihao Gong Dblpcehxbbhc}; Fengwei Yu {Fengwei Yu Dblpbiixfhge}; Xin Dong {Xin Dong Dblpcfxhcfhyj}; Xianglong Liu {Xianglong Liu Dblpffxhjabyb}
+ReLU Code Space: A Basis for Rating Network Quality Besides Accuracy | Natalia Shepeleva {Natalia Shepeleva Dblpbiexgdge}; Werner Zellinger {Werner Zellinger Dblpbhfxchji}; Michal Lewandowski {Michal Lewandowski Dblpaexggai}; Bernhard Moser {Bernhard Moser Dblphexecfb}
+Differential Evolution for Neural Architecture Search | Noor Awad {Noor Awad Dblpbdexahja}; Neeratyoy Mallik {Neeratyoy Mallik Dblpbhixjhij}; Frank Hutter {Frank Hutter Dblpijxfdid}
+Towards an Understanding of Stochastic Differentiable Neural Architecture Search | Gabriel Meyer-Lee {Gabriel Meyer-Lee Dblpccixegei}; Nick Cheney {Nick Cheney Dblpbeixbadf}
+@session Talks and panels |
+@invited Invited talk | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}
+@invited Invited talk | Song Han {Song Han Dblpiaxiagyd}
+@invited Invited talk | Ameet Talwalkar {Ameet Talwalkar Dblpfgxffci}
+@invited AutoML at Google and Future Directions | Quoc V. Le {Quoc V. Le Dblpcjxgbgg}
+@panel Panel discussion | Quoc V. Le {Quoc V. Le Dblpcjxgbgg}; Song Han {Song Han Dblpiaxiagyd}; Ameet Talwalkar {Ameet Talwalkar Dblpfgxffci}; Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}
+@session Organizers |
+@talk Organizing committee | Frank Hutter {Frank Hutter Dblpijxfdid} [organizer]; Aaron Klein {Aaron Klein Dblpbhixdcib} [organizer]; Liam Li {Liam Li Dblpccixhibg} [organizer]; Jan Hendrik Metzen {Jan Hendrik Metzen Dblpjdxbhbc} [organizer]; Nikhil Naik [organizer]; Arber Zela {Arber Zela Dblpccdxfhhi} [organizer]

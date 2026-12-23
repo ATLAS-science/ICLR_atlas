@@ -1,0 +1,85 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,CAPM: Fast and Robust Verification on Maxpool-based CNN via Dual Network,Jia-Hau Bai; Chi-Ting Liu; Yu Wang; Fu-Chieh Chang; Pei-Yuan Wu,,,verifai2025.txt
+1,2025,paper,LeanProgress: Guiding Search for Neural Theorem Proving via Proof Progress Prediction,Suozhi Huang; Peiyang Song; Robert Joseph George; Anima Anandkumar,,,verifai2025.txt
+1,2025,paper,Reinforcement Learning with LTL and $\omega$-Regular Objectives via Optimality-Preserving Translation to Average Rewards,Xuan-Bach Le; Dominik Wagner; Leon Witzman; Alexander Rabinovich; Luke Ong,,,verifai2025.txt
+1,2025,paper,Self-Steering Language Models,Gabriel Grand; Joshua B Tenenbaum; Vikash Mansinghka; Alexander Lew; Jacob Andreas,,,verifai2025.txt
+1,2025,paper,Using GPUs And LLMs Can Be Satisfying for Nonlinear Real Arithmetic Problems,Christopher Brix; Julia Walczak; Nils Lommen; Thomas Noll,,,verifai2025.txt
+1,2025,paper,Temporal Consistency for LLM Reasoning Process Error Identification,Jiacheng Guo; Yue Wu; Jiahao Qiu; Kaixuan Huang; Xinzhe Juan; Ling Yang; Mengdi Wang,,,verifai2025.txt
+1,2025,paper,Synthesis and Verification of String Stable Control for Interconnected Systems via Neural sISS Certificate,Jingyuan Zhou; Haoze Wu; Longhao Yan; Kaidi Yang,,,verifai2025.txt
+1,2025,paper,Exact Certification of (Graph) Neural Networks Against Label Poisoning,Mahalakshmi Sabanayagam; Lukas Gosch; Stephan Günnemann; Debarghya Ghoshdastidar,,,verifai2025.txt
+1,2025,paper,Multi-Agent Verification: Scaling Test-Time Compute with Multiple Verifiers (Abridged),Shalev Lifshitz; Sheila McIlraith; Yilun Du,,,verifai2025.txt
+1,2025,paper,MathConstruct: Challenging LLM Reasoning with Constructive Proofs,Jasper Dekoninck; Mislav Balunovic; Nikola Jovanović; Ivo Petrov; Martin Vechev,,,verifai2025.txt
+1,2025,paper,LLMV-AgE: Verifying LLM-Guided Planning for Agentic Exploration in Open-World RL,Haotian Chi; Songwei Zhao; Ivor Tsang; Yew-Soon Ong; Hechang Chen; Yi Chang; Haiyan Yin,,,verifai2025.txt
+1,2025,paper,Verifying Omega-regular Properties of Neural Network-Controlled Systems via Proof Certificates,Peixin Wang; Jianhao Bai; Dapeng Zhi; Min Zhang; Luke Ong,,,verifai2025.txt
+1,2025,paper,Neural Abstract Interpretation,Shaurya Gomber; Gagandeep Singh,,,verifai2025.txt
+1,2025,paper,CRANE: Reasoning with constrained LLM generation,Debangshu Banerjee; Tarun Suresh; Shubham Dipak Ugare; Sasa Misailovic; Gagandeep Singh,,,verifai2025.txt
+1,2025,paper,"Learning Automata from Demonstrations, Examples, and Natural Language",Marcell Vazquez-Chanlatte; Karim Elmaaroufi; Stefan Witwicki; Matei Zaharia; Sanjit Seshia,,,verifai2025.txt
+1,2025,paper,Multi-Turn Code Generation Through Single-Step Rewards,Arnav Kumar Jain; Gonzalo Gonzalez-Pumariega; Wayne Chen; Alexander Rush; Wenting Zhao; Sanjiban Choudhury,,,verifai2025.txt
+1,2025,paper,"ReFoRCE: A Text-to-SQL Agent with Self-Refinement, Format Restriction, and Column Exploration",Minghang Deng; Ashwin Ramachandran; Canwen Xu; Lanxiang Hu; Zhewei Yao; Anupam Datta; Hao Zhang,,,verifai2025.txt
+1,2025,paper,LipShiFT: A Certifiably Robust Shift-based Vision Transformer,Rohan Menon; Nicola Franco; Stephan Günnemann,,,verifai2025.txt
+1,2025,paper,Randomly Sampled Language Reasoning Problems Reveal Limits of LLMs,Kavi Gupta; Kate Sanders; Armando Solar-Lezama,,,verifai2025.txt
+1,2025,paper,Training and Verifying robust Kolmogorov-Arnold Networks,Bjoern Heiderich; Max-Lion Schumacher; Marco Huber,,,verifai2025.txt
+1,2025,paper,Type-Constrained Code Generation with Language Models,Niels Mündler; Jingxuan He; Hao Wang; Koushik Sen; Dawn Song; Martin Vechev,,,verifai2025.txt
+1,2025,paper,Guided Proof Search Using Large Language Models and Lemma Extraction in Coq,Tarun Prasad; Nada Amin,,,verifai2025.txt
+1,2025,paper,Leveraging Large Language Models to Repair High-level Robot Controllers from Assumption Violations,Qian Meng; Jin Zhou; Kilian Q Weinberger; Hadas Kress-Gazit,,,verifai2025.txt
+1,2025,paper,AlphaVerus: Bootstrapping Formally Verified Code Generation through Self-Improving Translation and Treefinement,Pranjal Aggarwal; Bryan Parno; Sean Welleck,,,verifai2025.txt
+1,2025,paper,On the Query Complexity of Verifier-Assisted Language Generation,Edoardo Botta; Yuchen Li; Aashay Mehta; Jordan Ash; Cyril Zhang; Andrej Risteski,,,verifai2025.txt
+1,2025,paper,NO STRESS NO GAIN: STRESS TESTING BASED SELF-CONSISTENCY FOR OLYMPIAD PROGRAMMING,Kunal Singh; Sayandeep Bhowmick; Pradeep Moturi; Siva Gollapalli,,,verifai2025.txt
+1,2025,paper,"Tasks, Challenges, and Paths Towards AI for Software Engineering",Alex Gu; Naman Jain; Wen-Ding Li; Manish Shetty; Yijia Shao; Ziyang Li; Diyi Yang; Koushik Sen; Kevin Ellis; Armando Solar-Lezama,,,verifai2025.txt
+1,2025,paper,ABSINT-AI: Language Models for Abstract Interpretation,Michael Wang; Kexin Pei; Armando Solar-Lezama,,,verifai2025.txt
+1,2025,paper,Toward Trustworthy Neural Program Synthesis,Wen-Ding Li; Darren Key; Kevin Ellis,,,verifai2025.txt
+1,2025,paper,Lightweight Latent Verifiers for Efficient Meta-Generation Strategies,Bartosz Piotrowski; Witold Drzewakowski; Konrad Staniszewski; Piotr Miłoś,,,verifai2025.txt
+1,2025,paper,Scaling Test-Time Compute Without Verification or RL is Suboptimal,Amrith Setlur; Nived Rajaraman; Sergey Levine; Aviral Kumar,,,verifai2025.txt
+1,2025,session,Talks and panels,,,,verifai2025.txt
+1,2025,invited,Talk,Kevin Ellis,Talks and panels,,verifai2025.txt
+1,2025,talk,Orals 1: AlphaVerus: Bootstrapping Formally Verified Code Generation through Self-Improving Translation and Treefinement,Pranjal Aggarwal,Talks and panels,,verifai2025.txt
+1,2025,talk,Scaling Randomized Smoothing to state-of-the-art Vision-Language Models,Emmanouil Seferis,Talks and panels,,verifai2025.txt
+1,2025,session,Organizers,,,,verifai2025.txt
+1,2025,talk,Organizing committee,Celine Lee (organizer); Wenting Zhao (organizer); Ameesh Shah (organizer); Theo X. Olausson (organizer); Tao Yu (organizer); Sean Welleck (organizer),Organizers,,verifai2025.txt
+2,2026,paper,FormalProofBench: Can Models Write Graduate Level Math Proofs That Are Formally Verified?,Nikil Ravi; Kexing Ying; Vasilii Nesterov; Rayan Krishnan; Elif Uskuplu; Bingyu Xia; Janitha Aswedige; Langston Nashold,,,verifai2026.txt
+2,2026,paper,Scaling Evaluation-Time Compute with Reasoning Models as Process Evaluators,Seungone Kim; Ian Wu; Jinu Lee; Xiang Yue; Seongyun Lee; Minkyeong Moon; Carolin Lawrence; Kiril Gashteovski; Julia Hockenmaier; Graham Neubig; Sean Welleck,,,verifai2026.txt
+2,2026,paper,ProofRepairBench: Exploring Proof Repair in Lean,Manooshree Patel; Bartosz Piotrowski; Leopold Haller; Hugh James Leather,,,verifai2026.txt
+2,2026,paper,Do LLMs Game Formalization? Evaluating Faithfulness in Logical Reasoning,Kyuhee Kim; Auguste Poiroux; Antoine Bosselut,,,verifai2026.txt
+2,2026,paper,Benchmarking Code Verification Strategies with LLMs-as-a-judge,Arnav Kumar Jain; Justin T Chiu; Tom Sherborne; Matthias Gallé,,,verifai2026.txt
+2,2026,paper,SorryDB: Can AI Provers Complete Real-World Lean Theorems?,Austin Letson; Leopoldo Sarra; Auguste Poiroux; Oliver Dressler; Paul Lezeau; Dhyan Aranha; Frederick Pu; Aaron Hill; Miguel Corredera Hidalgo; Julian Berman; George Tsoukalas; Lenny Taelman,,,verifai2026.txt
+2,2026,paper,MM-Eval: A Multilingual Meta-Evaluation Benchmark for LLM-as-a-Judge and Reward Models,Guijin Son; Dongkeun Yoon; Juyoung Suk; Javier Aula-Blasco; Mano Aslan; Kim Vu; Shayekh Bin Islam; Jaume Prats-Cristià; Lucía Tormo-Bañuelos; Seungone Kim,,,verifai2026.txt
+2,2026,paper,A Minimal Agent for Automated Theorem Proving,Borja Requena; Austin Letson; Krystian Nowakowski; Izan Beltran Ferreiro; Leopoldo Sarra,,,verifai2026.txt
+2,2026,paper,Computational Arbitrage in AI Model Markets,Ricardo Olmedo; Bernhard Schölkopf; Moritz Hardt,,,verifai2026.txt
+2,2026,paper,Do LLMs Really Struggle at NL-FOL Translation? Revealing their Strengths via a Novel Benchmarking Strategy,Andrea Brunello; Luca Geatti; Michele Mignani; Angelo Montanari; Nicola Saccomanno,,,verifai2026.txt
+2,2026,paper,Learning from Synthetic Data Improves Multi-hop Reasoning,Anmol Kabra; Yilun Yin; Albert Gong; Kamilė Stankevičiūtė; Dongyoung Go; Johann Lee; Katie Z Luo; Carla P Gomes; Kilian Q Weinberger,,,verifai2026.txt
+2,2026,paper,ROC-n-reroll: How verifier imperfection affects test-time scaling,Florian E. Dorner; Yatong Chen; André F Cruz; Fanny Yang,,,verifai2026.txt
+2,2026,paper,Verification Limits Code LLM Training,Srishti Gureja; Marzieh Fadaee; Sara Hooker; Matthias Gallé; Jingyi He; Elena Tommasone,,,verifai2026.txt
+2,2026,paper,Learning to Rank the Initial Branching Order of SAT Solvers,Arvid Eriksson; Gabriel Poesia Reis e Silva; Roman Bresson; Karl Henrik Johansson; David Broman,,,verifai2026.txt
+2,2026,paper,Unified Operational Formalism for LLM-based Theorem-proving Systems,Avaljot Singh; Shaurya Gomber; Yasmin Sarita; José Meseguer; Gagandeep Singh,,,verifai2026.txt
+2,2026,paper,interwhen: A Generalizable Framework for Verifiable Reasoning with Test-time Monitors,Vishak K Bhat; Prateek Chanda; Ashmit Khandelwal; Maitreyi Swaroop; Subbarao Kambhampati; Vineeth N. Balasubramanian; Nagarajan Natarajan; Amit Sharma,,,verifai2026.txt
+2,2026,paper,Beyond Self-Checking: Fragment-Level Verification Across Diverse LLMs,Ken Mueller; Arihant Choudhary; David Perez; Scott Mueller,,,verifai2026.txt
+2,2026,paper,Epigraph-Guided Flow Matching for Safe and Performant Offline Reinforcement Learning,Manan Tayal; Mumuksh Tayal,,,verifai2026.txt
+2,2026,paper,Enforcing Temporal Constraints for LLM Agents,Adharsh Kamath; Sishen Zhang; Changming Xu; Shubham Dipak Ugare; Gagandeep Singh; Sasa Misailovic,,,verifai2026.txt
+2,2026,paper,DafnyLLM: Pre-training Dafny Representations with Large Language Models for Code Verification,Shentong Mo,,,verifai2026.txt
+2,2026,paper,Grounding Long-Horizon Agent Coordination in GUI Environments via Contract-based Structural Planning,Hao Yu; Weiming Li; Yueming Lyu; Jie-Jing Shao; Yulei Sui; Ivor Tsang; Haiyan Yin,,,verifai2026.txt
+2,2026,paper,Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence,Bingji Yi; Qiyuan Liu; Yuwei Cheng; Haifeng Xu,,,verifai2026.txt
+2,2026,paper,Learning to Repair Lean Proofs from Compiler Feedback,Evan Wang; Simon Chess; Daniel Lee; Siyuan Ge; Ajit Mallavarapu; Vasily Ilin,,,verifai2026.txt
+2,2026,paper,Identifying and Mitigating Reasoning Errors in VLM Verifiers via Activation Decomposition,Joonhyuk Cha; Moises Andrade; Zsolt Kira,,,verifai2026.txt
+2,2026,paper,ISO-Bench: Can Coding Agents Optimize Real-World Inference Workloads?,Ayush Nangia; Shikhar Mishra; Aman Gokrani; Paras Chopra,,,verifai2026.txt
+2,2026,paper,ToolPRMBench: Evaluating and Advancing Process Reward Models for Tool-using Agents,Dawei Li; Yuguang Yao; Zhen Tan; Huan Liu; Ruocheng Guo,,,verifai2026.txt
+2,2026,paper,A NASH EQUILIBRIUM FRAMEWORK FOR TRAINING FREE MULTIMODAL STEP VERIFICATION,Rohit Sinha; Kunal Tilaganji; Tanuja Ganu; Nagarajan Natarajan; Amit Sharma; Vineeth N. Balasubramanian,,,verifai2026.txt
+2,2026,paper,Geometry of Reason: Probabilistic Spectral Verification for Mathematical Reasoning,Valentin Noël,,,verifai2026.txt
+2,2026,paper,Conv-to-Bench: Evaluating Language Models Via User–Assistant Dialogues In Code Tasks,Victor Moreli dos Santos; André Cerqueira Castro; Samuel Lopes de Souza Toledo; Bruno Moreira Lavalli Calura; Lisandra Cristina de Moura Menezes; Raul César Reis Mata; Telma Woerle de Lima Soares; Bryan Lincoln Marques de Oliveira,,,verifai2026.txt
+2,2026,paper,Evaluating Agentic Optimization on Large Codebases,Atharva Sehgal; James Hou; Akanksha Sarkar; Ishaan Mantripragada; Swarat Chaudhuri; Jennifer J. Sun; Yisong Yue,,,verifai2026.txt
+2,2026,paper,GLEAN: Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification,Yichi Zhang; Nabeel Seedat; Yinpeng Dong; Peng Cui; Jun Zhu; Mihaela van der Schaar,,,verifai2026.txt
+2,2026,paper,Judging What We Cannot Solve: A Consequence-Based Approach for Oracle-Free Evaluation of Research-Level Math,Guijin Son; Donghun Yang; Hitesh Laxmichand Patel; Hyunwoo Ko; Amit Agarwal; Sunghee Ahn; Kyong-Ha Lee; Youngjae Yu,,,verifai2026.txt
+2,2026,paper,Quokka: Accelerating Program Verification with LLMs via Invariant Synthesis,Anjiang Wei; Tarun Suresh; Tianran Sun; Haoze Wu; Ke Wang; Alex Aiken,,,verifai2026.txt
+2,2026,paper,The Dual Nature of Unlearning: Impact of Fact Salience and Model Fine-Tuning,Anna Borisiuk; Andrey Savchenko; Alexander Panchenko; Elena Tutubalina,,,verifai2026.txt
+2,2026,paper,Autoformalizing Memory Device Specifications with Agents,Jan Ole Ernst; Dmitri Michelangelo Saberi; Thomas Zimmermann; Derek Christ; Rajath Salegame; Suhaas M Bhat; Stanislav Levental; Thomas Dybdahl Ahle; Matthias Jung,,,verifai2026.txt
+2,2026,paper,Agentic Uncertainty Reveals Agentic Overconfidence,Jean Kaddour; Srijan Patel; Gbetondji Jean-Sebastien Dovonon; Leo Richter; Pasquale Minervini; Matt J. Kusner,,,verifai2026.txt
+2,2026,paper,RocqSmith: Can Automatic Optimization Forge Better Proof Agents?,Andrei Kozyrev; Nikita Khramov; Denis Lochmelis; Valerio Morelli; Gleb Solovev; Anton Podkopaev,,,verifai2026.txt
+2,2026,paper,Beaver: An Efficient Deterministic LLM Verifier,Tarun Suresh; Nalin Wadhwa; Debangshu Banerjee; Gagandeep Singh,,,verifai2026.txt
+2,2026,paper,NANOZK: Layerwise Zero-Knowledge Proofs for Verifiable Large Language Model Inference,Zhaohui Geoffrey Wang,,,verifai2026.txt
+2,2026,session,Talks and panels,,,,verifai2026.txt
+2,2026,talk,Talk,Emily McMilin,Talks and panels,,verifai2026.txt
+2,2026,talk,Talk,Aviral Kumar,Talks and panels,,verifai2026.txt
+2,2026,talk,Talk,Federico Mora Rocha,Talks and panels,,verifai2026.txt
+2,2026,talk,Gabriel Poesia,Gabriel Poesia Reis e Silva,Talks and panels,,verifai2026.txt
+2,2026,talk,Talk,Naman Jain,Talks and panels,,verifai2026.txt
+2,2026,session,Organizers,,,,verifai2026.txt
+2,2026,talk,Organizing committee,Celine Lee (organizer); Ameesh Shah (organizer); Theo X. Olausson (organizer); Sean Welleck (organizer); Armando Solar-Lezama (organizer); Tao Yu (organizer),Organizers,,verifai2026.txt

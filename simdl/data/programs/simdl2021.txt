@@ -1,0 +1,14 @@
+# SimDL 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2141 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Talk | Nils Thuerey {Nils Thuerey Dblpecxehi}
+@invited Talk | Larry Zitnick {Larry Zitnick Dblpbaxgiii}
+@invited Talk | Shirley Ho {Shirley Ho Dblpbgcxccbi}
+@invited Talk | David Duvenaud {David Duvenaud Dblpigxjdia}
+@invited Talk | Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+@invited Talk | Jesse Thaler {Jesse Thaler Dblpcjcxebff}
+@invited Talk | Ron Fedkiw {Ron Fedkiw Dblpfxronaldfedkiw}
+@invited Talk | Yunzhu Li {Yunzhu Li Dblpbicxbidb}
+@session Organizers |
+@talk Organizing committee | Zhitao Ying {Zhitao Ying Dblpbhdxfcic} [organizer]; Tailin Wu {Tailin Wu Dblpcaaxijje} [organizer]; Peter Battaglia {Peter Battaglia Dblpebxdeaa} [organizer]; Rose Yu {Rose Yu Dblpbgexhdbe} [organizer]; Ryan P Adams {Ryan P Adams Dblpdcxjaj} [organizer]; Jure Leskovec {Jure Leskovec Dblplxjureleskovec} [organizer]

@@ -1,0 +1,282 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,The Science of Data Filtering: Data Curation cannot be Compute Agnostic,Sachin Goyal; Pratyush Maini; Zachary Lipton; Aditi Raghunathan; Zico Kolter,,,datafm2024.txt
+1,2024,paper,Label-free Neural Semantic Image Synthesis,Jiayi Wang; Kevin Laube; Yumeng Li; Jan Hendrik Metzen; Shin-I Cheng; Julio Borges; Anna Khoreva,,,datafm2024.txt
+1,2024,paper,"What's in Your ""Safe"" Data?: Identifying Benign Data that Breaks Safety",Luxi He; Mengzhou Xia; Peter Henderson,,,datafm2024.txt
+1,2024,paper,Does Data Contamination Make a Difference? Insights from Intentionally Contaminating Pre-training Data For Language Models,Minhao Jiang; Ken Liu; Ming Zhong; Rylan Schaeffer; Siru Ouyang; Jiawei Han; Sanmi Koyejo,,,datafm2024.txt
+1,2024,paper,Perplexed by Perplexity: Perplexity-Based Pruning with Small Reference Models,Zachary Ankner; Cody Blakeney; Kartik Sreenivasan; Max M Marion; Matthew Leavitt; Mansheej Paul,,,datafm2024.txt
+1,2024,paper,Shadowcast: Stealthy Data Poisoning Attacks Against Vision-Language Models,Yuancheng Xu; Jiarui Yao; Manli Shu; Yanchao Sun; Zichu Wu; Ning Yu; Tom Goldstein; Furong Huang,,,datafm2024.txt
+1,2024,paper,[***Online Presentation***] Distributional Dataset Distillation with Subtask Decomposition,Tian Qin; Zhiwei Deng; David Alvarez-Melis,,,datafm2024.txt
+1,2024,paper,Cookbook: A framework for improving LLM generative abilities via programmatic data generating templates,Avanika Narayan; Mayee Chen; Kush Bhatia; Christopher Re,,,datafm2024.txt
+1,2024,paper,Evaluating Large Language Models in an Emerging Domain: A Pilot Study in Decentralized Finance,Joshua Pearlson; Xiaoyuan Liu; Chengsong Huang; Kripa George; Dawn Song; Chenguang Wang,,,datafm2024.txt
+1,2024,paper,QuRating: Selecting High-Quality Data for Training Lanugage Models,Alexander Wettig; Aatmik Gupta; Saumya Malik; Danqi Chen,,,datafm2024.txt
+1,2024,paper,Toward Data-driven Skill Identification for General-purpose Vision-language Models,Anthony Tiong; Junqi Zhao; Junnan Li; Steven Hoi; Caiming Xiong; Boyang Albert Li,,,datafm2024.txt
+1,2024,paper,TOFU: A Task of Fictitious Unlearning for LLMs,Pratyush Maini; Zhili Feng; Avi Schwarzschild; Zachary Lipton; Zico Kolter,,,datafm2024.txt
+1,2024,paper,Incentivizing Inclusive Data Contributions in Personalized Federated Learning,Enpei Zhang; Jingyi Chai; Rui Ye; Yanfeng Wang; Siheng Chen,,,datafm2024.txt
+1,2024,paper,How to Craft Backdoors with Unlabeled Data Alone?,Yifei Wang; Wenhan Ma; Stefanie Jegelka; Yisen Wang,,,datafm2024.txt
+1,2024,paper,Promises and Pitfalls of Generative Masked Language Modeling: Theoretical Framework and Practical Guidelines,Yuchen Li; Alexandre Kirchmeyer; Aashay Mehta; Yilong Qin; Boris Dadachev; Kishore Papineni; Sanjiv Kumar; Andrej Risteski,,,datafm2024.txt
+1,2024,paper,Feedback-guided Data Synthesis for Imbalanced Classification,Reyhane Askari Hemmat; Mohammad Pezeshki; Florian Bordes; Michal Drozdzal; Adriana Romero-Soriano,,,datafm2024.txt
+1,2024,paper,Efficient Global Data Attribution for Diffusion Models,MingYu Lu; Chris Lin; Su-In Lee,,,datafm2024.txt
+1,2024,paper,Scalable Data Extraction from Retrieval-Augmented Generation Systems,Zhenting Qi; Hanlin Zhang; Eric P Xing; Sham Kakade; Hima Lakkaraju,,,datafm2024.txt
+1,2024,paper,Intent-based Prompt Calibration: Enhancing prompt optimization with synthetic boundary cases,Elad Levi; Eli Brosh; Matan Friedmann,,,datafm2024.txt
+1,2024,paper,A Tale of Tails: Model Collapse as a Change of Scaling Laws,Yunzhen Feng; Elvis Dohmatob; Pu Yang; François Charton; Julia Kempe,,,datafm2024.txt
+1,2024,paper,AdaDemo: Adaptive Online Demonstration Expansion for Multi-task Visual Policy Learning,Tongzhou Mu; Yijie Guo; Jie Xu; Ankit Goyal; Hao Su; Dieter Fox; Animesh Garg,,,datafm2024.txt
+1,2024,paper,Sparkles: Unlocking Chats Across Multiple Images for Multimodal Instruction-Following Models,Yupan Huang; Zaiqiao Meng; Fangyu Liu; Yixuan Su; Nigel Collier; Yutong Lu,,,datafm2024.txt
+1,2024,paper,Autonomous Data Selection with Language Models for Mathematical Texts,Yifan Zhang; Yifan Luo; Yang Yuan; Andrew Yao,,,datafm2024.txt
+1,2024,paper,Enhancing Data Quality in Federated Fine-Tuning of Foundation Models,Wanru Zhao; Yaxin Du; Nicholas D. Lane; Siheng Chen; Yanfeng Wang,,,datafm2024.txt
+1,2024,paper,Multimodal Dataset Upgrading: a New Challenge for Data Annotation,Haiwen Huang; Dan Zhang; Andreas Geiger,,,datafm2024.txt
+1,2024,paper,ON THE SCALABILITY OF GNNS FOR MOLECULAR GRAPHS,Maciej Sypetkowski; Frederik Wenkel; Farimah Poursafaei; Nia Dickson; Karush Suri; Philip Fradkin; Dominique Beaini,,,datafm2024.txt
+1,2024,paper,Exploiting Cultural Biases via Homoglyphs in Text-to-Image Synthesis,Lukas Struppek; Dominik Hintersdorf; Felix Friedrich; Manuel Brack; Patrick Schramowski; Kristian Kersting,,,datafm2024.txt
+1,2024,paper,Improving Practical Counterfactual Fairness with Limited Causal Knowledge,Zeyu Zhou; Ruqi Bai; David Inouye,,,datafm2024.txt
+1,2024,paper,Vision-Language Dataset Distillation,Xindi Wu; Byron Zhang; Zhiwei Deng; Olga Russakovsky,,,datafm2024.txt
+1,2024,paper,Data Alignment for Zero-Shot Concept Generation in Dermatology AI,Soham Gadgil; Mahtab Bigverdi,,,datafm2024.txt
+1,2024,paper,CollabEdit: Towards Non-destructive Collaborative Knowledge Editing,Jiamu Zheng; Jinghuai Zhang; Futing Wang; Tianyu Du; Tao Lin,,,datafm2024.txt
+1,2024,paper,Scaling Laws for Downstream Task Performance of Large Language Models,Berivan Isik; Natalia Ponomareva; Hussein Hazimeh; Dimitris Paparas; Sergei Vassilvitskii; Sanmi Koyejo,,,datafm2024.txt
+1,2024,paper,Hallucination Augmented Recitations for Language Models,Abdullatif Köksal; Renat Aksitov; Chung-Ching Chang,,,datafm2024.txt
+1,2024,paper,LongForm: Effective Instruction Tuning with Reverse Instructions,Abdullatif Köksal; Timo Schick; Anna Korhonen; Hinrich Schuetze,,,datafm2024.txt
+1,2024,paper,Model & Data Insights using Pre-trained Language Models,Saeid Asgari; Aliasghar Khani; Amir Khasahmadi; Aditya Sanghi; Karl Willis; Ali Mahdavi Amiri,,,datafm2024.txt
+1,2024,paper,LESS: Selecting Influential Data for Targeted Instruction Tuning,Mengzhou Xia; Sadhika Malladi; Suchin Gururangan; Sanjeev Arora; Danqi Chen,,,datafm2024.txt
+1,2024,paper,Towards Unbiased Evaluation of Detecting Unanswerable Questions in EHRSQL,Yongjin Yang; Sihyeon Kim; SangMook Kim; Gyubok Lee; Se-Young Yun; Edward Choi,,,datafm2024.txt
+1,2024,paper,Virtual Classifier: A Reversed Approach for Robust Image Evaluation,Jizhe Zhang; Yifei Wang; Yisen Wang,,,datafm2024.txt
+1,2024,paper,[***Online Presentation***] DELE: Data Efficient LLM Evaluation,Gayathri Saranathan; Mahammad Parwez Alam; James LIM; Suparna Bhattacharya; Soon Wong; Martin Foltin; Cong Xu,,,datafm2024.txt
+1,2024,paper,"CRUXEval: A Benchmark for Code Reasoning, Understanding and Execution",Alex Gu; Baptiste Roziere; Hugh Leather; Armando Solar-Lezama; Gabriel Synnaeve; Sida Wang,,,datafm2024.txt
+1,2024,paper,Computational Copyright: Towards A Royalty Model for AI Music Generation Platforms,Junwei Deng; Jiaqi Ma,,,datafm2024.txt
+1,2024,paper,Prompt Optimization with Logged Bandit Data,Haruka Kiyohara; Yuta Saito; Daniel Cao; Thorsten Joachims,,,datafm2024.txt
+1,2024,paper,West-of-N: Synthetic Preference Generation for Improved Reward Modeling,Alizée Pace; Jonathan Mallinson; Eric Malmi; Sebastian Krause; Aliaksei Severyn,,,datafm2024.txt
+1,2024,paper,Data Debiasing via Model-free Data Pruning,Lei Hsiung; Yaoqing Yang,,,datafm2024.txt
+1,2024,paper,Don't Label Twice: Quantity Beats Quality when Comparing Binary Classifiers on a Budget,Florian Eddie Dorner; Moritz Hardt,,,datafm2024.txt
+1,2024,paper,Rephrasing the Web: A Recipe for Compute and Data-Efficient Language Modeling,Pratyush Maini; Skyler Seto; He Bai; David Grangier; Yizhe Zhang; Navdeep Jaitly,,,datafm2024.txt
+1,2024,paper,Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models,Avi Singh; John Co-Reyes; Rishabh Agarwal,,,datafm2024.txt
+1,2024,paper,Pre-training Concept Frequency is predictive of CLIP Zero-shot Performance,Vishaal Udandarao; Ameya Prabhu; Philip Torr; Adel Bibi; Samuel Albanie; Matthias Bethge,,,datafm2024.txt
+1,2024,paper,Peering Through Preferences: Unraveling Feedback Acquisition for Aligning Large Language Models,Hritik Bansal; John Dang; Aditya Grover,,,datafm2024.txt
+1,2024,paper,VideoCon: Robust Video-Language Alignment via Contrast Captions,Hritik Bansal; Yonatan Bitton; Idan Szpektor; Kai-Wei Chang; Aditya Grover,,,datafm2024.txt
+1,2024,paper,Augmenting Math Word Problems via Iterative Question Composing,Haoxiong Liu; Yifan Zhang; Yifan Luo; Andrew Yao,,,datafm2024.txt
+1,2024,paper,OpenFedLLM: Training Large Language Models on Decentralized Private Data via Federated Learning,Rui Ye; WenHao Wang; Jingyi Chai; Dihan Li; Zexi Li; Yinda Xu; Yaxin Du; Yanfeng Wang; Siheng Chen,,,datafm2024.txt
+1,2024,session,Talks and panels,,,,datafm2024.txt
+1,2024,invited,Bridging the Gap Between Pre-training Data and Alignment,Mike Lewis,Talks and panels,,datafm2024.txt
+1,2024,invited,A data-centric view on reliable generalization: From ImageNet to LAION-5B & DataComp,Ludwig Schmidt,Talks and panels,,datafm2024.txt
+1,2024,invited,Making “GPT-Next” Trustworthy Through Data,Eric Wallace,Talks and panels,,datafm2024.txt
+1,2024,invited,Characterizing Machine Unlearning through Definitions and Implementations,Nicolas Papernot,Talks and panels,,datafm2024.txt
+1,2024,invited,Branch-Train-Merge: Embarrassingly Parallel Training of Expert Language Models,Luke Zettlemoyer,Talks and panels,,datafm2024.txt
+1,2024,session,Organizers,,,,datafm2024.txt
+1,2024,talk,Organizing committee,Ruoxi Jia (organizer); Tatsunori Hashimoto (organizer); Pang Wei Koh (organizer); Jerone Andrews (organizer); Sang Michael Xie (organizer); Lingjiao Chen (organizer); Myeongseob Ko (organizer); Feiyang Kang (organizer),Organizers,,datafm2024.txt
+2,2025,paper,Chameleon: A Flexible Data-mixing Framework for Language Model Pretraining and Finetuning,Wanyun Xie; Francesco Tonin; Volkan Cevher,,,datafm2025.txt
+2,2025,paper,The Price is Right? Making Data Valuations Incentive-Compatible,Dongyang Fan; Tyler Rotello; Sai Praneeth Karimireddy,,,datafm2025.txt
+2,2025,paper,Language Model Preference Evaluation with Multiple Weak Evaluators,Zhengyu Hu; Jieyu Zhang; Zhihan Xiong; Alexander Ratner; Hui Xiong; Ranjay Krishna,,,datafm2025.txt
+2,2025,paper,"Building Bridges, Not Walls: Advancing Interpretability by Unifying Feature, Data, and Model Component Attribution",Shichang Zhang; Tessa Han; Usha Bhalla; Hima Lakkaraju,,,datafm2025.txt
+2,2025,paper,Revisiting Multi-Modal LLM Evaluation,Jian Lu; Shikhar Srivastava; Junyu Chen; Robik Shrestha; Manoj Acharya; Kushal Kafle; Christopher Kanan,,,datafm2025.txt
+2,2025,paper,$f$-SCRUB: Unbounded Machine Unlearning Via $f$-divergences,Amirhossein Bagheri; Radmehr Karimian; Gholamali Aminian,,,datafm2025.txt
+2,2025,paper,Preserving Product Fidelity in Large Scale Image Recontextualization with Diffusion Models,Ishaan Malhi; Praneet Dutta; Ellie Talius; Sally Ma; Brendan Driscoll; Krista Holden; Garima Pruthi; Arunachalam Narayanaswamy,,,datafm2025.txt
+2,2025,paper,TOWARD EFFICIENT INFLUENCE FUNCTION: DROPOUT AS A COMPRESSION TOOL,Yuchen Zhang; Mohammad Mohammadi Amiri,,,datafm2025.txt
+2,2025,paper,Explaining Length Bias in LLM-Based Preference Evaluations,Zhengyu Hu; Linxin Song; Jieyu Zhang; Zheyuan Xiao; Zhengyu Chen; Hui Xiong,,,datafm2025.txt
+2,2025,paper,DUET: Optimizing Training Data Mixtures via Feedback from Unseen Evaluation Tasks,Zhiliang Chen; Gregory Kang Ruey Lau; Chuan Sheng Foo; Bryan Kian Hsiang Low,,,datafm2025.txt
+2,2025,paper,Differentially Private Synthetic Data via APIs 3: Using Simulators Instead of Foundation Model,Zinan Lin; Tadas Baltrusaitis; Sergey Yekhanin,,,datafm2025.txt
+2,2025,paper,Approximations to worst-case data dropping: unmasking failure modes,Jenny Huang; David Burt; Yunyi Shen; Tin Nguyen; Tamara Broderick,,,datafm2025.txt
+2,2025,paper,Adversarial Attacks on Data Attribution,Xinhe Wang; Pingbang Hu; Junwei Deng; Jiaqi Ma,,,datafm2025.txt
+2,2025,paper,Data Efficient Pre-training for Language Models: An Empirical Study of Compute Efficiency and Linguistic Competence,Andreas Paraskeva; Max van Duijn; Maarten de Rijke; Suzan Verberne; Jan Rijn,,,datafm2025.txt
+2,2025,paper,Autoregressive Optimal Design for Language Models,Rohan Deb; Kiran Thekumparampil; Kousha Kalantari; Gaurush Hiranandani; Shoham Sabach; Branislav Kveton,,,datafm2025.txt
+2,2025,paper,PiKE: Adaptive Data Mixing for Multi-Task Learning Under Low Gradient Conflicts,Zeman Li; Yuan Deng; Peilin Zhong; Meisam Razaviyayn; Vahab Mirrokni,,,datafm2025.txt
+2,2025,paper,Defending LVLMs Against Vision Attacks through Partial-Perception Supervision,Qi Zhou; Tianlin Li; Qing Guo; Dongxia Wang; Yun Lin; Yang Liu; Jin Song Dong,,,datafm2025.txt
+2,2025,paper,OpenRAG: Optimizing RAG End-to-End via In-Context Retrieval Learning,Jiawei Zhou; Lei Chen,,,datafm2025.txt
+2,2025,paper,Nepotistically Trained Generative Image Models Collapse,Maty Bohacek; Hany Farid,,,datafm2025.txt
+2,2025,paper,MMA: Benchmarking Multi-Modal Large Language Model in Ambiguity Contexts,Ru Wang; Selena Song; Liang Ding; Mingming Gong; Yusuke Iwasawa; Yutaka Matsuo; Jiaxian Guo,,,datafm2025.txt
+2,2025,paper,TsKAN: An Transparent Architecture for Improving the Interpretability of Multivariate Time Series Forecasting,Zechuan Chen; TianMing Sha; Ziyi Tang; Keze Wang,,,datafm2025.txt
+2,2025,paper,Revisiting Semi-supervised Adversarial Robustness via Noise-aware Online Robust Distillation,Tsung-Han Wu; Hung-Ting Su; Shang-Tse Chen; Winston Hsu,,,datafm2025.txt
+2,2025,paper,Privacy Attacks on Image AutoRegressive Models,Antoni Kowalczuk; Jan Dubiński; Franziska Boenisch; Adam Dziedzic,,,datafm2025.txt
+2,2025,paper,Tracing the Misuse of Personalized Textual Embeddings for Text-to-Image Models,Weitao Feng; Jiyan He; Jie Zhang; Tianyi Wei; Wenbo Zhou; Qing Guo; Weiming Zhang; Tianwei Zhang; Nenghai Yu,,,datafm2025.txt
+2,2025,paper,RichSpace: Enriching Text-to-Video Prompt Space via Text Embedding Interpolation,Yuefan Cao; Chengyue Gong; Xiaoyu Li; Yingyu Liang; Zhizhou Sha; Zhenmei Shi; Zhao Song,,,datafm2025.txt
+2,2025,paper,"Be like a Goldfish, Don't Memorize! Mitigating Memorization in Generative LLMs",Abhimanyu Hans; Yuxin Wen; Neel Jain; John Kirchenbauer; Hamid Kazemi; Prajwal Singhania; Siddharth Singh; Gowthami Somepalli; Jonas Geiping; Abhinav Bhatele; Tom Goldstein,,,datafm2025.txt
+2,2025,paper,NICE: Non-Differentiable Evaluation Metric-Based Data Selection for Instruction Tuning,Jingtan Wang; Xiaoqiang Lin; Rui Qiao; Pang Wei Koh; Chuan Sheng Foo; Bryan Kian Hsiang Low,,,datafm2025.txt
+2,2025,paper,STAMP Your Content: Proving Dataset Membership via Watermarked Rephrasings,Saksham Rastogi; Pratyush Maini; Danish Pruthi,,,datafm2025.txt
+2,2025,paper,Blind Baselines Beat Membership Inference Attacks for Foundation Models,Debeshee Das; Jie Zhang; Florian Tramer,,,datafm2025.txt
+2,2025,paper,RepFair-QGAN: Alleviating Representation Bias in Quantum Generative Adversarial Networks Using Gradient Clipping,Kamil Sabbagh; Hadi Salloum; Yaroslav Kholodov,,,datafm2025.txt
+2,2025,paper,The Delta Learning Hypothesis: Preference Tuning on Weak Data Can Yield Strong Gains,Scott Geng; Hamish Ivison; Chun-Liang Li; Maarten Sap; Jerry Li; Ranjay Krishna; Pang Wei Koh,,,datafm2025.txt
+2,2025,paper,Diversity Measurement and Subset Selection for Instruction Tuning Datasets,Peiqi Wang; Yikang Shen; Gavin Guo; Matthew Stallone; Yoon Kim; Polina Golland; Rameswar Panda,,,datafm2025.txt
+2,2025,paper,Unstable Unlearning: The Hidden Risk of Concept Resurgence in Diffusion Models,Vinith Suriyakumar; Rohan Alur; Ayush Sekhari; Manish Raghavan; Ashia Wilson,,,datafm2025.txt
+2,2025,paper,Reward-Augmented Data Enhances Direct Preference Alignment of LLMs,Shenao Zhang; Zhihan Liu; Boyi Liu; Yufeng Zhang; Yingxiang Yang; Yongfei Liu; Liyu Chen; TAO SUN; Zhaoran Wang,,,datafm2025.txt
+2,2025,paper,Beyond ordinary Lipschitz constraints: Differentially Private optimization with TNC,Difei Xu; Meng Ding; Zihang Xiang; Jinhui Xu; Di Wang,,,datafm2025.txt
+2,2025,paper,Template Matters: Understanding the Role of Instruction Templates in Multimodal Language Model Evaluation and Training,Shijian Wang; Linxin Song; Jieyu Zhang; Ryotaro Shimizu; Ao Luo; Li Yao; Cunjian Chen; Julian McAuley; Hanqian Wu,,,datafm2025.txt
+2,2025,paper,Information-theoretic Quantification of Inherent Discrimination Bias in Training Data for Supervised Learning,Sokrat Aldarmini; Mohamed Nafea,,,datafm2025.txt
+2,2025,paper,Data Mixing Can Induce Phase Transitions in Knowledge Acquisition,Xinran Gu; Kaifeng Lyu; Jiazheng Li; Jingzhao Zhang,,,datafm2025.txt
+2,2025,paper,Privacy Auditing for Large Language Models with Natural Identifiers,Lorenzo Rossi; Bartłomiej Marek; Franziska Boenisch; Adam Dziedzic,,,datafm2025.txt
+2,2025,paper,"SubLIME*: Data Efficient Foundation Model Evaluation across Modalities, Languages and Benchmarks",Mahammad Parwez Alam; Gayathri Saranathan; Cong Xu; Javier Aula-Blasco; Martin Foltin; Tarun Kumar; Soon Wong; Suparna Bhattacharya,,,datafm2025.txt
+2,2025,paper,BenchAgents: Automated Benchmark Creation with Agent Interaction,Natasha Butt; Varun Chandrasekaran; Neel Joshi; Besmira Nushi; Vidhisha Balachandran,,,datafm2025.txt
+2,2025,paper,Enhancing Multilingual LLM Pretraining with Model-Based Data Selection,Bettina Messmer; Vinko Sabolčec; Martin Jaggi,,,datafm2025.txt
+2,2025,paper,The surprising amount of arbitrariness in Shapley-value data valuation,Hannah Diehl; Ashia Wilson,,,datafm2025.txt
+2,2025,paper,Training and Evaluating Language Models with Template-based Data Generation,Yifan Zhang,,,datafm2025.txt
+2,2025,paper,D$^3$: A Large Dataset for Training Code Language Models to Act Diff-by-Diff,Ulyana Piterbarg; Kanishk Gandhi; Lerrel Pinto; Noah Goodman; Rob Fergus,,,datafm2025.txt
+2,2025,paper,Towards Internet-Scale Training For Agents,Brandon Trabucco; Gunnar Sigurdsson; Robinson Piramuthu; Russ Salakhutdinov,,,datafm2025.txt
+2,2025,paper,MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models,Shengkang Wang; Hongzhan Lin; Ziyang Luo; Zhen Ye; Guang Chen; Jing Ma,,,datafm2025.txt
+2,2025,paper,Improving Influence-based Instruction Tuning Data Selection for Balanced Learning of Diverse Capabilities,Qirun Dai; Dylan Zhang; Jiaqi Ma; Hao Peng,,,datafm2025.txt
+2,2025,paper,Common Functional Decompositions Can Mis-attribute Differences in Outcomes Between Populations,Manuel Quintero; William Stephenson; Advik Shreekumar; Tamara Broderick,,,datafm2025.txt
+2,2025,paper,Aioli: A Unified Optimization Framework for Language Model Data Mixing,Mayee Chen; Michael Hu; Nicholas Lourie; Kyunghyun Cho; Christopher Re,,,datafm2025.txt
+2,2025,paper,Robust In-Context Learning via Multi-Armed Bandit-Based Partition Selection,Varul Srivastava; Sankarshan Damle; Manisha Padala,,,datafm2025.txt
+2,2025,paper,Synthesizing Physical Backdoor Datasets: An Automated Framework Leveraging Deep Generative Models,Sze Jue Yang; Chinh La; Hung Quang Nguyen; Eugene Bagdasarian; Kok-Seng Wong; Anh T Tran; Chee Seng Chan; Khoa Doan,,,datafm2025.txt
+2,2025,paper,LoBAM: LoRA-Based Backdoor Attack on Model Merging,Ming Yin; Jingyang Zhang; Jingwei Sun; Minghong Fang; Hai Li; Yiran Chen,,,datafm2025.txt
+2,2025,paper,Context-Guided Responsible Data Augmentation with Diffusion Models,Khawar Islam; Naveed Akhtar,,,datafm2025.txt
+2,2025,paper,Context-Parametric Inversion: Why Instruction Finetuning Can Worsen Context Reliance,Sachin Goyal; Christina Baek; Zico Kolter; Aditi Raghunathan,,,datafm2025.txt
+2,2025,paper,Investigating Memorization in Video Diffusion Models,Chen Chen; Enhuai Liu; Daochang Liu; Mubarak Shah; Chang Xu,,,datafm2025.txt
+2,2025,paper,Utilizing Language Models For Synthetic Knowledge Graph Generation,Shuran Fu; Peihua Mai; Zhang Jingqi; Yan Pang,,,datafm2025.txt
+2,2025,paper,The Emperor's New Clothes in Benchmarking? A Rigorous Examination of Mitigation Strategies for LLM Benchmark Data Contamination,Yifan Sun; Han Wang; Dongbai Li; Gang Wang; Huan Zhang,,,datafm2025.txt
+2,2025,paper,Unlocking Post-hoc Dataset Inference with Synthetic Data,Bihe Zhao; Pratyush Maini; Franziska Boenisch; Adam Dziedzic,,,datafm2025.txt
+2,2025,paper,A Missing Testbed for LLM Pre-Training Membership Inference Attacks,Mingjian Jiang; Ken Liu; Sanmi Koyejo,,,datafm2025.txt
+2,2025,paper,Abg-SciQA: A dataset for Understanding and Resolving Ambiguity in Scientific Questions,Tiejin Chen; Kuan-Ru Liou; Mithun Shivakoti; Aaryan Gaur; Pragya Kumari; Meiqi Guo; Hua Wei,,,datafm2025.txt
+2,2025,paper,Why Does Private Fine-Tuning Resist Differential Privacy Noise? A Representation Learning Perspective,Yue Zhao; Yutong Xia; Chendi Wang,,,datafm2025.txt
+2,2025,paper,Understanding Private Learning From Feature Perspective,Meng Ding; Mingxi Lei; Shaopeng Fu; Di Wang; Jinhui Xu,,,datafm2025.txt
+2,2025,paper,Proper Dataset Valuation by Pointwise Mutual Information,Shuran Zheng; Xuan Qi; Rui Chen; Yongchan Kwon; James Y Zou,,,datafm2025.txt
+2,2025,paper,Synthesizing Privacy-Preserving Text Data via Finetuning *without* Finetuning Billion-Scale LLMs,Bowen Tan; Zheng Xu; Eric P Xing; Zhiting Hu; Shanshan Wu,,,datafm2025.txt
+2,2025,paper,On the Power of Context-Enhanced Learning in LLMs,Xingyu Zhu; Abhishek Panigrahi; Sanjeev Arora,,,datafm2025.txt
+2,2025,paper,Contrastive Private Data Synthesis via Weighted Multi-PLM Fusion,Tianyuan ZOU; Yang Liu; Peng Li; Yufei Xiong; Jianqing Zhang; Jingjing Liu; Ye Ouyang; Xiaozhou Ye; Yaqin Zhang,,,datafm2025.txt
+2,2025,paper,Lightweight Dataset Pruning without Full Training via Example Difficulty and Prediction Uncertainty,Yeseul Cho; Baekrok Shin; Changmin Kang; Chulhee Yun,,,datafm2025.txt
+2,2025,paper,How much of my dataset did you use? Quantitative Data Usage Inference in Machine Learning,Yao Tong; Jiayuan Ye; Sajjad Zarifzadeh; Reza Shokri,,,datafm2025.txt
+2,2025,paper,Editable Concept Bottleneck Models,Lijie Hu; Chenyang Ren; Zhengyu Hu; Hongbin Lin; Chenglong Wang; Zhen Tan; Weimin Lyu; Jingfeng Zhang; Hui Xiong; Di Wang,,,datafm2025.txt
+2,2025,paper,Generalizing from SIMPLE to HARD Visual Reasoning: Can We Mitigate Modality Imbalance in VLMs?,Simon Park; Abhishek Panigrahi; Yun Cheng; Dingli Yu; Anirudh Goyal; Sanjeev Arora,,,datafm2025.txt
+2,2025,paper,Demystifying Long CoT Reasoning in LLMs,Edward Yeo; Yuxuan Tong; Xinyao Niu; Graham Neubig; Xiang Yue,,,datafm2025.txt
+2,2025,paper,Rule-Based Rating and Selection of LLM Training Data,Xiaomin Li; Mingye Gao; Zhiwei Zhang; Chang Yue; Hong Hu,,,datafm2025.txt
+2,2025,paper,Query-dependent Prompt Optimization via Multi-Loop Offline Reinforcement Learning,Yilun Kong; Hangyu Mao; Qi Zhao; Bin Zhang; Jingqing Ruan; Li Shen; Yongzhe Chang; Xueqian Wang; Rui Zhao; Dacheng Tao,,,datafm2025.txt
+2,2025,paper,ADSO: Adaptive Data Mixture & Scale Optimization. A Multi-Scale Multi-Fidelity Bayesian Optimization Approach,Andrew Siah; Haozhe Chen; C. Daniel Guetta; Tianyi Peng; Hongseok Namkoong; Thomson Yen,,,datafm2025.txt
+2,2025,paper,Towards Comprehensive Preference Data Collection for Reward Modeling,Yulan Hu; Qingyang Li; Sheng Ouyang; Ge Chen; Jinman Zhao; Yong Liu,,,datafm2025.txt
+2,2025,paper,"Towards Human-Guided, Data-Centric LLM Co-Pilots",Evgeny Saveliev; Jiashuo Liu; Nabeel Seedat; Anders Boyd; Mihaela van der Schaar,,,datafm2025.txt
+2,2025,paper,Improving Multimodal Large Language Models in Low-Resource Language Contexts,Yufei Gao; Feijiaying; Guohang Yan; Yunshi Lan,,,datafm2025.txt
+2,2025,paper,Enhancing Interpretability in Generative AI Through Search-Based Data Influence Analysis,Theodoros Aivalis; Iraklis A. Klampanos; Antonis Troumpoukis; Joemon Jose,,,datafm2025.txt
+2,2025,paper,KGGen: Text To Knowledge Graph,Belinda Mo; Kyssen Yu; Joshua Kazdan; Proud Mpala; Lisa Yu; Chris Cundy; Charilaos I. Kanatsoulis; Sanmi Koyejo,,,datafm2025.txt
+2,2025,paper,Position: What's the next frontier for Data-centric AI? Data Savvy Agents!,Nabeel Seedat; Jiashuo Liu; Mihaela van der Schaar,,,datafm2025.txt
+2,2025,paper,Domain-Specific Benchmarking of Vision-Language Models: A Task Augmentation Framework Using Metadata,Tim Rädsch; Leon Mayer; Simon Pavicic; Ali Emre Kavur; Marcel Knopp; Barış Öztürk; Klaus Maier-Hein; Paul Jaeger; Fabian Isensee; Annika Reinke,,,datafm2025.txt
+2,2025,paper,Model Collapse in the Self-Consuming Chain of Diffusion Finetuning: A Novel Perspective from Quantitative Trait Modeling,Youngseok Yoon; Dainong Hu; Iain Weissburg; Yao Qin; Haewon Jeong,,,datafm2025.txt
+2,2025,paper,A Versatile Influence Function for Data Attribution with Non-Decomposable Loss,Junwei Deng; Weijing Tang; Jiaqi Ma,,,datafm2025.txt
+2,2025,paper,PhantomWiki: On-Demand Datasets for Reasoning and Retrieval Evaluation,Albert Gong; Kamilė Stankevičiūtė; Chao Wan; Anmol Kabra; Raphael Thesmar; Johann Lee; Julius Klenke; Carla P Gomes; Kilian Q Weinberger,,,datafm2025.txt
+2,2025,session,Talks and panels,,,,datafm2025.txt
+2,2025,invited,🤝🗣️ Copyright Law and Foundation Model Design,Peter Henderson,Talks and panels,,datafm2025.txt
+2,2025,invited,🤝🗣️ How Data Domains Improve Language Model Pre-Training,Danqi Chen,Talks and panels,,datafm2025.txt
+2,2025,invited,"🤝🗣️Data for LLMs: From Mixture and Efficiency to Privacy, and Reasoning",Vahab Mirrokni,Talks and panels,,datafm2025.txt
+2,2025,invited,🤝🗣️ The OLMo Cookbook: Open Recipes for Language Model Data Curation,Kyle Lo,Talks and panels,,datafm2025.txt
+2,2025,invited,Bryan Low 🤝🗣️ Data-centric AI Research @ GLOW.AI,Bryan Kian Hsiang Low,Talks and panels,,datafm2025.txt
+2,2025,talk,Xinran Gu 📊 Data Mixing Can Induce Phase Transitions in Knowledge Acquisition,Kaifeng Lyu,Talks and panels,,datafm2025.txt
+2,2025,talk,Edward Yeo 📊 Demystifying Long CoT Reasoning in LLMs,Xiang Yue,Talks and panels,,datafm2025.txt
+2,2025,session,Organizers,,,,datafm2025.txt
+2,2025,talk,Organizing committee,Jiachen Wang (organizer); Ruoxi Jia (organizer); Pang Wei Koh (organizer); Dawn Song (organizer); Jerone Andrews (organizer); Hoang Anh Just (organizer); Feiyang Kang (organizer),Organizers,,datafm2025.txt
+3,2026,paper,Data Provenance for Image Auto-Regressive Generation,Bihe Zhao; Louis Kerner; Michel Meintz; Tameem Bakr; Franziska Boenisch; Adam Dziedzic,,,datafm2026.txt
+3,2026,paper,Data Selection for Fine-tuning Vision Language Models via Cross Modal Alignment Trajectories,Dang Nguyen; Nilay Naharas; Neslihan Bulut; Mohammadhossein Bateni; Vahab Mirrokni; Baharan Mirzasoleiman,,,datafm2026.txt
+3,2026,paper,propella-1: Multi-Property Document Annotation for LLM Data Curation at Scale,Maximilian Idahl; Benedikt Droste; Björn Plüster; Jan Philipp Harries,,,datafm2026.txt
+3,2026,paper,gen2seg: Generative Models Enable Generalizable Instance Segmentation,Om Khangaonkar; Hamed Pirsiavash,,,datafm2026.txt
+3,2026,paper,Winning the Pruning Gamble: A Unified Approach to Joint Sample and Token Pruning for Efficient Supervised Fine-Tuning,Shaobo Wang; Jiaming Wang; Jiajun Zhang; Cong Wang; Yue Min; Zichen Wen; Xingzhang Ren; Fei Huang; Huiqiang Jiang; Junyang Lin; Dayiheng Liu; Linfeng Zhang,,,datafm2026.txt
+3,2026,paper,RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations,Manasi Sharma; Brad Kenstler; Bing Liu,,,datafm2026.txt
+3,2026,paper,Hierarchical Agenda Reasoning for Strategic Multi-Turn Dialogue Agents,Marwa Abdulhai; Ryan Cheng; Aryansh Shrivastava; Aviral Kumar; Sergey Levine,,,datafm2026.txt
+3,2026,paper,"Unmasking LAION-5B: Age, Gender, Race, and Emotion Biases in Large-Scale Image Datasets",Iris Dominguez-Catena; Mikel Galar; Daniel Paternain,,,datafm2026.txt
+3,2026,paper,The Chicken and Egg Dilemma: Co-optimizing Data and Model Configurations for LLMs,Zhiliang Chen; Alfred Wei Lun Leong; Shao Yong Ong; Apivich Hemachandra; Gregory Kang Ruey Lau; Chuan Sheng Foo; Zhengyuan Liu; Nancy F. Chen; Bryan Kian Hsiang Low,,,datafm2026.txt
+3,2026,paper,EPSVec: Efficient and Private Synthetic Data Generation via Dataset Vectors,Amin Banayeeanzade; Qingchuan Yang; Deqing Fu; Spencer Hong; Erin Babinsky; Alfy Samuel; Anoop Kumar; Robin Jia; Sai Praneeth Karimireddy,,,datafm2026.txt
+3,2026,paper,[Short] A Formal Language Benchmark for LLMs,Bishwamittra Ghosh; Krishna P. Gummadi; Evimaria Terzi,,,datafm2026.txt
+3,2026,paper,Beyond Training for Cultural Awareness: The Role of Dataset Linguistic Structure in Large Language Models,Reem I. Masoud; Chen Feng; Shunta Asano; Saied Alshahrani; Philip Colin Treleaven; Miguel R. D. Rodrigues,,,datafm2026.txt
+3,2026,paper,TRIM: TOKEN-BUDGETED DATA MINING FOR INSTRUCTION TUNING,Md Muntaqim Meherab; Salman; Naimur Rahman; Md. Maruf Billah; Tanvirul Islam; Fernaz Narin Nur; Md. Hasanuzzaman Dipu,,,datafm2026.txt
+3,2026,paper,DSGym: A Standardized and Holistic Framework for Advancing Data Science Agents,Fan Nie; Junlin Wang; Harper Hua; Federico Bianchi; Yongchan Kwon; Zhenting Qi; Owen Queen; Shang Zhu; James Y Zou,,,datafm2026.txt
+3,2026,paper,Anchored Decoding: Provably Reducing Copyright Risk for Any Language Model,Jacqueline He; Jonathan Hayase; Wen-tau Yih; Sewoong Oh; Luke Zettlemoyer; Pang Wei Koh,,,datafm2026.txt
+3,2026,paper,MixAtlas: Uncertainty-aware Data Mixture for Multimodal LLM Midtraining,Bingbing Wen; Sirajul Salekin; Feiyang Kang; Bill Howe; Lucy Lu Wang; Javier Movellan; Manjot Bilkhu,,,datafm2026.txt
+3,2026,paper,Evaluating Frontier Agents on End-to-End Investment Banking Workflows,Elaine Lau; Rosemary Wei; Guram Gogia; Ronak Chaudhary; Yi Liu; Saed Qunbar; Hui Wen Goh; Scott Millslagle; Samuel Eshun Danquah; Punit Arani; Ray Epps; Markus Dücker; Abdullah Arif; Asrith Devalaraju; Varsha Sandadi; Haemi Nam; Sahil Bhaiwala; Skyler Wang; Anish Athalye; Jonas Mueller; Francisco Guzmán,,,datafm2026.txt
+3,2026,paper,An Empirical Study on Noisy Data and LLM Pretraining Loss Divergence,Qizhen Zhang; Ankush Garg; Jakob Nicolaus Foerster; Niladri S. Chatterji; Kshitiz Malik; Mike Lewis,,,datafm2026.txt
+3,2026,paper,ImageNet-Think-250K: A Large-Scale Synthetic Dataset for Multimodal Reasoning for Vision Language Models,Krishna Teja Chitty-Venkata; Murali Emani,,,datafm2026.txt
+3,2026,paper,Auditing Preference-Based Post-Training of LLMs via Strong Membership Inference Attacks,Lorenzo Rossi; Kaif Shaikh; Franziska Boenisch; Adam Dziedzic,,,datafm2026.txt
+3,2026,paper,Benign Overfitting in Adversarial Training for Vision Transformers,Jiaming Zhang; Meng Ding; Shaopeng Fu; Jingfeng Zhang; Di Wang,,,datafm2026.txt
+3,2026,paper,Verifying the Verifiers: Failure Attribution for Benchmark Diagnostics and Training Data Curation,Jesse Hu; Pratyush Shukla; Ke Huang; Meji Abidoye,,,datafm2026.txt
+3,2026,paper,Test-Time Meta-Adaptation with Self-Synthesis,Zeyneb N. Kaya; Nick Rui,,,datafm2026.txt
+3,2026,paper,Language Self-Play For Data-Free Training,Jakub Grudzien Kuba; Mengting Gu; Qi Ma; Yuandong Tian; Vijai Mohan; Chun-cheng Jason Chen,,,datafm2026.txt
+3,2026,paper,[Short] Max It or Miss It: Benchmarking LLM On Solving Extremal Problems,Binxin Gao; Jingjun Han,,,datafm2026.txt
+3,2026,paper,[Short] Where Does Olmo Get Its Values?,Xiaoqing Sun; Arthur Conmy; Joshua Engels,,,datafm2026.txt
+3,2026,paper,Hubble: a Model Suite to Advance the Study of LLM Memorization,Johnny Wei; Ameya Godbole; Mohammad Aflah Khan; Ryan Yixiang Wang; Xiaoyuan Zhu; James Flemings; Nitya Kashyap; Krishna P. Gummadi; Willie Neiswanger; Robin Jia,,,datafm2026.txt
+3,2026,paper,Adaptive Structured Transformation: Mitigating Distribution Shift in Dense Retrieval Through Training-Time Preprocessing,Xinyan Velocity Yu; Harsh Jhamtani; Soham Dan; Benjamin Van Durme; Patrick Xia,,,datafm2026.txt
+3,2026,paper,OPUS: Towards Principled and Scalable Data Selection for Large Language Model Pre-training in Every Iteration,Shaobo Wang; Xuan Ouyang; Tianyi Xu; Yuzheng Hu; Jialin Liu; Guo Chen; Tianyu Zhang; Junhao Zheng; Kexin Yang; Xingzhang Ren; Dayiheng Liu; Linfeng Zhang,,,datafm2026.txt
+3,2026,paper,[Short] STRIDE: Training data attribution can be estimated in activation space,Abir Harrasse; Rishit Dagli; Amir Abdullah; Zhijing Jin,,,datafm2026.txt
+3,2026,paper,"Matched Data, Better Models: Target Aligned Data Filtering with Sparse Autoencoders",Arnav Mohanty Das; Gantavya Bhatt; Sahil Verma; Yiping Wang; Viswa Virinchi Muppirala; Jeff Bilmes,,,datafm2026.txt
+3,2026,paper,[Short] Studying Memorization Dynamics in Large Language Models Across Pre-Training,Kaustubh Ponkshe; Raghav Singhal; Daniele Affinita; Martin Jaggi,,,datafm2026.txt
+3,2026,paper,VULCAN: Where Agents Learn by Living in Simulated Tool Environments,Amir Saeidi; Chitta Baral; Ahmed Hassan Awadallah; Harkirat Behl,,,datafm2026.txt
+3,2026,paper,DUMP: Distribution-Level Curriculum Learning for RL-based LLM Post-training,Zhenting Wang; Guofeng Cui; Yu-Jhe Li; Kun Wan; Wentian Zhao,,,datafm2026.txt
+3,2026,paper,COMBATING DATA LAUNDERING IN LLM TRAINING,Muxing Li; Zesheng Ye; Sharon Li; Feng Liu,,,datafm2026.txt
+3,2026,paper,Actor-curator: A Principled Approach to Online Data Selection for RL Post-training,Zhengyao Gu; Jonathan Light; Raul Astudillo; Ziyu Ye; Langzhou He; Wei Cheng; Santiago Paternain; Philip S. Yu; Yisong Yue,,,datafm2026.txt
+3,2026,paper,Do RDB Foundation Models Even Need Data?,Linjie Xu; Yanlin Zhang; Quan Gan; Minjie Wang; David Wipf,,,datafm2026.txt
+3,2026,paper,Greedy Information Projection for LLM Data Selection,Victor Ye Dong; Kuan-Yun Lee; Jiamei Shuai; Shengfei Liu; Yi Liu; Jian Jiao,,,datafm2026.txt
+3,2026,paper,Privacy Collapse: Benign Fine-Tuning Can Break Contextual Privacy in Language Models,Anmol Goel; Cornelius Emde; Sangdoo Yun; Seong Joon Oh; Martin Gubri,,,datafm2026.txt
+3,2026,paper,Is More Data Worth the Cost? Dataset Scaling Laws in a Tiny Attention-Only Decoder,Götz-Henrik Wiegand; Lorena Raichle; Rico Staedeli; Tomas Hrycej; Bernhard Bermeitinger; Siegfried Handschuh,,,datafm2026.txt
+3,2026,paper,[Short] Downstream Effects of Translation Scale with Language Difficulty,Aditya V. Kulkarni; Dharmam Savani; Ammar Ahmed Pallikonda Latheef; Pritam Mukherjee; Jacob M Luber; Paul Yi,,,datafm2026.txt
+3,2026,paper,GUIrilla: A Scalable Framework for Automated Desktop UI Exploration,Sofiya Garkot; Maksym Shamrai; Ivan Synytsia; Mariya Hirna,,,datafm2026.txt
+3,2026,paper,Positive Mining from LLM Seeds: A Semi-Supervised Graph Based Approach to Train Rare Event Classifiers,Sasan Tavakkol; Lin Chen; Max Springer; Abigail Schantz; Blaž Bratanič; Vincent Cohen-Addad; Mohammadhossein Bateni,,,datafm2026.txt
+3,2026,paper,Cram Less to Fit More: Training Data Pruning Improves Memorization of Facts,Jiayuan Ye; Vitaly Feldman; Kunal Talwar,,,datafm2026.txt
+3,2026,paper,The Era of Real-World Human Interaction: RL from User Conversations,Chuanyang Jin; Jing Xu; Bo Liu; Leitian Tao; Olga Golovneva; Tianmin Shu; Wenting Zhao; Xian Li; Jason E Weston,,,datafm2026.txt
+3,2026,paper,Conv-to-Bench: Evaluating Language Models Via User–Assistant Dialogues In Code Tasks,Victor Moreli dos Santos; André Cerqueira Castro; Samuel Lopes de Souza Toledo; Bruno Moreira Lavalli Calura; Lisandra Cristina de Moura Menezes; Raul César Reis Mata; Telma Woerle de Lima Soares; Bryan Lincoln Marques de Oliveira,,,datafm2026.txt
+3,2026,paper,The Viability Boundary of Differential Privacy,Arinbjörn Kolbeinsson; Benedikt Kolbeinsson,,,datafm2026.txt
+3,2026,paper,Why Diffusion Language Models Struggle with Truly Parallel (Non-Autoregressive) Decoding?,Pengxiang Li; Dilxat Muhtar; Tianlong Chen; Lu Yin; Shiwei Liu,,,datafm2026.txt
+3,2026,paper,"ATLAS: Adaptive Transfer Scaling Laws for Multilingual Pretraining, Finetuning, and Decoding the Curse of Multilinguality",Shayne Longpre; Sneha Kudugunta; Niklas Muennighoff; I-Hung Hsu; Isaac Rayburn Caswell; Alex Pentland; Sercan O Arik; Chen-Yu Lee; Sayna Ebrahimi,,,datafm2026.txt
+3,2026,paper,On the Strengths and Weaknesses of Data for Open-Set Embodied Assistance,Pradyumna Tambwekar; Andrew Silva; Deepak Edakkattil Gopinath; Jonathan DeCastro; Xiongyi Cui; Guy Rosman,,,datafm2026.txt
+3,2026,paper,AI Scientist Via Synthetic Task Scaling,Ziyang Cai; Harkirat Behl,,,datafm2026.txt
+3,2026,paper,Guess the unified model: Domain and Linguistic Effects in Generated Images,Jasin Cekinmez; Ryo Mitsuhashi; Yida Yin,,,datafm2026.txt
+3,2026,paper,Multimodal Data Curation Through Ranked Retrieval,Pratyush Muthukumar; Harshil Kotamreddy; Sarah Amiraslani; Tomo Kanazawa; Ramani Akkati; Shaan Jain; Andrew Mathau,,,datafm2026.txt
+3,2026,paper,Context-Aware Criteria Generation with VLMs for Advertisement Ranking under Data Scarcity,Kyungho Kim; Yeonje Choi; Gyurim Hwang; Sejin Chung; Hongseok Lee; Myeong Ho Song; Yeongho Kim; Sunwoo Kim; Jongha Lee; Juyeon Kim; Kijung Shin,,,datafm2026.txt
+3,2026,paper,In-Run Data Shapley for Adam Optimizer,Meng Ding; Zeqing Zhang; Di Wang; Lijie Hu,,,datafm2026.txt
+3,2026,paper,Evaluating Language Models in Realistic Conversational Contexts,Ilija Subasic; Andrew Rabinovich; Zhao Chen,,,datafm2026.txt
+3,2026,paper,Infusion: Shaping Model Behavior by Editing Training Data via Influence Functions,J Rosser; Robert Kirk; Edward Grefenstette; Jakob Nicolaus Foerster; Laura Ruis,,,datafm2026.txt
+3,2026,paper,Shape of Thought: When Distribution Matters More than Correctness in Reasoning Tasks,Abhranil Chandra; Ayush Agrawal; Arian Hosseini; Sebastian Fischmeister; Rishabh Agarwal; Navin Goyal; Aaron Courville,,,datafm2026.txt
+3,2026,paper,[Short] Motion Attribution for Video Generation,Xindi Wu; Despoina Paschalidou; Jun Gao; Antonio Torralba; Laura Leal-Taixé; Olga Russakovsky; Sanja Fidler; Jonathan Lorraine,,,datafm2026.txt
+3,2026,paper,Understanding the Impact of Differentially Private Training on Memorization of Long-Tailed Data,Jiaming Zhang; Huanyi Xie; Meng Ding; Shaopeng Fu; Jinyan Liu; Di Wang,,,datafm2026.txt
+3,2026,paper,OASIS: Online Sample Selection for Continual Instruction Tuning,Minjae Lee; Minhyuk Seo; Tingyu Qu; Tinne Tuytelaars; Jonghyun Choi,,,datafm2026.txt
+3,2026,paper,The Silent Brush: Artistic Style Leakage in AI Art Generation,Ninad Joshi; Ashutosh Ranjan; Vivek Srivastava; Shirish Karande,,,datafm2026.txt
+3,2026,paper,Private Linear Regression via a Down-Sensitivity to Privacy Reduction,Ittai Rubinstein; Chris Ge; Samuel B. Hopkins,,,datafm2026.txt
+3,2026,paper,Bridging the Sim-to-real Gap in RF Localization with Large-Scale Synthetic Pretraining,Armen Manukyan; Rafayel Mkrtchyan; Ararat Saribekyan; Theofanis Raptis; Hrant Khachatrian,,,datafm2026.txt
+3,2026,paper,ROSER: Few-Shot Robotic Sequence Retrieval for Scalable Robot Learning,Zillur Rahman; Eddison Pham; Alejandro Daniel Noel; Cristian Meo,,,datafm2026.txt
+3,2026,paper,[Short] DSL-Monkeys: Self-Generated In-Context Examples for Low-Resource GPU DSL Kernels,Nathan Paek; Simon Guo; Vishnu Sarukkai; Willy Chan; William Hu; Ethan Boneh; Simran Arora; Ludwig Schmidt; Kayvon Fatahalian; Azalia Mirhoseini,,,datafm2026.txt
+3,2026,paper,Motion Capture is Not the Target Domain: Scaling Synthetic Data for Learning Motion Representations,Firas Darwish; George Nicholson; Aiden Doherty; Hang Yuan,,,datafm2026.txt
+3,2026,paper,"Mix Early, Forget Less: Data Mixing During Pretraining Builds Resistance to Forgetting",Lawrence Feng; Gaurav Rohit Ghosal; Jacob Mitchell Springer; Ziqian Zhong; Aditi Raghunathan,,,datafm2026.txt
+3,2026,paper,LEGALMIDM: Use-Case-Driven Legal Domain Specialization for Korean Large Language Model,Youngjoon Jang; Chanhee Park; Hyeonseok Moon; Young-kyoung Ham; Jiwon Moon; Jinhyeon Kim; JuKyung Jung; Heuiseok Lim,,,datafm2026.txt
+3,2026,paper,[Short] Beyond Data Size: Exploring the Impact of Dataset Diversity and Density in Self-Distillation Learning,Alvard Barseghyan; Ani Vanyan; Hakob Tamazyan; Hrant Khachatrian,,,datafm2026.txt
+3,2026,paper,Open LLM Projects Should Allocate More Compute for Data Than Training,Maximilian Idahl,,,datafm2026.txt
+3,2026,paper,Olmix: A Framework for Data Mixing Throughout LM Development,Mayee Chen; Tyler Murray; David Heineman; Matt Jordan; Hannaneh Hajishirzi; Christopher Re; Luca Soldaini; Kyle Lo,,,datafm2026.txt
+3,2026,paper,Less is More: Adaptive Coverage Sampling for Synthetic Training Data,Sasan Tavakkol; Max Springer; Mohammadhossein Bateni; Vincent Cohen-Addad; Neslihan Bulut; MohammadTaghi Hajiaghayi,,,datafm2026.txt
+3,2026,paper,jina-vlm: Small Multilingual Vision Language Model,Andreas Koukounas; Georgios Mastrapas; Florian Hönicke; Sedigheh Eslami; Guillaume Roncari; Scott Martens; Han Xiao,,,datafm2026.txt
+3,2026,paper,Configuration-to-Performance Scaling Law with Neural Ansatz,Huaqing Zhang; Kaiyue Wen; Tengyu Ma,,,datafm2026.txt
+3,2026,paper,"[Short] Few-Shot Cross-Table Data Mixture in Tabular In-Context Learning: Benefits, Failure Modes, and Alignment",Jia-Wei Liao; Kuan-Yu Chen; Yu-Chen Den; Tien-Hao Chang,,,datafm2026.txt
+3,2026,paper,Toward Cross-Lingual Quality Classifiers for Multilingual Pretraining Data Selection,Yassine Turki; Vinko Sabolčec; Bettina Messmer; Martin Jaggi,,,datafm2026.txt
+3,2026,paper,[SHORT] Less is More: On Data Redundancy in VLA Training,Kevin Yang; Tony Yang,,,datafm2026.txt
+3,2026,paper,Federated Agent Reinforcement Learning,Canyu Chen; Kangyu Zhu; Zhaorun Chen; Zhanhui Zhou; Shizhe Diao; Yiping Lu; Tian Li; Manling Li; Dawn Song,,,datafm2026.txt
+3,2026,paper,MobileKernelBench: Can LLMs Write Efficient Kernels for Mobile Devices?,Xingze Zou; Jing Wang; Yuhua Zheng; Xueyi Chen; Haolei Bai; Lingcheng Kong; Syed A.R. Abu-Bakar; Zhaode Wang; Chengfei Lv; Haoji Hu; Huan Wang,,,datafm2026.txt
+3,2026,paper,A Unified Theory of Random Projection for Influence Functions,Pingbang Hu; Yuzheng Hu; Jiaqi Ma; Han Zhao,,,datafm2026.txt
+3,2026,paper,Adversarial Arena: Crowdsourcing Data Generation through Interactive Competition,Prasoon Goyal; Sattvik Sahai; Michael Johnston; Hangjie Shi; Yao Lu; Shaohua liu; Anna Rumshisky; Rahul Gupta; Anna Gottardi; Desheng Zhang; Lavina Vaz; Leslie Ball; Lucy Hu; Luke Dai; Samyuth Sagi; Maureen Murray; Sankaranarayanan Ananthakrishnan,,,datafm2026.txt
+3,2026,paper,Toward Evaluating Model Collapse in LLMs: Insights from Continual Pretraining,Kristian Minchev; Anton Alexandrov; Martin Vechev; Nikola Konstantinov,,,datafm2026.txt
+3,2026,paper,SynQuE: Estimating Synthetic Dataset Quality Without Annotations,Arthur Chen; Victor Zhong,,,datafm2026.txt
+3,2026,paper,[Short] Towards Large-Scale Heterogeneous Data Organization for Scientific Foundation Models: A Nuclear Fusion Case Study,Nathaniel Chen; Kouroche Bouchiat; Peter Steiner; Azarakhsh Jalalvand; SangKyeun Kim; Egemen Kolemen,,,datafm2026.txt
+3,2026,paper,Rescaled Influence Functions: Accurate Data Attribution in High Dimension,Ittai Rubinstein; Samuel B. Hopkins,,,datafm2026.txt
+3,2026,paper,Are Easier or Harder Examples Better? Rethinking Data Selection for Reward Models and Preference Optimization,Kevin Christian Wibisono; Aya Abdelsalam Ismail; Pedro O. Pinheiro; Yixin Wang; Kyunghyun Cho; Natasa Tagasovska; Rajesh Ranganath,,,datafm2026.txt
+3,2026,paper,TutorBench: A Benchmark To Assess Tutoring Capabilities Of Large Language Models,Rakshith Sharma Srinivasa; Zora Che; Chen Bo Calvin Zhang; Diego A. Mares Buendia; Ernesto Gabriel Hernández Montoya; Jayeon Park; Dean Lee; Guillermo A. Mangialardi; Charmaine Ng; Ed-Yeremai Hernandez-Cardona; Anisha Gunjal; Yunzhong He; Bing Liu; Chen Xing,,,datafm2026.txt
+3,2026,paper,OR-LLM-Bench: A Pipeline for Scalable and Verifiable Text-to-Optimization Synthesis,Zhiqi Gao; Albert Ge; Alexander Michael Berenbeim; Nathaniel D. Bastian; Frederic Sala,,,datafm2026.txt
+3,2026,paper,Visual Compositional Tuning,Xindi Wu; Hee Seung Hwang; Polina Kirichenko; Esin Tureci; Olga Russakovsky,,,datafm2026.txt
+3,2026,paper,The Capability Frontier: Benchmarks Miss 82% of Model Performance,Bradley Fowler; Ryan Smith; Daniel Thi Graviet; William Myers; Joshua Greaves; Narmeen Fatimah Oozeer; Antía García; Philip Quirke; Fazl Barez; Amir Abdullah; Shriyash Kaustubh Upadhyay,,,datafm2026.txt
+3,2026,paper,Measuring Dataset Diversity from a Geometric Perspective,Yang Ba; Mohammad Sadeq Abolhasani; Michelle V Mancenido; Rong Pan,,,datafm2026.txt
+3,2026,paper,PluRel: Synthetic Data unlocks Scaling Laws for Relational Foundation Models,Vignesh Kothapalli; Rishabh Ranjan; Valter Hudovernik; Vijay Prakash Dwivedi; Johannes Hoffart; Carlos Guestrin; Jure Leskovec,,,datafm2026.txt
+3,2026,paper,Learning from Synthetic Data Improves Multi-hop Reasoning,Anmol Kabra; Yilun Yin; Albert Gong; Kamilė Stankevičiūtė; Dongyoung Go; Johann Lee; Katie Z Luo; Carla P Gomes; Kilian Q Weinberger,,,datafm2026.txt
+3,2026,paper,"When do Score-Based Data Valuation Methods Work, and Why?",Kumar Kshitij Patel; Sai Praneeth Karimireddy; Raul Castro Fernandez; Manolis Zampetakis,,,datafm2026.txt
+3,2026,paper,SpreadsheetArena: Decomposing Preference in LLM Generation of Spreadsheet Workbooks,Srivatsa R Kundurthy; Clara Na; Michael Handley; Zach Kirshner; Chen Bo Calvin Zhang; Manasi Sharma; Emma Strubell; John Ling,,,datafm2026.txt
+3,2026,paper,"Train Smarter, Not Longer: Memorization-Guided Data Reuse for Efficient LLM Training",Jingwei Zuo; Ilyas Chahed; Maksim Velikanov; Cong Zeng; Dhia Eddine Rhaiem; Pasquale Balsebre; Abhay Kumar; Younes Belkada; Hakim Hacid,,,datafm2026.txt
+3,2026,paper,Optimal Splitting of Language Models from Mixtures to Specialized Domains,Skyler Seto; Pierre Ablin; Anastasiia Filippova; Jiayuan Ye; Louis Béthune; Angelos Katharopoulos; David Grangier,,,datafm2026.txt
+3,2026,paper,DISCO: Diversifying Sample Condensation for Efficient Model Evaluation,Alexander Rubinstein; Benjamin Raible; Martin Gubri; Seong Joon Oh,,,datafm2026.txt
+3,2026,paper,[Short] Exploration into gradient-based coreset methods for targeted subset selection,Evelyn Zhu; Neha Hulkund; Sara Beery,,,datafm2026.txt
+3,2026,paper,RelBench v2: A Large-Scale Benchmark and Relational Data Repository,Justin Gu; Rishabh Ranjan; Charilaos I. Kanatsoulis; Haiming Tang; Martin Jurkovič; Valter Hudovernik; Mark Znidar; Pranshu Chaturvedi; Parth Shroff; Fengyu Li; Jure Leskovec,,,datafm2026.txt
+3,2026,paper,[Short]ACTIVE L EARNING FOR S CALABLE DATA S ELECTION IN I NSTRUCTION T UNING,Lalchand Pandia,,,datafm2026.txt
+3,2026,paper,Unified Evaluation of Table Embedding Methods Across Multiple Benchmark Scenarios,Ali Younes; Saeed Ghoorchian; Maximilian Schambach; Johannes Höhne,,,datafm2026.txt
+3,2026,paper,Inference-Time Distillation: Cost-Efficient Agents Without Fine-Tuning or Manual Prompt Engineering,Vishnu Sarukkai; Asanshay Gupta; James Hong; Michaël Gharbi; Kayvon Fatahalian,,,datafm2026.txt
+3,2026,paper,Task Scarcity and Label Leakage in Relational Transfer Learning,Francisco Galuppo Azevedo; Clarissa Lima Loures; Denis Oliveira Correa,,,datafm2026.txt
+3,2026,paper,Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence,Bingji Yi; Qiyuan Liu; Yuwei Cheng; Haifeng Xu,,,datafm2026.txt
+3,2026,paper,Multi-Modal Data Mixtures via Latent Space Coupling for Vision-Language Model Training,Wanyun Xie; Francesco Tonin; Volkan Cevher,,,datafm2026.txt
+3,2026,paper,Overcoming the Scarcity of Verifiable Reasoning Data with Decision Pivots,Dongkyu Cho; Amy B.Z. Zhang; Bilel Fehri; Sheng Wang; Rumi Chunara; Hengrui Cai; Rui Song,,,datafm2026.txt
+3,2026,paper,GraphPFN: A Prior-Data Fitted Graph Foundation Model,Dmitry Eremeev; Oleg Platonov; Gleb Bazhenov; Artem Babenko; Liudmila Prokhorenkova,,,datafm2026.txt
+3,2026,paper,Rethinking Data Selection: The Importance of Coverage over Difficulty in Generative Fine-Tuning,Lalchand Pandia; Kanishka Misra; Allyson Ettinger,,,datafm2026.txt
+3,2026,paper,Structured Captions Improve Prompt Adherence in Text-to-Image Models (Re-LAION-Caption 19M),Nicholas Merchant; Haitz Sáez de Ocáriz Borde; Andrei Cristian Popescu; Carlos Garcia Jurado Suarez,,,datafm2026.txt
+3,2026,paper,Query-based Model Collaboration Enables Expert-level Clinical Text Augmentation,Dongkyu Cho; Miao Zhang; Gregory D Lyng; Rumi Chunara,,,datafm2026.txt
+3,2026,paper,[Short] RIFT: A RubrIc Failure Mode Taxonomy and Automated Diagnostics,Zhengyang Qi; Charles Andrew Dickens; Derek Pham; Amanda Dsouza; Armin Parchami; Frederic Sala; Paroma Varma,,,datafm2026.txt
+3,2026,paper,Non-Local Data Attribution for On-policy Reinforcement Learning,Shixuan Liu; Yuzheng Hu; Han Zhao; Jiaqi Ma,,,datafm2026.txt
+3,2026,paper,Privileged Information Distillation for Language Models,Emiliano Penaloza; Dheeraj Vattikonda; Nicolas Gontier; Alexandre Lacoste; Laurent Charlin; Massimo Caccia,,,datafm2026.txt
+3,2026,paper,AdaProb: Efficient Machine Unlearning via Adaptive Probability,Zihao Zhao; Yuchen Yang; Anjalie Field; Yinzhi Cao,,,datafm2026.txt
+3,2026,paper,Induction Signatures Are Not Enough: A Matched-Compute Study of Load-Bearing Structure in In-Context Learning,Mohammed Sabry Mohammed; Anya Belz,,,datafm2026.txt
+3,2026,paper,EnterpriseOps-Gym: Environments and Evaluations for Stateful Agentic Planning and Tool Use in Enterprise Settings,Shiva Krishna Reddy Malay; Shravan Nayak; Aman Tiwari; Jishnu Sethumadhavan Nair; Sathwik Tejaswi Madhusudhan; Sagar Davasam; Srinivas Sunkara; Sai Rajeswar,,,datafm2026.txt
+3,2026,paper,AgenticMath: Enhancing LLM Reasoning via Agentic-based Math Data Generation,Xianyang Liu; Yilin LIU; Shuai Wang; Hao Cheng; Andrew Estornell; Yuzhi Zhao; Jun Shu; Jiaheng Wei,,,datafm2026.txt
+3,2026,paper,MixtureVitae: Open Web-Scale Pretraining Dataset With High Quality Instruction and Reasoning Data Built from Permissive-First Text Sources,Huu Nguyen; Victor May; Harsh Raj; Marianna Nezhurina; Yishan Wang; Yanqi Luo; Vu Minh Chien; Taishi Nakamura; Ken Tsui; Van Khue Nguyen; David Salinas; Aleksandra Krasnodębska; Christoph Schuhmann; Mats Leon Richter; Xuan-Son Vu; Jenia Jitsev,,,datafm2026.txt
+3,2026,paper,Geometry-Preserving Coresets for Quantized Foundation Models in Remote Sensing,Tushar Shinde,,,datafm2026.txt
+3,2026,paper,ESDAE: Evaluating Synthetic Data for Agent Evaluation,Shuaiqi Wang; Aadyaa Maddi; Zinan Lin; Giulia Fanti,,,datafm2026.txt
+3,2026,paper,Resource-Adaptive Federated Text Generation with Differential Privacy,Jiayi Wang; John Gounley; Heidi Hanson,,,datafm2026.txt
+3,2026,paper,Rethinking Data Curation in LLM Training: Online Reweighting Offers Better Generalization than Offline Methods,Wanru Zhao; Yihong Chen; Yuzhi Tang; Wentao Ma; Shengchao Hu; Shell Xu Hu; Alex Iacob; Abhinav Mehrotra; Nicholas D. Lane,,,datafm2026.txt
+3,2026,session,Organizers,,,,datafm2026.txt
+3,2026,talk,Organizing committee,Zheng Xu (organizer); Ruoxi Jia (organizer); Martin Jaggi (organizer); Mónica Ribero (organizer); Pratyush Maini (organizer); Jiachen Wang (organizer); Luxi He (organizer); Yuzheng Hu (organizer),Organizers,,datafm2026.txt

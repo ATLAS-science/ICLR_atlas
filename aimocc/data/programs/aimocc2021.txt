@@ -1,0 +1,15 @@
+# AIMOCC 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2123 (read 2026-12-23)
+Investigating Ground-level Ozone Formation: A Case Study in Taiwan | Yu-Wen Chen {Yu-Wen Chen Dblpejxidegyg}; Sourav Medya {Sourav Medya Dblpbhixdacb}; Yi-Chun Chen
+Model Discovery in the Sparse Sampling Regime | Gert-Jan Both {Gert-Jan Both Dblpchixddci}; Georges Tod {Georges Tod Dblpcjgxaffg}; Remy Kusters {Remy Kusters Dblpbcfxhjii}
+Physically-Consistent Generative Adversarial Networks for Coastal Flood Visualization | Björn Lütjens {Björn Lütjens Dblpccixicda}; Brandon Leshchinskiy {Brandon Leshchinskiy Dblpchgxhbei}; Christian Requena-Mesa {Christian Requena-Mesa Dblpccjxfdbe}; Natalia Diaz Rodriguez {Natalia Diaz Rodriguez Dblpbaxjjga}; Aruna Sankaranarayanan {Aruna Sankaranarayanan Dblpcgxddje}; Aaron Piña {Aaron Piña Dblpchgxgfee}; Yarin Gal {Yarin Gal Dblpghxjahg}; Chedy Raissi {Chedy Raissi Dblphgxbbdc}; Alexander Lavin {Alexander Lavin Dblpbgdxbiai}; Dava Newman {Dava Newman Dblpbjixfjhb}
+Coffee break and short paper presentations and discussion | Hernán Lira {Hernán Lira Dblpcbgxbaab}; Björn Lütjens {Björn Lütjens Dblpccixicda}; Mark Veillette {Mark Veillette Dblpcjcxebdf}; Dava Newman {Dava Newman Dblpbjixfjhb}; Konstantin Klemmer {Konstantin Klemmer Dblpbijxadjf}; Sudipan Saha {Sudipan Saha Dblpbcexciaa}; Matthias Kahl {Matthias Kahl Dblpabxdeic}; Tianlin Xu {Tianlin Xu Dblpcefxhedj}; Xiaoxiang Zhu {Xiaoxiang Zhu Dblpdfxijfe}; Hiske Overweg {Hiske Overweg Dblpcebxfecb}; Ioannis N. Athanasiadis {Ioannis N. Athanasiadis Dblpggxhhf}; Nayat Sánchez-Pi {Nayat Sánchez-Pi Dblpfhxbdfd}; Luis Martí
+Feature Importance in a Deep Learning Climate Emulator | Wei Xu {Wei Xu Dblpdcxbcbdyca}; Yihui Ren {Yihui Ren Dblpbfdxbjbd}; Ji Hwan Park {Ji Hwan Park Dblpffxfjff}; Shinjae Yoo {Shinjae Yoo Dblpgjxbagc}; Balasubramanya T. Nadiga {Balasubramanya T. Nadiga Dblpcfxjgac}
+Assessing Physics Informed Neural Networks in Ocean Modelling and Climate Change Applications | Taco de Wolff {Taco de Wolff Dblpcfixdadb}; Hugo Carrillo Lincopi {Hugo Carrillo Lincopi Dblpdcexggah}; Luis Martí; Nayat Sánchez-Pi {Nayat Sánchez-Pi Dblpfhxbdfd}
+Deep Embedded Clustering for BioAcoustic Clustering of Marine Mammal Vocalization | Ali Jahangirnezhad; Afra Mashhadi {Afra Mashhadi Dblphbxhibf}
+@session Talks and panels |
+@invited Talk | Jacques Sainte-Marie {Jacques Sainte-Marie Dblpaaxgbda}
+@invited Talk | Daniele Iudicone {Daniele Iudicone Dblpddexehgc}
+@invited Talk | Michèle Sebag {Michèle Sebag Dblpsxmichelesebag}; Marc Schoenauer {Marc Schoenauer Dblpghxfcdf}
+@session Organizers |
+@talk Organizing committee | Luis Martí [organizer]; Nayat Sánchez-Pi {Nayat Sánchez-Pi Dblpfhxbdfd} [organizer]
