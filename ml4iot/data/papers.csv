@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Variational Component Decoder for Source Extraction from Nonlinear Mixture,Shujie Zhang; Tianyue Zheng; Zhe Chen; Sinno Pan; Jun Luo,,,ml4iot2023.txt
+1,2023,paper,Multi-Knowledge Fusion Network For Time Series Representation Learning,Sagar Srinivas Sakhinana; Shivam Gupta; Sudhir Aripirala; Rajat sarkar; Venkataramana Runkana,,,ml4iot2023.txt
+1,2023,paper,AnomalyBERT: Self-Supervised Transformer for Time Series Anomaly Detection using Data Degradation Scheme,Yungi Jeong; Eunseok Yang; Jung Hyun Ryu; Imseong Park; Myungjoo Kang,,,ml4iot2023.txt
+1,2023,paper,An Efficient Semi-Automated Scheme for LiDAR Annotation and A Benchmark Infrastructure Dataset,Aotian Wu; Pan He; Xiao Li; Ke Chen; Sanjay Ranka; Anand Rangarajan,,,ml4iot2023.txt
+1,2023,paper,NetFlick: Adversarial Flickering Attacks on Deep Learning Based Video Compression,Jung-Woo Chang; Nojan Sheybani; Shehzeen Hussain; Mojan Javaheripi; Seira Hidano; Farinaz Koushanfar,,,ml4iot2023.txt
+1,2023,paper,A NEW FRAMEWORK FOR TRAINING IN-NETWORK LEARNING MODELS OVER DISCRETE CHANNELS,Matei Moldoveanu; Abdellatif Zaidi; Abderrezak Rachedi,,,ml4iot2023.txt
+1,2023,paper,SpectraNet: multivariate forecasting and imputation under distribution shifts and missing data,Cristian Challu; Peihong Jiang; Yingnian Wu; Laurent Callot,,,ml4iot2023.txt
+1,2023,paper,FedConceptEM: Robust Federated Learning Under Diverse Distribution Shifts,Yongxin Guo; Xiaoying Tang; Tao Lin,,,ml4iot2023.txt
+1,2023,paper,FedEBA+: Towards Fair and Effective Federated Learning via Entropy-based Model,Lin Wang; Zhichao Wang; Xiaoying Tang,,,ml4iot2023.txt
+1,2023,paper,Centaur: Federated Learning for Constrained Edge Devices,Fan Mo; Mohammad Malekzadeh; Soumyajit Chatterjee; Fahim Kawsar; Akhil Mathur,,,ml4iot2023.txt
+1,2023,paper,Encoding Expert Knowledge into Federated Learning Using Weak Supervision,Sebastian Caldas; Mononito Goswami; Artur Dubrawski,,,ml4iot2023.txt
+1,2023,paper,Async-HFL: Efficient and Robust Asynchronous Federated Learning in Hierarchical IoT Networks,Xiaofan Yu; Lucy Cherkasova; Harshvardhan Harshvardhan; Quanling Zhao; Emily Ekaireb; Xiyuan Zhang; Arya Mazumdar; Tajana Rosing,,,ml4iot2023.txt
+1,2023,paper,SHELL: Simple solution witH ELegant detaiLs to Sub-Nyquist Modulation Recognition,Kebin Wu; Yu Tian; Ebtesam Almazrouei; Faouzi Bader,,,ml4iot2023.txt
+1,2023,paper,NELoRa-Bench: A Benchmark for Neural-enhanced LoRa Demodulation,Jialuo Du; Yidong Ren; Mi Zhang; Yunhao Liu; Zhichao Cao,,,ml4iot2023.txt
+1,2023,session,Talks and panels,,,,ml4iot2023.txt
+1,2023,invited,Talk,Kristen Grauman,Talks and panels,,ml4iot2023.txt
+1,2023,invited,Talk,Pradeep Natarajan,Talks and panels,,ml4iot2023.txt
+1,2023,invited,Eric P. Xing,Eric P Xing,Talks and panels,,ml4iot2023.txt
+1,2023,talk,Building Embodied Autonomous Agents by Ruslan Salakhutdinov,Russ Salakhutdinov,Talks and panels,,ml4iot2023.txt
+1,2023,session,Organizers,,,,ml4iot2023.txt
+1,2023,talk,Organizing committee,Xinyu Zhang (organizer); Tauhidur Rahman (organizer); Yuan Yuan (organizer); Ke Sun (organizer); Yuanyuan Yang (organizer); Brad Campbell (organizer); Zhiting Hu (organizer),Organizers,,ml4iot2023.txt

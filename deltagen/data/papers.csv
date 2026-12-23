@@ -1,0 +1,269 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Towards Black-Box Membership Inference Attack for Diffusion Models,Jingwei Li; Jing Dong; Tianxing He; Jingzhao Zhang,,,deltagen2025.txt
+1,2025,paper,DOSE3 : Diffusion-based Out-of-distribution detection on SE(3) trajectories,Hongzhe Cheng; Tianyou Zheng; Tianyi Zhang; Matthew Johnson-Roberson; William Zhi,,,deltagen2025.txt
+1,2025,paper,Improving Single Noise Level Denoising Samplers with Restricted Gaussian Oracles,Leello Dadi; Andrej Janchevski; Volkan Cevher,,,deltagen2025.txt
+1,2025,paper,Remasking Discrete Diffusion Models with Inference-Time Scaling,Guanghan Wang; Yair Schiff; Subham Sahoo; Volodymyr Kuleshov,,,deltagen2025.txt
+1,2025,paper,Fourier Head: Helping Large Language Models Learn Complex Probability Distributions,Nate Gillman; Daksh Aggarwal; Michael Freeman; Saurabh Singh; Chen Sun,,,deltagen2025.txt
+1,2025,paper,Designing Parameter and Compute Efficient Diffusion Transformers using Distillation,Vignesh Sundaresha,,,deltagen2025.txt
+1,2025,paper,Large Language Diffusion Models,Shen Nie; Fengqi Zhu; Zebin You; Xiaolu Zhang; Jingyang Ou; Jun Hu; JUN Zhou; Yankai Lin; Ji-Rong Wen; Chongxuan Li,,,deltagen2025.txt
+1,2025,paper,Weak-to-Strong Diffusion with Reflection,Lichen Bai; Masashi Sugiyama; Zeke Xie,,,deltagen2025.txt
+1,2025,paper,Image-Alchemy : Advancing Subject Fidelity in Personalized Text-to-Image Generation,Kaustubh Sharma; Ojasva Nema; Amritanshu Tiwari; Cherish Puniani,,,deltagen2025.txt
+1,2025,paper,Image Interpolation with Score-based Riemannian Metrics of Diffusion Models,Shinnosuke Saito; Takashi Matsubara,,,deltagen2025.txt
+1,2025,paper,A Theory for Conditional Generative Modeling on Multiple Data Sources,Rongzhen Wang; Yan Zhang; Chenyu Zheng; Chongxuan Li; Guoqiang Wu,,,deltagen2025.txt
+1,2025,paper,Sample Quality-Likelihood trade-off in Diffusion Models,Yasin Esfandiari; Stefan Bauer; Sebastian Stich; Andrea Dittadi,,,deltagen2025.txt
+1,2025,paper,Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models,Victor Weixin Liang; Lili Yu; Liang Luo; Srini Iyer; Ning Dong; Chunting Zhou; Gargi Ghosh; Mike Lewis; Scott Yih; Luke Zettlemoyer; Victoria Lin,,,deltagen2025.txt
+1,2025,paper,Graph Discrete Diffusion: a Spectral Study,Olga Zaghen; Manuel Madeira; Laura Toni; Pascal Frossard,,,deltagen2025.txt
+1,2025,paper,Your Image is Secretly the Last Frame of a Pseudo Video,Wenlong Chen; Wenlin Chen; Lapo Rastrelli; Yingzhen Li,,,deltagen2025.txt
+1,2025,paper,Chimera: State Space Models Beyond Sequences,Aakash Sunil Lahoti; Tanya Marwah; Ratish Puduppully; Albert Gu,,,deltagen2025.txt
+1,2025,paper,Improving Vector-Quantized Image Modeling with Latent Consistency-Matching Diffusion,Nguyen; Chieh-Hsin Lai; Yuhta Takida; Naoki Murata; Toshimitsu Uesaka; Stefano Ermon; Yuki Mitsufuji,,,deltagen2025.txt
+1,2025,paper,Probability-Flow ODE in Infinite-Dimensional Function Spaces,Kunwoo Na; Junghyun Lee; Se-Young Yun; Sungbin Lim,,,deltagen2025.txt
+1,2025,paper,SDE Matching: Scalable and Simulation-Free Training of Latent Stochastic Differential Equations,Grigory Bartosh; Dmitry P. Vetrov; Christian A. Naesseth,,,deltagen2025.txt
+1,2025,paper,Improved Techniques for Training Smaller and Faster Stable Diffusion,Hesong Wang; Huan Wang,,,deltagen2025.txt
+1,2025,paper,Efficient Multi-View Driving Scenes Generation Based on Video Diffusion Transformer,Junpeng Jiang; Gangyi Hong; Hengtong Hu; Lijun Zhou; Tianyi Yan; Yida Wang; Kun Zhan; Peng Jia; XianPeng Lang; Miao Zhang,,,deltagen2025.txt
+1,2025,paper,UniDB: A Unified Diffusion Bridge Framework via Stochastic Optimal Control,Kaizhen Zhu; Mokai Pan; Yuexin Ma; Yanwei Fu; Jingyi Yu; Jingya Wang; Ye Shi,,,deltagen2025.txt
+1,2025,paper,Attention Scheme Inspired Softmax Regression,Zhihang Li; Zhizhou Sha; Zhao Song; Mingda Wan,,,deltagen2025.txt
+1,2025,paper,LaM-SLidE: Latent Space Modeling of Spatial Dynamical Systems via Linked Entities,Florian Sestak; Artur Toshev; Andreas Fürst; Günter Klambauer; Andreas Mayr; Johannes Brandstetter,,,deltagen2025.txt
+1,2025,paper,Solving Bayesian inverse problems with diffusion priors and off-policy RL,Luca Scimeca; Siddarth Venkatraman; Moksh Jain; Minsu Kim; Marcin Sendera; Mohsin Hasan; Alexandre Adam; Yashar Hezaveh; Laurence Perreault-Levasseur; Yoshua Bengio; Glen Berseth; Nikolay Malkin,,,deltagen2025.txt
+1,2025,paper,TPP-LLM: Modeling Temporal Point Processes by Efficiently Fine-Tuning Large Language Models,Zefang Liu; Yinzhu Quan,,,deltagen2025.txt
+1,2025,paper,Statistical Foundations of Conditional Diffusion Transformers,Jerry Yao-Chieh Hu; Weimin Wu; Yi-Chen Lee; Yu-Chao Huang; Minshuo Chen; Han Liu,,,deltagen2025.txt
+1,2025,paper,Flows don't cross in high dimension,Teodora Reu; Sixtine Dromigny; Michael Bronstein; Francisco Vargas,,,deltagen2025.txt
+1,2025,paper,Unpaired Point Cloud Completion using Unbalanced Optimal Transport map,Taekyung Lee; Jaemoo Choi; Jaewoong Choi; Myungjoo Kang,,,deltagen2025.txt
+1,2025,paper,MCM: Multi-layer Concept Map for Efficient Concept Learning from Masked Images,Yuwei Sun; Lu Mi; Ippei Fujisawa; Ryota Kanai,,,deltagen2025.txt
+1,2025,paper,AtropDiff: Data-Scarce Atropisomer Generation via Multi-Task Pretrained Classifier-Guided Diffusion,Letian Chen; Xi Wang; Gufeng Yu; Caihua Shan; Yang Yang,,,deltagen2025.txt
+1,2025,paper,Guiding Time-Varying Generative Models by Natural Gradients on Exponential Family Manifold,Song Liu; Leyang Wang; Yakun Wang,,,deltagen2025.txt
+1,2025,paper,Causal Representation Learning and Inference via Mixture-Based Priors,Avinash Kori; Carles Balsells Rodas; Ben Glocker; Yingzhen Li; Francesco Locatello,,,deltagen2025.txt
+1,2025,paper,A Universal Isoentropic Time Scheduler for Continuous Generative Diffusion Models,Dejan Stancevic; Luca Ambrogioni,,,deltagen2025.txt
+1,2025,paper,Towards Training One-Step Diffusion Models Without Distillation,Mingtian Zhang; Jiajun He; Wenlin Chen; Zijing Ou; José Miguel Hernández Lobato; David Ha; David Barber,,,deltagen2025.txt
+1,2025,paper,How Well Does Your Tabular Generator Learn the Structure of Tabular Data?,Xiangjian Jiang; Nikola Simidjievski; Mateja Jamnik,,,deltagen2025.txt
+1,2025,paper,Demystifying Long Chain-of-Thought Reasoning in LLMs,Edward Yeo; Yuxuan Tong; Xinyao Niu; Graham Neubig; Xiang Yue,,,deltagen2025.txt
+1,2025,paper,Path Planning for Masked Diffusion Models with Applications to Biological Sequence Generation,Zhangzhi Peng; Zachary Bezemek; Sawan Patel; Jarrid Rector-Brooks; Sherwood Yao; Alexander Tong; Pranam Chatterjee,,,deltagen2025.txt
+1,2025,paper,Design Editing for Offline Model-based Optimization,Ye Yuan; Youyuan Zhang; Can Chen; Haolun Wu; Melody Li; Jianmo Li; Jim Clark; Xue Liu,,,deltagen2025.txt
+1,2025,paper,DEEP CLUSTERING USING ADVERSARIAL NET BASED CLUSTERING LOSS,Kart-Leong Lim,,,deltagen2025.txt
+1,2025,paper,Steering Rectified Flow Models in the Vector Field for Controlled Image Generation,Maitreya Patel; Song Wen; Dimitris N. Metaxas; 'YZ' Yezhou Yang,,,deltagen2025.txt
+1,2025,paper,Efficient Consistency Model Training for Policy Distillation in Reinforcement Learning,Bowen Fang; Xuan Di,,,deltagen2025.txt
+1,2025,paper,Efficient Molecular Conformer Generation with SO(3) Averaged Flow-Matching and Reflow,Zhonglin Cao; Mario Geiger; Allan Costa; Danny Reidenbach; Karsten Kreis; Tomas Geffner; Franco Pellegrini; Guoqing Zhou; Emine Kucukbenli,,,deltagen2025.txt
+1,2025,paper,CoDe: Blockwise Control for Denoising Diffusion Models,Anuj Singh; Sayak Mukherjee; Ahmad Beirami; Hadi J. Rad,,,deltagen2025.txt
+1,2025,paper,UniMoT: Unified Molecule-Text Language Model with Discrete Token Representation,Shuhan Guo; Yatao Bian; Ruibing Wang; Nan Yin; Quanming Yao,,,deltagen2025.txt
+1,2025,paper,High-Order Matching for One-Step Shortcut Diffusion Models,Bo Chen; Chengyue Gong; Xiaoyu Li; Yingyu Liang; Zhizhou Sha; Zhenmei Shi; Zhao Song; Mingda Wan,,,deltagen2025.txt
+1,2025,paper,On the Power of Context Enhanced Learning in LLMs,Xingyu Zhu; Abhishek Panigrahi; Sanjeev Arora,,,deltagen2025.txt
+1,2025,paper,Phase-aware Training Schedule Simplifies Learning in Flow-Based Generative Models,Francesco Maria Gabriele Insulla; Santiago Aranguri,,,deltagen2025.txt
+1,2025,paper,Outsourced diffusion sampling: Efficient posterior inference in latent spaces of generative models,Siddarth Venkatraman; Mohsin Hasan; Minsu Kim; Luca Scimeca; Marcin Sendera; Yoshua Bengio; Glen Berseth; Nikolay Malkin,,,deltagen2025.txt
+1,2025,paper,Masked Generative Nested Transformers with Decode Time Scaling,Sahil Goyal; Debapriya Tula; Gagan Jain; Pradeep Shenoy; Prateek Jain; Sujoy Paul,,,deltagen2025.txt
+1,2025,paper,Variational Rectified Flow Matching,Pengsheng Guo; Alex Schwing,,,deltagen2025.txt
+1,2025,paper,On the Cone Effect in the Learning Dynamics,Zhanpeng Zhou; Yongyi Yang; Jie Ren; Mahito Sugiyama; Junchi Yan,,,deltagen2025.txt
+1,2025,paper,Transcending Bayesian Inference: Transformers Extrapolate Rules Compositionally Under Model Misspecification,Szilvia Ujváry; Anna Mészáros; Wieland Brendel; Patrik Reizinger; Ferenc Huszar,,,deltagen2025.txt
+1,2025,paper,Provable Maximum Entropy Manifold Exploration via Diffusion Models,Riccardo De Santi; Marin Vlastelica; Ya-Ping Hsieh; Zebang Shen; Niao He; Andreas Krause,,,deltagen2025.txt
+1,2025,paper,Mamba State-Space Models Are Lyapunov-Stable Learners,John Halloran; Manbir Gulati; Paul Roysdon,,,deltagen2025.txt
+1,2025,paper,Efficient Knowledge Distillation via Curriculum Extraction,Shivam Gupta; Sushrut Karmalkar,,,deltagen2025.txt
+1,2025,paper,Efficient Distributed Optimization under Heavy-Tailed Noise,Su Lee; Manzil Zaheer; Tian Li,,,deltagen2025.txt
+1,2025,paper,Shaping Inductive Bias in Diffusion Models through Frequency-Based Noise Control,Thomas Jiralerspong; Berton Earnshaw; Jason Hartford; Yoshua Bengio; Luca Scimeca,,,deltagen2025.txt
+1,2025,paper,INFO-SEDD: Continuous Time Markov Chains as Scalable Information Metrics Estimators,Alberto Foresti; Giulio Franzese; Pietro Michiardi,,,deltagen2025.txt
+1,2025,paper,Trustworthy Image Super-Resolution via Generative Pseudoinverse,Andreas Floros; Seyed-Mohsen Moosavi-Dezfooli; Pier Dragotti,,,deltagen2025.txt
+1,2025,paper,Demystifying the Token Dynamics of Deep Selective State Space Models,Thieu Vo; Duy-Tung Pham; Xin Tong; Tan Nguyen,,,deltagen2025.txt
+1,2025,paper,PAC Privacy Preserving Diffusion Models,Qipan Xu; Youlong Ding; Xinxi Zhang; Jie Gao; Hao Wang,,,deltagen2025.txt
+1,2025,paper,BALANCED LATENT SPACE OF DIFFUSION MODELS FOR COUNTERFACTUAL GENERATION,Baohua Yan; Qingyuan Liu; Zhaobin Mo; Kangrui Ruan; Xuan Di,,,deltagen2025.txt
+1,2025,paper,DIFFUSION MODELS LEARN LOW-DIMENSIONAL DISTRIBUTIONS VIA SUBSPACE CLUSTERING,Peng Wang; Huijie Zhang; Zekai Zhang; Siyi Chen; Yi Ma; Qing Qu,,,deltagen2025.txt
+1,2025,paper,Gauge Flow Matching for Efficient Constrained Generative Modeling over General Convex Set,Xinpeng Li; Enming Liang; Minghua Chen,,,deltagen2025.txt
+1,2025,paper,TASKD-LLM: Task-Aware Selective Knowledge Distillation for LLMs,Khouloud Saadi; Di Wang,,,deltagen2025.txt
+1,2025,paper,Measuring Semantic Information Production in Generative Diffusion Models,Florian Handke; Felix Koulischer; Gabriel Raya; Luca Ambrogioni,,,deltagen2025.txt
+1,2025,paper,Identifying metric structures of deep latent variable models,Stas Syrota; Yevgen Zainchkovskyy; Johnny Xi; Benjamin Bloem-Reddy; Søren Hauberg,,,deltagen2025.txt
+1,2025,paper,Video Latent Flow Matching: Optimal Polynomial Projections for Video Interpolation and Extrapolation,Yang Cao; Zhao Song; Chiwun Yang,,,deltagen2025.txt
+1,2025,paper,GRAPH GENERATIVE PRE-TRAINED TRANSFORMER,Xiaohui Chen; Yinkai Wang; Jiaxing He; Yuanqi Du; Soha Hassoun; Xiaolin Xu; Liping Liu,,,deltagen2025.txt
+1,2025,paper,Flow Along the K-Amplitude for Generative Modeling,Weitao Du; Shuning Chang; Jiasheng Tang; Yu Rong; Fan Wang; Shengchao Liu,,,deltagen2025.txt
+1,2025,paper,On the Query Complexity of Verifier-Assisted Language Generation,Edoardo Botta; Yuchen Li; Aashay Mehta; Jordan Ash; Cyril Zhang; Andrej Risteski,,,deltagen2025.txt
+1,2025,paper,Leveraging shared feature representation in cross-domain alignment of decision thresholds for electronic health records data,Elena Gal; Anshul Thakur; Soheila Molaei; Andrew Soltan; David Clifton,,,deltagen2025.txt
+1,2025,paper,Graph transformers express monadic second-order logic,Tamara Drucks; Mahito Sugiyama,,,deltagen2025.txt
+1,2025,paper,FullDiffusion: Diffusion Models Without Time Truncation,Shohei Taniguchi; Masahiro Suzuki; Yusuke Iwasawa; Yutaka Matsuo,,,deltagen2025.txt
+1,2025,paper,An Improved Sample Complexity for Rank-1 Matrix Sensing,Zhihang Li; Zhizhou Sha; Zhao Song; Mingda Wan,,,deltagen2025.txt
+1,2025,paper,Hiding and Recovering Knowledge in Text-to-Image Diffusion Models via Learnable Prompts,Anh Bui; Khanh Doan; Trung Le; Paul Montague; Tamas Abraham; Dinh Phung,,,deltagen2025.txt
+1,2025,paper,Unifying Causal and Object-centric Representation Learning allows Causal Composition,Avinash Kori; Ben Glocker; David Ha; Francesco Locatello,,,deltagen2025.txt
+1,2025,paper,LapLoss: Laplacian Pyramid-based Multiscale Loss for Image Translation,Krish Didwania; Ishaan Gakhar; Prakhar Arya; Sanskriti Labroo,,,deltagen2025.txt
+1,2025,paper,Frame Generation in Hilbert Space: Generative Interpolation of Measurement Data for Quantum Parameter Adaptation,Chen-Yu Liu; Kuan-Cheng Chen; Samuel Chen; Wei-Hao Huang; Wei-Jia Huang; Yen Jui Chang,,,deltagen2025.txt
+1,2025,paper,StochSync: Stochastic Diffusion Synchronization for Image Generation in Arbitrary Spaces,Kyeongmin Yeo; Jaihoon Kim; Minhyuk Sung,,,deltagen2025.txt
+1,2025,paper,Hidden in the Noise: Two-Stage Robust Watermarking for Images,Kasra Arabi; Benjamin Feuer; R. Teal Witter; Chinmay Hegde; Niv Cohen,,,deltagen2025.txt
+1,2025,paper,How Compositional Generalization and Creativity Improve as Diffusion Models are Trained,Alessandro Favero; Antonio Sclocchi; Francesco Cagnetta; Pascal Frossard; Matthieu Wyart,,,deltagen2025.txt
+1,2025,paper,Gumbel-Softmax Score and Flow Matching for Discrete Biological Sequence Generation,Sophia Tang; Yinuo Zhang; Alexander Tong; Pranam Chatterjee,,,deltagen2025.txt
+1,2025,paper,"Building A Unified AI-centric Language System: analysis, framework and future work",XIN WEN; Edward Hong wang,,,deltagen2025.txt
+1,2025,paper,SpecSTG: A Fast Spectral Diffusion Framework for Probabilistic Spatio-Temporal Traffic Forecasting,Lequan Lin; Dai Shi; Andi Han; Junbin Gao,,,deltagen2025.txt
+1,2025,paper,Reward-Guided Diffusion Model for Data-Driven Black-Box Design Optimization,Hadi Keramati; Rajeev Jaiman,,,deltagen2025.txt
+1,2025,paper,A Simple Model of Inference Scaling Laws,Noam Levi,,,deltagen2025.txt
+1,2025,paper,Computational Limits of Low-Rank Adaptation (LoRA) Fine-Tuning for Transformer Models,Jerry Yao-Chieh Hu; Maojiang Su; En-Jui Kuo; Zhao Song; Han Liu,,,deltagen2025.txt
+1,2025,paper,Interleaved Gibbs Diffusion for Constrained Generation,Gautham Anil; Sachin Yadav; Dheeraj Nagaraj; Karthikeyan Shanmugam; Prateek Jain,,,deltagen2025.txt
+1,2025,paper,Mixture-of-Mamba: Enhancing Multi-Modal State-Space Models with Modality-Aware Sparsity,Victor Weixin Liang; Junhong Shen; Genghan Zhang; Ning Dong; Luke Zettlemoyer; Lili Yu,,,deltagen2025.txt
+1,2025,paper,Nonparametric Distributional Black-box Optimization via Diffusion Process,Yueming LYU; Atsushi Nitanda; Ivor Tsang,,,deltagen2025.txt
+1,2025,paper,Training Consistency Models with Variational Noise Coupling,Gianluigi Silvestri; Luca Ambrogioni; Chieh-Hsin Lai; Yuhta Takida; Yuki Mitsufuji,,,deltagen2025.txt
+1,2025,paper,DDPM Score Matching Is Asymptotically Efficient,Sinho Chewi; Alkis Kalavasis; Anay Mehrotra; Omar Montasser,,,deltagen2025.txt
+1,2025,paper,PHYSICS-INFORMED GENERATIVE APPROACHES FOR WIRELESS CHANNEL MODELING,Satyavrat Wagle; Akshay Malhotra; Shahab Hamidi-Rad; Aditya Sant; David Love; Christopher Brinton,,,deltagen2025.txt
+1,2025,paper,Distance-Based Tree-Sliced Wasserstein Distance,Viet-Hoang Tran; Minh-Khoi Nguyen-Nhat; Trang Pham; Thanh Chu; Tam Le; Tan Nguyen,,,deltagen2025.txt
+1,2025,paper,The Diffusion Duality,Subham Sahoo; Justin Deschenaux; Aaron Gokaslan; Guanghan Wang; Justin Chiu; Volodymyr Kuleshov,,,deltagen2025.txt
+1,2025,paper,BridgeVoC: Insights into Using Schrödinger Bridge for Neural Vocoders,Tong Lei; Andong Li; Rilin Chen; Dong Yu; Meng Yu; Jing Lu; Chengshi Zheng,,,deltagen2025.txt
+1,2025,paper,Unifying Autoregressive And Diffusion-Based Sequence Generation,Nima Fathi; Torsten Scholak; Pierre-André Noël,,,deltagen2025.txt
+1,2025,paper,Neural Genetic Search in Discrete Spaces,Hyeonah Kim; Sanghyeok Choi; Jiwoo Son; Jinkyoo Park; Changhyun Kwon,,,deltagen2025.txt
+1,2025,paper,Latent Diffusion U-Net Representations Contain Positional Embeddings and Anomalies,Jonas Loos; Lorenz Linhardt,,,deltagen2025.txt
+1,2025,paper,Optimizing GPT for Video Understanding: Zero-Shot Performance and Prompt Engineering,Mark Beliaev; Wei Yang; Madhura Raju; Jiachen Sun; Xinghai Hu,,,deltagen2025.txt
+1,2025,paper,Flow Matching Neural Processes,Hussen Abu Hamad; Dan Rosenbaum,,,deltagen2025.txt
+1,2025,paper,Cellular-Guided Graph Generative Model,Yiming Huang; Tolga Birdal,,,deltagen2025.txt
+1,2025,paper,LEARNING STRAIGHT FLOWS BY LEARNING CURVED INTERPOLANTS,Shiv Shankar; Tomas Geffner,,,deltagen2025.txt
+1,2025,paper,"The Space Between: On Folding, Symmetries and Sampling",Michal Lewandowski; Bernhard Heinzl; Raphael Pisoni; Bernhard A. Moser,,,deltagen2025.txt
+1,2025,paper,Multi-view Geometry-Aware Diffusion Transformer for Indoor Novel View Synthesis,Xueyang Kang; Zhengkang Xiang; Zezheng Zhang; Kourosh Khoshelham,,,deltagen2025.txt
+1,2025,paper,Edge-preserving noise for diffusion models,Jente Vandersanden; Sascha Holl; Xingchang Huang; Gurprit Singh,,,deltagen2025.txt
+1,2025,paper,RFMI: Estimating Mutual Information on Rectified Flow for Text-to-Image Alignment,Chao Wang; Giulio Franzese; Alessandro Finamore; Pietro Michiardi,,,deltagen2025.txt
+1,2025,paper,Score as Action: Fine-Tuning Diffusion Generative Models by Continuous-time Reinforcement Learning,Hanyang Zhao; Haoxian Chen; Ji Zhang; David Yao; Wenpin Tang,,,deltagen2025.txt
+1,2025,paper,Identifiable Object Representations under Spatial Ambiguities,Avinash Kori; Francesca Toni; Ben Glocker,,,deltagen2025.txt
+1,2025,paper,Symmetry-Preserving Diffusion Models via Target Symmetrization,Vinh Tong; Yun Ye; Trung-Dung Hoang; Anji Liu; Guy Van den Broeck; Mathias Niepert,,,deltagen2025.txt
+1,2025,paper,Stable Consistency Tuning: Understanding and Improving Consistency Models,Fu-Yun Wang; Zhengyang Geng; Hongsheng Li,,,deltagen2025.txt
+1,2025,paper,Diffusion-Based Planning for Autonomous Driving with Flexible Guidance,Yinan Zheng; Ruiming Liang; Kexin Zheng; Jinliang Zheng; Liyuan Mao; Jianxiong Li; Weihao Gu; Rui Ai; Shengbo Li; Xianyuan Zhan; Jingjing Liu,,,deltagen2025.txt
+1,2025,paper,Towards Variational Flow Matching on General Geometries,Olga Zaghen; Floor Eijkelboom; Alison Pouplin; Erik Bekkers,,,deltagen2025.txt
+1,2025,paper,"Fundamental Limits of Prompt Tuning Transformers: Universality, Capacity and Efficiency",Jerry Yao-Chieh Hu; Wei-Po Wang; Ammar Gilani; Chenyang Li; Zhao Song; Han Liu,,,deltagen2025.txt
+1,2025,paper,Diffusion Models Do Not Implicitly Learn Conditional Independence,Sachit Gaudi; Gautam Sreekumar; Vishnu Boddeti,,,deltagen2025.txt
+1,2025,paper,Better Sampling as a Path to Stronger VAEs,Aziz Shameem; Amit Sethi,,,deltagen2025.txt
+1,2025,paper,Spherical Tree-Sliced Wasserstein Distance,Viet-Hoang Tran; Thanh Chu; Minh-Khoi Nguyen-Nhat; Trang Pham; Tam Le; Tan Nguyen,,,deltagen2025.txt
+1,2025,paper,DIME: Deterministic Information Maximizing Autoencoder,Alokendu Mazumder; Chirag Garg; Tirthajit Baruah; Punit Rathore,,,deltagen2025.txt
+1,2025,paper,A Reversible Solver for Diffusion SDEs,Zander W. Blasingame; Chen Liu,,,deltagen2025.txt
+1,2025,session,Talks and panels,,,,deltagen2025.txt
+1,2025,talk,EDM2+: Exploring Efficient Diffusion Model Architectures for Visual Generation,Toyota Li,Talks and panels,,deltagen2025.txt
+1,2025,talk,On Distilling Generator Matching Models,Shiv Shankar,Talks and panels,,deltagen2025.txt
+1,2025,talk,Symmetry Is All You Need: Image Generation Using Pre-trained Deep Diffusion Probabilistic Models,Stephen Liang,Talks and panels,,deltagen2025.txt
+1,2025,talk,ADAPTIVE HETEROGENEOUS GRAPH REPRESENTATION LEARNING USING KNN-AUGMENTED GRAPH MAMBA NETWORKS (KA-GMN),Eishkaran Singh,Talks and panels,,deltagen2025.txt
+1,2025,session,Organizers,,,,deltagen2025.txt
+1,2025,talk,Organizing committee,Wei Huang (organizer); Mingyuan Bai (organizer); Andi Han (organizer); Taiji Suzuki (organizer); Qibin Zhao (organizer); Bamdev Mishra (organizer); Denny Wu (organizer); Ye Yuan (organizer); Maud Lemercier (organizer); Ernest Ryu (organizer),Organizers,,deltagen2025.txt
+2,2026,paper,Expert-Data Alignment Governs Generation Quality in Decentralized Diffusion Models,Marcos Villagra; Bidhan Roy; Raihan Seraj; Zhiying Jiang,,,deltagen2026.txt
+2,2026,paper,An Equivariance Toolbox for Learning Dynamics,Yongyi Yang; Liu Ziyin,,,deltagen2026.txt
+2,2026,paper,ANCRe: Adaptive Neural Connection Reassignment for Efficient Depth Scaling,Yilang Zhang; Bingcong Li; Niao He; Georgios B. Giannakis,,,deltagen2026.txt
+2,2026,paper,BlockGen: Flexible Blockwise Sequence Modeling with Hybrid Samplers,Justin Deschenaux; Caglar Gulcehre,,,deltagen2026.txt
+2,2026,paper,One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation,Daniil Selikhanovych; David Li; Aleksei Leonov; Nikita Gushchin; Sergey Kushneryuk; Alexander Filippov; Evgeny Burnaev; Iaroslav Sergeevich Koshelev; Alexander Korotin,,,deltagen2026.txt
+2,2026,paper,Discrete Diffusion Samplers and Bridges: Off-Policy Algorithms and Applications in Latent Spaces,Arran Carter; Sanghyeok Choi; Kirill Tamogashev; Víctor Elvira; Nikolay Malkin,,,deltagen2026.txt
+2,2026,paper,Understanding Deterministic Diffusion through Reverse Transition Kernels,Adrita Das; Peiran Jiang; Dantong Zhu; Barnabas Poczos; Jose Lugo-Martinez,,,deltagen2026.txt
+2,2026,paper,Decoding Large Language Diffusion Models with Foreseeing Movement,Yichuan Mo; Quan Chen; Mingjie Li; Zeming Wei; Yisen Wang,,,deltagen2026.txt
+2,2026,paper,Learning Generation Orders for Masked Discrete Diffusion Models via Variational Inference,David Fox; Sam Bowyer; Song Liu; Laurence Aitchison; Raul Santos-Rodriguez; Mengyue Yang,,,deltagen2026.txt
+2,2026,paper,CupOFMoCA: Coupled Objective-Guided Discrete Flows for Molecular Conjugate Assembly,Ruoxi Zhang; Jiatao Gu; Pranam Chatterjee,,,deltagen2026.txt
+2,2026,paper,Pre-training Large Language Models with Dynamic Precision: Low-Cost Computation with High-Fidelity Performance,Boao Kong; Weichen Jia; Engao Zhang; Guohong Li; Yonghan Dong; Yao Wang; Yaoyuan Wang; Yunke Peng; Kun Yuan,,,deltagen2026.txt
+2,2026,paper,FMMI: Flow Matching Mutual Information Estimation,Ivan Butakov; Alexander Semenenko; Valeriia Kirova; Ivan Oseledets; Alexey Frolov,,,deltagen2026.txt
+2,2026,paper,An Efficient Test-Time Scaling Approach for Image Generation,Vignesh Sundaresha; Akash Haridas; Vikram Appia; Lav R. Varshney,,,deltagen2026.txt
+2,2026,paper,Unlocking the Duality between Flow and Field Matching,Daniil Shlenskii; Alexander Varlamov; Nazar Buzun; Alexander Korotin,,,deltagen2026.txt
+2,2026,paper,Learning Unmasking Policies for Diffusion Language Models,Metod Jazbec; Theo X. Olausson; Louis Béthune; Pierre Ablin; Michael Kirchhof; Joao Monteiro; Victor Guilherme Turrisi da Costa; Jason Ramapuram; Marco Cuturi,,,deltagen2026.txt
+2,2026,paper,On the Memorization of Consistency Distillation for Diffusion Models,Bingqing Jiang; Difan Zou,,,deltagen2026.txt
+2,2026,paper,Steering diffusion models with quadratic rewards: a fine-grained analysis,Ankur Moitra; Andrej Risteski; Dhruv Rohatgi,,,deltagen2026.txt
+2,2026,paper,"On the ""Induction Bias"" in Sequence Models",Reza Ebrahimi; Michaël Defferrard; Sunny Panchal; Roland Memisevic,,,deltagen2026.txt
+2,2026,paper,Permutation-Symmetrized Diffusion for Unconditional Molecular Generation,Gyeonghoon Ko; Juho Lee,,,deltagen2026.txt
+2,2026,paper,Dimension-Independent Convergence of Underdamped Langevin Monte Carlo in KL Divergence,Shiyuan Zhang; Qiwei Di; Xuheng Li; Quanquan Gu,,,deltagen2026.txt
+2,2026,paper,Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence,Bingji Yi; Qiyuan Liu; Yuwei Cheng; Haifeng Xu,,,deltagen2026.txt
+2,2026,paper,What Lies Beneath the Curve? Scaling Laws in the Presence of Exact Posteriors,Arian Khorasani; Nathaniel Chen; Yug D Oswal; Akshat Santhana Gopalan; Egemen Kolemen; Ravid Shwartz-Ziv,,,deltagen2026.txt
+2,2026,paper,Discrete Adjoint Schrödinger Bridge Sampler,Wei Guo; Yuchen Zhu; Xiaochen Du; Juno Nam; Yongxin Chen; Rafael Gomez-Bombarelli; Guan-Horng Liu; Molei Tao; Jaemoo Choi,,,deltagen2026.txt
+2,2026,paper,Path Invariance and the Robustness of Flow Matching: Beyond Architectural and Data Perturbations,Eshant English; Taiji Suzuki,,,deltagen2026.txt
+2,2026,paper,A Diffusive Classification Loss for Learning Energy-based Generative Models,RuiKang OuYang; Louis Grenioux; José Miguel Hernández Lobato,,,deltagen2026.txt
+2,2026,paper,Attention Projection Mixing with Exogenous Anchors,Jonathan Su,,,deltagen2026.txt
+2,2026,paper,Minimal-Action Discrete Schrödinger Bridge Matching for Peptide Sequence Design,Shrey Goel; Pranam Chatterjee,,,deltagen2026.txt
+2,2026,paper,Query Lower Bounds for Diffusion Sampling,Zhiyang Xun; Eric Price,,,deltagen2026.txt
+2,2026,paper,Discriminative Multimodal Preference Models as Guidance for Personalized Image Generation,Wenyi Mo; Ying Ba; Tianyu Zhang; Yalong Bai; Dimitris N. Metaxas,,,deltagen2026.txt
+2,2026,paper,On the Lipschitz Regularity of Optimal Discriminators,Karthik Srikumar; Aryaman Singh,,,deltagen2026.txt
+2,2026,paper,Informative Data Reweighting for Image Classification,Yancheng Wang; Ping Li; Alvin C Silva; Teresa Wu; Yingzhen Yang,,,deltagen2026.txt
+2,2026,paper,One LR Doesn’t Fit All: Heavy-Tail Guided Layerwise Learning Rates for LLMs,Di He; Songjun Tu; Keyu Wang; Lu Yin; Shiwei Liu,,,deltagen2026.txt
+2,2026,paper,Schrödinger bridge problem via empirical risk minimization,Denis Belomestny; Alexey Naumov; Nikita Puchkin; Denis Suchkov,,,deltagen2026.txt
+2,2026,paper,Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions,Van Khoa Nguyen; Lionel Blondé; Alexandros Kalousis,,,deltagen2026.txt
+2,2026,paper,Time Dependent Loss Reweighting for Flow Matching and Diffusion Models is Theoretically Justified,Lukas Billera; Hedwig Nora Nordlinder; Ben Murrell,,,deltagen2026.txt
+2,2026,paper,Balancing Symmetry and Efficiency in Graph Flow Matching,Benjamin Honoré; Alba Carballo-Castro; Yiming QIN; Pascal Frossard,,,deltagen2026.txt
+2,2026,paper,Adapting Noise to Data by Quantile Learning,Jannis Chemseddine; Gregor Kornhardt; Richard Duong; Gabriele Steidl,,,deltagen2026.txt
+2,2026,paper,Gradual Fine-Tuning for Flow Matching Models,Gudrun Thorkelsdottir; Arindam Banerjee,,,deltagen2026.txt
+2,2026,paper,Robust Graph Diffusion Model,Yancheng Wang; Ping Li; Chengshuai Zhao; Huan Liu; Dongfang Sun; Yingzhen Yang,,,deltagen2026.txt
+2,2026,paper,B-DENSE: Branching For Dense Ensemble Network Supervision Effeciency,Cherish Puniani; Tushar Kumar; Arnav Bendre; Gaurav kumar; Shree Singhi,,,deltagen2026.txt
+2,2026,paper,"Tokenize, Diffuse, Decode: A Generative Approach to Neighborhood Discovery on Graphs",Zhuowen Yuan; Tao Liu; Kaushik Rangadurai; Yang Yang; Minhui Huang; Yiping Han; Bo Li; Shuang Yang,,,deltagen2026.txt
+2,2026,paper,RFG: Test-Time Scaling for Diffusion Large Language Model Reasoning with Reward-Free Guidance,Tianlang Chen; Minkai Xu; Jure Leskovec; Stefano Ermon,,,deltagen2026.txt
+2,2026,paper,Time-Correlated Video Bridge Matching,Viacheslav Vasilev; Arseny Ivanov; Nikita Gushchin; Maria Kovaleva; Alexander Korotin,,,deltagen2026.txt
+2,2026,paper,Demystifying Transition Matching: When and Why It Can Beat Flow Matching,Jaihoon Kim; Rajarshi Saha; Minhyuk Sung; Youngsuk Park,,,deltagen2026.txt
+2,2026,paper,Spectral Condition for $\mu$P under Width–Depth Scaling,Chenyu Zheng; Rongzhen Wang; Xinyu Zhang; Chongxuan Li,,,deltagen2026.txt
+2,2026,paper,Manifold Generalization Provably Proceeds Memorization in Diffusion Models,Zebang Shen; Ya-Ping Hsieh; Niao He,,,deltagen2026.txt
+2,2026,paper,Training-Free Length Discovery for Diffusion Language Model Infilling,Hengchang Liu; Zhao Yang; Bing Su,,,deltagen2026.txt
+2,2026,paper,Energy-Weighted Flow Matching: Unlocking Continuous Normalizing Flows for Efficient and Scalable Boltzmann Sampling,Niclas Dern; Lennart Redl; Sebastian Pfister; Marcel Kollovieh; David Lüdke; Stephan Günnemann,,,deltagen2026.txt
+2,2026,paper,From Compression to Expression: A Layerwise Analysis of In-Context Learning,Jiachen Jiang; Yuxin Dong; Jinxin Zhou; Zhihui Zhu,,,deltagen2026.txt
+2,2026,paper,Optimal Learning-Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stable-Decay,Binghui Li; Zilin Wang; Fengling Chen; Shiyang Zhao; Ruiheng Zheng; Lei Wu,,,deltagen2026.txt
+2,2026,paper,Zero-Flow Encoders,Yakun Wang; Leyang Wang; Song Liu; Taiji Suzuki,,,deltagen2026.txt
+2,2026,paper,Curriculum Sampling: A Two-Phase Curriculum for Efficient Training of Flow Matching,Pengwei Sun,,,deltagen2026.txt
+2,2026,paper,Inverse-distilled Diffusion Language Models,David Li; Nikita Gushchin; Dmitry Abulkhanov; Eric Moulines; Ivan Oseledets; Maxim Panov; Alexander Korotin,,,deltagen2026.txt
+2,2026,paper,DiffusionShield: A Watermarking Approach to Safeguarding Video Integrity Against Stable Diffusion,Zuzanna Gawrysiak; Mateusz Gabor; Tomasz Hawro,,,deltagen2026.txt
+2,2026,paper,"$W_K, W_V$ is Probably All You Need: On the Necessity of the Query, Key, and Value Weight Triplet in Self-Attention Transformers",Marko Karbevski; Antonij Mijoski,,,deltagen2026.txt
+2,2026,paper,Why Diffusion Language Models Struggle with Truly Parallel (Non-Autoregressive) Decoding?,Pengxiang Li; Dilxat Muhtar; Tianlong Chen; Lu Yin; Shiwei Liu,,,deltagen2026.txt
+2,2026,paper,Scalable Sampling via Generalized Fixed-Point Diffusion Matching,Denis Blessing; Lorenz Richter; Julius Berner; Egor Malitskiy; Gerhard Neumann,,,deltagen2026.txt
+2,2026,paper,SHAPE: SCHEDULE HESSIAN ADAPTIVE PARAMETER ESTIMATION FOR SMOOTHER DIFFUSION OPTIMIZATION,Ritika Lamba; Jing Ma,,,deltagen2026.txt
+2,2026,paper,Score-Guided Proximal Projection: A Unified Geometric Framework for Rectified Flow Editing,Vansh Bansal; James G. Scott,,,deltagen2026.txt
+2,2026,paper,A Complete Decomposition of Stochastic Differential Equations,Samuel Duffield,,,deltagen2026.txt
+2,2026,paper,Elucidating Guidance in Variance Exploding Diffusion Models: Fast Convergence and Better Diversity,Ruofeng Yang; Yiyu Qiu; Bo Jiang; Cheng Chen; Shuai Li,,,deltagen2026.txt
+2,2026,paper,Skip To The Good Part: Representation Structure & Inference-Time Layer Skipping in Diffusion vs Autoregressive LLM,Raghavv Goel; Risheek Garrepalli; Sudhanshu Agrawal; Christopher Lott; Mingu Lee; Fatih Porikli,,,deltagen2026.txt
+2,2026,paper,Designing Continuous Conditioning for GANs from WAE Latent Structure,Pavlo Potapenko; Sebastien Bompas; Stefan Sandfeld,,,deltagen2026.txt
+2,2026,paper,Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference,Yushi Ye; Feng Hong; Huangjie Zheng; Xu Chen; Zhiyong Chen; Yanfeng Wang; Jiangchao Yao,,,deltagen2026.txt
+2,2026,paper,BSTabDiff: Block-Subunit Diffusion Priors for High-Dimensional Tabular Data Generation,Al Zadid Sultan Bin Habib; Md Younus Ahamed; Prashnna Kumar Gyawali; Gianfranco Doretto; Donald Adjeroh,,,deltagen2026.txt
+2,2026,paper,Training Flow Matching: The Role of Weighting and Parameterization,Anne Gagneux; Ségolène Tiffany Martin; Rémi Gribonval; Mathurin Massias,,,deltagen2026.txt
+2,2026,paper,CATS: Inference-aligned SFT for Diffusion LLMs via Context-sensitivity Aware Trajectory Sampling,Seunghyuk Oh; Minjae Lee; Kevin Galim; Minseo Kim; Hyung Il Koo; Wonjun Kang; Hanbaek Lyu; Kangwook Lee,,,deltagen2026.txt
+2,2026,paper,Paired Wasserstein Autoencoders for Conditional Sampling,Moritz Piening; Matthias Chung,,,deltagen2026.txt
+2,2026,paper,GUIDE: Guided Initialization and Distillation of Embeddings,Khoa Trinh; Gaurav Menghani; Erik Vee,,,deltagen2026.txt
+2,2026,paper,Video Unlearning via Low-Rank Refusal Vector,Simone Facchiano; Stefano Saravalle; Matteo Migliarini; Edoardo De Matteis; Alessio Sampieri; Andrea Pilzer; Emanuele Rodolà; Indro Spinelli; Luca Franco; Fabio Galasso,,,deltagen2026.txt
+2,2026,paper,Dichotomous Diffusion Policy Optimization,Ruiming Liang; Yinan Zheng; Kexin Zheng; Tianyi Tan; Jianxiong Li; Liyuan Mao; Zhihao Wang; Guang Chen; Hangjun Ye; Jingjing Liu; Jinqiao Wang; Xianyuan Zhan,,,deltagen2026.txt
+2,2026,paper,Maximum Entropy under Carre du Champ Constraints,Tanya Veeravalli; Atsushi Nitanda,,,deltagen2026.txt
+2,2026,paper,A Unified Density Operator View of Flow Control and Merging,Riccardo De Santi; Malte Franke; Ya-Ping Hsieh; Andreas Krause,,,deltagen2026.txt
+2,2026,paper,Flow Matching in the Low-Noise Regime: Pathologies and a Contrastive Remedy,Weili Zeng; Yichao Yan,,,deltagen2026.txt
+2,2026,paper,Discrete Meanflow Training Curriuculum,Chia-Hong HSU; Frank Wood,,,deltagen2026.txt
+2,2026,paper,Rethinking Reparameterization of Stochastic Processes in Generative Modeling,Wojciech Maciej Kozłowski; Kamil Adamczewski; Radosław Kuczbański; Maciej Zieba,,,deltagen2026.txt
+2,2026,paper,PairFlow: Closed-Form Source-Target Coupling for Few-Step Generation in Discrete Flow Models,Mingue Park; Jisung Hwang; Seungwoo Yoo; Kyeongmin Yeo; Minhyuk Sung,,,deltagen2026.txt
+2,2026,paper,Generative Model via Quantile Assignment,Georgi Hrusanov; Oliver Y. Chén; Julien Bodelet,,,deltagen2026.txt
+2,2026,paper,Provable Benefits of RLVR over SFT for Reasoning Models: Learning to Backtrack Efficiently,Stanley Wei; Juno Kim,,,deltagen2026.txt
+2,2026,paper,Latent Process Generator Matching,Lukas Billera; Hedwig Nora Nordlinder; Ben Murrell,,,deltagen2026.txt
+2,2026,paper,BézierFlow: Learning Bézier Stochastic Interpolant Schedulers for Few-Step Generation,Yunhong Min; Juil Koo; Seungwoo Yoo; Minhyuk Sung,,,deltagen2026.txt
+2,2026,paper,Avoid What You Know: Divergent Trajectory Balance for GFlowNets,Pedro Dall'Antonia; Tiago Silva; Daniel Csillag; Salem Lahlou; Diego Mesquita,,,deltagen2026.txt
+2,2026,paper,On Closed-Form Couplings,Tobias Höppe; Stefan Bauer; Qiang Liu; Andrea Dittadi; Kirill Neklyudov,,,deltagen2026.txt
+2,2026,paper,Flow Matching based Conditional Independence Tests and Causal Structure Learning,Shunyu Zhao; Yanfeng Yang; Shuai Li; Kenji Fukumizu,,,deltagen2026.txt
+2,2026,paper,Structured image representation learning for flow-matching models,Alexandros Graikos; Kostas Triaridis; Nikolay Malkin; Dimitris Samaras,,,deltagen2026.txt
+2,2026,paper,A Graph-Theoretical View of Space Folding via the Motzkin–Straus Framework,Michal Lewandowski; Bernhard Heinzl; Roman Rainer; Bernhard Nessler; Bernhard A. Moser,,,deltagen2026.txt
+2,2026,paper,Diffusion Models with Double Guidance,Yanfeng Yang; Kenji Fukumizu,,,deltagen2026.txt
+2,2026,paper,Search or Accelerate: Confidence-Switched Position Beam Search for Diffusion Language Models,Mingyu Cao; Alvaro Correia; Christos Louizos; Shiwei Liu; Lu Yin,,,deltagen2026.txt
+2,2026,paper,Support-Proximity Augmented Diffusion Estimation for Offline Black-Box Optimization,Yonghan Yang; Ye Yuan; Zipeng Sun; Linfeng Du; Bowei He; Haolun Wu; Can Chen; Xue Liu,,,deltagen2026.txt
+2,2026,paper,Exposing Diversity Bias in Deep Generative Models: Statistical Origins and Correction of Diversity Error,Farzan Farnia; Mohammad Jalali; Azim Ospanov,,,deltagen2026.txt
+2,2026,paper,"SYNTHONY: A Stress-Aware, Intent-Conditioned Agent for Deep Tabular Generative Models Selection",Hochan Son; Xiaofeng Lin; Jason Ni; Guang Cheng,,,deltagen2026.txt
+2,2026,paper,Data-Aware Random Feature Kernel for Transformers,Amirhossein Farzam; Hossein Mobahi; Nolan Andrew Miller; Luke Sernau,,,deltagen2026.txt
+2,2026,paper,Strong Reward Only: Pareto-Guided Multi-Reward Optimization,Ying Ba; Tianyu Zhang; Mohan Zhou; Wenyi Mo; Yalong Bai,,,deltagen2026.txt
+2,2026,paper,Overclocking Electrostatic Generative Models,Daniil Shlenskii; Alexander Korotin,,,deltagen2026.txt
+2,2026,paper,Low-Pass Flow Matching,Francesco M. Ruscio; T. Konstantin Rusch,,,deltagen2026.txt
+2,2026,paper,Higher-order grammar representations for molecular generation and learning,Yiming Huang; Yujie Zeng; Vijay Prakash Dwivedi; Simone Foti; Jianmin Wang; Jure Leskovec; Tolga Birdal,,,deltagen2026.txt
+2,2026,paper,WiSP-OSch: Solver Within-Step Parallelism and Order Scheduling for Diffusion Sampling,Víctor Lucas Rosada Canesin; Julia Gusak,,,deltagen2026.txt
+2,2026,paper,A Geometric Perspective on Recursive Synthetic Training,Patrick Batsell; Thomas Walker; Richard Baraniuk,,,deltagen2026.txt
+2,2026,paper,Diffusion Schrödinger Bridge Matching: When Resampling Fails,Teodora Reu; Michael M. Bronstein; Francisco Vargas,,,deltagen2026.txt
+2,2026,paper,AReUReDi: Annealed Rectified Updates for Refining Discrete Flows with Multi-Objective Guidance,Tong Chen; Yinuo Zhang; Sophia Vincoff; Pranam Chatterjee,,,deltagen2026.txt
+2,2026,paper,Inverse Entropic Optimal Transport Solves Semi-supervised Learning via Data Likelihood Maximization,Mikhail Persiianov; Arip Asadulaev; Nikita Andreev; Nikita Starodubcev; Dmitry Baranchuk; Anastasis Kratsios; Evgeny Burnaev; Alexander Korotin,,,deltagen2026.txt
+2,2026,paper,Unleashing the Potential of Diffusion Models for End-to-End Autonomous Driving,Yinan Zheng; Tianyi Tan; Bin Huang; Enguang Liu; Ruiming Liang; Jianlin Zhang; Jianwei Cui; Guang Chen; Kun Ma; Hangjun Ye; Long Chen; Ya-Qin Zhang; Xianyuan Zhan; Jingjing Liu,,,deltagen2026.txt
+2,2026,paper,Heterogeneous Low-Bandwidth Pre-Training of LLMs,Yazan Obeidi; Amir Sarfi; Joel Lidin; Paul Janson; Eugene Belilovsky,,,deltagen2026.txt
+2,2026,paper,Generative Hints,Andy Dimnaku; A. Yusuf Kavranoglu; Yaser S. Abu-Mostafa,,,deltagen2026.txt
+2,2026,paper,Log-density Hessian estimation without the curse of dimensionality via denoising score matching,Konstantin Yakovlev; Anna Markovich; Nikita Puchkin,,,deltagen2026.txt
+2,2026,paper,On the Use of Schrödinger Bridges for Tabular Data Generation,Irina Deeva; Kartashov Igor; Ivan Lopatin,,,deltagen2026.txt
+2,2026,paper,Stochastic Few-step Models,Romeo Passaro; Zander W. Blasingame; Michael M. Bronstein; Alexander Tong,,,deltagen2026.txt
+2,2026,paper,Efficient Tail-Aware Generative Optimization via Flow Model Fine-Tuning,Zifan Wang; Riccardo De Santi; Xiaoyu Mo; Michael M. Zavlanos; Andreas Krause; Karl Henrik Johansson,,,deltagen2026.txt
+2,2026,paper,Evaluating the Role of Great Pre-trained Diffusion Models in Few-shot Phase: Warm-up and Acceleration,Ruofeng Yang; Yongcan Li; Bo Jiang; Cheng Chen; Shuai Li,,,deltagen2026.txt
+2,2026,paper,DELTA: Robustly Training Diffusion Models with Weak Annotations,Dong-Dong Wu; Jiacheng Cui; Wei Wang; Zhiqiang Shen; Masashi Sugiyama,,,deltagen2026.txt
+2,2026,paper,Synergistic Intra- and Cross-Layer Regularization Losses for MoE Expert Specialization,Rizhen Hu; Yuan Cao; Boao Kong; Mou Sun; Kun Yuan,,,deltagen2026.txt
+2,2026,paper,$\mathbf{R^3}$-Adapter: Progressive Residual Refinement and Representational Alignment for Personalized Image Generation,Veddhanth Chakravarthy; Samir Kumar das mohapatra; Chandrakala Shanmuganathan,,,deltagen2026.txt
+2,2026,paper,TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation,Hanqun Cao; Aastha Pal; Sophia Tang; Yinuo Zhang; Jingjie Zhang; Pheng-Ann Heng; Pranam Chatterjee,,,deltagen2026.txt
+2,2026,paper,Performance Limits of Score-Based Generative Models via Stochastic Thermodynamics,Nathan Kodama; Michael Hinczewski,,,deltagen2026.txt
+2,2026,paper,Rex: A Family of Reversible Exponential (Stochastic) Runge-Kutta Solvers,Zander W. Blasingame; Chen Liu,,,deltagen2026.txt
+2,2026,paper,AlphaQ: Calibration-Free Bit Allocation for Mixture-of-Experts Quantization,Wanqi Yang; Yuexiao Ma; Alexander Conzelmann; Xiawu Zheng; Michael W. Mahoney; T. Konstantin Rusch; Shiwei Liu,,,deltagen2026.txt
+2,2026,paper,Grokking of Diffusion Models: Case Study on Modular Addition,Joon Hyeok Kim; Yong-Hyun Park; Mattis Dalsætra Østby; Jiatao Gu,,,deltagen2026.txt
+2,2026,paper,AnimalBooth: Multimodal Feature Enhancement for Animal Subject Personalization,Chen Liu; Haitao Wu; Kafeng Wang; Xiaowang Zhang; Weiran Huang,,,deltagen2026.txt
+2,2026,paper,Information-Geometric Optimal Control for Diffusion Models: Unified Framework via Fisher-Rao Geodesics,Kaustubh S. Bukkapatnam; Laksh Patel,,,deltagen2026.txt
+2,2026,paper,Decoupled Diffusion Solver for Inverse Problems on Function Spaces,Thomas Y.L. Lin; Jiachen Yao; Lufang Chiang; Julius Berner; Anima Anandkumar,,,deltagen2026.txt
+2,2026,paper,pCoMole: Pareto-Constrained Molecule Editing with Discrete Flows,Tong Chen; Maximilian Holsman; Lin Zhao; Yinuo Zhang; Pranam Chatterjee,,,deltagen2026.txt
+2,2026,paper,When Does Sparsity Mitigate the Curse of Depth in LLMs,Dilxat Muhtar; Xinyuan Song; Sebastian Pokutta; Max Zimmer; Nico Pelleriti; Thomas Hofmann; Shiwei Liu,,,deltagen2026.txt
+2,2026,paper,MixFlow: Mixed Source Distributions Improve Rectified Flows,Nazir Nayal; Christopher Wewer; Jan Eric Lenssen,,,deltagen2026.txt
+2,2026,paper,What Flow-Matching Brings To TD-Learning,Bhavya Kumar Agrawalla; Michal Nauman; Aviral Kumar,,,deltagen2026.txt
+2,2026,paper,Principled Randomized Exploration of Gradient Subspaces for Efficient LLM Training,Sahar Rajabi; Nayeema Nonta; Sirisha Rambhatla,,,deltagen2026.txt
+2,2026,paper,Dynamic Mixture-of-Experts for Visual Autoregressive Model,Jort Vincenti; Metod Jazbec; Guoxuan Xia,,,deltagen2026.txt
+2,2026,paper,Reward-Guided Discrete Diffusion via Clean-Sample Markov Chain,Prin Phunyaphibarn; Minhyuk Sung,,,deltagen2026.txt
+2,2026,paper,Robust Stochastic Gradient Posterior Sampling with Lattice Based Discretisation,Zier Mensch; Lars Holdijk; Samuel Duffield; Maxwell Aifer; Patrick J. Coles; Max Welling; Miranda C. N. Cheng,,,deltagen2026.txt
+2,2026,paper,SingLoRA: Low Rank Adaptation Using a Single Matrix,David Bensaid; Noam Rotstein; Roy Velich; Daniel Ben Saïd; Ron Kimmel,,,deltagen2026.txt
+2,2026,paper,Sliding Critical Band in RoPE-based Length Extrapolation,Zifei Bai; Zhiwei Xu,,,deltagen2026.txt
+2,2026,paper,Discrete Bridges for Mutual Information Estimation,Iryna Zabarianska; Sergei Kholkin; Grigoriy Ksenofontov; Ivan Butakov; Alexander Korotin,,,deltagen2026.txt
+2,2026,paper,Diffusion Policy Optimization without Drifting Apart,Haozhe Jiang; Haiwen Feng; Jiantao Jiao; Angjoo Kanazawa; Nika Haghtalab,,,deltagen2026.txt
+2,2026,paper,When Does Stein Beat Antithetic Sampling? Distribution Complexity in Discrete Gradient Estimation,Hyunjun Kim,,,deltagen2026.txt
+2,2026,paper,Optimizing Diffusion ODE Solvers via Within-Step Parallelism and Order Composition,Víctor Lucas Rosada Canesin; Julia Gusak,,,deltagen2026.txt
+2,2026,paper,Exposing Diversity Biases in Deep Generative Models: Towards Measuring and Correcting Diversity Error via Vendi Score,Azim Ospanov; Mohammad Jalali; Farzan Farnia,,,deltagen2026.txt
+2,2026,paper,Inference-Aligned SFT for Diffusion LLMs via Group-based Trajectory Sampling,Seunghyuk Oh; Minjae Lee; Kevin Galim; Minseo Kim; Hyung Il Koo; Wonjun Kang; Hanbaek Lyu; Kangwook Lee,,,deltagen2026.txt
+2,2026,paper,"$W_K, W_V$ is probably all you need: On the necessity of the Query, Key and Value weight triplet in encoder-only and decoder-only Transformers",Marko Karbevski; Antonij Mijoski,,,deltagen2026.txt
+2,2026,paper,Towards Stable and Deterministic Diffusion via Reverse Transition Kernels,Adrita Das; Peiran Jiang; Dantong Zhu; Barnabas Poczos; Jose Lugo-Martinez,,,deltagen2026.txt
+2,2026,session,Organizers,,,,deltagen2026.txt
+2,2026,talk,Organizing committee,Andi Han (organizer); Valentin De Bortoli (organizer); Mingyuan Bai (organizer); Sara Fridovich-Keil (organizer); Wei Huang (organizer); Taiji Suzuki (organizer); Qing Qu (organizer); Kenji Fukumizu (organizer),Organizers,,deltagen2026.txt

@@ -1,0 +1,16 @@
+# CV4A 2020, held with ICLR 2020
+# source: https://www.cv4gc.org/cv4a2020/ (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited One Acre Fund: Helping Smallholder Farmers | Emiel Veersma
+@invited Digital Farm Twinning in Africa | Mohamed Akram Zaytar {Mohamed Akram Zaytar Dblpchfxgbbb}
+@invited Mapping Geographical Diversity of Crop Disease Surveillance in a Crowdsourced Environment | Joyce Nakatumba {Joyce Nakatumba Dblpaexhjhh}
+@invited Advancing the delivery of smart digital tools to smallholder farmers in Africa - Ready or Not? | Julius Adewopo {Julius Adewopo Dblpdbaxfbeh}
+@invited Integrating Earth Observations in National Agriculture | Catherine Lilian Nakalembe {Catherine Lilian Nakalembe Dblpcafxbfba}
+@invited Wheat Rust Early Warning Systems in Ethiopia - Using New Technologies to Combat Crop Disease | David Hodson
+@invited Technology Through the eyes of a farmer | Noah Nasiali Kadima
+@invited Towards 2050: Big data driven decision support in integrated smallholder farming systems | Denis Fidalis Mujibi
+@invited The PlantVillage Project | Annalyse Kehs {Annalyse Kehs Dblpcifxicgd}
+@panel Panel on Food Security | Jingying Yang {Jingying Yang Dblpjjxifih}; Denis Fidalis Mujibi; Sarah Papazoglakis {Sarah Papazoglakis Dblpdjfxjggc}; Amanda Ramcharan {Amanda Ramcharan Dblpcadxihbj}; Hannah Kerner {Hannah Kerner Dblpcbixcgeg}; Christopher Abiodun
+@session Organizers |
+@talk Organizing committee | Yannis Kalantidis {Yannis Kalantidis Dblpddxigjd} [organizer]; Laura Sevilla [organizer]; Ernest Mwebaze {Ernest Mwebaze Dblpcdxicjh} [organizer]; David Guerena {David Guerena Dblpcgdxgiib} [organizer]; Hamed Alemohammad {Hamed Alemohammad Dblpcdaxefai} [organizer]; Dina Machuve {Dina Machuve Dblpcgcxgaee} [organizer]

@@ -1,0 +1,53 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Do Large Language Models Mentalize When They Teach?,Sevan K Harootonian; Mark K Ho; Thomas L. Griffiths; Yael Niv; Ilia Sucholutsky,,,hcair2026.txt
+1,2026,paper,Math Takes Two: A test for emergent mathematical reasoning in communication,Samuel Cooper; Michael Harry Cooper,,,hcair2026.txt
+1,2026,paper,"Understanding the Anchoring Effect of LLM with Synthetic Data: Existence, Mechanism, and Potential Mitigations",Yiming Huang; Biquan Bie; Zuqiu NA; Weilin Ruan; Songxin Lei; Yutao Yue; Xinlei He,,,hcair2026.txt
+1,2026,paper,Intelligent Robot Manipulation Requires Self-Directed Learning,Li Chen; Chonghao Sima; Kashyap Chitta; Antonio Loquercio; Ping Luo; Yi Ma; Hongyang Li,,,hcair2026.txt
+1,2026,paper,"Me, Myself, and $\pi$: Evaluating and Explaining LLM Introspection",Atharv Naphade; Samarth Bhargav; Sean Lim; McNair Shah,,,hcair2026.txt
+1,2026,paper,CoTZero: Annotation-Free Human-Like Vision Reasoning via Hierarchical Synthetic CoT,Chengyi Du; Yazhe Niu; Dazhong Shen; Luxin Xu,,,hcair2026.txt
+1,2026,paper,MIND:MULTI-AGENT INFERENCE FOR NEGOTIATION DIALOGUE IN TRAVEL PLANNING,Hunmin DO; Taejun Yoon; Ki Yong Jung,,,hcair2026.txt
+1,2026,paper,A Cortically Inspired Architecture for Modular Perceptual AI,Prerna Luthra,,,hcair2026.txt
+1,2026,paper,Failing to Falsify: Evaluating and Mitigating Confirmation Bias in Language Models,Ayush Rajesh Jhaveri; Anthony GX-Chen; Ilia Sucholutsky; Eunsol Choi,,,hcair2026.txt
+1,2026,paper,Cognitive Models as Evaluation Primitives in Humanoid Factors,Xinyuan Liu; Eren Sadikoglu; Ransalu Senanayake; Lixiao Huang,,,hcair2026.txt
+1,2026,paper,Detection of Adversarial Intent in Human-AI Teams Using LLMs,Abed K. Musaffar; Ambuj Singh; Francesco Bullo,,,hcair2026.txt
+1,2026,paper,From Interaction to Abstraction: Using Behavior and Brain Activity to Evaluate How AI Systems Learn Games,Botos Csaba; Sreejan Kumar; Austin Tudor David Andrews; Rui Ponte Costa; Marcelo G Mattar; Momchil Tomov,,,hcair2026.txt
+1,2026,paper,The Era of Real-World Human Interaction: RL from User Conversations,Chuanyang Jin; Jing Xu; Bo Liu; Leitian Tao; Olga Golovneva; Tianmin Shu; Wenting Zhao; Xian Li; Jason E Weston,,,hcair2026.txt
+1,2026,paper,When AI Agents Disagree Like Humans: Reasoning Trace Analysis for Human-AI Collaborative Moderation,Michał Wawer; Jaroslaw A. Chudziak,,,hcair2026.txt
+1,2026,paper,Gemma Needs Therapy: Investigating and Mitigating Emotional Instability in LLMs,Anna Soligo; Vladimir Mikulik; William Saunders,,,hcair2026.txt
+1,2026,paper,From Human Intuition to Causal Graphs: A DOLCE-Based Human-Ensembled Neuro-Symbolic Architecture,Manojshyaam C J,,,hcair2026.txt
+1,2026,paper,Decomposing ARC Programs to Create Simpler Tasks,Matthew Simpson; Soumya Banerjee,,,hcair2026.txt
+1,2026,paper,Hidden Meanings in Plain Sight: RebusBench for Evaluating Cognitive Visual Reasoning,Seyed Amir Kasaei; Arash Marioriyad; Mahbod Khaleti; MohammadAmin Fazli; Mahdieh Soleymani Baghshah; Mohammad Hossein Rohban,,,hcair2026.txt
+1,2026,paper,Alignment has a Fantasia Problem,Nathanael Jo; Zoe De Simone; Mitchell L Gordon; Ashia C. Wilson,,,hcair2026.txt
+1,2026,paper,Democratic ICAI: Debating Our Way to Steering Principles from Preferences,Kevin Kingslin; Anish Natekar; Ashutosh Ranjan; Vivek Srivastava; Savita Bhat; Shirish Karande,,,hcair2026.txt
+1,2026,paper,Mechanisms of Introspective Awareness,Uzay Macar; Li Yang; Atticus Wang; Peter Wallich; Emmanuel Ameisen; Jack Lindsey,,,hcair2026.txt
+1,2026,paper,"WHO PREFERS STRUCTURED REASONING? AI JUDGES DO, DOMAIN EXPERTS SPLIT",Jordan Rubin,,,hcair2026.txt
+1,2026,paper,Human-Guided Causal Hypothesis Testing for Remote Sensing Anomaly Detection,Kaustubha V,,,hcair2026.txt
+1,2026,paper,Representing expertise accelerates learning from pedagogical interaction data,Dhara Yu; Karthikeya Kaushik; Bill D Thompson,,,hcair2026.txt
+1,2026,paper,MindZero: Learning Online Mental Reasoning With Zero Annotations,Shunchi Zhang; Jin Lu; Chuanyang Jin; Yichao Zhou; Zhining Zhang; Tianmin Shu,,,hcair2026.txt
+1,2026,paper,Wild Guesses and Mild Guesses in Active Concept Learning,Anirudh Chari; Neil Pattanaik,,,hcair2026.txt
+1,2026,paper,A Human-inspired Framework for Continuous Spacial Reasoning with Tangram Puzzles,Yikun Zong; Cheston Tan,,,hcair2026.txt
+1,2026,paper,Amodal Completion of Occluded Objects in Deep Neural Networks: A Psychophysical Investigation,Arnav Shakya; Vaibhav Tripathi,,,hcair2026.txt
+1,2026,paper,Toward a Reasoning Curriculum for Brain-Trained Foundation Models,Maël Donoso,,,hcair2026.txt
+1,2026,paper,Affective Multimodal Agents with Proactive Knowledge Grounding for Aligned Marketing Dialogue,Ernie Tian; Xiaofei Han; Yifei Kang; Xuanjing Chen,,,hcair2026.txt
+1,2026,paper,From Examples to Solutions: A Cognitive Framework for LLM Code Generation,Shashwat Saxena; Shreyas Kowshik; Vikhyath Kothamasu,,,hcair2026.txt
+1,2026,paper,The Decrypto Benchmark for Multi-Agent Reasoning and Theory of Mind,Andrei Lupu; Timon Willi; Jakob Nicolaus Foerster,,,hcair2026.txt
+1,2026,paper,Evidence of a Cognitive Shift in AI Education: How Students Are Rethinking Human Intelligence?,Islem Rekik,,,hcair2026.txt
+1,2026,paper,Learning Transferable Latent User Preferences for Human-Aligned Decision Making,Alina Hyk; Sandhya Saisubramanian,,,hcair2026.txt
+1,2026,paper,Large Language Models Show Signs of Alignment with Human Neurocognition During Abstract Reasoning,Christopher Pinier; Sonia Acuna Vargas; Mariia Steeghs-Turchina; Dora Matzke; Claire E Stevenson; Michael Nunez,,,hcair2026.txt
+1,2026,paper,Multi-shot AutoInterp: Agents Can Explain Complex Features By Refining Explanations,Kamal Maher; Simon Elias Schrader; Kola Ayonrinde,,,hcair2026.txt
+1,2026,paper,Discovering Differences in Strategic Behavior between Humans and LLMs,Caroline Wang; Daniel Kasenberg; Kim Stachenfeld; Pablo Samuel Castro,,,hcair2026.txt
+1,2026,paper,Directional Confusions Reveal Inductive Bias Through Rate–Distortion Geometry,Leyla Roksan Caglar; Pedro A. M. Mediano; Baihan Lin,,,hcair2026.txt
+1,2026,paper,A Framework for Aligning Human Linguistics and AI Perception,Joseph Charles Bingham,,,hcair2026.txt
+1,2026,paper,"Do LLMs Share Human-Like Biases? Causal Reasoning Under Prior Knowledge, Irrelevant Context, and Varying Compute Budgets",Hanna Dettki; Charley M Wu; Bob Rehder,,,hcair2026.txt
+1,2026,paper,Cognitive Foundations for Reasoning and Their Manifestation in LLMs,Priyanka Kargupta; Shuyue Stella Li; Haocheng Wang; Dean Light; Jinu Lee; Shan Chen; Orevaoghene Ahia; Kerem Oktar; Thomas L. Griffiths; Max Kleiman-Weiner; Jiawei Han; Asli Celikyilmaz; Yulia Tsvetkov,,,hcair2026.txt
+1,2026,paper,"A Cognitive Lens on Selective Memory in Neural Sequence Models: Surprise, Replay, and Consolidation",SoHyung Kim; Jea Kwon,,,hcair2026.txt
+1,2026,paper,TESTING BEHAVIORAL THEORIES OF MOTIVATION IN ATARI AGENTS,Maria Gabriela Valeriano; Esther Luna Colombini,,,hcair2026.txt
+1,2026,paper,Training Emergent Joint Associations: A Reinforcement Learning Approach to Creative Thinking in Language Models,Mukul Singh; Ananya Singha; Aishni Parab; Mansi Uniyal; Pronita Mehrotra; Sumit Gulwani,,,hcair2026.txt
+1,2026,paper,"Know the Patient, Not Just the Disease: Modeling Human Mental States Through Graph-Based Relational Reasoning",Ratna Kandala; Akshata Kishore Moharir; Niva Manchanda,,,hcair2026.txt
+1,2026,paper,MIRROR: Converging Cognitive Principles as Computational Mechanisms for AI Reasoning,Nicole Hsing,,,hcair2026.txt
+1,2026,session,Talks and panels,,,,hcair2026.txt
+1,2026,talk,Game Reasoning in Humans and Machines,Cedegao Zhang,Talks and panels,,hcair2026.txt
+1,2026,talk,Better Together: The Case for Human-AGI Synergy,Been Kim,Talks and panels,,hcair2026.txt
+1,2026,talk,Reasoning on Human Beliefs and Decisions and Integrating their Anticipation in a Human-Aware Robot Task Planner,Rachid Alami,Talks and panels,,hcair2026.txt
+1,2026,session,Organizers,,,,hcair2026.txt
+1,2026,talk,Organizing committee,Julie Shah (organizer); Sarath Sreedharan (organizer); Silvia Tulli (organizer); Pulkit Verma (organizer),Organizers,,hcair2026.txt

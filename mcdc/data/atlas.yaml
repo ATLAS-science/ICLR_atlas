@@ -1,0 +1,23 @@
+# Settings of the MCDC atlas. It has no repository of its own: it lives in
+# the folder mcdc/ of this conference atlas, and its page is docs/mcdc/
+# (build: ATLAS_SUB=mcdc). Made by tools/import_workshops.py.
+id: mcdc
+short: "MCDC"
+name: "Modular, Collaborative and Decentralized Deep Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICLR_atlas
+site: https://atlas-science.github.io/ICLR_atlas/mcdc/
+intro: >-
+  Every circle is a person who took part in MCDC (Modular, Collaborative and Decentralized Deep Learning).
+  It is about big models put together from parts.
+  It was held together with ICLR, the International Conference on Learning Representations (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,23 @@
+# Settings of the ML4RS atlas. It has no repository of its own: it lives in
+# the folder ml4rs/ of this conference atlas, and its page is docs/ml4rs/
+# (build: ATLAS_SUB=ml4rs). Made by tools/import_workshops.py.
+id: ml4rs
+short: "ML4RS"
+name: "Machine Learning for Remote Sensing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICLR_atlas
+site: https://atlas-science.github.io/ICLR_atlas/ml4rs/
+intro: >-
+  Every circle is a person who took part in ML4RS (Machine Learning for Remote Sensing).
+  It is about learning from pictures taken by satellites.
+  It was held together with ICLR, the International Conference on Learning Representations (2023-2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

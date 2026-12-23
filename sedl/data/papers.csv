@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Model Selection's Disparate Impact in Real-World Deep Learning Applications,Jessica Forde; A. Feder Cooper,,,sedl2021.txt
+1,2021,paper,Do Input Gradients Highlight Discriminative Features?,Harshay Shah; Prateek Jain; Praneeth Netrapalli,,,sedl2021.txt
+1,2021,paper,Mini-Panel: Working towards DL as a methodological tool,Adyasha Maharana; Pushmeet Kohli; Joelle Pineau; Nafissa Yakubova; Michela Paganini,,,sedl2021.txt
+1,2021,paper,Mini-Panel: Social impact of ML research,Inioluwa Raji; Adina Williams; Alex Hanna; Vicente Ordonez; Emily Denton,,,sedl2021.txt
+1,2021,session,Talks and panels,,,,sedl2021.txt
+1,2021,talk,Ideas for machine learning from psychology's reproducibility crisis,Samuel J Bell,Talks and panels,,sedl2021.txt
+1,2021,talk,Talk,Adyasha Maharana,Talks and panels,,sedl2021.txt
+1,2021,talk,Talk,Pushmeet Kohli,Talks and panels,,sedl2021.txt
+1,2021,talk,Talk,Joelle Pineau,Talks and panels,,sedl2021.txt
+1,2021,talk,S2: Deb Raji,Inioluwa Raji,Talks and panels,,sedl2021.txt
+1,2021,talk,Talk,Adina Williams,Talks and panels,,sedl2021.txt
+1,2021,talk,Talk,Alex Hanna,Talks and panels,,sedl2021.txt
+1,2021,panel,Values in science and engineering of ML research,Danielle Belgrave; Meredith Broussard; Silvia Chiappa; Jonathan Frankle; Sandra Wachter; Shakir Mohamed; Emily Dinan,Talks and panels,,sedl2021.txt
+1,2021,session,Organizers,,,,sedl2021.txt
+1,2021,talk,Organizing committee,Levent Sagun (organizer); Caglar Gulcehre (organizer); Adriana Romero-Soriano (organizer); Negar Rostamzadeh (organizer); Stefano Sarao Mannelli (organizer); Lenka Zdeborova (organizer); Samy Bengio (organizer),Organizers,,sedl2021.txt

@@ -1,0 +1,17 @@
+# Learning to Learn 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2146 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Introduction to invited speaker: Ishita Dasgupta | Sarah Bechtle {Sarah Bechtle Dblpbiaxjjgg}
+@invited Talk | Ishita Dasgupta
+@invited Talk | Jane Wang {Jane Wang Dblpiixbahfh}
+@invited Talk | Jennifer Raymond {Jennifer Raymond Dblpjhxjach}
+@invited Talk | Edward Grefenstette {Edward Grefenstette Dblpijxjafi}
+@invited Talk | Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}
+@invited Talk | Erin Grant {Erin Grant Dblpbgjxdbhf}
+@talk Introduction to speaker: Jane Wang | Todor Davchev {Todor Davchev Dblpcebxhbih}
+@talk Introduction to speaker: Jennifer Raymond | Franziska Meier {Franziska Meier Dblpidxbidg}
+@talk Introduction to speaker: Risto Miikkulainen | Timothy Hospedales {Timothy Hospedales Dblpdcxdfef}
+@talk Introduction to speaker: Erin Grant | Sarah Bechtle {Sarah Bechtle Dblpbiaxjjgg}
+@session Organizers |
+@talk Organizing committee | Sarah Bechtle {Sarah Bechtle Dblpbiaxjjgg} [organizer]; Todor Davchev {Todor Davchev Dblpcebxhbih} [organizer]; Yevgen Chebotar {Yevgen Chebotar Dblpabxbbece} [organizer]; Timothy Hospedales {Timothy Hospedales Dblpdcxdfef} [organizer]; Franziska Meier {Franziska Meier Dblpidxbidg} [organizer]

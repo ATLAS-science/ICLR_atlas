@@ -1,0 +1,52 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,TIME-AWARE FEATURE SELECTION: ADAPTIVE TEMPORAL MASKING FOR STABLE SPARSE AUTOENCODER TRAINING,T. Ed Li; Junyu Ren,,,xai4science2025.txt
+1,2025,paper,LEARNING MULTIPHASE AND MULTIPHYSICS SYSTEM WITH DECOUPLED STATE SPACE MODEL,YunYoung Choi; Seunghwan Lee; Minho Lee; Lee JinHaeng; Joohwan Ko; Chanwoong Moon,,,xai4science2025.txt
+1,2025,paper,Reconstructing Dynamics from Steady Spatial Patterns with Partial Observations,Xinyue Luo; Xuzhe Qian; Yu Chen; Huaxiong Huang; Jin Cheng,,,xai4science2025.txt
+1,2025,paper,MEASURING LEAKAGE IN CONCEPT-BASED METHODS: AN INFORMATION THEORETIC APPROACH,Mikael Makonnen; Moritz Vandenhirtz; Sonia Laguna; Julia E Vogt,,,xai4science2025.txt
+1,2025,paper,Causally Reliable Concept Bottleneck Models,Giovanni De Felice; Arianna Casanova; Francesco De Santis; Silvia Santini; Johannes Schneider; Pietro Barbiero; Alberto Termine,,,xai4science2025.txt
+1,2025,paper,Rethinking Visual Counterfactual Explanations Through Region Constraint,Bartlomiej Sobieski; Jakub Grzywaczewski; Bartłomiej Sadlej; Matthew Tivnan; Przemyslaw Biecek,,,xai4science2025.txt
+1,2025,paper,Causal Concept Graph Models: Beyond Causal Opacity in Deep Learning,Gabriele Dominici; Pietro Barbiero; Mateo Espinosa Zarlenga; Alberto Termine; Martin Gjoreski; Giuseppe Marra; Marc Langheinrich,,,xai4science2025.txt
+1,2025,paper,Automated Capability Discovery via Model Self-Exploration,Cong Lu; Shengran Hu; Jeff Clune,,,xai4science2025.txt
+1,2025,paper,BarkXAI: A Lightweight Post-Hoc Explainable Method for Tree Species Classification with Quantifiable Concepts,Yunmei Huang; Songlin Hou; Zachary Horve; Songlin Fei,,,xai4science2025.txt
+1,2025,paper,Machine learning-based Optimization for Molten pool Dynamics in Laser Manufacturing,Le Song; Zhiyong Huang; Xuyang Chen,,,xai4science2025.txt
+1,2025,paper,Graph Discrete Diffusion: a Spectral Study,Olga Zaghen; Manuel Madeira; Laura Toni; Pascal Frossard,,,xai4science2025.txt
+1,2025,paper,Hybrid Generative Modeling for Incomplete Physics: Deep Grey-Box Meets Optimal Transport,Gurjeet Sangra Singh; Maciej Falkiewicz; Alexandros Kalousis,,,xai4science2025.txt
+1,2025,paper,LENS: Learning and Evolving Numerical Scores for Cohort-Specific Clinical Insights,Kei Sen Fong; Mehul Motani,,,xai4science2025.txt
+1,2025,paper,Scaling Sparse Autoencoders for Interpreting Protein Structure Prediction,John J. Yang; David Yang; Nithin Parsan,,,xai4science2025.txt
+1,2025,paper,Efficient and Flexible Neural Network Training through Layer-wise Feedback Propagation,Leander Weber; Jim Berend; Moritz Weckbecker; Alexander Binder; Thomas Wiegand; Wojciech Samek; Sebastian Lapuschkin,,,xai4science2025.txt
+1,2025,paper,Circuit mechanism for compositional induction in transformer,Cheng Tang; Brenden Lake; Mehrdad Jazayeri,,,xai4science2025.txt
+1,2025,paper,Emergence of Computational Structure in a Neural Network Physics Simulator,Rohan Hitchcock; Gary Delaney; Jonathan Manton; Richard Scalzo; Jingge Zhu,,,xai4science2025.txt
+1,2025,paper,Piecewise Polynomial Regression of Tame Functions via Integer Programming,Gilles Bareilles; Johannes Aspman; Jiří Němeček; Jakub Marecek,,,xai4science2025.txt
+1,2025,paper,Counterfactual Concept Bottleneck Models,Gabriele Dominici; Pietro Barbiero; Francesco Giannini; Martin Gjoreski; Giuseppe Marra; Marc Langheinrich,,,xai4science2025.txt
+1,2025,paper,Understanding Information Flow in Graph Transformers via Attention Graphs,Batu El; Deepro Choudhury; Pietro Lio; Chaitanya Joshi,,,xai4science2025.txt
+1,2025,paper,Bayesian Concept Bottleneck Models with LLM Priors,Jean Feng; Avni Kothari; Lucas Zier; Chandan Singh; Yan Shuo Tan,,,xai4science2025.txt
+1,2025,paper,Generating $\pi$-Functional Molecules Using STGG+ with Active Learning,Alexia Jolicoeur-Martineau; Yan Zhang; Boris Knyazev; Aristide Baratin; Chenghao Liu,,,xai4science2025.txt
+1,2025,paper,NeuralDEM: Real-time Simulation of Industrial Particulate Flows,Benedikt Alkin; Tobias Kronlachner; Samuele Papa; Stefan Pirker; Thomas Lichtenegger; Johannes Brandstetter,,,xai4science2025.txt
+1,2025,paper,From Markov to Laplace: How Mamba In-Context Learns Markov Chains,Marco Bondaschi; Nived Rajaraman; Xiuying Wei; Kannan Ramchandran; Razvan Pascanu; Caglar Gulcehre; Michael Gastpar; Ashok Makkuva,,,xai4science2025.txt
+1,2025,paper,Moment Neural Operator: Interpretable mapping in discontinuous function spaces,Qi Gao; Kuang Huang; Xuan Di,,,xai4science2025.txt
+1,2025,paper,Why Uncertainty Calibration Matters for Reliable Perturbation-based Explanations,Thomas Decker; Volker Tresp; Florian Buettner,,,xai4science2025.txt
+1,2025,paper,Post-hoc Interpretability Illumination for Scientific Interaction Discovery,Ling Zhang; Zhichao Hou; Tingxiang Ji; Yuanyuan Xu; Runze Li,,,xai4science2025.txt
+1,2025,paper,SHAP-BASED A-POSTERIORI INTERPRETABILITY FOR GRAPH NEURAL NETWORKS IN CFD-BASED SUSTAINABLE BUILDING SIMULATIONS,BO SUN; Hanmo Wang; Tam Nguyen; Alexander Lin,,,xai4science2025.txt
+1,2025,paper,Timing: Temporality-Aware Integrated Gradients for Time Series Explanation,Hyeongwon Jang; Changhun Kim; Eunho Yang,,,xai4science2025.txt
+1,2025,paper,$\text{CO}_2$-Net: A Physics-Informed Spatio-Temporal Model for Global $\text{CO}_2$ Reconstruction,Hao Zheng; Yuting Zheng; Hanbo Huang; Chaofan Sun; Lin Liu; Enhui Liao; Yi Han; Hao Zhou; Shiyu Liang,,,xai4science2025.txt
+1,2025,paper,Causal Lifting of Neural Representations: Zero-Shot Generalization for Causal Inferences,Riccardo Cadei; Ilker Demirel; Piersilvio De Bartolomeis; Lukas Lindorfer; Sylvia Cremer; Cordelia Schmid; Francesco Locatello,,,xai4science2025.txt
+1,2025,paper,SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders,Bartosz Cywiński; Kamil Deja,,,xai4science2025.txt
+1,2025,paper,Skip the Equations: Learning Behavior of Personalized Dynamical Systems Directly From Data,Krzysztof Kacprzyk; Julianna Piskorz; Mihaela van der Schaar,,,xai4science2025.txt
+1,2025,paper,Spatially-Informed Sampling Enables Accurate Prediction of Large-Scale Mutational Effects,Maxime Basse; Dianzhuo Wang; Eugene Shakhnovich,,,xai4science2025.txt
+1,2025,paper,Unveiling the Hidden Structure of Self-Attention via Kernel Principal Component Analysis,Rachel Teo; Tan Nguyen,,,xai4science2025.txt
+1,2025,paper,AlphaGo or beta-hCG: a reinforcement learning framework for assisted conception,Simon Hanassab; Elizaveta Sheremetyeva; Sonali Parbhoo; Scott Nelson; Waljit S. Dhillo; Thomas Heinis; Ali Abbara,,,xai4science2025.txt
+1,2025,paper,Modeling Multi-Regional and Non-Stationary Neural Dynamics via Latent Sub-Circuits,Noga Mudrik; Ryan Ly; Oliver Ruebel; Adam Charles,,,xai4science2025.txt
+1,2025,paper,ULTra: Unveiling Latent Token Interpretability in Transformer-Based Understanding,Hesam Hosseini; Ghazal Hosseini Mighan; Amirabbas Afzali; Sajjad Amini; Amir Houmansadr,,,xai4science2025.txt
+1,2025,paper,Limits of Deep Learning: Sequence Modeling through the Lens of Complexity Theory,Nikola Zubic; Federico Soldà; Aurelio Sulser; Davide Scaramuzza,,,xai4science2025.txt
+1,2025,paper,Massive Activations in Graph Neural Networks: Decoding Attention for Domain-Dependent Interpretability,Lorenzo Bini; Marco Sorbi; Stephane Marchand-Maillet,,,xai4science2025.txt
+1,2025,session,Talks and panels,,,,xai4science2025.txt
+1,2025,invited,Talk,Maximilian Dreyer; Jim Berend,Talks and panels,,xai4science2025.txt
+1,2025,invited,Talk,Lily Xu,Talks and panels,,xai4science2025.txt
+1,2025,invited,Talk,Erik Cambria,Talks and panels,,xai4science2025.txt
+1,2025,invited,Talk,Chandan Reddy,Talks and panels,,xai4science2025.txt
+1,2025,invited,Talk,David Rolnick,Talks and panels,,xai4science2025.txt
+1,2025,invited,Talk,Bryan Kian Hsiang Low,Talks and panels,,xai4science2025.txt
+1,2025,invited,Talk,Qianxiao Li,Talks and panels,,xai4science2025.txt
+1,2025,invited,Talk,Grégoire Montavon,Talks and panels,,xai4science2025.txt
+1,2025,session,Organizers,,,,xai4science2025.txt
+1,2025,talk,Organizing committee,Gianmarco Mengaldo (organizer); Jiawen Wei (organizer); Christopher J. Anders (organizer); Mohammad Emtiyaz Khan (organizer); Abeba Birhane (organizer); Sara Hooker (organizer); Sebastian Lapuschkin (organizer),Organizers,,xai4science2025.txt

@@ -1,0 +1,130 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+debugml	Debug ML	Debugging Machine Learning Models	finding and repairing the mistakes of learned programs
+dgs	DGM4HSD	Deep Generative Models for Highly Structured Data	models that write molecules, music, programs and other things with strict rules
+drlsp	DRL Meets SP	Deep Reinforcement Learning Meets Structured Prediction	learning by reward to build answers of many parts, such as a sentence
+rlgm	RLGM	Representation Learning on Graphs and Manifolds	learning on networks and curved surfaces
+safeml	SafeML	Safe Machine Learning: Specification, Robustness, and Assurance	learned programs that do no harm
+spirl	SPiRL	Structure and Priors in Reinforcement Learning	what a learner should know before it starts to learn by reward
+tarl	TARL	Task-Agnostic Reinforcement Learning	learning useful skills before the task is known
+ai4ah	AI4AH	Artificial Intelligence for Affordable Healthcare	medical help that poor regions can pay for
+ai4cc	AI4CC	AI for Overcoming Global Disparities in Cancer Care	finding cancer where doctors are few
+betrrl	BeTR-RL	Beyond "Tabula Rasa" in Reinforcement Learning: Agents that Remember, Adapt, and Generalize	learners by reward that use what they learned before
+baics	BAICS	Bridging AI and Cognitive Science	what computers and studies of the human mind can teach each other
+cv4a	CV4A	Computer Vision for Agriculture	pictures of fields, crops and their diseases
+cldm	CLDM	Causal Learning for Decision Making	learning what causes what in order to choose well
+ttml	TrustML	Towards Trustworthy ML: Rethinking Security and Privacy for ML	learned programs that resist attacks and keep secrets
+mlirl	ML-IRL	Machine Learning In Real Life	what happens to learned programs outside the laboratory
+deepdiffeq	DeepDiffEq	Integration of Deep Neural Models and Differential Equations	networks together with the equations of physics
+nasiclr	NAS (ICLR)	Workshop on Neural Architecture Search	computers that design the plan of a network
+fsai	FSAI	Fundamental Science in the Era of AI	learning programs for stars, particles and other basic science
+pml4dc	PML4DC (PML4LRS)	Practical Machine Learning for Developing Countries: Learning Under Limited Resources	learning with few data, weak computers and little money
+neverendingrl	Never-Ending RL	A Roadmap to Never-Ending Reinforcement Learning	learners that never stop learning
+ai4ph	AI for Public Health	AI for Public Health	health of whole populations
+aimocc	AIMOCC	AI: Modeling Oceans and Climate Change	learning about the seas and the climate
+beyondpapers	Beyond Static Papers	Beyond Static Papers: Rethinking How We Share Scientific Understanding in ML	blogs, demos and other ways to explain science
+simdl	SimDL	Deep Learning for Simulation	networks that imitate physics faster than the usual computation
+ebm	EBM	Energy-Based Models: Current Perspectives, Challenges, and Opportunities	models that give a low number to likely things and a high number to strange ones
+braingen	Brains and Machines	Generalization beyond the training distribution in brains and machines	acting well in new situations
+gtrl	GTRL	Geometrical and Topological Representation Learning	learning from the shape of data
+brain2ai	Brain2AI	How Can Findings About The Brain Improve AI Systems?	from the study of the brain to better programs
+eml	EML	Embodied Multimodal Learning	robots that see, hear and touch
+mlpcp	MLPCP	Machine Learning for Preventing and Combating Pandemics	learning against epidemics
+neucair	NeuCAIR	Neural Conversational AI: Bridging the Gap Between Research and Real World	programs that hold a conversation
+rai	RAI	Responsible AI	fair and careful use of learned programs
+robustml	RobustML	Robust and Reliable Machine Learning in the Real World	programs that do not break when the world changes
+s2dolad	S2D-OLAD	From Shallow to Deep: Overcoming Limited and Adverse Data	learning from few or bad data
+sedl	SEDL	Science and Engineering of Deep Learning	why networks work and how to build them properly
+aisecure	Security & Safety in ML	Security and Safety in Machine Learning Systems	attacks on learned programs and defences
+sslrl	SSL-RL	Self-Supervision for Reinforcement Learning	learners that set tasks for themselves
+syndatagen	Synthetic Data Generation	Synthetic Data Generation: Quality, Privacy, Bias	made-up data that can replace real ones
+dpml	DPML	Distributed and Private Machine Learning	learning together without showing one's data
+welm	WELM	Workshop on Enormous Language Models: Perspectives and Benchmarks	the first very large language models
+learn2learn	Learning to Learn	Workshop on Learning to Learn	programs that learn how to learn
+wsl	WeaSuL	Workshop on Weakly Supervised Learning	learning from rough or noisy labels
+csssummer	CSS	CoSubmitting Summer Workshop	mixed teams of new authors write their first papers
+cells2soc	Cells to Societies	From Cells to Societies: Collective Learning Across Scales	how groups learn: cells, ants, people, robots
+gamify	GMS	Gamification and Multiagent Solutions	problems of learning turned into games
+gpl	GPL	Generalizable Policy Learning in the Physical World	robots that use a skill in a new place
+groundedml	GroundedML	Anchoring Machine Learning in Classical Algorithmic Theory	learning together with classical algorithms
+mldd	MLDD	Machine Learning for Drug Discovery	learning to find new medicines
+pair2struct	PAIR2Struct	Privacy, Accountability, Interpretability, Robustness, Reasoning on Structured Data	trust in models of graphs and tables
+mlevalstd	ML Evaluation Standards	Setting up ML Evaluation Standards to Accelerate Progress	fair and repeatable tests of methods
+wikim3l	Wiki-M3L	Wikipedia and Multimodal & Multilingual Research	learning from Wikipedia in many languages
+osc	OSC	Elements of Reasoning: Objects, Structure and Causality	thinking in objects and causes
+bands	BANDS	Backdoor Attacks and Defenses in Machine Learning	secret traps hidden in learned programs
+mlgh	MLGH	Machine Learning & Global Health	learning for the health of all countries
+ml4materials	ML4Materials	From Molecules to Materials: Machine Learning for Materials	learning to find new materials
+ml4rs	ML4RS	Machine Learning for Remote Sensing	learning from pictures taken by satellites
+sparsenn	SNN	Sparsity in Neural Networks	networks with most of the links cut away
+ml4iot	ML4IoT	Machine Learning for IoT: Datasets, Perception, and Understanding	learning from sensors and small devices
+mefomo	ME-FoMo	Mathematical and Empirical Understanding of Foundation Models	why big general models work
+mrl	MRL	Multimodal Representation Learning: Perks and Pitfalls	one description for text, picture and sound
+neuralfields	Neural Fields	Neural Fields across Fields: Methods and Applications of Implicit Neural Representations	a shape or a scene stored inside a network
+nesygems	NeSy-GeMs	Neurosymbolic Generative Models	networks joined with logic and programs
+physics4ml	Physics4ML	Physics for Machine Learning	laws of physics built into learning
+trustlimited	Trustworthy ML, limited data	Pitfalls of Limited Data and Computation for Trustworthy ML	fair and private learning with few data
+rrl	RRL	Reincarnating Reinforcement Learning	learners that start from an older learner and not from zero
+sr4ad	SR4AD	Scene Representations for Autonomous Driving	how a self-driving car describes the road to itself
+tsrl4h	TSRL4H	Time Series Representation Learning for Health	describing records of a patient over time
+tml4h	TML4H	Trustworthy Machine Learning for Healthcare	medical programs that can be trusted
+rtml	RTML	Trustworthy and Reliable Large-Scale Machine Learning Models	big models that can be trusted
+domaingen	Domain Generalization	What do we need for successful domain generalization?	models that work on data of a new kind
+ai4diffeq	AI4DiffEqtnsInSci	AI4DifferentialEquations in Science	solving the equations of nature with networks
+bgpt	BGPT	Bridging the Gap Between Practice and Theory in Deep Learning	explaining what is seen in practice
+realign	Re-Align	Workshop on Representational Alignment	do people, animals and machines describe the world alike?
+genai4dm	GenAI4DM	Generative Models for Decision Making	models that write text and pictures help to choose actions
+gembio	GEM	Generative and Experimental Perspectives for Biomolecular Design	new proteins and medicines: from the model to the test tube
+globalai	Global AI Cultures	Global AI Cultures	artificial intelligence and the cultures of the world
+agi	AGI	How Far Are We From AGI	the road to a machine with general intelligence
+mlgenx	MLGenX	Machine Learning for Genomics Explorations	learning to read genes
+datafm	DATA-FM (DPFM)	Navigating and Addressing Data Problems for Foundation Models	which data to give to a big model
+privml	PrivML	Privacy Regulation and Protection in Machine Learning	laws on personal data and learning
+setllm	SeT LLM	Secure and Trustworthy Large Language Models	attacks on chatbots and defences
+llmagents	LLM Agents	Workshop on Large Language Models for Agents	chatbots that act by themselves
+ai4na	AI4NA	AI for Nucleic Acids	learning about DNA and RNA
+finai	FinAI	Advances in Financial AI	learning for banks and markets
+buildtrust	Building Trust	Building Trust in LLMs and LLM Applications: From Guardrails to Explainability to Regulation	chatbots that can be trusted
+deltagen	DeLTa	Deep Generative Models in Machine Learning: Theory, Principle and Efficacy	why models that make pictures and texts work
+genbot	GenBot	Generative Models for Robot Learning	robots that learn with models of pictures and video
+bialign	Bi-Align	Bidirectional Human-AI Alignment	people and machines adapt to each other
+wmark	WMARK	Workshop on GenAI Watermarking	hidden marks that show what a machine has made
+haic	HAIC	Human-AI Coevolution	how people and machines change each other
+mlmp	MLMP	Machine Learning Multiscale Processes	from atoms to whole bodies: joining small and large scales
+mcdc	MCDC	Modular, Collaborative and Decentralized Deep Learning	big models put together from parts
+weightspace	Weight Space Learning	Neural Network Weights as a New Data Modality	networks that read other networks
+scifm	SCI-FM	Open Science for Foundation Models	big models whose data and code are open to all
+question	QUESTION	Quantify Uncertainty and Hallucination in Foundation Models	a model that knows when it does not know
+scope	SCOPE	Scalable Optimization for Efficient and Adaptive Foundation Models	big models that are cheaper to run and to adapt
+ssifm	SSI-FM	Self-Improving Foundation Models Without Human Supervision	models that teach themselves
+mldpr	MLDPR	The Future of Machine Learning Data Practices and Repositories	how data sets are made, kept and shared
+agentscience	Agentic AI for Science	Towards Agentic AI for Science: Hypothesis Generation, Comprehension, Quantification, and Validation	programs that work as young scientists
+verifai	VerifAI	AI Verification in the Wild	proving that a machine's answer is right
+syndataaccess	SynthData	Will Synthetic Data Finally Solve the Data Access Problem?	made-up data in place of closed real ones
+ai4chl	AI4CHL	AI for Children: Healthcare, Psychology, Education	programs for children
+embodiedcity	Embodied City	Embodied Intelligence with Large Language Models in Open City Environment	robots and drones that act in a city
+llmreason	Reasoning and Planning for LLMs	Workshop on Reasoning and Planning for Large Language Models	chatbots that think step by step
+sllm	SLLM	Sparsity in LLMs: Mixture of Experts, Quantization, Hardware, and Inference	chatbots with fewer computations
+scsl	SCSL	Spurious Correlation and Shortcut Learning: Foundations and Solutions	when a model learns a wrong hint, such as grass instead of a cow
+worldmodels	World Models	World Models: Understanding, Modelling and Scaling	models that predict what happens next in the world
+xai4science	XAI4Science	From Understanding Model Behavior to Discovering New Scientific Knowledge	explanations of a model that teach us science
+aimech	AIMS	AI for Mechanism Design and Strategic Decision Making	rules of auctions and games made with learning
+ai4peace	AI4Peace	AI for Peace	learning for peace and against its military misuse
+aipde	AI&PDE	AI and Partial Differential Equations	equations of heat, waves and flows solved with networks
+agenticwild	Reliable Autonomy	Agentic AI in the Wild: From Hallucinations to Reliable Autonomy	programs that act alone and do not make things up
+cao	CAO	Catch, Adapt, and Operate: Monitoring ML Models Under Drift	watching a model while the world changes
+hcair	HCAIR	From Human Cognition to AI Reasoning: Models, Methods, and Applications	from human thinking to machine thinking
+gen2	Gen2	Generative AI in Genomics: Barriers and Frontiers	models that write genes
+rsi	RSI	AI with Recursive Self-Improvement	programs that improve themselves again and again
+memagents	MemAgents	Memory for LLM-Based Agentic Systems	how a program remembers what it did
+mmintel	Multimodal Intelligence	Multimodal Intelligence: Next Token Prediction and Beyond	one model for text, picture, sound and video
+litcot	LIT	Latent & Implicit Thinking: Going Beyond CoT Reasoning	thinking without words inside a network
+lifelongagents	Lifelong Agents	Lifelong Agents: Learning, Aligning, Evolving	programs that keep learning all their life
+postagi	Post-AGI	Post-AGI Science and Society Workshop	life and science after a machine with general intelligence
+trustworthyai	Trustworthy AI	Principled Design for Trustworthy AI: Interpretability, Robustness, and Safety Across Modalities	models built to be clear and safe from the start
+realmgen	ReALM-GEN	Real-World Constrained and Preference-Aligned Flow- and Diffusion-based Generative Models	making pictures and shapes that obey given rules
+esreason	ESR	Workshop on Efficient Spatial Reasoning	thinking about space quickly and cheaply
+ucrl	UCRL	Unifying Concept Representation Learning	how a model stores ideas such as "red" or "round"
+logicllm	Logical Reasoning of LLMs	Workshop on Logical Reasoning of Large Language Models	do chatbots follow logic?
+malgai	MALGAI	Multi-Agent Learning and Its Opportunities in the Era of Generative AI	many learners that work or compete together
+spot	SPOT	Scaling Post-training for LLMs	teaching a chatbot after its first training

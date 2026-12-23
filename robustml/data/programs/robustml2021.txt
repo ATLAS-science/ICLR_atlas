@@ -1,0 +1,15 @@
+# RobustML 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2129 (read 2026-12-23)
+On the Benefits of Defining Vicinal Distributions in Latent Space | Puneet Mangla {Puneet Mangla Dblpcefxjadh}; Vedant Singh {Vedant Singh Dblpbjhxdddc}; Shreyas Jayant Havaldar {Shreyas Jayant Havaldar Dblpcgaxhbgd}; Vineeth Balasubramanian {Vineeth Balasubramanian Dblpiixegjb}
+Neural Lower Bounds for Verification | Florian Jaeckle {Florian Jaeckle Dblpcbixhfbb}; M. Pawan Kumar {M. Pawan Kumar Dblpefxcfch}
+Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks | Curtis G. Northcutt {Curtis G. Northcutt Dblpbfjxdgdc}; Anish Athalye {Anish Athalye Dblpcadxihja}; Jonas Mueller {Jonas Mueller Dblpbhixdcfa}
+A Causal Lens for Controllable Text Generation | Zhiting Hu {Zhiting Hu Dblpbdexeadb}; Li Erran Li {Li Erran Li Dblplxerranlli}
+On Calibration and Out-of-Domain Generalization | Yoav Wald {Yoav Wald Dblpbgfxiaei}; Amir Feder {Amir Feder Dblpcbexdgae}; Daniel Greenfeld {Daniel Greenfeld Dblpcahxhghi}; Uri Shalit {Uri Shalit Dblpihxhaej}
+@session Talks and panels |
+@talk AI in the Open World: Discovering Blind Spots of AI | Ece Kamar {Ece Kamar Dblpdgxdide}
+@talk Panda v. Gibbon: Legal Liability for Adversarial ML Attacks | Kendra Albert {Kendra Albert Dblpccixibjj}
+@talk Self-training Algorithms and Analyses for Unsupervised Domain Adaptation | Percy Liang {Percy Liang Dblpaexbhab}
+@talk Talk | Ruoxi Jia {Ruoxi Jia Dblpbehxfdffyb}
+@talk Secure Learning in Adversarial Environments with Knowledge Inference | Bo Li {Bo Li Dblpfaxdeacycg}
+@session Organizers |
+@talk Organizing committee | Di Jin [organizer]; Eric Wong {Eric Wong Dblpgexbibbyb} [organizer]; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf} [organizer]; Kai-Wei Chang {Kai-Wei Chang Dblpbixceciyb} [organizer]; Zhijing Jin {Zhijing Jin Dblpccjxecghyb} [organizer]; Yanjun Qi {Yanjun Qi Dblpibxdiei} [organizer]; Aditi Raghunathan {Aditi Raghunathan Dblpbggxbeaj} [organizer]; Tristan Naumann {Tristan Naumann Dblpbeixffdj} [organizer]; Mohit Bansal {Mohit Bansal Dblpdcxfced} [organizer]

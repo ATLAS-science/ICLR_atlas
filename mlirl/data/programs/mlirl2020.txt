@@ -1,0 +1,29 @@
+# ML-IRL 2020, held with ICLR 2020
+# source: https://sites.google.com/nyu.edu/ml-irl-2020/ (read 2026-12-23)
+Attention-Based Prototypical Learning | Sercan O. Arik {Sercan O. Arik Dblphixbagjh}; Tomas Pfister {Tomas Pfister Dblpbexidga}
+Participatory Problem Formulation for Fairer Machine Learning Through Community Based System Dynamics | Donald Martin Jr {Donald Martin Jr Dblpcgfxfiha}; Vinodkumar Prabhakaran {Vinodkumar Prabhakaran Dblpgexjcib}; Jill Kuhlberg {Jill Kuhlberg Dblpcgfxfgga}; Andrew Smart {Andrew Smart Dblpcgxfgbe}; William Isaac {William Isaac Dblpcdjxddeh}
+Using Simulated Data to Generate Images of Climate Change | Mélisande Teng {Mélisande Teng Dblpcfhxdbce}; Gautier Cosne {Gautier Cosne Dblpcfbxdbgf}; Adrien Juraver {Adrien Juraver Dblpcfhxdbdd}; Victor Schmidt {Victor Schmidt Dblpbeexjiij}; Vahe Vardanyan {Vahe Vardanyan Dblpcfhxcjia}; Sasha Luccioni {Sasha Luccioni Dblpcjcxecai}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Deep Learning Mobile Application Towards Malaria Diagnosis | Emilian A Ngatunga; Saidi Mmaka
+Getting a CLUE: A Method for Explaining Uncertainty Estimates | Javier Antoran {Javier Antoran Dblpcdexiibi}; Umang Bhatt {Umang Bhatt Dblpcahxhjff}; Tameem Adel {Tameem Adel Dblpdcxijhj}; Adrian Weller {Adrian Weller Dblphdxidce}; Jose Miguel Hernandez-Lobato {Jose Miguel Hernandez-Lobato Dblpeaxgafi}
+Population Mapping in Informal Settlements with High-Resolution Satellite Imagery and Equitable Ground-Truth | Konstantin Klemmer {Konstantin Klemmer Dblpbijxadjf}; Godwin Yeboah {Godwin Yeboah Dblpbgcxacgf}; João Porto de Albuquerque {João Porto de Albuquerque Dblpdexdjea}; Stephen Jarvis {Stephen Jarvis Dblpgjxbcgi}
+Counterfactual Accuracies of Alternative Models | Umang Bhatt {Umang Bhatt Dblpcahxhjff}; Adrian Weller {Adrian Weller Dblphdxidce}; Muhammad Bilal Zafar {Muhammad Bilal Zafar Dblpbdgxhjhd}; Krishna Gummadi {Krishna Gummadi Dblpgxpkrishnagummadi}
+Machine Learning for Digital Try-On | Junbang Liang {Junbang Liang Dblpcbbxhcgc}; Ming Lin
+RL Agents Implicitly Learning Human Preferences | Nevan Wichers {Nevan Wichers Dblpcccxbhji}
+Using competency questions to select optimal clustering structures for residential energy consumption patterns | Wiebke Toussaint {Wiebke Toussaint Dblpcfixbbdh}; Deshendran Moodley {Deshendran Moodley Dblpiaxdbb}
+Leveraging Nationwide Data and Domain Expertise to Infer Causal Effect of Cesarean Section Birth on Long Term Pediatric Health | Ayya Keshet {Ayya Keshet Dblpddjxifch}
+Training Self-Driving Vehicles Using Transfer Learning and Simulated Accidents | Shivam Akhauri {Shivam Akhauri Dblpchbxajgb}; Laura Zheng {Laura Zheng Dblpdidxbefd}; Ming Lin
+Autonomous Driving in Dense Urban Scenarios: Recent Progress and Challenges | Rohan Chandra {Rohan Chandra Dblpcbaxcchi}; Uttaran Bhattacharya {Uttaran Bhattacharya Dblpccaxhhee}; Trisha Mittal {Trisha Mittal Dblpcbdxibdd}; Aniket Bera {Aniket Bera Dblpjdxbbehg}; Dinesh Manocha {Dinesh Manocha Dblpmxdineshmanocha}
+Towards Classification Parity Across Cohorts | Aarsh Patel {Aarsh Patel Dblpcgfxgebb}; Rahul Gupta {Rahul Gupta Dblpcexdcbdyb}; Mukund Sridhar {Mukund Sridhar Dblpcggxibdj}; Satyapriya Krishna {Satyapriya Krishna Dblpcfbxjccf}; Alok Aman; Peng Liu {Peng Liu Dblpcbxgbcb}
+Identifying Interpretable Word Vector Subspaces with PCA | Jessica Zhao {Jessica Zhao Dblpcghxjgbg}; Bill Zhang {Bill Zhang Dblpbjxefeg}
+Active Learning for Efficient Construction of Diverse Biobanks | Daniel Mas Montserrat {Daniel Mas Montserrat Dblpcccxfhbe}; Carlos Bustamante {Carlos Bustamante Dblpedxbihe}; Alexander Ioannidis {Alexander Ioannidis Dblpdcixfjcf}
+Adaptive Prediction Timing for Electronic Health Records | Jacob T Deasy
+Egoshots, an ego-vision life-logging dataset and semantic fidelity metric to evaluate diversity in image captioning models | Pranav Agarwal {Pranav Agarwal Dblpfjxccdi}; Alejandro Betancourt {Alejandro Betancourt Dblpjcxbaegj}; Vana Panagiotou {Vana Panagiotou Dblpcgbxjcef}; Natalia Diaz Rodriguez {Natalia Diaz Rodriguez Dblpbaxjjga}
+Real world applications of machine learning require new strategies for anticipating out of distribution data | Bernease R Herman
+Concrete Problems in AI Safety, Revisited | Deborah I Raji {Deborah I Raji Dblpccixhjbj}; Roel Dobbe {Roel Dobbe Dblpbccxihab}
+@session Talks and panels |
+@invited Safe and Reliable Machine Learning: critical for building trust | Suchi Saria {Suchi Saria Dblphcxcedd}
+@invited Challenges in Developing Learning Algorithms to Personalize Treatment in Real Time | Susan Murphy
+@invited Invited talk | Nyalleng Moorosi {Nyalleng Moorosi Dblpbhhxggdb}
+@invited Invited talk | Andreas Gros {Andreas Gros Dblpeexbadfi}
+@session Organizers |
+@talk Organizing committee | Samantha Kleinberg {Samantha Kleinberg Dblpacxfcc} [organizer]; Rumi Chunara {Rumi Chunara Dblpbdaxaeha} [organizer]

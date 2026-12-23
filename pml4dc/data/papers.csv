@@ -1,0 +1,155 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Beyond Good Intentions - Data Sharing in and for Africa,Kehinde Aruleba; Abeba Birhane; Sara Kingsley; George Obaido; Sekou Remy; Swathi Sadagopan,,,pml4dc2020.txt
+1,2020,paper,Measuring Changes in Poverty with Deep Learning and Satellite Imagery,Lukas Kondmann; Xiaoxiang Zhu,,,pml4dc2020.txt
+1,2020,paper,Rigging the Lottery - Making All Tickets Winners,Utku Evci; Erich Elsen; Pablo Samuel Castro; Jacob Menick; Trevor Gale,,,pml4dc2020.txt
+1,2020,paper,Distributed Learning - Sequential Decision Making in Resource-Constrained Environments,Udari Madhushani; Naomi Leonard,,,pml4dc2020.txt
+1,2020,paper,Distant Supervision and Noisy Label Learning for Low Resource Named Entity Recognition - A Study on Hausa and Yorùbá,David Adelani; Michael Hedderich; Dawei Zhu; Esther van den Berg; Dietrich Klakow,,,pml4dc2020.txt
+1,2020,paper,Streamlining Tensor and Network Pruning in PyTorch,Michela Paganini; Jessica Forde,,,pml4dc2020.txt
+1,2020,paper,Convolutional Neural Network for ECG-based Virtual Pathology Stethoscope Tracking in Patient Heart Auscultation,Haben Yhdego,,,pml4dc2020.txt
+1,2020,paper,Spanish pre-trained BERT model and evaluation data,José Cañete; Gabriel Chaperon; Rodrigo Fuentes; Jorge Pérez,,,pml4dc2020.txt
+1,2020,paper,Low resource breast cancer detection with mammograms,Sara Ebrahim; Kris Sankaran,,,pml4dc2020.txt
+1,2020,paper,Predicting Legal Proceedings Status: an Approach Based on Sequential Texts,Felipe Polo; Itamar Ciochetti; Emerson Bertolo,,,pml4dc2020.txt
+1,2020,paper,"On Iterative Neural Network Pruning, Reinitialization, and the Similarity of Masks",Michela Paganini; Jessica Forde,,,pml4dc2020.txt
+1,2020,paper,BiPedalNet: Binarized Neural Networks for Resource-Constrained On-Device Gait Identification,Daniel Jeffrey Wu; Avoy Datta; Vinay Uday Prabhu,,,pml4dc2020.txt
+1,2020,paper,Afro-MNIST: Synthetic generation of MNIST-style datasets for low-resource languages,Daniel Jeffrey Wu; Andrew Chuming Yang; Vinay Uday Prabhu,,,pml4dc2020.txt
+1,2020,paper,Deep Learning Mobile Application Towards Malaria Diagnosis,Martha Shaka; Frederick Apina,,,pml4dc2020.txt
+1,2020,paper,Developing Machine Learning Competence in Africa in the Francophone Sahel Region,Michael Leventhal; Haby Sanou Diarra,,,pml4dc2020.txt
+1,2020,paper,Lip Reading by Leveraging Hahn Convolutional Neural Network in Low-Resourced Environments,Hicham Hammouchi,,,pml4dc2020.txt
+1,2020,paper,Location Information and Racial Biases in Credit Scoring,Ramon Vilarino; Renato Vicente,,,pml4dc2020.txt
+1,2020,paper,Bilateral Trade Modelling with Graph Neural Networks,Kobby Panford-Quainoo,,,pml4dc2020.txt
+1,2020,paper,Classification and Detection of Plasmodium Vivax Infected Cells in Blood Smears Images,Erick Diaz; Jorge Balsells; Allan Orozco,,,pml4dc2020.txt
+1,2020,paper,Artificial Intelligence for Global Health: Learning From a Decade of Digital Transformation in Health Care,Varoon Mathur; Judy Gichoya; Saptarshi Purkayastha,,,pml4dc2020.txt
+1,2020,paper,"Modeling, Visualization, and Analysis of African Innovation Performance",Muhammad Omer; Moayad Elamin; Ammar Khairi; Rami Ahmed,,,pml4dc2020.txt
+1,2020,paper,Gradient and magnitude-based pruning for sparse deep neural networks,Kaleab Belay; Naol Negassa,,,pml4dc2020.txt
+1,2020,paper,Transition Based Dependency Parser For Amharic Language Using Deep Learning,Mizanu Degu; Million Meshesha,,,pml4dc2020.txt
+1,2020,paper,HyperEmbed - Tradeoffs between Resources and Performance in NLP tasks with Hyperdimensional Computing enabled embedding of n-gram statistics,Kumar Shridhar; Pedro Alonso; Denis Kleyko; Marcus Liwicki; Evgeny Osipov,,,pml4dc2020.txt
+1,2020,paper,Data Parallelism in Training Sparse Neural Networks,Namhoon Lee; Philip Torr; Martin Jaggi,,,pml4dc2020.txt
+1,2020,paper,Class Agnostic Object Segmentation using Few-Shot Weakly Supervised Guidance,Mennatullah Siam; Naren Doraiswamy; Boris Oreshkin; Hengshuai Yao; Martin Jagersand,,,pml4dc2020.txt
+1,2020,paper,Exploiting general purpose sequence representations for low resource neural machine translation,Hou Jeung Han; Sathish Indurthi; Sangha Kim,,,pml4dc2020.txt
+1,2020,paper,Selection via Proxy: Increasing the Computational Efficiency of Deep Active Learning,Cody Coleman; Christopher Yeh; Stephen Mussmann; Baharan Mirzasoleiman; Peter Bailis; Percy Liang; Jure Leskovec; Matei Zaharia,,,pml4dc2020.txt
+1,2020,paper,Practical Parallel Data Collection for Low-Resource Languages via Images,Aman Madaan; Shruti Rijhwani; Antonios Anastasopoulos; Yiming Yang,,,pml4dc2020.txt
+1,2020,paper,A Data and Compute Efficient Design for Limited-Resources Deep Learning,Merghaney Mohammed; Gabriele Cesa; Taco Cohen; Max Welling,,,pml4dc2020.txt
+1,2020,session,Talks and panels,,,,pml4dc2020.txt
+1,2020,invited,Practical Machine Learning for Developing Countries: Lessons and Reflections,Charity Wayua,Talks and panels,,pml4dc2020.txt
+1,2020,invited,Lessons learned from practicing and teaching data science in Latin America,John Alexis Guerra Gómez,Talks and panels,,pml4dc2020.txt
+1,2020,invited,Learning with less resources - minimizing the labeling effort,Negar Rouzmateh,Talks and panels,,pml4dc2020.txt
+1,2020,invited,Lessons learned from practicing and teaching data science in Latin America,Charity Wayua,Talks and panels,,pml4dc2020.txt
+1,2020,panel,Practical issues of AI for developing countries,Jade Abbott; Kommy Weldemariam; Geoffrey Siwo; Muthoni Wanyoike,Talks and panels,,pml4dc2020.txt
+1,2020,session,Organizers,,,,pml4dc2020.txt
+1,2020,talk,Organizing committee,Esube Bekele (organizer); Ioana Baldini (organizer); Nyalleng Moorosi (organizer); Vukosi Marivate (organizer); Victor Dibia (organizer); Amanuel Mersha (organizer); Tewodoros Gebreselassie (organizer); Meareg Hailemariam (organizer); Michael Melese (organizer); Timnit Gebru (organizer); Rediet Abebe (organizer); Waheeda Saib (organizer),Organizers,,pml4dc2020.txt
+2,2021,paper,Prediction of Tuberculosis using U-Net and segmentation techniques,Dennis Núñez Fernández; Lamberto Ballan; Gabriel Jiménez-Avalos; Jorge Coronel; Patricia Sheen; Mirko Zimic,,,pml4dc2021.txt
+2,2021,paper,Detection of COVID-19 Disease using Deep Neural Networks with Ultrasound Imaging,Carlos Rojas-Azabache; Karen Vilca-Janampa; Renzo Guerrero-Huayta; Dennis Núñez Fernández,,,pml4dc2021.txt
+2,2021,paper,Data-driven Weight Initialization with Sylvester Solvers,Debasmit Das; Yash Bhalgat; Fatih Porikli,,,pml4dc2021.txt
+2,2021,paper,Bambara Language Dataset for Sentiment Analysis,Mountaga Diallo; Chayma Fourati; Hatem Haddad,,,pml4dc2021.txt
+2,2021,paper,Efficient Click-Through Rate Prediction for Developing Countries via Tabular Learning,Buru Chang; Joonyoung Yi,,,pml4dc2021.txt
+2,2021,session,Talks and panels,,,,pml4dc2021.txt
+2,2021,talk,"AI in Emerging Markets: Governance, Infrastructure, Language",Mark Weber,Talks and panels,,pml4dc2021.txt
+2,2021,talk,Zero-shot spoken language understanding for English-Hindi: An easy victory against word order divergence,Judith Gaspers,Talks and panels,,pml4dc2021.txt
+2,2021,talk,Automated Detection of Food Water-Borne Parasites in Low Cost Smartphone Microscope Image,Bishesh Khanal,Talks and panels,,pml4dc2021.txt
+2,2021,talk,Boosting Classification Accuracy of Fertile Sperm Cell Images leveraging cDCGAN,Dipam Paul,Talks and panels,,pml4dc2021.txt
+2,2021,talk,Fairly Estimating Socioeconomic Status Under Costly Feature Acquisition,Kush R Varshney,Talks and panels,,pml4dc2021.txt
+2,2021,talk,ANEA: Distant Supervision for Low-Resource Named Entity Recognition,Michael Hedderich,Talks and panels,,pml4dc2021.txt
+2,2021,talk,"PROBLEM AND SOLUTION DOCUMENTATION TEMPLATE FOR MACHINE LEARNING COMPETITIONS TO ENHANCE EXPLAINABILITY, REPRODUCIBILITY, AND COLLABORATION BETWEEN STAKEHOLDERS",Oluwaseun Hamzat,Talks and panels,,pml4dc2021.txt
+2,2021,talk,Computationally Accelerating Protein-Ligand Docking for Neglected Tropical Diseases: a case study on Drug Repurposing for Leishmaniasis,Hassan Kane,Talks and panels,,pml4dc2021.txt
+2,2021,talk,Optimizing for Human-centric AI in the Global South,Chinasa Okolo,Talks and panels,,pml4dc2021.txt
+2,2021,session,Organizers,,,,pml4dc2021.txt
+2,2021,talk,Organizing committee,Esube Bekele (organizer); Waheeda Saib (organizer); Timnit Gebru (organizer); Meareg Hailemariam (organizer); Vukosi Marivate (organizer); Judy Gichoya (organizer),Organizers,,pml4dc2021.txt
+3,2022,paper,Early Crop Type Classification with Satellite Imagery - An Empirical Analysis,Lukas Kondmann; Sebastian Boeck; Rogerio Bonifacio; Xiaoxiang Zhu,,,pml4dc2022.txt
+3,2022,paper,AI-powered understanding of family planning behavioural change using the Fogg Model,Wuraola Oyewusi; Olubayo Adekanmbi; Mary Ide Salami; David Oden; Amina Mardiyyah Rufai; Emmanuel Akeweje; Dominique Meekers; Olaniyi Olutola; Chidinma Onuoha; William Sambisa; Masduk Abdulkarim,,,pml4dc2022.txt
+3,2022,paper,"What Should I Grow Today so I Make Money Tomorrow? Supporting Small Farmers’ Crop Planning with Social, Environmental, and Market Data",Aviva Prins; Christine Herlihy; John P Dickerson,,,pml4dc2022.txt
+3,2022,paper,Detecting Respiratory Insufficiency by Voice Analysis: The X Project,Sandra Maria Aluísio; Larissa Berti; Augusto Camargo; Arnaldo Candido Junior; Edresson Casanova; Flaviane R. Fernandes Svartman; Ricardo Corso Fernandes; Marcelo Finger; Alfredo Goldman; Lucas Rafael Stefanel Gris; Pedro Leyton Pereira; Anna Sara Shafferman Levin; Marcelo Matheus Gauy; Marcelo Queiroz; Beatriz Raposo de Medeiros; Ester Sabino; Daniel Peixoto Pinto da Silva,,,pml4dc2022.txt
+3,2022,paper,KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation,Weijie Xu; Xiaoyu Jiang; Jay Desai; Bin Han; Fuqin Yan; Francis Iannacci,,,pml4dc2022.txt
+3,2022,paper,From MICCAI to AFRICAI: African Network for Artificial Intelligence in Biomedical Imaging,Karim Lekadir; Celia Cintas; Noussair Lazrak; Jihad Zahir; Tinashe Mutsvangwa; Mohammed El Hassouni; Mustafa Elattar; Islem Rekik; Madete June; Julia Schnabel; Yunusa Garba Mohammed,,,pml4dc2022.txt
+3,2022,paper,Few-Shot Filtering for the Detection of Specialized Change in Remote Sensing,Martin Hermann; Sudipan Saha; Xiaoxiang Zhu,,,pml4dc2022.txt
+3,2022,paper,CHALLENGES OF INFERRING HIGH-RESOLUTION POVERTY MAPS WITH MULTIMODAL DATA,Lisette Espín Noboa; Janos Kertesz; Marton Karsai,,,pml4dc2022.txt
+3,2022,paper,Attention-Free Keyword Spotting,Mashrur Mahmud Morshed; Ahmad Omar Ahsan,,,pml4dc2022.txt
+3,2022,paper,Encoding Upper Nasal Airway Structure with U-Net for respiratory healthcare applications,Bruno Pazos; Pablo Navarro; Soledad De Azevedo; Claudio Delrieux; Rolando González-José,,,pml4dc2022.txt
+3,2022,paper,Detecting landfills using multi-spectral satellite images and deep learning methods,Anupama Rajkumar; Andras Majdik,,,pml4dc2022.txt
+3,2022,paper,Surrogate Ensemble Forecasting for Dynamic Climate Impact Models,Julian Kuehnert; Deborah McGlynn; Sekou L. Remy; Anne Jones; Aisha Walcott-Bryant,,,pml4dc2022.txt
+3,2022,paper,WHY SO INFLAMMATORY? EXPLAINABILITY IN AUTOMATIC DETECTION OF INFLAMMATORY SOCIAL MEDIA USERS,Cuong Nguyen; Daniel Nkemelu; Michael Best; Ankit Mehta,,,pml4dc2022.txt
+3,2022,paper,Barriers and opportunities to improve renal outcomes in South Africa using AI technology for pediatric ultrasound interpretation,Lauren Erdman; Karen Milford; Zubrina Solomon; Mandy Rickard; Armando Lorenzo; Andrew Grieve; Anna Goldenberg,,,pml4dc2022.txt
+3,2022,session,Talks and panels,,,,pml4dc2022.txt
+3,2022,talk,How else can we think about creating ground truth datasets to answer research questions?,Raesetje Sefala,Talks and panels,,pml4dc2022.txt
+3,2022,talk,Private and Efficient On-Device Machine Learning,Hamed Haddadi,Talks and panels,,pml4dc2022.txt
+3,2022,talk,FRONTIERS IN DIABETIC RETINOPATHY SCREENING: DEVELOPMENT OF A RETINAL IMAGE PROCESSING PIPELINE,Christabel Sitienei,Talks and panels,,pml4dc2022.txt
+3,2022,talk,"Machine Learning in Argentina: Challenges, coping mechanisms, and ethics",Luciana Benotti,Talks and panels,,pml4dc2022.txt
+3,2022,talk,Carative AI,Kush R Varshney,Talks and panels,,pml4dc2022.txt
+3,2022,session,Organizers,,,,pml4dc2022.txt
+3,2022,talk,Organizing committee,Esube Bekele (organizer); Celia Cintas (organizer); Timnit Gebru (organizer); Judy Gichoya (organizer); Meareg Hailemariam (organizer); Waheeda Saib (organizer); Girmaw Abebe Tadesse (organizer),Organizers,,pml4dc2022.txt
+4,2023,paper,Towards Federated Learning Under Resource Constraints via Layer-wise Training and Depth Dropout,Pengfei Guo; Warren Morningstar; Raviteja Vemulapalli; Karan Singhal; Vishal Patel; Philip Mansfield,,,pml4dc2023.txt
+4,2023,paper,Intermediate Task Fine-tuning of Sequence-Sequence Language Models with Auxiliary Domain Parallel Data for Low-resource NMT,Shravan Nayak; Sarubi Thillainathan; Surangika Ranathunga; Rikki Hung; Yining Wang; Jonah Mackey; Andrew Ho; Anthony Rinaldi; En-Shiun Annie Lee,,,pml4dc2023.txt
+4,2023,paper,Learning Translation Quality Evaluation on Low Resource Languages from Large Language Models,Amirkeivan Mohtashami; Mauro Verzetti; Paul Rubenstein,,,pml4dc2023.txt
+4,2023,paper,Domain Generalization in Robust Invariant Representation,Gauri Gupta; Ritvik Kapila; Keshav Gupta; Ramesh Raskar,,,pml4dc2023.txt
+4,2023,paper,S2VNTM: SEMI-SUPERVISED VMF NEURAL TOPIC MODELING,Weijie Xu; Jay Desai; Srinivasan Sengamedu; Xiaoyu Jiang; Francis Iannacci,,,pml4dc2023.txt
+4,2023,paper,Adaptive Representations for Semantic Search,Aniket Rege; Aditya Kusupati; Sharan Ranjit S; Sham Kakade; Prateek Jain; Ali Farhadi,,,pml4dc2023.txt
+4,2023,paper,VISION HGNN: AN ELECTRON-MICROGRAPH IS WORTH HYPERGRAPH OF HYPERNODES,Rajat sarkar; Sagar Srinivas Sakhinana; Sreeja Gangasani; Venkataramana Runkana,,,pml4dc2023.txt
+4,2023,paper,Combating Harmful Hype in Natural Language Processing,Asmelash Hadgu; Paul Azunre; Timnit Gebru,,,pml4dc2023.txt
+4,2023,paper,CHATGPT IS ALL YOU NEED TO DECOLONIZE SUB-SAHARAN VOCATIONAL EDUCATION,Isidoros Marougkas; Isidora Chara Tourni; Georgios Grigorakis; Konstantinos M. Dafnis; Vasiliki Tassopoulou,,,pml4dc2023.txt
+4,2023,paper,Domain Shift Signal for Low Resource Continuous Test-Time Adaptation,Goirik Chakrabarty; Manogna Sreenivas; Soma Biswas,,,pml4dc2023.txt
+4,2023,paper,JumpStyle: A Framework for Data-Efficient Online Adaptation,Aakash Singh; Manogna Sreenivas; Soma Biswas,,,pml4dc2023.txt
+4,2023,paper,Do Models see Corruption as we see? An Item Response Theory based study in Computer Vision,Charchit Sharma; Ayan Pahari; Pranoy Panda; V C Sairam Rebbapragada; Deepak Vijaykeerthy; Vineeth N Balasubramanian,,,pml4dc2023.txt
+4,2023,session,Talks and panels,,,,pml4dc2023.txt
+4,2023,talk,Addressing multi-centre ICU prediction of heart attack and mortality with a pseudo-dynamic explainable machine learning model,Munib Mesinovic,Talks and panels,,pml4dc2023.txt
+4,2023,talk,Model Compression Beyond Size Reduction,Mubarek Mohammed,Talks and panels,,pml4dc2023.txt
+4,2023,session,Organizers,,,,pml4dc2023.txt
+4,2023,talk,Organizing committee,Girmaw Abebe Tadesse (organizer); Esube Bekele (organizer); Timnit Gebru (organizer); Matimba Shingange (organizer); Waheeda Saib (organizer); Luis Oala (organizer); Aisha Alaagib (organizer),Organizers,,pml4dc2023.txt
+5,2024,paper,Parameter and resource efficient development and use of Large Language Models (LLMs),Niloofar Mireshghallah; Neha Gupta; David Adelani; Bonaventure F. P. Dossou,,,pml4dc2024.txt
+5,2024,paper,$\mathcal{D}^2$-Sparse: Navigating the low data learning regime with coupled sparse networks,Diganta Misra; Niklas Nolte; Sparsha Mishra; Lu Yin,,,pml4dc2024.txt
+5,2024,paper,Variance-reduced Zeroth-Order Methods for Fine-Tuning Language Models,Tanmay Gautam; Youngsuk Park; Hao Zhou; Parameswaran Raman; Wooseok Ha,,,pml4dc2024.txt
+5,2024,paper,Autoregressive activity prediction for low-data drug discovery,Johannes Schimunek; Lukas Friedrich; Daniel Kuhn; Günter Klambauer,,,pml4dc2024.txt
+5,2024,paper,Sparsity for Communication-Efficient LoRA,Kevin Kuo; Arian Raje; Kousik Rajesh; Virginia Smith,,,pml4dc2024.txt
+5,2024,paper,Constricting Normal Latent Space for Anomaly Detection with Normal-only Training Data,Marcella Astrid; Muhammad Zaigham Zaheer; Seung-Ik Lee,,,pml4dc2024.txt
+5,2024,paper,Efficient Transfer Learning in Diffusion Models via Adversarial Noise,Xiyu Wang; Baijiong Lin; Daochang Liu; Yingcong Chen; Chang Xu,,,pml4dc2024.txt
+5,2024,paper,Text2Data: Low-Resource Data Generation with Textual Control,Shiyu Wang; Yihao Feng; Tian Lan; Ning Yu; Yu Bai; Ran Xu; Huan Wang; Caiming Xiong; Silvio Savarese,,,pml4dc2024.txt
+5,2024,paper,PC-LoRA: Progressive Model Compression with Low Rank Adaptation,Injoon Hwang; HaeWon Park; Jooyoung Yang; SunJae Maeng; Youngwan Lee,,,pml4dc2024.txt
+5,2024,paper,Distributed Inference Performance Optimization for LLMs on CPUs,Pujiang He; Shan Zhou; Changqing Li; Wenhuan Huang; Weifei Yu; Duyi Wang; Chen Meng; Sheng Gui,,,pml4dc2024.txt
+5,2024,paper,HADS: Hardware-Aware Deep Subnetworks,Francesco Corti; Balz Maag; Joachim Schauer; Ulrich Pferschy; Olga Saukh,,,pml4dc2024.txt
+5,2024,paper,Multi-model evaluation with labeled & unlabeled data,Divya Shanmugam; Shuvom Sadhuka; Manish Raghavan; John Guttag; Bonnie Berger; Emma Pierson,,,pml4dc2024.txt
+5,2024,paper,Subspace-Configurable Networks,Dong Wang; Olga Saukh; Xiaoxi He; Lothar Thiele,,,pml4dc2024.txt
+5,2024,paper,ADVANCING ENTERPRISE SPATIO-TEMPORAL FORECASTING APPLICATIONS : DATA MINING MEETS INSTRUCTION TUNING OF LANGUAGE MODELS FOR MULTI-MODAL TIME SERIES ANALYSIS IN LOW-RESOURCE SETTINGS,Sagar Srinivas Sakhinana; Sannidhi Geethan; Chidaksh Ravuru; Venkataramana Runkana,,,pml4dc2024.txt
+5,2024,paper,Sharpness-Aware Minimization (SAM) Improves Classification Accuracy of Bacterial Raman Spectral Data Enabling Portable Diagnostics,Kaitlin Zareno; Jarett Dewbury; Siamak Sorooshyari; Hossein Mobahi; Loza Tadesse,,,pml4dc2024.txt
+5,2024,paper,SSM Meets Video Diffusion Models: Efficient Video Generation with Structured State Spaces,Yuta Oshima; Shohei Taniguchi; Masahiro Suzuki; Yutaka Matsuo,,,pml4dc2024.txt
+5,2024,paper,Majority or Minority: Data Imbalance Learning Method for Named Entity Recognition,Sota Nemoto; Shunsuke Kitada; Hitoshi Iyatomi,,,pml4dc2024.txt
+5,2024,paper,How to Parameterize Asymmetric Quantization Ranges for Quantization-Aware Training,Jaeseong You; Minseop Park; Markus Nagel; Kyunggeun Lee; Seokjun An; Chirag Patel,,,pml4dc2024.txt
+5,2024,paper,On the Surprising Efficacy of Distillation as an Alternative to Pre-Training Small Models,Sean Farhat; Deming Chen,,,pml4dc2024.txt
+5,2024,paper,SparQ Attention: Bandwidth-Efficient LLM Inference,Luka Ribar; Ivan Chelombiev; Luke Hudlass-Galley; Charles Blake; Carlo Luschi; Douglas Orr,,,pml4dc2024.txt
+5,2024,paper,GNN-VPA: A Variance-Preserving Aggregation Strategy for Graph Neural Networks,Lisa Schneckenreiter; Richard Freinschlag; Florian Sestak; Johannes Brandstetter; Günter Klambauer; Andreas Mayr,,,pml4dc2024.txt
+5,2024,paper,Smoothness-Adaptive Sharpness-Aware Minimization for Finding Flatter Minima,Hiroki Naganuma; Junhyung Lyle Kim; Anastasios Kyrillidis; Ioannis Mitliagkas,,,pml4dc2024.txt
+5,2024,paper,SCAN-Edge: Finding MobileNet-speed Hybrid Networks for Commodity Edge Devices,Hung-Yueh Chiang; Diana Marculescu,,,pml4dc2024.txt
+5,2024,paper,Addax: Memory-Efficient Fine-Tuning of Language Models with a Combination of Forward-Backward and Forward-Only Passes,Zeman Li; Xinwei Zhang; Meisam Razaviyayn,,,pml4dc2024.txt
+5,2024,paper,Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models,Keisuke Kamahori; Yile Gu; Kan Zhu; Baris Kasikci,,,pml4dc2024.txt
+5,2024,paper,Better (pseudo-)labels for semi-supervised instance segmentation,Francois Porcher; Camille Couprie; Marc Szafraniec; Jakob Verbeek,,,pml4dc2024.txt
+5,2024,paper,Investigating the Impact of Quantization on Adversarial Robustness,Qun Li; Yuan Meng; Chen Tang; Jiacheng Jiang; Zhi Wang,,,pml4dc2024.txt
+5,2024,paper,Graph Gaussian Processes for Efficient Robust Monte Carlo Tree Search,Dorina Weichert; Samuel Wiest; Sebastian Houben; Paul Ploeger,,,pml4dc2024.txt
+5,2024,paper,Bridging Diversity and Uncertainty in Active learning with Self-Supervised Pre-Training,Paul Doucet; Benjamin Estermann; Till Aczel; Roger Wattenhofer,,,pml4dc2024.txt
+5,2024,paper,Outlier Weighed Layerwise Sparsity (OWL): A Missing Secret Sauce for Pruning LLMs to High Sparsity,Lu Yin; You Wu; Zhenyu Zhang; Cheng-Yu Hsieh; Yaqing Wang; Yiling Jia; Gen Li; Ajay Jaiswal; Mykola Pechenizkiy; Yi Liang; Michael Bendersky; Zhangyang Wang; Shiwei Liu,,,pml4dc2024.txt
+5,2024,paper,Towards Bandit-based Optimization for Automated Machine Learning,Amir Rezaei Balef; Claire Vernade; Katharina Eggensperger,,,pml4dc2024.txt
+5,2024,paper,Conditional Transformer Fine-Tuning by Adaptive Layer Skipping,Xingjian Zhang; Jiaxi Tang; Yang Liu; Xinyang Yi; Li Wei; Lichan Hong; Qiaozhu Mei; Ed H. Chi,,,pml4dc2024.txt
+5,2024,paper,Energy Minimizing-based token merging for accelerating Transformers,Hoai-Chau Tran; Duy Nguyen; Manh Duy Nguyen; Ngan Le; Son Huynh,,,pml4dc2024.txt
+5,2024,paper,Estimating Multi-cause Average Treatment Effects via Partial Cause Intervention,Hong Gao; Quanrun Chen; Yue Wang; Wei Chen; Huazhen Lin,,,pml4dc2024.txt
+5,2024,paper,Defer-and-Fusion: Optimal Predictors that Incorporate Human Decisions,Amin Charusaie; Amirmehdi Jafari Fesharaki; Samira Samadi,,,pml4dc2024.txt
+5,2024,paper,Selective Prediction for Semantic Segmentation under Distribution Shift,Bruno Laboissiere Camargos Borges; Bruno Pacheco; Danilo Silva,,,pml4dc2024.txt
+5,2024,paper,Towards Leveraging AutoML for Sustainable Deep Learning: A Multi-Objective HPO Approach on Deep Shift Neural Networks,Leona Hennig; Tanja Tornede; Marius Lindauer,,,pml4dc2024.txt
+5,2024,paper,Precision-Driven Low-Resource Speech Synthesis For Bangla Text-To-Speech System,Tabassum Shahjahan; Md. Ismail Hossain; Kazi Rafat; Mohamamd Ruhul Amin; Fuad Rahman; Nabeel Mohammed,,,pml4dc2024.txt
+5,2024,paper,Implicit Two-Tower Policies,Yunfan Zhao; Alvin Pan; Krzysztof Choromanski; Deepali Jain; Vikas Sindhwani,,,pml4dc2024.txt
+5,2024,paper,SUPClust: Active Learning at the Boundaries,Yuta Ono; Till Aczel; Benjamin Estermann; Roger Wattenhofer,,,pml4dc2024.txt
+5,2024,paper,GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection,Jiawei Zhao; Zhenyu Zhang; Beidi Chen; Zhangyang Wang; Anima Anandkumar; Yuandong Tian,,,pml4dc2024.txt
+5,2024,paper,A variational framework for local learning with probabilistic latent representations,David Kappel; Khaleelulla Khan Nazeer; Cabrel Teguemne Fokam; Christian Mayr; Anand Subramoney,,,pml4dc2024.txt
+5,2024,paper,Select High-Level Features: Efficient Experts from a Hierarchical Classification Network,Andre Kelm; Niels Hannemann; Bruno Heberle; Lucas Schmidt; Tim Rolff; Christian Wilms; Ehsan Yaghoubi; Simone Frintrop,,,pml4dc2024.txt
+5,2024,paper,A Low-Resource Framework for Detection of Large Language Model Contents,Linh Le; Shashank Hebbar; My Nguyen,,,pml4dc2024.txt
+5,2024,paper,FacePhi: Lightweight Multimodal Large Language Model for Facial Landmark Emotion Recognition,Hongjin Zhao; Zheyuan Liu; Yang Liu; Zhenyue Qin; Jiaxu Liu; Tom Gedeon,,,pml4dc2024.txt
+5,2024,paper,Squeezing Lemons with Hammers: An Evaluation of AutoML and Tabular Deep Learning for Data-Scarce Classification Applications,Ricardo Knauer; Erik Rodner,,,pml4dc2024.txt
+5,2024,paper,Oh! We Freeze: Improving Quantized Knowledge Distillation via Signal Propagation Analysis for Large Language Models,Nilesh Prasad Pandey; Kartikeya Bhardwaj; Sweta Priyadarshi; Kyunggeun Lee; Jun Ma; Harris Teague,,,pml4dc2024.txt
+5,2024,paper,On Fairness Implications and Evaluations of Low-Rank Adaptation of Large Models,Ken Liu; Zhoujie Ding; Berivan Isik; Sanmi Koyejo,,,pml4dc2024.txt
+5,2024,paper,LESS: LEARNING TO SELECT A STRUCTURED ARCHITECTURE OVER FILTER PRUNING AND LOW-RANK DECOMPOSITION,Moonjung Eo; Suhyun Kang; Wonjong Rhee,,,pml4dc2024.txt
+5,2024,paper,Multi-source Fully Test-Time Adaptation,Yuntao Du; Siqi Luo; Yi Xin; MingCai Chen; Shuai Feng; Mujie Zhang; Chongjun Wang,,,pml4dc2024.txt
+5,2024,paper,TaCo: Enhancing Cross-Lingual Transfer for Low-Resource Languages in LLMs through Translation-Assisted Chain-of-Thought Processes,Bibek Upadhayay; Vahid Behzadan,,,pml4dc2024.txt
+5,2024,paper,SPI-GAN: Denoising Diffusion GANs with Straight-Path Interpolations,Jinsung Jeon; Noseong Park,,,pml4dc2024.txt
+5,2024,session,Talks and panels,,,,pml4dc2024.txt
+5,2024,talk,Accelerating Scientific Experimentation via Generative AI,Aditya Grover,Talks and panels,,pml4dc2024.txt
+5,2024,talk,Dˆ2-Sparse: Navigating the low data learning regime with coupled sparse networks,Diganta Misra,Talks and panels,,pml4dc2024.txt
+5,2024,talk,Machine Learning and Inclusion,Georgina Curto Rex,Talks and panels,,pml4dc2024.txt
+5,2024,talk,Frontiers in AI for Human Security,Dalton Lunga,Talks and panels,,pml4dc2024.txt
+5,2024,talk,NEURAL NETWORK COMPRESSION: THE FUNCTIONAL PERSPECTIVE,Israel Mason-Williams,Talks and panels,,pml4dc2024.txt
+5,2024,session,Organizers,,,,pml4dc2024.txt
+5,2024,talk,Organizing committee,Esube Bekele (organizer); Maysa Macedo (organizer); Matimba Shingange (organizer); Aisha Alaagib (organizer); Waheeda Saib (organizer); Meareg Hailemariam (organizer); Timnit Gebru (organizer); Kevin Compher (organizer); John Wamburu (organizer); Nyalleng Moorosi (organizer); Gilles Hacheme (organizer),Organizers,,pml4dc2024.txt

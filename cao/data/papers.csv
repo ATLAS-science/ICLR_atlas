@@ -1,0 +1,85 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Evaluating Domain-Shift Generalization of Liquid Neural Networks in Autonomous Driving,Mihaela-Larisa Clement; Mónika Farsang; Mihai-Teodor Stanusoiu; Ramin Hasani; Daniela Rus; Radu Grosu; Ezio Bartocci,,,cao2026.txt
+1,2026,paper,Prior Distribution and Model Confidence,Maksim Kazanskii; Artem Kasianov,,,cao2026.txt
+1,2026,paper,Duration Aware Scheduling for ASR Serving Under Workload Drift,Darshan Makwana; Yash Jogi; Harsh Kotta; Aayush Kubba,,,cao2026.txt
+1,2026,paper,SymTorch: A Framework for Symbolic Distillation of Deep Neural Networks,Elizabeth S.Z. Tan; Adil Soubki; Miles Cranmer,,,cao2026.txt
+1,2026,paper,OASIS: Online Sample Selection for Continual Instruction Tuning,Minjae Lee; Minhyuk Seo; Tingyu Qu; Tinne Tuytelaars; Jonghyun Choi,,,cao2026.txt
+1,2026,paper,Paranoid Monitors: How Long Context Breaks LLM Agent Supervision,Alicia Yang; Aashiq Muhamed; Mona T. Diab; Virginia Smith,,,cao2026.txt
+1,2026,paper,Structured Event Logging for Tracking Model Behavior Under Distributional Drift,Amrutha Muralidhar; Yathindra Lakkanna,,,cao2026.txt
+1,2026,paper,"Layer by layer, module by module: Choose both for optimal OOD probing of ViT",Ambroise Odonnat; Vasilii Feofanov; Laetitia Chapel; Romain Tavenard; Ievgen Redko,,,cao2026.txt
+1,2026,paper,Lifting the Veil of Non-Stationarity in Financial Market,Vincent Fu; Xinxin Xu; Weichen Xu; Ruilong Ren; Bowen Deng; Xinyu Zhao; Jian Cao; Xixin Cao,,,cao2026.txt
+1,2026,paper,Q-Sched: Pushing the Boundaries of Few-Step Diffusion Models with Quantization-Aware Scheduling,Natalia Frumkin; Diana Marculescu,,,cao2026.txt
+1,2026,paper,In-Context Adaptation,Yongqiang Chen; Chenxi Liu; Qingyi Guo; Bo Han; Kun Zhang,,,cao2026.txt
+1,2026,paper,Network System Forecasting Despite Topology Shift,Ramzi Dakhmouche; Ivan Lunati; Hossein Gorji,,,cao2026.txt
+1,2026,paper,Hindsight-Anchored Policy Optimization: Turning Failure into Feedback in Sparse Reward Settings,Yuning Wu; Ke Wang; Devin Chen; Kai Wei,,,cao2026.txt
+1,2026,paper,Can Linear Probes Effectively Measure LLM Uncertainty ?,Ramzi Dakhmouche; Adrien Letellier; Hossein Gorji,,,cao2026.txt
+1,2026,paper,Drift-Aware Uncertainty Quantification via a Functional Spectral-Newton Method,Thiago Ramos; Alek Fröhlich; Daniel Perazzo; Massimiliano Pontil,,,cao2026.txt
+1,2026,paper,Understanding Reasoning Collapse in Multi-Turn Agent Reinforcement Learning,Zihan Wang; Chi Gui; Xing Jin; Qineng Wang; Licheng Liu; Kangrui Wang; Shiqi Chen; Linjie Li; Zhengyuan Yang; Pingyue Zhang; Yiping Lu; Jiajun Wu; Li Fei-Fei; Lijuan Wang; Yejin Choi; Manling Li,,,cao2026.txt
+1,2026,paper,Localized Dynamics-Aware Domain Adaption for Off-Dynamics Offline Reinforcement Learning,Zhangjie Xia; Yu Yang; Pan Xu,,,cao2026.txt
+1,2026,paper,Online Fine-Tuning of Pretrained Controllers for Autonomous Driving via Real-Time Recurrent RL,Julian Lemmel; Felix Resch; Mónika Farsang; Ramin Hasani; Daniela Rus; Radu Grosu,,,cao2026.txt
+1,2026,paper,Not All Clients Are Equal: Collaborative Model Personalization on Heterogeneous Multi-Modal Clients,Minhyuk Seo; Taeheon Kim; Hankook Lee; Jonghyun Choi; Tinne Tuytelaars,,,cao2026.txt
+1,2026,paper,Explainability of predictive uncertainty models under drift in the telecom domain,Nagesh Walchatwar; Alberto Hata; Ajay Kattepur,,,cao2026.txt
+1,2026,paper,Pitfalls of Unlabeled Disagreement-Based Drift Detection in Streaming Tree Ensembles,Lara Sá Neves; Afonso Lourenço; Lizy Kurian John; Goreti Marreiros,,,cao2026.txt
+1,2026,paper,TamperBench: A Systematic Framework to Stress-Test LLM Safety Under Fine-Tuning and Tampering,Saad Hossain; Tom Tseng; Punya Syon Pandey; Samanvay Vajpayee; Matthew Kowal; Nayeema Nonta; Samuel Simko; Stephen Casper; Zhijing Jin; Kellin Pelrine; Sirisha Rambhatla,,,cao2026.txt
+1,2026,paper,Evaluating Performance Drift from Model Switching in Multi-Turn LLM Systems,Raad Khraishi; Iman Zafar; Katie Myles; Greig A Cowan,,,cao2026.txt
+1,2026,paper,TRUST: Trajectory-guided State-Space Temporal Test-Time Adaptation,Fardad Dadboud; Hamid Azad; Miodrag Bolic; Iraj Mantegh,,,cao2026.txt
+1,2026,paper,"CAO-LLM: Catching, Adapting and Operating Under Distribution Drift for Large Language Models",Nitin Vetcha,,,cao2026.txt
+1,2026,paper,Robust LLM Performance Certification via Constrained Maximum Likelihood Estimation,Minghe Shen; Ananth Balashankar; Adam Fisch; David Madras; Miguel R. D. Rodrigues,,,cao2026.txt
+1,2026,paper,Noticing the Watcher: LLM Agents Can Infer CoT Monitoring from Blocking Feedback,Thomas Jiralerspong; Flemming Kondrup; Yoshua Bengio,,,cao2026.txt
+1,2026,paper,Detecting Distributional Drift in Transformers Through Representation Dynamics,Aakash Patil; Mrunmayee Shende,,,cao2026.txt
+1,2026,paper,TamperTest: A Framework for Testing Tamper Resistance in Open-Weight LLMs,Isabel Dahlgren; Aashiq Muhamed,,,cao2026.txt
+1,2026,paper,QueST: Persistent Queries as Semantic Monitors for Drift Suppression in Long-Horizon Tracking,Mayank Anand; Mohammad Saqlain; Kyan Mahajan; Priya Shukla; Andrew Melnik; Gora Chand Nandi,,,cao2026.txt
+1,2026,paper,PEFT-Arena: Understanding Parameter-Efficient Finetuning from a Stability-Plasticity Perspective,Yangyi Huang; Ruotian Peng; Zeju Qiu; Jiale Kang; Yandong Wen; Bernhard Schölkopf; Weiyang Liu,,,cao2026.txt
+1,2026,paper,Noise-Response Calibration: A Causal Intervention Protocol for LLM-Judges,Maxim Khomiakov; Jes Frellsen,,,cao2026.txt
+1,2026,paper,Rethinking Layer Relevance in Large Language Models Beyond Cosine Similarity,Cristian Hinostroza; Rodrigo Toro Icarte; Christ Devia; Andres Carvallo De Ferari; Eugenio Herrera-Berg; Denis Parra; Jorge F Silva,,,cao2026.txt
+1,2026,paper,Manifold-Aware Temporal Domain Generalization for Large Language Models,Yiheng YAO; Zekun Cai; Xinyuan Song; Hiroki Hill Kobayashi; Xuan Song; Ryosuke Shibasaki; Liang Zhao,,,cao2026.txt
+1,2026,paper,A Credal-Set Perspective on Task-Induced Distributional Drift in Text Generation,Esteban Garces Arias,,,cao2026.txt
+1,2026,paper,Prompt-Level Drift as an Operational Monitoring Problem: Schema Failure Cliffs and Judge-Version Risk in Artifact-Grounded Evaluation,Yuchen Zhu,,,cao2026.txt
+1,2026,paper,Reasoning Is Not Free: Robust Adaptive Cost-Efficient Router for LLM-as-a-Judge,Wenbo Zhang; Lijinghua Zhang; Liner Xiang; Hengrui Cai,,,cao2026.txt
+1,2026,paper,LogitScope: A Framework for Analyzing LLM Uncertainty Through Information Metrics,Farhan Ahmed; Yuya Jeremy Ong; Chad DeLuca,,,cao2026.txt
+1,2026,paper,CROSS-LINGUAL FAIRNESS DRIFT IN LLM MORAL REASONING,Ethan Xie; Aidan Chang-Lee; Avyukth Harish; Archana Vaidheeswaran,,,cao2026.txt
+1,2026,paper,Compress to Impress: Efficient LLM Adaptation Using a Single Gradient Step on 100 Samples,Shiva Sreeram; Alaa Maalouf; Pratyusha Sharma; Daniela Rus,,,cao2026.txt
+1,2026,paper,Test-Time Adaptation for Event Prediction via Lightweight Adapters,Shivam Grover; Hossein Hajimirsadeghi; Zhitian Zhang; Edward J. Smith; Alexander Pashevich,,,cao2026.txt
+1,2026,paper,Emergent Misalignment: Tracking the Emergence and Evolution of Misaligned traits throughout Model Training,Geunwoo Park; Pranay Chauhan; Haihao Liu,,,cao2026.txt
+1,2026,paper,Hyperspherical Filtering for Online Classification under Drift,David Boekestijn; Mona Schirmer,,,cao2026.txt
+1,2026,paper,Beyond Accuracy: Evaluating Visual Grounding in Multimodal Medical Reasoning,Anas Zafar; Leema Krishna Murali; Ashish Vashist,,,cao2026.txt
+1,2026,paper,Locally Adaptive Multi-Objective Learning,Jivat Neet Kaur; Isaac Gibbs; Michael I. Jordan,,,cao2026.txt
+1,2026,paper,Value Drifts: Tracing Value Alignment During LLM Post-Training,Mehar Bhatia; Shravan Nayak; Gaurav Kamath; Marius Mosbach; Karolina Stanczak; Vered Shwartz; Siva Reddy,,,cao2026.txt
+1,2026,paper,Adaptive Quasimetric Mapping : Principled Topological Abstraction for Robust Offline Goal-Conditioned Navigation,Anthony Kobanda; Waris Radji; Odalric-Ambrym Maillard; Rémy Portelas,,,cao2026.txt
+1,2026,paper,Out-of-Support Generalisation via Weight-Space Sequence Modelling,Roussel Desmond Nzoyem,,,cao2026.txt
+1,2026,paper,Capacity and Redundancy Trade-offs in Multi-Task Learning,Asif Khan,,,cao2026.txt
+1,2026,paper,LookSharp: Attention Entropy Minimization for Test-Time Adaptation,Yash Mali; Evan Shelhamer,,,cao2026.txt
+1,2026,paper,FedAgree: Leveraging Federated Checkpoints for Label-Free OOD Evaluation via Agreement,Giuseppe Serra; Ben Werner; Florian Buettner,,,cao2026.txt
+1,2026,paper,A Geometry-Based View of Mahalanobis OOD Detection,Denis Janiak; Jakub Binkowski; Tomasz Jan Kajdanowicz,,,cao2026.txt
+1,2026,paper,WHEN DRIFT DETECTORS CRY WOLF: FALSE ALARM RATES IN CONTINUOUS ML MONITORING,Raj Shekhar Singh,,,cao2026.txt
+1,2026,paper,RDUMB++: DRIFT-AWARE CONTINUAL TEST-TIME ADAPTATION,Himanshu Mishra,,,cao2026.txt
+1,2026,paper,Measuring Control Intervention Awareness Across Frontier LLMs,Joachim Schaeffer; Thomas Jiralerspong; Alexander Panfilov; Roland S. Zimmermann,,,cao2026.txt
+1,2026,paper,Risk-Averse Learning with Nonstationary Distribution,Siyi Wang; Zifan Wang; Xinlei Yi; Michael M. Zavlanos; Karl Henrik Johansson; Sandra Hirche,,,cao2026.txt
+1,2026,paper,Weighted Partial Optimal Transport for Multi-Source Partial Domain Adaptation,Jayadev Naram; Ziming Wang; Rebecka Jörnsten; Giuseppe Durisi,,,cao2026.txt
+1,2026,paper,CATS: Conformalized Adaptive Test-Time Scaling,Mohammad Sadegh Akhondzadeh; Soroush H. Zargarbashi; Simone Antonelli; Aleksandar Bojchevski,,,cao2026.txt
+1,2026,paper,The Magic Correlations: Understanding Knowledge Transfer from Pretraining to Supervised Fine-Tuning,Simin Fan; Dimitris Paparas; Natasha Noy; Binbin Xiong; Noveen Sachdeva; Berivan Isik,,,cao2026.txt
+1,2026,paper,Evi-BALD: Bayesian Active Learning by Disagreement via Evidential Deep Learning,Minghao Li; Weishi Shi,,,cao2026.txt
+1,2026,paper,DISCO: Diversifying Sample Condensation for Efficient Model Evaluation,Alexander Rubinstein; Benjamin Raible; Martin Gubri; Seong Joon Oh,,,cao2026.txt
+1,2026,paper,Loss Smoothing for Continual Adaptation,Darshan Patil; Ekaterina Lobacheva; Razvan Pascanu; Sarath Chandar,,,cao2026.txt
+1,2026,paper,Hidden-Layer Self-Distillation Yields Drift-Resilient Visual Representations,Scott C. Lowe; Anthony Fuller; Sageev Oore; Graham W. Taylor; Evan Shelhamer,,,cao2026.txt
+1,2026,paper,Reliability-Aware Environment Discovery: Leveraging Feature Entanglement for Subpopulation Robustness,Harim Lee; Dong-Kyu Chae,,,cao2026.txt
+1,2026,paper,White-Box Monitoring for Personality Mirroring in Conversational AI,Eitan Sprejer; Agustín E. Martínez-Suñé; Bruno Bianchi,,,cao2026.txt
+1,2026,paper,CAdam: Confidence-Based Optimization for Online Learning,Shaowen Wang; Anan LIU; Jian Xiao; Yuekui Yang; Huan Liu; Suncong Zheng; Wei Zhang; Cong Xu; Di Wang; Huan Yu; Jie Jiang; Jian Li,,,cao2026.txt
+1,2026,paper,"Right Regions, Wrong Labels: Semantic Label Flips in Segmentation under Correlation Shift",Akshit Achara; Yovin Ransika Yahathugoda; Nick Byrne; Michela Antonelli; Esther Puyol Anton; Alexander Hammers; Andrew P. King,,,cao2026.txt
+1,2026,paper,Approximating Function Space Distance for Continual Learning in Transformers,Nikita Dhawan; Felix Dangel; Roger Baker Grosse,,,cao2026.txt
+1,2026,paper,When Sensors Fail: Temporal Sequence Models for Robust PPO under Sensor Drift,Kevin Vogt-Lowell; Theodoros Tsiligkaridis; Rodney Lafuente-Mercado; Shanghua Gao; Surabhi Ghatti; Marinka Zitnik; Daniela Rus,,,cao2026.txt
+1,2026,paper,Drift-to-Action Controllers: Budgeted Interventions with Online Risk Certificates,Ismail Lamaakal; Chaymae Yahyati; Khalid El Makkaoui; Ibrahim Ouahbi; Yassine Maleh,,,cao2026.txt
+1,2026,paper,Not All Queries Need Rewriting: When Prompt-Only LLM Refinement Helps and Hurts Dense Retrieval,Varun Kotte,,,cao2026.txt
+1,2026,paper,Drift ≠ Error: Reliability Analysis of Agricultural Foundation Models Under Distribution Shift,Shayan Nejadshamsi; Vahab Khoshdel; Brock Porth; Shadi Zaki; Yuanyuan Zhang; Lysa Porth,,,cao2026.txt
+1,2026,paper,On the Identifiability of Steering Vectors in Large Language Models,Sohan Venkatesh; Ashish Mahendran Kurapath,,,cao2026.txt
+1,2026,paper,Efficient Dataset Selection for Continual Adaptation of Generative Recommenders,Cathy Jiao; Juan Elenter; Praveen Chandar; Bernd Huber; Joseph Cauteruccio; Todd Wasson; Timothy Christopher Heath; Chenyan Xiong; Mounia Lalmas; Paul N. Bennett,,,cao2026.txt
+1,2026,session,Talks and panels,,,,cao2026.txt
+1,2026,talk,Talk,Masashi Sugiyama,Talks and panels,,cao2026.txt
+1,2026,talk,Talk,Rahaf Aljundi,Talks and panels,,cao2026.txt
+1,2026,talk,Talk,Arthur Gretton,Talks and panels,,cao2026.txt
+1,2026,talk,Talk,Elahe Arani,Talks and panels,,cao2026.txt
+1,2026,talk,Talk,Taesup Moon,Talks and panels,,cao2026.txt
+1,2026,talk,Talk,Chelsea Finn,Talks and panels,,cao2026.txt
+1,2026,panel,Panel discussion,Sepidehsadat Hosseini; Ticiana Linhares; Evan Shelhamer; Frederick Tung,Talks and panels,,cao2026.txt
+1,2026,session,Organizers,,,,cao2026.txt
+1,2026,talk,Organizing committee,Sepidehsadat Hosseini (organizer); Raquel Aoki (organizer); Teresa Yeo (organizer); Motasem Alfarra (organizer); Chung-Chi Chen (organizer); Elham Dolatabadi (organizer); Bo Li (organizer); Murat Sensoy (organizer); Dequan Wang (organizer),Organizers,,cao2026.txt

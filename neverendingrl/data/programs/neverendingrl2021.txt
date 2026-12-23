@@ -1,0 +1,33 @@
+# Never-Ending RL 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2143 (read 2026-12-23)
+Organizers Opening Remarks | Feryal Behbahani {Feryal Behbahani Dblpbicxeeci}; Louis Kirsch {Louis Kirsch Dblpcacxcdhj}; Khimya Khetarpal {Khimya Khetarpal Dblpbigxdaei}; Rose Wang; Annie Xie {Annie Xie Dblpcbfxdgai}
+Continuous Coordination As a Realistic Scenario For Lifelong Learning | Akilesh Badrinaaraayanan {Akilesh Badrinaaraayanan Dblpcghxffag}; Hadi Nekoei {Hadi Nekoei Dblpchaxaedf}; Aaron Courville {Aaron Courville Dblpfgxbgii}; Sarath Chandar {Sarath Chandar Dblpefxifec}
+Reward and Optimality Empowerments: Information-Theoretic Measures for Task Complexity in Deep Reinforcement Learning | Hiroki Furuta {Hiroki Furuta Dblpcghxcagf}; Tatsuya Matsushima {Tatsuya Matsushima Dblpcdixcifa}; Tadashi Kozuno {Tadashi Kozuno Dblpcahxifae}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Ofir Nachum {Ofir Nachum Dblpbjaxhcfj}; Shixiang Gu {Shixiang Gu Dblpbcbxaffa}
+RECON: Rapid Exploration for Open-World Navigation with Latent Goal Models | Dhruv Shah {Dhruv Shah Dblpgcxibdf}; Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}; Nicholas Rhinehart {Nicholas Rhinehart Dblpbfdxcbjd}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+PsiPhi-Learning: Reinforcement Learning with Demonstrations using Successor Features and Inverse TD Learning | Angelos Filos {Angelos Filos Dblpcecxjcdi}; Clare Lyle {Clare Lyle Dblpbjcxbjba}; Yarin Gal {Yarin Gal Dblpghxjahg}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Natasha Jaques {Natasha Jaques Dblpbefxhhdc}; Gregory Farquhar {Gregory Farquhar Dblpbjfxfgfd}
+Persistent Reinforcement Learning via Subgoal Curricula | Archit Sharma {Archit Sharma Dblpccaxdbgd}; Abhishek Gupta {Abhishek Gupta Dblpbixgeaeye}; Karol Hausman {Karol Hausman Dblpbdfxibge}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Fast Inference and Transfer of Compositional Task Structure for Few-shot Task Generalization | Sungryull Sohn {Sungryull Sohn Dblpbhcxjiie}; Hyunjae Woo {Hyunjae Woo Dblpbbgxhhae}; Jongwook Choi {Jongwook Choi Dblpbdbxacch}; Izzeddin Gur {Izzeddin Gur Dblpbiixjach}; Aleksandra Faust {Aleksandra Faust Dblpbdfxieca}; Honglak Lee {Honglak Lee Dblpfixcfgc}
+Multi-Task Reinforcement Learning with Context-based Representations | Shagun Sodhani {Shagun Sodhani Dblpbhdxfbbb}; Amy Zhang {Amy Zhang Dblpedxchfeyb}; Joelle Pineau {Joelle Pineau Dblppxjoellepineau}
+On Lottery Tickets and Minimal Task Representations in Deep Reinforcement Learning | Marc Vischer {Marc Vischer Dblpcjcxcihj}; Henning Sprekeler {Henning Sprekeler Dblpggxfjff}; Robert Lange {Robert Lange Dblpcefxjbfc}
+CoMPS: Continual Meta Policy Search | Glen Berseth {Glen Berseth Dblpbehxfehi}; Zhiwei Zhang {Zhiwei Zhang Dblpgixbjia}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+RL for Autonomous Mobile Manipulation with Applications to Room Cleaning | Charles Sun {Charles Sun Dblpggxjgcg}; Coline Devin {Coline Devin Dblpbfdxbjhg}; Abhishek Gupta {Abhishek Gupta Dblpbixgeaeye}; Glen Berseth {Glen Berseth Dblpbehxfehi}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+OptiDICE: Offline Policy Optimization via Stationary Distribution Correction Estimation | Jongmin Lee {Jongmin Lee Dblpgixcccye}; Wonseok Jeon {Wonseok Jeon Dblpbcfxcbgd}; Byung-Jun Lee {Byung-Jun Lee Dblpbdaxbghiyb}; Joelle Pineau {Joelle Pineau Dblppxjoellepineau}; Kee-Eung Kim {Kee-Eung Kim Dblpdfxghad}
+COMBO: Conservative Offline Model-Based Policy Optimization | Tianhe Yu {Tianhe Yu Dblpbjcxbhjh}; Aviral Kumar {Aviral Kumar Dblpcacxhjgb}; Aravind Rajeswaran {Aravind Rajeswaran Dblpbgexfhhi}; Rafael Rafailov {Rafael Rafailov Dblpchcxfdfi}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Towards Reinforcement Learning in the Continuing Setting | Abhishek Naik {Abhishek Naik Dblpbjixaigc}; Zaheer Abbas {Zaheer Abbas Dblpjaxegh}; Adam White {Adam White Dblpafxdbba}; Richard Sutton {Richard Sutton Dblpeixgaha}
+Self-Constructing Neural Networks through Random Mutation | Samuel Schmidgall {Samuel Schmidgall Dblpcghxccdb}
+Reset-Free Reinforcement Learning via Multi-Task Learning: Learning Dexterous Manipulation Behaviors without Human Intervention | Abhishek Gupta {Abhishek Gupta Dblpbixgeaeye}; Justin Yu {Justin Yu Dblpcgdxhfdd}; Vikash Kumar {Vikash Kumar Dblpicxhehf}; Tony Zhao {Tony Zhao Dblpchhxbebh}; Kelvin Xu {Kelvin Xu Dblpbfjxbije}; Aaron Rovinsky {Aaron Rovinsky Dblpcjaxiijg}; Thomas Devlin {Thomas Devlin Dblpcajxadaf}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+What is Going on Inside Recurrent Meta Reinforcement Learning Agents? | Safa Alver {Safa Alver Dblpcehxbabd}; Doina Precup {Doina Precup Dblppxdoinaprecup}
+@session Talks and panels |
+@invited Talk | Danijar Hafner {Danijar Hafner Dblpbiexiaii}
+@invited Talk | Anna Harutyunyan {Anna Harutyunyan Dblpbcbxdjjh}
+@invited Talk | Joel Lehman {Joel Lehman Dblpehxicif}
+@invited Natalia Díaz-Rodríguez | Natalia Diaz Rodriguez {Natalia Diaz Rodriguez Dblpbaxjjga}
+@invited Hyo Gweon | Hyowon Gweon {Hyowon Gweon Dblpbhfxjfjf}
+@talk Speaker & Panelist Introduction #1: Danijar Hafner & Eric Eaton | Feryal Behbahani {Feryal Behbahani Dblpbicxeeci}
+@talk Speaker & Panelist Introduction #2: Anna Harutyunyan & Martha White | Feryal Behbahani {Feryal Behbahani Dblpbicxeeci}
+@talk Speaker & Panelist Introduction #3: Joel Lehman & Pierre-Yves Oudeyer | Louis Kirsch {Louis Kirsch Dblpcacxcdhj}
+@talk Speaker & Panelist Introduction #4: Natalia Díaz-Rodríguez & Aleksandra Faust | Annie Xie {Annie Xie Dblpcbfxdgai}
+@talk Speaker & Panelist Introduction #5: Hyo Gweon & Matt Botvinick | Rose Wang {Rose Wang Dblpebjxidjj}
+@panel Roundtable Panel | Adam White {Adam White Dblpafxdbba}
+@session Organizers |
+@talk Organizing committee | Feryal Behbahani {Feryal Behbahani Dblpbicxeeci} [organizer]; Khimya Khetarpal {Khimya Khetarpal Dblpbigxdaei} [organizer]; Louis Kirsch {Louis Kirsch Dblpcacxcdhj} [organizer]; Rose Wang {Rose Wang Dblpebjxidjj} [organizer]; Annie Xie {Annie Xie Dblpcbfxdgai} [organizer]; Adam White {Adam White Dblpafxdbba} [organizer]; Doina Precup {Doina Precup Dblppxdoinaprecup} [organizer]

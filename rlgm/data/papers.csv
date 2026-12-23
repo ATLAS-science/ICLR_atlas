@@ -1,0 +1,60 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Fast Graph Representation Learning with PyTorch Geometric,Matthias Fey; Jan E. Lenssen,,,rlgm2019.txt
+1,2019,paper,Neural heuristics for SAT solving,Sebastian Jaszczur; Michał Łuszczyk; Henryk Michalewski,,,rlgm2019.txt
+1,2019,paper,Understanding attention in graph neural networks,Boris Knyazev; Graham W. Taylor; Mohamed R. Amer,,,rlgm2019.txt
+1,2019,paper,A Deep Learning Framework for Graph Partitioning,Azade Nazi; Will Hang; Anna Goldie; Sujith Ravi; Azalia Mirhoesini,,,rlgm2019.txt
+1,2019,paper,Differentiable Physics-informed Graph Networks,Sungyong Seo; Yan Liu,,,rlgm2019.txt
+1,2019,paper,Advancing GraphSAGE with A Data-driven Node Sampling,Jihun Oh; Kyunghyun Cho; Joan Bruna,,,rlgm2019.txt
+1,2019,paper,Dismantle Large Networks through Deep Reinforcement Learning,Changjun Fan; Yizhou Sun; Li Zeng; Yang-Yu Liu; Muhao Chen; Zhong Liu,,,rlgm2019.txt
+1,2019,paper,Geometric Scattering for Graph Data Analysis,Feng Gao; Guy Wolf; Matthew Hirn,,,rlgm2019.txt
+1,2019,paper,ProDyn0: Inferring calponin domain stretching behavior using graph neural networks,Ali Madani; Cyna Shirazinejad; Hengameh Shams; Mohammad Mofrad,,,rlgm2019.txt
+1,2019,paper,Spatio-Temporal Deep Graph Infomax,Felix L. Opolka; Aaron Solomon; Cătălina Cangea; Petar Veličković; Pietro Liò; R Devon Hjelm,,,rlgm2019.txt
+1,2019,paper,Deep Graph Library: Towards Efficient And Scalable Deep Learning on Graphs,Minjie Wang; Lingfan Yu; Da Zheng; Quan Gan; Yu Gai; Zihao Ye; Mufei Li; Jinjing Zhou; Qi Huang; Chao Ma; Ziyue Huang; Qipeng Guo; Hao Zhang; Haibin Lin; Junbo Zhao; Jinyang Li; Alexander Smola; Zheng Zhang,,,rlgm2019.txt
+1,2019,paper,Learning anisotropic filters on product graphs,Clément Vignac; Pascal Frossard,,,rlgm2019.txt
+1,2019,paper,Graph Spectral Regularization For Neural Network Interpretability,Alexander Tong; David van Dijk; Jay S. Stanley III; Matthew Amodio; Kristina Yim; Rebecca Muhle; James Noonan; Guy Wolf; Smita Krishnaswamy,,,rlgm2019.txt
+1,2019,paper,Supervised Learning on Relational Databases with Graph Neural Networks,Milan Cvitkovic,,,rlgm2019.txt
+1,2019,paper,Clique Pooling for Graph Classification,Enxhell Luzhnica; Ben Day; Pietro Liò,,,rlgm2019.txt
+1,2019,paper,Comparing and Detecting Adversarial Attacks for Graph Deep Learning,Yingxue Zhang; Sakif Hossain Khan; Mark Coates,,,rlgm2019.txt
+1,2019,paper,SAGE: Scalable Attributed Graph Embeddings for Graph Classification,Lingfei Wu; Zhen Zhang; Fangli Xu; Liang Zhao; Arye Nehorai,,,rlgm2019.txt
+1,2019,paper,A Statistical Characterization of Attentions in Graph Neural Networks,Mufei Li; Hao Zhang; Xingjian Shi; Minjie Wang; Zheng Zhang,,,rlgm2019.txt
+1,2019,paper,Graph Feature Networks,Ting Chen; Song Bian; Yizhou Sun,,,rlgm2019.txt
+1,2019,paper,Bayesian Graph Convolutional Neural Networks using Non-parametric Graph Learning,Soumyasundar Pal; Florence Regol; Mark Coates,,,rlgm2019.txt
+1,2019,paper,Learning to Represent & Generate Meshes with Spiral Convolutions,Sergiy Bokhnyak; Giorgos Bouritsas; Michael M. Bronstein; Stefanos Zafeiriou,,,rlgm2019.txt
+1,2019,paper,SegTree Transformer: Iterative Refinement of Hierarchical Features,Zihao Ye; Qipeng Guo; Quan Gan; Zheng Zhang,,,rlgm2019.txt
+1,2019,paper,Recurrent Event Network for Reasoning over Temporal Knowledge Graphs,Woojeong Jin; Changlin Zhang; Pedro Szekely; Xiang Ren,,,rlgm2019.txt
+1,2019,paper,Graph-based Knowledge Tracing: Modeling Student Proficiency Using Graph Neural Network,Hiromi Nakagawa; Yusuke Iwasawa; Yutaka Matsuo,,,rlgm2019.txt
+1,2019,paper,DeepSphere: a graph-based spherical CNN with approximate equivariance,Michaël Defferrard; Nathanaël Perraudin; Tomasz Kacprzak; Raphaël Sgier,,,rlgm2019.txt
+1,2019,paper,Structural Node Embeddings in Graphs via Anonymous Walks,Alfredo De la Fuente; Maxim Panov,,,rlgm2019.txt
+1,2019,paper,Unsupervised Pre-training of Graph Convolutional Neural Networks,Ziniu Hu; Changjun Fan; Ting Chen; Kai-Wei Chang; Yizhou Sun,,,rlgm2019.txt
+1,2019,paper,Just Jump: Dynamic Neighborhood Aggregation in Graph Neural Networks,Matthias Fey,,,rlgm2019.txt
+1,2019,paper,A simple yet effective baseline for non-attributed graph classification,Chen Cai; Yusu Wang,,,rlgm2019.txt
+1,2019,paper,Tactile Graphs for Grasp Stability Prediction,Bryan S. Zapata-Impata; Alberto Garcia-Garcia; Sergio Orts-Escolano; Jose Garcia; Pablo Gil,,,rlgm2019.txt
+1,2019,paper,Variational Recurrent Neural Networks for Graph Classification,Edouard Pineau; Nathan de Lara,,,rlgm2019.txt
+1,2019,paper,Graph Convolutional Networks as Reward Shaping Functions,Martin Klissarov; Doina Precup,,,rlgm2019.txt
+1,2019,paper,Unsupervised Inductive Whole-Graph Embedding by Preserving Graph Proximity,Yunsheng Bai; Hao Ding; Yang Qiao; Agustin Marinovic; Ken Gu; Ting Chen; Yizhou Sun; Wei Wang,,,rlgm2019.txt
+1,2019,paper,Encoding Knowledge Graph with Graph CNN for Question Answering,Leo Laugier; Anran Wang; Chuan-Sheng Foo; Theo Guenais; Vijay Chandrasekhar,,,rlgm2019.txt
+1,2019,paper,Constant Time Graph Neural Networks,Ryoma Sato; Makoto Yamada; Hisashi Kashima,,,rlgm2019.txt
+1,2019,paper,Image Denoising with Graph-Convolutional Neural Networks,Diego Valsesia; Giulia Fracastoro; Enrico Magli,,,rlgm2019.txt
+1,2019,paper,Inferring Javascript types using Graph Neural Networks,Jessica V. Schrouff; Kai Wohlfahrt; Bruno Marnette; Liam Atkinson,,,rlgm2019.txt
+1,2019,paper,"Can Graph Neural Networks Go ""Online""? An Analysis of Pretraining and Inference",Lukas Galke; Iacopo Vagliano; Ansgar Scherp,,,rlgm2019.txt
+1,2019,paper,Conditional labeled graph generation with GANs,Shuangfei Fan; Bert Huang,,,rlgm2019.txt
+1,2019,paper,edGNN: A Simple and Powerful GNN for Directed Labeled Graphs,Guillaume Jaume; An-phi Nguyen; María Rodríguez Martínez; Jean-Philippe Thiran; Maria Gabrani,,,rlgm2019.txt
+1,2019,paper,GraphTSNE: A Visualization Technique For Graph-Structured Data,Yao Yang Leow; Thomas Laurent; Xavier Bresson,,,rlgm2019.txt
+1,2019,paper,Dynamic Graph Representation Learning via Self-Attention Networks,Aravind Sankar; Yanhong Wu; Liang Gou; Wei Zhang; Hao Yang,,,rlgm2019.txt
+1,2019,paper,Simulating Execution Time of Tensor Programs using Graph Neural Networks,Jakub M. Tomczak; Romain Lepert; Auke Wiggers,,,rlgm2019.txt
+1,2019,paper,Molecular Geometry Prediction using a Deep Generative Graph Neural Network,Elman Mansimov; Omar Mahmood; Seokho Kang; Kyunghyun Cho,,,rlgm2019.txt
+1,2019,paper,Learning Geometric Operators on Meshes,Yu Wang; Vladimir Kim; Michael M. Bronstein; Justin Solomon,,,rlgm2019.txt
+1,2019,paper,AlChemy: A Quantum Chemistry Dataset for Benchmarking AI Models,Guangyong Chen; Chang-Yu Hsieh; Chee-Kong Lee; Ben Ben Liao; Jiezhong Qiu; Qiming Sun; Jie Tang; Shengyu Zhang,,,rlgm2019.txt
+1,2019,paper,Graph Structure Learning for GCNs,Luca Franceschi; Mathias Niepert; Massimilliano Pontil; Xiao He,,,rlgm2019.txt
+1,2019,paper,Fake News Detection on Social Media using Geometric Deep Learning,Federico Monti; Fabrizio Frasca; Davide Eynard; Damon Mannion; Michael M. Bronstein,,,rlgm2019.txt
+1,2019,paper,Unsupervised Community Detection with Modularity-Based Attention Model,Ivan Lobov; Sergey Ivanov,,,rlgm2019.txt
+1,2019,paper,On the Use of ArXiv as a Dataset,Colin B. Clement; Matthew Bierbaum; Kevin O'Keeffe; Alexander A. Alemi,,,rlgm2019.txt
+1,2019,session,Talks and panels,,,,rlgm2019.txt
+1,2019,invited,Invited talk,Michael M. Bronstein,Talks and panels,,rlgm2019.txt
+1,2019,invited,Invited talk,Le Song,Talks and panels,,rlgm2019.txt
+1,2019,invited,Invited talk,Jure Leskovec,Talks and panels,,rlgm2019.txt
+1,2019,invited,Invited talk,Drew Hudson,Talks and panels,,rlgm2019.txt
+1,2019,invited,Invited talk,Taco Cohen,Talks and panels,,rlgm2019.txt
+1,2019,invited,Invited talk,Jessica Hamrick,Talks and panels,,rlgm2019.txt
+1,2019,session,Organizers,,,,rlgm2019.txt
+1,2019,talk,Organizing committee,Peter Battaglia (organizer); Joan Bruna (organizer); Albert Gu (organizer); Beliz Gunel (organizer); William L. Hamilton (organizer); Thomas Kipf (organizer); Yujia Li (organizer); Maximilian Nickel (organizer); Razvan Pascanu (organizer); Christopher Ré (organizer); Adriana Romero (organizer); Frederic Sala (organizer); Petar Veličković (organizer); Marinka Žitnik (organizer),Organizers,,rlgm2019.txt

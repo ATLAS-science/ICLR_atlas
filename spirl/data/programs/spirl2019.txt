@@ -1,0 +1,13 @@
+# SPiRL 2019, held with ICLR 2019
+# source: https://iclr.cc/virtual/2019/workshop/634 (read 2026-12-23)
+Efficient off-policy meta-reinforcement learning via probabilistic context variables | Kate Rakelly {Kate Rakelly Dblpbhcxbdfd}; Aurick Zhou {Aurick Zhou Dblpcbdxhdbc}
+Priors for exploration and robustness | Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}; Lisa Lee {Lisa Lee Dblpjhxjead}; Jacob Tyo {Jacob Tyo Dblpcajxcfde}
+@session Talks and panels |
+@talk Meta-reinforcement learning: Quo vadis? | Matthew Botvinick {Matthew Botvinick Dblpdihxdaad}
+@talk Directions and challenges in multi-task reinforcement learning | Katja Hofmann {Katja Hofmann Dblpjhxdfaa}
+@talk Self-supervised object-centric representations for reinforcement learning | Tejas Kulkarni
+@talk Task-agnostic priors for reinforcement learning | Karthik Narasimhan {Karthik Narasimhan Dblpbehxadcc}
+@talk Learning and development of structured, causal priors | Jane Wang {Jane Wang Dblpiixbahfh}
+@panel Discussion Panel & Closing Remarks | Timothy Lillicrap {Timothy Lillicrap Dblpdhxbaiej}; Tejas Kulkarni; Karthik Narasimhan {Karthik Narasimhan Dblpbehxadcc}; Jane Wang {Jane Wang Dblpiixbahfh}
+@session Organizers |
+@talk Organizing committee | Pierre-Luc Bacon {Pierre-Luc Bacon Dblpbgexhbcb} [organizer]; Marc Deisenroth {Marc Deisenroth Dblphgxfaed} [organizer]; Chelsea Finn {Chelsea Finn Dblpbdbxbhid} [organizer]; Erin Grant {Erin Grant Dblpbgjxdbhf} [organizer]; Thomas L Griffiths {Thomas L Griffiths Dblpdexeehc} [organizer]; Abhishek Gupta {Abhishek Gupta Dblpbixgeaeye} [organizer]; Nicolas Heess {Nicolas Heess Dblphgxjbib} [organizer]; Michael L. Littman {Michael L. Littman Dblplxmllittman} [organizer]; Junhyuk Oh {Junhyuk Oh Dblpbghxeicf} [organizer]

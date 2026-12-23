@@ -1,0 +1,9 @@
+# AI4CC 2020, held with ICLR 2020
+# source: https://iclr.cc/virtual/2020/workshop/1298 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Application of AI and machine learning in the development of point-of-care diagnostics devices in Africa | Oluwatoyin Popoola
+@talk Deep Learning in Digital Pathology | Amit Sethi {Amit Sethi Dblpdcxeff}
+@talk AI for cancer diagnosis in resource deprived areas | Yuchun Ding {Yuchun Ding Dblpbehxeaed}
+@session Organizers |
+@talk Organizing committee | Thomas Fuchs [organizer]; Gabriele Campanella {Gabriele Campanella Dblpcbixaifd} [organizer]; Dig Vijay Kumar Yarlagadda {Dig Vijay Kumar Yarlagadda Dblpcbfxjigi} [organizer]; Christina Virgo {Christina Virgo Dblpdabxbjbh} [organizer]; Hassan Muhammad {Hassan Muhammad Dblpbifxaieg} [organizer]; Johan Lundin {Johan Lundin Dblpegxgab} [organizer]; Peter Kingham [organizer]; Olusegun Alatise [organizer]

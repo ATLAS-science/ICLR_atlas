@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,A Convex Relaxation Barrier to Tight Robustness Verification of Neural Networks,Hadi Salman; Greg Yang; Huan Zhang; Cho-Jui Hsieh; Pengchuan Zhang,,,safeml2019.txt
+1,2019,paper,Adaptation to Dangerous Environments Through Automated Reward Shaping,Joel Schlosser; Aaron Keech; Phillip Odom; Zsolt Kira,,,safeml2019.txt
+1,2019,paper,Adversarial Defense for Tree-Based Models,Hongge Chen; Huan Zhang; Duane Boning; Cho-Jui Hsieh,,,safeml2019.txt
+1,2019,paper,Adversarial Training with Voronoi Constraints,Marc Khoury; Dylan Hadfield-Menell,,,safeml2019.txt
+1,2019,paper,Analysis of Confident-Classifiers for Out-of-Distribution Detection,Sachin Vernekar; Ashish Gaurav; Taylor Denouden; Buu Phan; Vahdat Abdelzad; Rick Salay; Krzysztof Czarnecki,,,safeml2019.txt
+1,2019,paper,Attribution-driven Causal Analysis for Detection of Adversarial Examples,Susmit Jha; Sunny Raj; Steven Fernandes; Sumit Kumar Jha; Somesh Jha; Brian Jalaian; Gunjan Verma; Ananthram Swami,,,safeml2019.txt
+1,2019,paper,Bridging Adversarial Robustness and Gradient Interpretability,Beomsu Kim; Junghoon Seo; Taegyun Jeon,,,safeml2019.txt
+1,2019,paper,Constrained Policy Improvement for Safe and Efficient Reinforcement Learning,Elad Sarafian; Aviv Tamar; Sarit Kraus,,,safeml2019.txt
+1,2019,paper,Delegative Reinforcement Learning: learning to avoid traps with a little help,Vanessa Kosoy,,,safeml2019.txt
+1,2019,paper,Distributed generation of privacy preserving data with user customization,Xiao Chen; Thomas Navidi; Stefano Ermon; Ram Rajagopal,,,safeml2019.txt
+1,2019,paper,Empirically Measuring Concentration: Fundamental Limits on Intrinsic Robustness,Saeed Mahloujifar; Xiao Zhang; Mohammad Mahmoody; David Evans,,,safeml2019.txt
+1,2019,paper,Evaluation of Model Robustness via Interpretable Counterfactuals,Shubham Sharma; Jette Henderson; Joydeep Ghosh,,,safeml2019.txt
+1,2019,paper,Evolutionary Search for Adversarially Robust Neural Networks,Mathieu Sinn; Martin Wistuba; Beat Buesser; Maria-Irina Nicolae; Minh Tran,,,safeml2019.txt
+1,2019,paper,Exploiting Excessive Invariance caused by Norm-Bounded Adversarial Robustness,Joern-Henrik Jacobsen; Jens Behrmann; Nicholas Carlini; Florian Tramèr; Nicolas Papernot,,,safeml2019.txt
+1,2019,paper,Exploring the Hyperparameter Landscape of Adversarial Robustness,Evelyn Duesterwald; Anupama Murthi; Ganesh Venkataraman; Mathieu Sinn; Deepak Vijaykeerthy,,,safeml2019.txt
+1,2019,paper,Fairness GAN: Generating Datasets with Fairness Properties using a Generative Adversarial Network,Prasanna Sattigeri; Samuel Hoffman; Vijil Chenthamarakshan; Kush Varshney,,,safeml2019.txt
+1,2019,paper,GAN-Based Generation and Automatic Selection of Explanations for Neural Networks,Saumitra Mishra; Daniel Stoller; Emmanouil Benetos; Bob Sturm; Simon Dixon,,,safeml2019.txt
+1,2019,paper,Generalizing from a few environments in safety-critical reinforcement learning,Zac Kenton; Angelos Filos; Yarin Gal; Owain Evans,,,safeml2019.txt
+1,2019,paper,Harnessing the Vulnerability of Latent Layers in Adversarially Trained Models,Mayank Singh; Abhishek Sinha; Nupur Kumari; Balaji Krishnamurthy; Vineeth N Balasubramanian; Harshitha Machiraju,,,safeml2019.txt
+1,2019,paper,How useful is quantilization for mitigating specification-gaming?,Ryan Carey,,,safeml2019.txt
+1,2019,paper,Maximum Weighted Loss Discrepancy,Fereshte Khani; Aditi Raghunathan; Percy Liang,,,safeml2019.txt
+1,2019,paper,Measuring Quality and Interpretability of Dimensionality Reduction Visualizations,Adrien Bibal; Benoît Frénay,,,safeml2019.txt
+1,2019,paper,Measuring the Robustness of Reinforcement Learning Algorithms,Stephanie Chan; Sam Fishman; John Canny; Anoop Korattikara; Sergio Guadarrama,,,safeml2019.txt
+1,2019,paper,Misleading meta-objectives and hidden incentives for distributional shift,David Krueger; Tegan Maharaj; Shane Legg; Jan Leike,,,safeml2019.txt
+1,2019,paper,MMA Training: Direct Input Space Margin Maximization through Adversarial Training,Gavin Weiguang Ding; Yash Sharma; Kry Yik Chau Lui; Ruitong Huang,,,safeml2019.txt
+1,2019,paper,OVERT: Verification of Nonlinear Dynamical Systems with Neural Network Controllers via Overapproximation,Chelsea Sidrane; Mykel J. Kochenderfer,,,safeml2019.txt
+1,2019,paper,Regulatory Markets for AI Safety,Gillian Hadfield; Jack Clark,,,safeml2019.txt
+1,2019,paper,RobBoost: A provable approach to boost the robustness of deep model ensemble,Huan Zhang; Minhao Cheng; Cho-Jui Hsieh,,,safeml2019.txt
+1,2019,paper,Safety-Guided Deep Reinforcement Learning via Online Gaussian Process Estimation,Jiameng Fan; Wenchao Li,,,safeml2019.txt
+1,2019,paper,Towards Few-Shot Out-of-Distribution Detection,Kuan-Chieh Wang; Chia-Cheng Liu; Paul Vicol; Richard Zemel,,,safeml2019.txt
+1,2019,paper,Towards Improved Agent Robustness Against Adversarial Environments,Richard Everett,,,safeml2019.txt
+1,2019,paper,Towards Realistic Individual Recourse and Actionable Explanations in Black-Box Decision Making Systems,Shalmali Joshi; Oluwasanmi Koyejo; Warut Vijitbenjaronk; Been Kim; Joydeep Ghosh,,,safeml2019.txt
+1,2019,paper,Uncovering Surprising Behaviors in Reinforcement Learning via Worst-Case Analysis,Avraham Ruderman; Richard Everett; Bristy Sikder; Hubert Soyer; Charles Beattie; Jonathan Uesato; Ananya Kumar; Pushmeet Kohli,,,safeml2019.txt
+1,2019,paper,Using Pre-Training Can Improve Model Robustness and Uncertainty,Dan Hendrycks; Kimin Lee; Mantas Mazeika,,,safeml2019.txt
+1,2019,paper,Using Videos to Evaluate Image Model Robustness,Keren Gu; Brandon Yang; Jiquan Ngiam; Quoc Le; Jon Shlens,,,safeml2019.txt
+1,2019,session,Talks and panels,,,,safeml2019.txt
+1,2019,talk,Interpretability for important problems,Cynthia Rudin,Talks and panels,,safeml2019.txt
+1,2019,talk,Formalizing the Value Alignment Problem in A.I,Dylan Hadfield-Menell,Talks and panels,,safeml2019.txt
+1,2019,talk,The case for dynamic defenses against adversarial examples,Ian Goodfellow,Talks and panels,,safeml2019.txt
+1,2019,panel,Exploring overlaps and interactions between ML safety research areas,Cynthia Rudin; Catherine Olsson; Himabindu Lakkaraju; Dylan Hadfield-Menell; Silvia Chiappa,Talks and panels,,safeml2019.txt
+1,2019,panel,Research priorities in ML safety,Ian Goodfellow; Rohin Shah; Ray Jiang; Victoria Krakovna,Talks and panels,,safeml2019.txt
+1,2019,session,Organizers,,,,safeml2019.txt
+1,2019,talk,Organizing committee,Silvia Chiappa (organizer); Victoria Krakovna (organizer); Adrià Garriga-Alonso (organizer); Andrew Trask (organizer); Jonathan Uesato (organizer); Christina Heinze-Deml (organizer); Ray Jiang (organizer); Adrian Weller (organizer),Organizers,,safeml2019.txt

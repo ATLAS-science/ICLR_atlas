@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrianna-jezierska-dblpdiaxjffa, dblp: "380/9550"}
+  - {id: name:alberto-cazzaniga-dblpddjxgeed, dblp: "339/6443"}
+  - {id: name:alex-hernandez-garcia-dblpcbdxifhd, dblp: "213/8573"}
+  - {id: name:alexandra-volokhova-dblpcdixaihb, dblp: "238/0871"}
+  - {id: name:aman-chadha-dblpffxbadga, dblp: "55/10360"}
+  - {id: name:bernhard-scholkopf-dblpjhxbbj, dblp: "97/119"}
+  - {id: name:david-guzman-piedrahita-dblpdicxjibc, dblp: "382/9812"}
+  - {id: name:devansh-bhardwaj-dblpdgfxgbjg, dblp: "365/6196"}
+  - {id: name:divya-chaudhary-dblpbigxgcjf, dblp: "186/6295"}
+  - {id: name:evangelos-kazakos-dblpcafxcgec, dblp: "205/2642"}
+  - {id: name:francesco-ortu-dblpdgjxfgbe, dblp: "369/5614"}
+  - {id: name:huw-day-dblpdcfxdcad, dblp: "325/3203"}
+  - {id: name:irene-strauss-dblpebaxdhjd, dblp: "410/3793"}
+  - {id: name:jessica-woodgate-dblpdbjxjijc, dblp: "319/9892"}
+  - {id: name:joeun-yook-dblpecdxfhbe, dblp: "423/5714"}
+  - {id: name:juntao-jiang-dblpdaexfcbh, dblp: "304/5217"}
+  - {id: name:keenan-samway-dblpeaixhjjh, dblp: "408/7997"}
+  - {id: name:le-hai-son-dblpdhbxidic, dblp: "371/8382"}
+  - {id: name:leonardo-impett-dblpbebxgaeh, dblp: "141/6047"}
+  - {id: name:mahule-roy-dblpecexfffa, dblp: "424/5550"}
+  - {id: name:murari-ambati-dblpeajxchdb, dblp: "409/2731"}
+  - {id: name:punya-syon-pandey-dblpeaixcjfb, dblp: "408/2951"}
+  - {id: name:rada-mihalcea-dblpmxradamihalcea, dblp: "m/RadaMihalcea"}
+  - {id: name:rahul-d-ray-dblpecexifgb, dblp: "424/8561"}
+  - {id: name:sonia-fereidooni-dblpddgxdjff, dblp: "336/3955"}
+  - {id: name:subramanyam-sahoo-dblpdjaxjdaf, dblp: "390/9305"}
+  - {id: name:utkarsh-srivastava-dblpegxcfdj, dblp: "46/2539"}
+  - {id: name:varad-vishwarupe-dblpedcxiggg, dblp: "432/8666"}
+  - {id: name:vinija-jain-dblpcjixbcje, dblp: "298/1294"}
+  - {id: name:yannis-kalantidis-dblpddxigjd, dblp: "33/8693"}
+  - {id: name:yudan-zhu-dblpbhixjfdf, dblp: "178/9535"}
+  - {id: name:zhijing-jin-dblpccjxecghyb, dblp: "229/4267-1"}

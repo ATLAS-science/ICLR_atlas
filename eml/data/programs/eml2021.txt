@@ -1,0 +1,15 @@
+# EML 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2134 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Paper 1 | Kamyar Ghassemipour
+@talk Paper 2 | Casey Kennington {Casey Kennington Dblphdxibgd}
+@talk Paper 3 | Paul Pu Liang {Paul Pu Liang Dblpcahxjhej}
+@talk Paper 4 | Khanh Nguyen {Khanh Nguyen Dblpfdxghjb}
+@talk Paper 5 | Yixin Chen
+@talk Paper 6 | Changan Chen {Changan Chen Dblpcchxceha}
+@talk Paper 7 | Changan Chen {Changan Chen Dblpcchxceha}
+@talk Paper 8 | Kiran Lekkala {Kiran Lekkala Dblpcfexbhdd}
+@talk Paper 9 | Yuki Asano {Yuki Asano Dblpcdjxiicd}
+@session Organizers |
+@talk Organizing committee | Ruohan Gao {Ruohan Gao Dblpbhgxfhih} [organizer]; Andrew Owens {Andrew Owens Dblpifxcgjh} [organizer]; Dinesh Jayaraman {Dinesh Jayaraman Dblpbefxdiha} [organizer]; Yuke Zhu {Yuke Zhu Dblpbddxbhhc} [organizer]; Jiajun Wu {Jiajun Wu Dblpbbhxehgi} [organizer]; Kristen Grauman {Kristen Grauman Dblpfhxeffd} [organizer]

@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Pre-Trained Multilingual Sequence-to-Sequence Models: A Hope for Low-Resource Language Translation?,En-Shiun Annie Lee; Sarubi Thillainathan; Shravan Nayak; Surangika Ranathunga; David Ifeoluwa Adelani; Ruisi Su; Arya D. McCarthy,,,csssummer2022.txt
+1,2022,paper,Explainable AI: Object Recognition With Help From Background,Raza Hashmi; Li Qiang,,,csssummer2022.txt
+1,2022,paper,Phoning BERT: Phone-Aware BERT for ASR Error Correction,Tian Huey Teh; Emily McMilin,,,csssummer2022.txt
+1,2022,session,Talks and panels,,,,csssummer2022.txt
+1,2022,talk,GAETS: A Graph Autoencoder Time Series Approach Towards Battery Parameter Estimation,Edward Els Kosasih,Talks and panels,,csssummer2022.txt
+1,2022,talk,Towards Efficient Convolutional Neural Architecture Design,Mats Richter,Talks and panels,,csssummer2022.txt
+1,2022,talk,Causing Gender Pronouns,Emily McMilin,Talks and panels,,csssummer2022.txt
+1,2022,talk,Safe regions for OOD detection,Andrija Djurisic,Talks and panels,,csssummer2022.txt
+1,2022,talk,Temporal Jigsaw: Spatial Temporal Relation in Spatial Domain,Fatemeh Siar,Talks and panels,,csssummer2022.txt
+1,2022,talk,How Robustness Transfers from Self-Supervised Representation Learning to Downstream Tasks,Laura F. Nern,Talks and panels,,csssummer2022.txt
+1,2022,talk,IFACD: Intermediate Features Augmented Contrastive Distillation,Edwin Arkel Rios,Talks and panels,,csssummer2022.txt
+1,2022,talk,Bank Note Recognition for the visually impaired (case of Ethiopian bank note),Nuredin Ali,Talks and panels,,csssummer2022.txt
+1,2022,talk,Go with the flow: The distribution of information processing in multi-path networks,Krupal Shah,Talks and panels,,csssummer2022.txt
+1,2022,talk,Bag-level Classification Network for Infrared Target Detection,Connor H McCurley,Talks and panels,,csssummer2022.txt
+1,2022,talk,Interpretable Unsupervised Learning with Pattern Discovery & Disentanglement (PDD),Peiyuan Zhou,Talks and panels,,csssummer2022.txt
+1,2022,talk,Topology and geometry of gridworld dynamics in learned representations,Thomas F Burns,Talks and panels,,csssummer2022.txt
+1,2022,session,Organizers,,,,csssummer2022.txt
+1,2022,talk,Organizing committee,Rosanne Liu (organizer); Krystal Maughan (organizer); Thomas F Burns (organizer); Ching Lam Choi (organizer); Arun Raja (organizer),Organizers,,csssummer2022.txt

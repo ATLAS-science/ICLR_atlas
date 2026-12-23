@@ -1,0 +1,147 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Verbosity Tradeoffs and the Impact of Scale on the Faithfulness of LLM Self-Explanations,Noah Y. Siegel; Nicolas Heess; Maria Perez-Ortiz; Oana-Maria Camburu,,,trustworthyai2026.txt
+1,2026,paper,Test-Time Training Undermines Existing Safety Guardrails,Simone Antonelli; Mohammad Sadegh Akhondzadeh; Aleksandar Bojchevski,,,trustworthyai2026.txt
+1,2026,paper,BackFed: A Standardized and Efficient Benchmark Framework for Backdoor Attacks in Federated Learning,Thinh Dao; Thuy Dung Nguyen; Khoa D Doan; Kok-Seng Wong,,,trustworthyai2026.txt
+1,2026,paper,Frontier Models Can Take Actions at Low Probabilities,Alex Serrano; Wen Xing; David Lindner; Erik Jenner,,,trustworthyai2026.txt
+1,2026,paper,No Answer Needed: Predicting LLM Answer Accuracy from Question-Only Linear Probes,Iván Vicente Moreno Cencerrado; Arnau Padrés Masdemont; Anton Gonzalvez Hawthorne; David Demitri Africa; Lorenzo Pacchiardi,,,trustworthyai2026.txt
+1,2026,paper,Mitigating Reward Hacking with RL Training Interventions,Aria Wong; Joshua Engels; Neel Nanda,,,trustworthyai2026.txt
+1,2026,paper,Theory of Minimal Weight Perturbations in Deep Networks and its Applications for Low-Rank Activated Backdoor Attacks,Bethan Evans; Jared Tanner,,,trustworthyai2026.txt
+1,2026,paper,SafetyPairs: Isolating Safety Critical Image Features With Counterfactual Image Generation,Alec Helbling; Shruti Palaskar; Kundan Krishna; Duen Horng Chau; Leon Alexander Gatys; Joseph Yitan Cheng,,,trustworthyai2026.txt
+1,2026,paper,Byzantine Machine Learning: MultiKrum and an Optimal Notion of Robustness,Gilles Bareilles; Wassim Bouaziz; Julien Fageot; El-Mahdi El-Mhamdi,,,trustworthyai2026.txt
+1,2026,paper,Few-Shot Adversarial Low-Rank Fine-Tuning of Vision-Language Models,Sajjad Ghiasvand; Haniyeh Ehsani Oskouie; Mahnoosh Alizadeh; Ramtin Pedarsani,,,trustworthyai2026.txt
+1,2026,paper,Knowing When to Quit: A Principled Framework for Dynamic Abstention in LLM Reasoning,Hen Davidov; Nachshon Cohen; Oren Kalinsky; Yaron Fairstein; Guy Kushilevitz; Ram Yazdi; Patrick Rebeschini,,,trustworthyai2026.txt
+1,2026,paper,No One Monitor Fits All: Oversight Strategies for Frontier Agents,Neil Kale; Shashwat Saxena; Ziqian Zhong; Chen Henry Wu; Aditi Raghunathan,,,trustworthyai2026.txt
+1,2026,paper,Uncertainty Drives Social Bias Changes in Quantized Large Language Models,Stanley Bryan Zamora Hua; Sanae Lotfi; Irene Y. Chen,,,trustworthyai2026.txt
+1,2026,paper,Leveraging RAG for Training-Free Alignment of LLMs,John Timothy Halloran,,,trustworthyai2026.txt
+1,2026,paper,Endogenous Resistance to Activation Steering in Language Models,Alex McKenzie; Keenan Pepper; Stijn Servaes; Martin Leitgab; Murat Cubuktepe; Michael Vaiana; Diogo S de Lucena; Judd Rosenblatt; Michael S. A. Graziano,,,trustworthyai2026.txt
+1,2026,paper,Attention Sinks in Diffusion Language Models,Maximo Eduardo Rulli; Simone Petruzzi; Edoardo Michielon; Fabrizio Silvestri; Simone Scardapane; Alessio Devoto,,,trustworthyai2026.txt
+1,2026,paper,RedBench: A Universal Dataset for Comprehensive Red Teaming of Large Language Models,Quy-Anh Dang; Chris Ngo; Truong-Son Hy,,,trustworthyai2026.txt
+1,2026,paper,SALVE: Sparse Autoencoder-Latent Vector Editing for Mechanistic Control of Neural Networks,Vegard Flovik,,,trustworthyai2026.txt
+1,2026,paper,The Rogue Scalpel: Activation Steering Compromises LLM Safety,Anton Korznikov; Andrey V. Galichin; Alexey Dontsov; Oleg Rogov; Ivan Oseledets; Elena Tutubalina,,,trustworthyai2026.txt
+1,2026,paper,Bridging the Missing-Modality Gap: Improving Text-Only Calibration of Vision Language Models,Mingyeong Kim; Jungwon Choi; Chaeyun Jang; Juho Lee,,,trustworthyai2026.txt
+1,2026,paper,Expert Selections In MoE Models Reveal (Almost) As Much As Text,Amir Nuriyev; Gabriel Kulp,,,trustworthyai2026.txt
+1,2026,paper,Diff Mining: Logit Differences Reveal Finetuning Objectives,Greg Kocher; Robert West; Clément Dumas; Julian Minder,,,trustworthyai2026.txt
+1,2026,paper,Why Steering Works: Toward a Unified View of Language Model Parameter Dynamics,Ziwen Xu; Chenyan WU; Hengyu Sun; Haiwen Hong; Mengru Wang; Yunzhi Yao; Longtao Huang; Hui Xue; Shumin Deng; Zhixuan Chu; Huajun Chen; Ningyu Zhang,,,trustworthyai2026.txt
+1,2026,paper,OmniPatch: A Universal Adversarial Patch for ViT-CNN Cross-Architecture Transfer in Semantic Segmentation,Aarush Aggarwal; Akshat Tomar; Amritanshu Tiwari; Sargam Goyal,,,trustworthyai2026.txt
+1,2026,paper,Stability-Aware Prompt Optimization for Clinical Data Abstraction,Arinbjörn Kolbeinsson; Daniel R. Timbie; Sajjan Narsinghani; Sanjay Hariharan,,,trustworthyai2026.txt
+1,2026,paper,FedGraph: Defending Federated Large Language Model Fine-Tuning Against Backdoor Attacks via Graph-Based Aggregation,Xi Chen; Chunyi Zhou; Rui Zeng; Xiaogang Xu; Zhe Liu; Shouling Ji,,,trustworthyai2026.txt
+1,2026,paper,Learning Minimal Contexts: How Chain-of-Thought Induces Out-of-Distribution Generalization,Yu Wang; Fu-Chieh Chang; Pei-Yuan Wu,,,trustworthyai2026.txt
+1,2026,paper,Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment,Mathieu Petitbois; Rémy Portelas; Sylvain Lamprier,,,trustworthyai2026.txt
+1,2026,paper,Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations,Yahan Li; Xinyi Jie; Wanjia Ruan; Xubei Zhang; Huaijie ZHU; Yicheng Gao; Ruishan Liu,,,trustworthyai2026.txt
+1,2026,paper,Federated Agent Reinforcement Learning,Canyu Chen; Kangyu Zhu; Zhaorun Chen; Zhanhui Zhou; Shizhe Diao; Yiping Lu; Tian Li; Manling Li; Dawn Song,,,trustworthyai2026.txt
+1,2026,paper,LoRA Users Beware: A Few Spurious Tokens Can Manipulate Your Finetuned Model,Praney Goyal; Marcel Mateos Salles; Pradyut Sekhsaria; Hai Huang; Randall Balestriero,,,trustworthyai2026.txt
+1,2026,paper,Backdoor Attacks on Decentralised Post-Training,Oguzhan Ersoy; Nikolay Blagoev; Jona te Lintelo; Stefanos Koffas; Marina Krček; Stjepan Picek,,,trustworthyai2026.txt
+1,2026,paper,Evolving Safety Landscape of Multi-modal Large Language Models: A Survey of Emerging Threats and Safeguards,Xi Li; Shu Zhao; Xiaohan Zou; Fei Zhao; Fuxiao Liu; Yusen Zhang; Cheng Han; Yushun Dong; Jiaqi Wang,,,trustworthyai2026.txt
+1,2026,paper,Enabling Preference-driven Unlearning in Few-step Distilled Text-to-Image Diffusion Models,Gaurav Patel; Jun Fang; Greg Ver Steeg; Qiang Qiu; Sravan Sripada,,,trustworthyai2026.txt
+1,2026,paper,Robust AI Evaluation through Maximal Lotteries,Hadi Khalaf; Serena Lutong Wang; Daniel Halpern; Itai Shapira; Flavio Calmon; Ariel D. Procaccia,,,trustworthyai2026.txt
+1,2026,paper,Patching LLMs Like Software: A Lightweight Method for Improving Safety Policies in Large Language Models,Huzaifa Arif; Pin-Yu Chen; Keerthiram Murugesan; Alex Gittens; Payel Das; Ching-Yun Ko,,,trustworthyai2026.txt
+1,2026,paper,Neural Chameleons: Language Models Can Learn to Hide Their Thoughts from Unseen Activation Monitors,Max McGuinness; Alex Serrano; Luke Bailey; Scott Emmons,,,trustworthyai2026.txt
+1,2026,paper,Memorization Dynamics in Knowledge Distillation for Language Models,Jaydeep Borkar; Karan Chadha; Niloofar Mireshghallah; Yuchen Zhang; Irina-Elena Veliche; David A. Smith; Zheng Xu; Diego Garcia-Olano,,,trustworthyai2026.txt
+1,2026,paper,Hide and Find: A Distributed Adversarial Attack on Federated Graph Learning,JinShan Liu; Ken Li; Jiazhe Wei; Bin Shi; Bo Dong,,,trustworthyai2026.txt
+1,2026,paper,Control Reinforcement Learning: Interpretable Token-Level Steering of LLMs via Sparse Autoencoder Features,Seonglae Cho; Zekun Wu; Adriano Koshiyama,,,trustworthyai2026.txt
+1,2026,paper,Beyond Static Truthfulness Benchmarks: Two Truths and One Lie for Multi-Agent Deception and Detection,Jason Kong; Lanxiang Hu; Flavio Ponzina; Tajana Rosing,,,trustworthyai2026.txt
+1,2026,paper,Scalable Bayesian Monte Carlo: fast uncertainty estimation beyond deep ensembles,Xinzhu Liang; Joseph Lukens; Sanjaya Lohani; Thomas A. Searles; Brian T. Kirby; Xin Qiu; Kody J. H. Law,,,trustworthyai2026.txt
+1,2026,paper,Nonparametric Variational Differential Privacy via Embedding Parameter Clipping,Dina El Zein; Shashi Kumar; James Henderson,,,trustworthyai2026.txt
+1,2026,paper,DELTA-CROSSCODER: ROBUST CROSSCODER IN NARROW FINE-TUNING REGIMES,Aly M. Kassem; Thomas Jiralerspong; Negar Rostamzadeh; Golnoosh Farnadi,,,trustworthyai2026.txt
+1,2026,paper,Closing the Distribution Gap in Adversarial Training for LLMs,Chengzhi Martin Hu; Jonas Dornbusch; David Lüdke; Stephan Günnemann; Leo Schwinn,,,trustworthyai2026.txt
+1,2026,paper,MONITORING EMERGENT REWARD HACKING DURING GENERATION VIA INTERNAL ACTIVATIONS,Patrick Wilhelm; Thorsten Wittkopp; Odej Kao,,,trustworthyai2026.txt
+1,2026,paper,GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory,Pepijn Cobben; X. Angelo Huang; Thao Amelia Pham; Isabel Dahlgren; Terry Jingchen Zhang; Zhijing Jin,,,trustworthyai2026.txt
+1,2026,paper,BarrierSteer: LLM Safety via Learning Barrier Steering,Thanh Q. Tran; Arun Verma; Kiwan Wong; Bryan Kian Hsiang Low; Daniela Rus; Wei Xiao,,,trustworthyai2026.txt
+1,2026,paper,Dual-Objective Reinforcement Learning with novel Hamilton-Jacobi-Bellman formulations,William Sharpless; Dylan Hirsch; Sander Tonkens; Nikhil Uday Shinde; Sylvia Herbert,,,trustworthyai2026.txt
+1,2026,paper,Inference-Time Backdoors via Hidden Instructions in LLM Chat Templates,Ariel Fogel; Omer Hofman; Eilon Cohen; Roman Vainshtein,,,trustworthyai2026.txt
+1,2026,paper,Moral Preferences of LLMs Under Directed Contextual Influence,Phil Blandfort; Tushar Karayil; Urja Pawar; Robert Graham; Alex McKenzie; Dmitrii Krasheninnikov,,,trustworthyai2026.txt
+1,2026,paper,Learn to be Unlearned: Optimizing Language Models for Unlearning via Clustered Gradient Routing,Vincent Hanke; Jing Xu; Martin Pawelczyk; Michael Backes; Adam Dziedzic; Franziska Boenisch,,,trustworthyai2026.txt
+1,2026,paper,Selective Disclosure: Controlling Information Leakage in DocVQA Explanations,Kangsoo Jung; Mohamed Ali Souibgui; Changkyu Choi; Catuscia Palamidessi,,,trustworthyai2026.txt
+1,2026,paper,Black-box Optimization of LLM Outputs by Asking for Directions,Jie Zhang; Meng Ding; Yang Liu; Jue Hong; Florian Tramèr,,,trustworthyai2026.txt
+1,2026,paper,"Unifying Perspectives on Learning Biases: A Data-Centric Intervention for Holistic Fairness, Robustness, and Generalization",Patrick Vincent; Innocent Nyalala,,,trustworthyai2026.txt
+1,2026,paper,"Same Question, Different Lies: Cross-Context Consistency (C³) for Black-Box Sandbagging Detection",Lin Yulong; Pablo Bernabeu-Perez; Benjamin Arnav; Lennie Wells; Mary Phuong,,,trustworthyai2026.txt
+1,2026,paper,Enhancing Trust in Large Language Models via Uncertainty-Calibrated Fine-tuning,Ranganath Krishnan; Piyush Khanna; Omesh Tickoo,,,trustworthyai2026.txt
+1,2026,paper,Enhancing Deep Neural Network Reliability with Refinement and Calibration,Ramya Hebbalaguppe; K.N Ajay Shastry; Soumya Suvra Ghosal; Chetan Arora,,,trustworthyai2026.txt
+1,2026,paper,AutoBaxBuilder: Bootstrapping Code Security Benchmarking,Tobias von Arx; Niels Mündler; Mark Vero; Maximilian Baader; Martin Vechev,,,trustworthyai2026.txt
+1,2026,paper,Sparse Circuits of Vision Language Alignment,Huizhen Shu; Xuying Li,,,trustworthyai2026.txt
+1,2026,paper,Robust Feature Attribution via Integrated Sensitivity Gradients,Rukmangadh Sai Myana; Sumit Kumar Jha; Yanzhao Wu,,,trustworthyai2026.txt
+1,2026,paper,Investigating Data Interventions for Subgroup Fairness: An ICU Case Study,Erin Tan; Judy Hanwen Shen; Irene Y. Chen,,,trustworthyai2026.txt
+1,2026,paper,"Robust Object Detection via Kronecker Tensor Decomposition: Theory, Algorithms, and Applications",Salman Ahmadi-Asl; Roman Garaev; Hamidreza Behjoo; Asad Masood Khattak; Manuel Mazzara,,,trustworthyai2026.txt
+1,2026,paper,Lightweight and Interpretable Transformer via Mixed Graph Algorithm Unrolling for Traffic Forecast,Ji Qi; Mingxiao Liu; Viet HO TAM Thuc DO; Yuzhe Li; Zhuoshi Pan; Gene Cheung; H. Vicky Zhao,,,trustworthyai2026.txt
+1,2026,paper,Model Organisms for Generalization Resistance Under Distribution Shift,Jou Barzdukas; Jack Peck; Julian Schulz; Paulius Rauba; Lennie Wells,,,trustworthyai2026.txt
+1,2026,paper,Do LLMs Act Like Rational Agents? Measuring Belief Coherence in Probabilistic Decision Making,Khurram Yamin; Jingjing Tang; Santiago Cortes-Gomez; Amit Sharma; Eric Horvitz; Bryan Wilder,,,trustworthyai2026.txt
+1,2026,paper,Hierarchical Retrieval at Scale: Bridging Transparency and Efficiency,Shubham Gupta; Zichao Li; Tianyi Chen; Cem Subakan; Siva Reddy; Perouz Taslakian; Valentina Zantedeschi,,,trustworthyai2026.txt
+1,2026,paper,Exact Certification of Neural Networks and Partition Aggregation Ensembles against Label Poisoning,Ajinkya Mohgaonkar; Lukas Gosch; Mahalakshmi Sabanayagam; Debarghya Ghoshdastidar; Stephan Günnemann,,,trustworthyai2026.txt
+1,2026,paper,Disentangled Safety Adapters Enable Efficient Guardrails and Flexible Inference-Time Alignment,Kundan Krishna; Joseph Yitan Cheng; Charles Maalouf; Leon Alexander Gatys,,,trustworthyai2026.txt
+1,2026,paper,Geometry-Aware Crossover for Effective and Efficient Evolutionary Attacks,Hyo Seo Kim; Gang Luo; Can Chen; Binghui Wang; Yue Duan; Ren Wang,,,trustworthyai2026.txt
+1,2026,paper,Bootstrapping-based Regularisation for Reducing Individual Prediction Instability in Clinical Risk Prediction Models,Sara Matijevic; Christopher Yau,,,trustworthyai2026.txt
+1,2026,paper,TIGHTENING OPTIMALITY GAP WITH CONFIDENCE THROUGH CONFORMAL PREDICTION,Miao Li; Michael Klamkin; Russell Bent; Pascal Van Hentenryck,,,trustworthyai2026.txt
+1,2026,paper,Google's LLM Watermarking System is Vulnerable to Layer Inflation Attack,Romina Omidi; Yun Dong; Binghui Wang,,,trustworthyai2026.txt
+1,2026,paper,TrustLDM: Benchmarking Trustworthiness in Language Diffusion Model,Yichuan Mo; Yukun Jiang; Yanbo Shi; Mingjie Li; Michael Backes; Yang Zhang; Yisen Wang,,,trustworthyai2026.txt
+1,2026,paper,Understanding Empirical Unlearning with Combinatorial Interpretability,Shingo Kodama; Niv Cohen; Micah Adler; Nir N Shavit,,,trustworthyai2026.txt
+1,2026,paper,AdaptNC: Adaptive Nonconformity Scores for Uncertainty-Aware Autonomous Systems in Dynamic Environments,Renukanandan Tumu; Aditya Singh; Rahul Mangharam,,,trustworthyai2026.txt
+1,2026,paper,Digging Deeper: Learning Multi-Level Concept Hierarchies,Oscar Hill; Mateo Espinosa Zarlenga; Mateja Jamnik,,,trustworthyai2026.txt
+1,2026,paper,When RAG Hurts: Diagnosing and Mitigating Attention Distraction in Retrieval-Augmented LVLMs,Beidi Zhao; Wenlong Deng; Xinting Liao; Yushu Li; Nazim Shaikh; Yao Nie; Xiaoxiao Li,,,trustworthyai2026.txt
+1,2026,paper,RouterInterp: Superposed Specialisation in MoE Routing,Ilya Lasy; Nora Yinuo Cai; Kola Ayonrinde,,,trustworthyai2026.txt
+1,2026,paper,Fairness Failure Modes of Multimodal LLMs,Canyu Chen; Anglin Cai; Joan Nwatu; Jianshu Zhang; Yale Li; Han Liu; Jessica Hullman; Rada Mihalcea; Kathleen McKeown; Manling Li,,,trustworthyai2026.txt
+1,2026,paper,Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models,Jingwei Ni; Ekaterina Fadeeva; Tianyi Wu; Mubashara Akhtar; Jiaheng Zhang; Elliott Ash; Markus Leippold; Timothy Baldwin; See-Kiong Ng; Artem Shelmanov; Mrinmaya Sachan,,,trustworthyai2026.txt
+1,2026,paper,The Realignment Problem: When Right becomes Wrong in LLMs,Aakash Sen Sharma; Debdeep Sanyal; Manodeep Ray; Vivek Srivastava; Shirish Karande; Murari Mandal,,,trustworthyai2026.txt
+1,2026,paper,ThaiSafetyBench: Assessing Language Model Safety in Thai Cultural Contexts,Trapoom Ukarapol; Nut Chukamphaeng; Kunat Pipatanakul; Pakhapoom Sarapat,,,trustworthyai2026.txt
+1,2026,paper,Privacy Collapse: Benign Fine-Tuning Can Break Contextual Privacy in Language Models,Anmol Goel; Cornelius Emde; Sangdoo Yun; Seong Joon Oh; Martin Gubri,,,trustworthyai2026.txt
+1,2026,paper,From Data to Behavior: Predicting Unintended Model Behaviors Before Training,Mengru Wang; Zhenqian Xu; Junfeng Fang; Yunzhi Yao; Shumin Deng; Huajun Chen; Ningyu Zhang,,,trustworthyai2026.txt
+1,2026,paper,Latent Personality Alignment: Improving Harmlessness Without Mentioning Harms,Linh Le; David Williams-King; Mohamed Amine Merzouk; Aton Kamanda; Adam Oberman,,,trustworthyai2026.txt
+1,2026,paper,How does information access affect LLM monitors' ability to detect sabotage?,Rauno Arike; Raja Mehta Moreno; Rohan Subramani; Shubhorup Biswas; Francis Rhys Ward,,,trustworthyai2026.txt
+1,2026,paper,Sycophantic Anchors: Localizing and Quantifying User Agreement in Reasoning Models,Jacek Duszenko,,,trustworthyai2026.txt
+1,2026,paper,Mitigating Legibility Tax with Decoupled Prover-Verifier Games,Yegon Kim; Juho Lee,,,trustworthyai2026.txt
+1,2026,paper,Instruction Following by Principled Attention Boosting of Large Language Models,Vitoria Guardieiro; Avishree Khare; Adam Stein; Eric Wong,,,trustworthyai2026.txt
+1,2026,paper,A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring,Usman Anwar; Julianna Piskorz; David D. Baek; David Demitri Africa; Jim Weatherall; Max Tegmark; Christian Schroeder de Witt; Mihaela van der Schaar; David Krueger,,,trustworthyai2026.txt
+1,2026,paper,Causal Analysis of Representation Drift for Robust Deployment,Thomas Y Chen; Daniel Xu,,,trustworthyai2026.txt
+1,2026,paper,MM-PoisonRAG: Disrupting Multimodal RAG with Local and Global Knowledge Poisoning Attacks,Hyeonjeong Ha; Qiusi Zhan; Jeonghwan Kim; Dimitrios Bralios; Saikrishna sanniboina; Nanyun Peng; Kai-Wei Chang; Daniel Kang; Heng Ji,,,trustworthyai2026.txt
+1,2026,paper,VisualScratchpad: Inference-time Visual Concepts Analysis in Vision Language Models,Hyesu Lim; Jinho Choi; Taekyung Kim; Byeongho Heo; Jaegul Choo; Dongyoon Han,,,trustworthyai2026.txt
+1,2026,paper,AgentMisalignment: Measuring the Propensity for Misaligned Behaviour in LLM‑Based Agents,Emma Gouné; Akshat Naik; Patrick Quinn; Guillermo Bosch; Francisco Javier Campos Zabala; Jason Ross Brown; Edward James Young,,,trustworthyai2026.txt
+1,2026,paper,On the Effects of Adversarial Perturbations on Distribution Robustness,Yipei Wang; Zhaoying Pan; Xiaoqian Wang,,,trustworthyai2026.txt
+1,2026,paper,Human-Guided Harm Recovery for Computer Use Agents,Christy Li; Sky CH-Wang; Andi Peng; Andreea Bobu,,,trustworthyai2026.txt
+1,2026,paper,The Semantic Imprinting Hypothesis: How Semantic Watermarks Survive Prompt-based Editing,Sung Ju Lee; Nam Ik Cho,,,trustworthyai2026.txt
+1,2026,paper,When One Modality Rules Them All: Backdoor Modality Collapse in Multimodal Diffusion Models,Qitong Wang; Haoran Dai; Haotian Zhang; Christopher Rasmussen; Binghui Wang,,,trustworthyai2026.txt
+1,2026,paper,Representational de-collapse: Interactions between supervised finetuning and in-context learning in language models,Abrar Elidrisi; Andrew M Saxe; Jin Hwa Lee; Basile Confavreux,,,trustworthyai2026.txt
+1,2026,paper,INFERENCE-TIME SAFETY FOR CODE LLMS VIA RETRIEVAL-AUGMENTED REVISION,Manisha Mukherjee; Vincent Josua Hellendoorn,,,trustworthyai2026.txt
+1,2026,paper,Paranoid Monitors: How Long Context Breaks LLM Agent Supervision,Alicia Yang; Aashiq Muhamed; Mona T. Diab; Virginia Smith,,,trustworthyai2026.txt
+1,2026,paper,The Alignment Waltz: Jointly Training Agents to Collaborate for Safety,Jingyu Zhang; Haozhu Wang; Eric Michael Smith; Sid Wang; Amr Sharaf; Mahesh Pasupuleti; Benjamin Van Durme; Daniel Khashabi; Jason E Weston; Hongyuan Zhan,,,trustworthyai2026.txt
+1,2026,paper,MANATEE: Inference-Time Lightweight Diffusion Based Safety Defense for LLMs,Chun Yan Ryan Kan; Tommy Tran; Vedant Yadav; Ava Cai; Ruizhe Li; Maheep Chaudhary,,,trustworthyai2026.txt
+1,2026,paper,Stress-Testing Alignment Audits with Prompt-Level Strategic Deception,Oliver Daniels; Benjamin M. Marlin; Perusha Moodley; David Lindner,,,trustworthyai2026.txt
+1,2026,paper,Auditing Cascading Risks in Multi-Agent Systems via Semantic–Geometric Co-evolution,Zixun Luo; Yuhang FAN; Hengyu Lin; Youzhi Zhang,,,trustworthyai2026.txt
+1,2026,paper,SafeGuide: Adaptive Inference-Time Safety Control for Diffusion Models,Tong Zhou; Juyang Bai; Xiaolin Xu; Shaolei Ren,,,trustworthyai2026.txt
+1,2026,paper,Towards Statistical Verification for Trustworthy AI,Blossom Metevier; Max Springer; Bohdan Turbal; Aleksandra Korolova,,,trustworthyai2026.txt
+1,2026,paper,Position: Beyond Reasoning Zombies — AI Reasoning Requires Process Validity,Rachel Lawrence; Jacqueline R. M. A. Maasch,,,trustworthyai2026.txt
+1,2026,paper,"GuardReasoner-Omni: A Reasoning-based Multi-modal Guardrail for Text, Image, and Video",Zhenhao Zhu; Yue Liu; Yanpei Guo; Wenjie Qu; Cancan Chen; Yufei He; Yibo Li; Yulin Chen; Tianyi Wu; Huiying Xu; Xinzhong Zhu; Jiaheng Zhang,,,trustworthyai2026.txt
+1,2026,paper,Watermarking Discrete Diffusion Language Models,Avi Bagchi; Akhil Bhimaraju; Moulik Choraria; Daniel Alabi; Lav R. Varshney,,,trustworthyai2026.txt
+1,2026,paper,SureFED: Robust Federated Learning via Uncertainty-Aware Inward and Outward Inspection,Nasimeh Heydaribeni; Ruisi Zhang; Tara Javidi; Cristina Nita-Rotaru; Farinaz Koushanfar,,,trustworthyai2026.txt
+1,2026,paper,Efficient Refusal Ablation in LLM through Optimal Transport,Geraldin Nanfack; Elvis Dohmatob,,,trustworthyai2026.txt
+1,2026,paper,Expert-guided Clinical Text Augmentation via Query-Based Model Collaboration,Dongkyu Cho; Miao Zhang; Gregory D Lyng; Rumi Chunara,,,trustworthyai2026.txt
+1,2026,paper,Collaborative Threshold Watermarking,Tameem Bakr; Anish Ambreth; Nils Lukas,,,trustworthyai2026.txt
+1,2026,paper,Calibrated Predictive Lower Bounds on Time-to-Unsafe-Sampling in LLMs,Hen Davidov; Shai Feldman; Gilad Freidkin; Yaniv Romano,,,trustworthyai2026.txt
+1,2026,paper,Explaining Grokking in Transformers through the Lens of Inductive Bias,Jaisidh Singh; Diganta Misra; Antonio Orvieto,,,trustworthyai2026.txt
+1,2026,paper,GLEAN: Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification,Yichi Zhang; Nabeel Seedat; Yinpeng Dong; Peng Cui; Jun Zhu; Mihaela van der Schaar,,,trustworthyai2026.txt
+1,2026,paper,When Bias Pretends to Be Truth: How Spurious Correlations Undermine Hallucination Detection in LLMs,Shaowen Wang; Yiqi Dong; Ruinian Chang; Tansheng Zhu; Yuebo Sun; Kaifeng Lyu; Jian Li,,,trustworthyai2026.txt
+1,2026,paper,Post-hoc Stochastic Concept Bottleneck Models,Wiktor Hoffmann; Sonia Laguna; Moritz Vandenhirtz; Emanuele Palumbo; Julia E Vogt,,,trustworthyai2026.txt
+1,2026,paper,Simple LLM Baselines are Competitive for Model Diffing,Elias Kempf; Simon Schrodi; Bartosz Cywiński; Thomas Brox; Neel Nanda; Arthur Conmy,,,trustworthyai2026.txt
+1,2026,paper,Benchmarking AI Control Protocols for Safety in Medical Question-Answering Tasks,Guido Freire; Agustín E. Martínez-Suñé; Viviana Cotik,,,trustworthyai2026.txt
+1,2026,paper,RAPO: Risk-Aware Preference Optimization for Generalizable Safe Reasoning,Zeming Wei; Qiaosheng Zhang; Xia Hu; Xingcheng Xu,,,trustworthyai2026.txt
+1,2026,paper,Visual Disentangled Diffusion Autoencoders: Scalable Counterfactual Generation for Foundation Models,Sidney Bender; Marco Morik,,,trustworthyai2026.txt
+1,2026,paper,Always Keep Your Promises: A Model-Agnostic Attribution Algorithm for Neural Networks,Kevin Lee; Duncan Halverson; Pablo Andres Millan Arias,,,trustworthyai2026.txt
+1,2026,paper,Fault-Tolerant Preference Alignment via Multi-Agent Verification,Elias Hossain; Maryam Rahimimovassagh; Subash neupane; Mohammad Jahid Ibna Basher; Ivan Garibay; Niloofar Yousefi,,,trustworthyai2026.txt
+1,2026,paper,Tuning Just Enough: Lightweight Backdoor Attacks on Multi-Encoder Diffusion Models,Ziyuan Chen; Yujin Jeong; Tobias Braun; Anna Rohrbach,,,trustworthyai2026.txt
+1,2026,paper,Pay Attention to the Triggers: Constructing Backdoors That Survive Distillation,Giovanni De Muri; Mark Vero; Robin Staab; Martin Vechev,,,trustworthyai2026.txt
+1,2026,paper,Explainability Is Not a Feature: A Position on Trustworthy AI,Gabriel Banaggia; Eduardo Soares; Renato Cerqueira; Emilio Vital Brazil; Simone Barbosa,,,trustworthyai2026.txt
+1,2026,paper,Prototype-Based Selective Prediction for Multimodal Instruction Models,Eduardo Soares; Emilio Vital Brazil; Plamen P Angelov; Victor Y. Shirasuna; Renato Cerqueira,,,trustworthyai2026.txt
+1,2026,paper,Forgetting is Competition: Rethinking Unlearning as Representation Interference in Diffusion Models,Ashutosh Ranjan; Vivek Srivastava; Shirish Karande; Murari Mandal,,,trustworthyai2026.txt
+1,2026,paper,Query Circuits: Explaining How Language Models Answer User Prompts,Tung-Yu Wu; Fazl Barez,,,trustworthyai2026.txt
+1,2026,paper,Deception in Dialogue: Evaluating and Mitigating Deceptive Behavior in Large Language Models,Marwa Abdulhai; Ryan Cheng; Aryansh Shrivastava; Natasha Jaques; Yarin Gal; Sergey Levine,,,trustworthyai2026.txt
+1,2026,paper,A Positive Case for Faithfulness: LLM Self-Explanations Help Predict Model Behavior,Harry Mayne; Justin Singh Kang; Dewi Sid William Gould; Kannan Ramchandran; Adam Mahdi; Noah Y. Siegel,,,trustworthyai2026.txt
+1,2026,paper,Understanding Adversarial Transfer Across Modalities: Why Representation-Space Attacks Fail Where Data-Space Attacks Succeed,Isha Gupta; Rylan Schaeffer; Joshua Kazdan; Ken Liu; Sanmi Koyejo,,,trustworthyai2026.txt
+1,2026,paper,Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency,Haoming Xu; Ningyuan Zhao; Yunzhi Yao; Weihong Xu; Hongru Wang; Xinle Deng; Shumin Deng; Jeff Z. Pan; Huajun Chen; Ningyu Zhang,,,trustworthyai2026.txt
+1,2026,paper,DLM-Scope: Mechanistic Interpretability of Diffusion Language Models via Sparse Autoencoders,Xu Wang; Bingqing Jiang; Yu Wan; Baosong Yang; Lingpeng Kong; Difan Zou,,,trustworthyai2026.txt
+1,2026,paper,Training with Honeypots: Reshaping How LLMs Fail,Samuel Simko; Punya Syon Pandey; Zhijing Jin; Bernhard Schölkopf,,,trustworthyai2026.txt
+1,2026,paper,Improving Semantic Uncertainty Quantification in Question Answering via Token-Level Temperature Scaling,Tom A. Lamb; Desi R. Ivanova; Philip Torr; Tim G. J. Rudner,,,trustworthyai2026.txt
+1,2026,paper,Agentic Uncertainty Reveals Agentic Overconfidence,Jean Kaddour; Srijan Patel; Gbetondji Jean-Sebastien Dovonon; Leo Richter; Pasquale Minervini; Matt J. Kusner,,,trustworthyai2026.txt
+1,2026,paper,Disentangling goal and framing for detecting LLM jailbreaks,Amirhossein Farzam; Majid Behbahani; Mani Malek; Yuriy Nevmyvaka; Guillermo Sapiro,,,trustworthyai2026.txt
+1,2026,paper,BUDDY: Blending Training and Deployment Data with Weighted Expert Ensembles for Post-hoc LLM Calibration,Aishwarya Mandyam; Wenhui Sophia Lu; Wing Hung Wong; John Duchi; Barbara E Engelhardt,,,trustworthyai2026.txt
+1,2026,paper,Secure Code Generation via Online Reinforcement Learning with Vulnerability Reward Model,Tianyi Wu; Mingzhe Du; Yue Liu; Chengran Yang; Terry Yue Zhuo; Jiaheng Zhang; See-Kiong Ng,,,trustworthyai2026.txt
+1,2026,paper,Constructive Circuit Amplification: Improving Math Reasoning in LLMs via Targeted Sub-Network Updates,Nikhil Prakash; Donghao Ren; Dominik Moritz; Yannick Assogba,,,trustworthyai2026.txt
+1,2026,session,Organizers,,,,trustworthyai2026.txt
+1,2026,talk,Organizing committee,Tsui-Wei Weng (organizer); Nghia Hoang (organizer); Tengfei Ma (organizer); Jake Snell (organizer); Francesco Croce (organizer); Chandan Singh (organizer); Subarna Tripathi (organizer); Lam Nguyen (organizer),Organizers,,trustworthyai2026.txt

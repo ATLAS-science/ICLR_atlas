@@ -1,0 +1,23 @@
+# Settings of the HCAIR atlas. It has no repository of its own: it lives in
+# the folder hcair/ of this conference atlas, and its page is docs/hcair/
+# (build: ATLAS_SUB=hcair). Made by tools/import_workshops.py.
+id: hcair
+short: "HCAIR"
+name: "From Human Cognition to AI Reasoning: Models, Methods, and Applications"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ICLR_atlas
+site: https://atlas-science.github.io/ICLR_atlas/hcair/
+intro: >-
+  Every circle is a person who took part in HCAIR (From Human Cognition to AI Reasoning: Models, Methods, and Applications).
+  It is about from human thinking to machine thinking.
+  It was held together with ICLR, the International Conference on Learning Representations (2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

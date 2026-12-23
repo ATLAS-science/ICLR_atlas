@@ -1,0 +1,77 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,PREFERENCE OPTIMIZATION FOR CONCEPT BOTTLENECK MODELS,Emiliano Penaloza; Tianyue Zhang; Laurent Charlin; Mateo Espinosa Zarlenga,,,bialign2025.txt
+1,2025,paper,Learning From Diverse Experts: Behavior Alignment Through Multi-Objective Inverse Reinforcement Learning,Jun-Jie Yang; Qian-You Zhang; Chia-Heng Hsu; Xi Liu; Ping-Chun Hsieh,,,bialign2025.txt
+1,2025,paper,Probing Mechanical Reasoning in Large Vision Language Models,Haoran Sun; Yijiang Li; Qingying Gao; Haiyun Lyu; Dezhi Luo; Hokin Deng,,,bialign2025.txt
+1,2025,paper,The Human Visual System Can Inspire New Interaction Paradigms for LLMs,Diana Robinson; Neil Lawrence,,,bialign2025.txt
+1,2025,paper,AI-enhanced semantic feature norms for 786 concepts,Siddharth Suresh; Kushin Mukherjee; Tyler Giallanza; Xizheng Yu; Mia Patil; Jonathan Cohen; Timothy Rogers,,,bialign2025.txt
+1,2025,paper,Scalably Solving Assistance Games,Cassidy Laidlaw; Eli Bronstein; Timothy Guo; Dylan Feng; Lukas Berglund; Justin Svegliato; Stuart Russell; Anca D. Dragan,,,bialign2025.txt
+1,2025,paper,Patterns and Mechanisms of Contrastive Activation Engineering,Yixiong Hao; Ayush Panda; Stepan Shabalin; Sheikh Abdur Raheem Ali,,,bialign2025.txt
+1,2025,paper,Value Alignment in the Global South: A Multidimensional Approach to Norm Elicitation in Indian Contexts,Atmadeep Ghoshal; Martim Brandao; Ruba Abu-Salma,,,bialign2025.txt
+1,2025,paper,Active Human Feedback Collection via Neural Contextual Dueling Bandits,Arun Verma; Xiaoqiang Lin; Zhongxiang Dai; Daniela Rus; Bryan Kian Hsiang Low,,,bialign2025.txt
+1,2025,paper,CTRL-Rec: Controlling Recommender Systems With Natural Language,Micah Carroll; Adeline Foote; Kevin Feng; Marcus Williams; Anca D. Dragan; W. Bradley Knox; Smitha Milli,,,bialign2025.txt
+1,2025,paper,Vision Language Models See What You Want but not What You See,Qingying Gao; Yijiang Li; Haiyun Lyu; Haoran Sun; Dezhi Luo; Hokin Deng,,,bialign2025.txt
+1,2025,paper,Data-adaptive Safety Rules for Training Reward Models,Xiaomin Li; Mingye Gao; Zhiwei Zhang; Jingxuan Fan; Weiyu Li,,,bialign2025.txt
+1,2025,paper,D3PO: Preference-Based Alignment of Discrete Diffusion Models,Umberto Borso; Davide Paglieri; Jude Wells; Tim Rocktaeschel,,,bialign2025.txt
+1,2025,paper,SafeChain: Safety of Language Models with Long Chain-of-Thought Reasoning Capabilities,Fengqing Jiang; Zhangchen Xu; Yuetai Li; Luyao Niu; Zhen Xiang; Bo Li; Bill Yuchen Lin; Radha Poovendran,,,bialign2025.txt
+1,2025,paper,Symmetry-Breaking Augmentations for Ad Hoc Teamwork,Ravi Hammond; Dustin Craggs; Mingyu Guo; Jakob Foerster; Ian Reid,,,bialign2025.txt
+1,2025,paper,A Sociotechnical Perspective on Aligning AI with Pluralistic Human Values,Dalia Ali; Aysenur Kocak; Michèle Wieland; Dora Zhao; Allison Koenecke; Orestis Papakyriakopoulos,,,bialign2025.txt
+1,2025,paper,Mitigating Societal Cognitive Overload in the Age of AI: Challenges and Directions,Salem Lahlou,,,bialign2025.txt
+1,2025,paper,Policy Prototyping for LLMs: Pluralistic Alignment via Interactive and Collaborative Policymaking,Kevin Feng; Inyoung Cheong; Quan Chen; Amy Zhang,,,bialign2025.txt
+1,2025,paper,A Benchmark for Scalable Oversight Mechanisms,Abhimanyu Pallavi Sudhir; Jackson Kaunismaa; Arjun Panickssery,,,bialign2025.txt
+1,2025,paper,From Intuition to Understanding: Using AI Peers to Overcome Physics Misconceptions,Ruben Weijers; Denton Wu; Hannah Betts; Tamara Jacod; Luke Yuxiang Guan; Vidya Sujaya; Kushal Dev; Toshali Goel; William Delooze; Reihaneh Rabbany; Ying Wu; Jean-François Godbout; Kellin Pelrine,,,bialign2025.txt
+1,2025,paper,Understanding (Un)Reliability of Steering Vectors in Language Models,Joschka Braun; Carsten Eickhoff; David Krueger; Seyed Ali Bahrainian; Dmitrii Krasheninnikov,,,bialign2025.txt
+1,2025,paper,Aligning LLMs with Domain Invariant Reward Models,David Wu; Sanjiban Choudhury,,,bialign2025.txt
+1,2025,paper,Drift: Efficient Implicit Personalization of Large Language Models,Minbeom Kim; Kang-il Lee; Seongho Joo; Hwaran Lee; Kyomin Jung,,,bialign2025.txt
+1,2025,paper,Beyond Bradley-Terry Models: A General Preference Model for Language Model Alignment,Yifan Zhang; Ge Zhang; Yue Wu; Kangping Xu; Quanquan Gu,,,bialign2025.txt
+1,2025,paper,Exploring Persona-dependent LLM Alignment for the Moral Machine Experiment,Jiseon Kim; Jea Kwon; Luiz Felipe Vecchietti; Alice Oh; Meeyoung Cha,,,bialign2025.txt
+1,2025,paper,Augmenting Image Annotation: A Human–LLM Collaborative Framework for Efficient Object Selection and Label Generation,HE Zhang; Xinyi Fu; John Carroll,,,bialign2025.txt
+1,2025,paper,CoPL: Collaborative Preference Learning for Personalizing LLMs,Youngbin Choi; Seunghyuk Cho; Minjong Lee; MoonJeong Park; Yesong Ko; Jungseul Ok; Dongwoo Kim,,,bialign2025.txt
+1,2025,paper,Broaden your SCOPE! Efficient Conversation Planning for LLMs using Semantic Space,Zhiliang Chen; Xinyuan Niu; Chuan Sheng Foo; Bryan Kian Hsiang Low,,,bialign2025.txt
+1,2025,paper,Sycophancy Claims about Language Models: The Missing Human-in-the-Loop,Jan Batzner; Volker Stocker; Stefan Schmid; Gjergji Kasneci,,,bialign2025.txt
+1,2025,paper,The Alignment Trilemma: A Theoretical Perspective on Recursive Misalignment and Human-AI Adaptation Dynamics,Tarun Raheja; Nilay Pochhi,,,bialign2025.txt
+1,2025,paper,Superalignment with Dynamic Human Values,Florian Mai; David Kaczér; Nicholas Corrêa; Lucie Flek,,,bialign2025.txt
+1,2025,paper,InterFeedback: Unveiling Interactive Intelligence of Large Multimodal Models with Human Feedback,Henry Zhao; Wenqi Pei; Yifei Tao; Haiyang Mei; Mike Zheng Shou,,,bialign2025.txt
+1,2025,paper,Human Alignment: How Much We Adapt to LLMs?,Cazalet Tanguy; Ruben Janssens; Tony Belpaeme; Joni Dambre,,,bialign2025.txt
+1,2025,paper,OUTLIER-AWARE PREFERENCE OPTIMIZATION FOR LARGE LANGUAGE MODELS,Pragya Srivastava; Sai Nalli; Amit Jayant Deshpande; Amit Sharma,,,bialign2025.txt
+1,2025,paper,Towards LVLM-Aided Alignment of Task-Specific Vision Models,Alexander Koebler; Christian Greisinger; Jan Paulus; Ingo Thon; Florian Buettner,,,bialign2025.txt
+1,2025,paper,Can RLHF be More Efficient with Imperfect Reward Models? A Policy Coverage Perspective,Jiawei Huang; Bingcong Li; Christoph Dann; Niao He,,,bialign2025.txt
+1,2025,paper,TRIG-Bench: A Benchmark for Text-Rich Image Grounding,Ming Li; Ruiyi Zhang; Jian Chen; Tianyi Zhou,,,bialign2025.txt
+1,2025,paper,Envision Human-AI Perceptual Alignment from a Multimodal Interaction Perspective,Shu Zhong; Marianna Obrist,,,bialign2025.txt
+1,2025,paper,Monitoring LLM Agents for Sequentially Contextual Harm,Chen Yueh-Han; Nitish Joshi; Yulin Chen; He He; Rico Angell,,,bialign2025.txt
+1,2025,paper,Representational Difference Clustering,Neehar Kondapaneni; Emily Gu; Oisin Mac Aodha; Pietro Perona,,,bialign2025.txt
+1,2025,paper,PILAF: Optimal Human Preference Sampling for Reward Modeling,Yunzhen Feng; Ariel Kwiatkowski; Kunhao Zheng; Julia Kempe; Yaqi Duan,,,bialign2025.txt
+1,2025,paper,AI Systematically Rewires the Flow of Ideas,Zhonghao He; Tianyi Qiu; Tao Lin; Moshe Glickman; Atoosa Kasirzadeh; John Wihbey; Max Kleiman-Weiner,,,bialign2025.txt
+1,2025,paper,PARSE-Ego4D: Toward Bidirectionally Aligned Action Recommendations for Egocentric Videos,Steven Abreu; Tiffany Do; Karan Ahuja; Eric Gonzalez; Lee Payne; Daniel McDuff; Mar Gonzalez-Franco,,,bialign2025.txt
+1,2025,paper,Online Learning and Equilibrium Computation with Ranking Feedback,Mingyang Liu; Yongshan Chen; Zhiyuan Fan; Gabriele Farina; Asuman Ozdaglar; Kaiqing Zhang,,,bialign2025.txt
+1,2025,paper,Societal Alignment Frameworks Can Improve LLM Alignment,Karolina Stanczak; Nicholas Meade; Mehar Bhatia; Hattie Zhou; Konstantin Böttinger; Jeremy Barnes; Jason Stanley; Jessica Montgomery; Richard Zemel; Nicolas Papernot; Nicolas Chapados; Denis Therien; Timothy Lillicrap; Ana Marasovic; Sylvie Delacroix; Gillian Hadfield; Siva Reddy,,,bialign2025.txt
+1,2025,paper,TraCeS: Trajectory Based Credit Assignment For Safe Reinforcement Learning,Siow Meng Low; Akshat Kumar,,,bialign2025.txt
+1,2025,paper,ValueMap: Mapping Crowdsourced Human Values to Computational Scores for Bi-directional Alignment,Priya DCosta; Rupkatha Hira,,,bialign2025.txt
+1,2025,paper,Observability of Latent States in Generative AI Models,Tian Yu Liu; Stefano Soatto; Matteo Marchi; Pratik A Chaudhari; Paulo Tabuada,,,bialign2025.txt
+1,2025,paper,Rethinking Anti-Misinformation AI,Vidya Sujaya; Kellin Pelrine; Andreea Musulan; Reihaneh Rabbany,,,bialign2025.txt
+1,2025,paper,Negotiative Alignment: An interactive approach to human-AI co-adaptation for clinical applications,Florence X Doo; Nikhil Shah; Pranav Kulkarni; Vishwa Parekh; Heng Huang,,,bialign2025.txt
+1,2025,paper,Societal Impacts Research Requires Usage-Based Benchmarks for Creative Tasks,Judy Shen; Carlos Guestrin,,,bialign2025.txt
+1,2025,paper,Inference-time Alignment in Continuous Space,Yige Yuan; Teng Xiao; Li Yunfan; Bingbing Xu; Shuchang Tao; Yunqi Qiu; Huawei Shen; Xueqi Cheng,,,bialign2025.txt
+1,2025,paper,SWEPO: Simultaneous Weighted Preference Optimization for Group Contrastive Alignment,Taneesh Gupta; Rahul Madhavan; Xuchao Zhang; Chetan Bansal; Saravanakumar Rajmohan,,,bialign2025.txt
+1,2025,paper,Rethinking AI cultural alignment,Michal Bravansky; Filip Trhlík; Fazl Barez,,,bialign2025.txt
+1,2025,paper,A Roadmap for Human-Agent Moral Alignment: Integrating Pre-defined Intrinsic Rewards and Learned Reward Models,Elizaveta Tennant; Stephen Hailes; Mirco Musolesi,,,bialign2025.txt
+1,2025,paper,Representational Alignment Supports Effective Teaching,Ilia Sucholutsky; Katherine Collins; Maya Malaviya; Nori Jacoby; Weiyang Liu; Theodore Sumers; Michalis Korakakis; Umang Bhatt; Mark Ho; Joshua B Tenenbaum; Bradley Love; Zachary Pardos; Adrian Weller; Thomas L. Griffiths,,,bialign2025.txt
+1,2025,paper,"We Shape AI, and Thereafter AI Shape Us: Humans Align with AI through Social Influences",Jingshu Li; Tianqi Song; Beichen Xue; Yi-Chieh Lee,,,bialign2025.txt
+1,2025,paper,The Lock-in Hypothesis: Stagnation by Algorithm,Tianyi Qiu; Zhonghao He; Tejasveer Chugh; Max Kleiman-Weiner,,,bialign2025.txt
+1,2025,paper,Multi-Objective Probabilistic Preference Learning with Soft and Hard Bounds,Edward Chen; Sang Truong; Natalie Dullerud; Sanmi Koyejo; Carlos Guestrin,,,bialign2025.txt
+1,2025,paper,"A Pilot Study of Weak-to-Strong Generalization in Safety, Toxicity, and Legal Reasoning",Ruimeng Ye; Yang Xiao; Bo Hui,,,bialign2025.txt
+1,2025,paper,Moral Alignment for LLM Agents,Elizaveta Tennant; Stephen Hailes; Mirco Musolesi,,,bialign2025.txt
+1,2025,paper,Shared Similarity Between Humans and Chatbots: Exploring Human Willingness to Seek Social Support From Chatbots,Zicheng Zhu; Tianqi Song; Jefferson Lim; Chi-Lan Yang; Yi-Chieh Lee,,,bialign2025.txt
+1,2025,paper,Addressing and Visualizing Misalignments in Human Task-Solving Trajectories,Sejin Kim; Hosung Lee; Sundong Kim,,,bialign2025.txt
+1,2025,paper,Vision Language Models Know Law of Conservation without Understanding More-or-Less,Dezhi Luo; Haiyun Lyu; Qingying Gao; Haoran Sun; Yijiang Li; Hokin Deng,,,bialign2025.txt
+1,2025,paper,Order Independence With Finetuning,Katrina Brown; Reid McIlroy-Young,,,bialign2025.txt
+1,2025,session,Talks and panels,,,,bialign2025.txt
+1,2025,talk,CHI Oral 1: Policy Prototyping for LLMs: Pluralistic Alignment via Interactive and Collaborative Policymaking,Kevin Feng,Talks and panels,,bialign2025.txt
+1,2025,talk,CHI Oral 2: Augmenting Image Annotation: A Human–LLM Collaborative Framework for Efficient Object Selection and Label Generation,HE Zhang,Talks and panels,,bialign2025.txt
+1,2025,talk,"Processing, Priming, Probing: Human Interventions for Explainability Alignment",Kenza Amara,Talks and panels,,bialign2025.txt
+1,2025,talk,Bidirectional Alignment for Inclusive Narrative Generation,Ken Kawamura,Talks and panels,,bialign2025.txt
+1,2025,talk,Position: Interpretability is a Bidirectional Communication Problem,Kola Ayonrinde,Talks and panels,,bialign2025.txt
+1,2025,talk,Investigating Alignment Signals in Initial Token Representations,Carl Rosenblatt,Talks and panels,,bialign2025.txt
+1,2025,talk,Cooperative Agency-Centered LLMs,Iyadunni J. Adenuga,Talks and panels,,bialign2025.txt
+1,2025,panel,Panel Discussion with Experts,Richard Ngo; Frauke Kreuter; Pavel Izmailov; Tammy Masterson,Talks and panels,,bialign2025.txt
+1,2025,session,Organizers,,,,bialign2025.txt
+1,2025,talk,Organizing committee,Hua Shen (organizer); Ziqiao Ma (organizer); Reshmi Ghosh (organizer); Tiffany Knearem (organizer); Michael Xieyang Liu (organizer); Sherry Wu (organizer); Andrés Monroy-Hernández (organizer); Diyi Yang (organizer); Antoine Bosselut (organizer); Furong Huang (organizer); Tanu Mitra (organizer); Joyce Chai (organizer); Marti Hearst (organizer); Dawn Song (organizer); Yang Li (organizer),Organizers,,bialign2025.txt

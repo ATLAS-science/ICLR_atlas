@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Pareto Invariant Risk Minimization: Towards Mitigating The Optimization Dilemma in Out-of-Distribution Generalization,Yongqiang Chen; Kaiwen Zhou; Yatao Bian; Binghui Xie; Bingzhe Wu; Yonggang Zhang; Kaili Ma; Han Yang; Peilin Zhao; Bo Han; James Cheng,,,domaingen2023.txt
+1,2023,paper,Low-Entropy Latent Variables Hurt Out-of-Distribution Performance,Nandi Schoots; Dylan Cope,,,domaingen2023.txt
+1,2023,session,Organizers,,,,domaingen2023.txt
+1,2023,talk,Organizing committee,Aniket Anand Deshmukh (organizer); Henry Gouk (organizer); Da Li (organizer); Cuiling Lan (organizer); Kaiyang Zhou (organizer); Timothy Hospedales (organizer),Organizers,,domaingen2023.txt

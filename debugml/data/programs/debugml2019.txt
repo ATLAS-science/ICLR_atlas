@@ -1,0 +1,43 @@
+# Debug ML 2019, held with ICLR 2019
+# source: https://debug-ml-iclr2019.github.io/ (read 2026-12-23)
+Discovery of Intersectional Bias in Machine Learning Using Automatic Subgroup Generation | Angel Cabrera {Angel Cabrera Dblpbbxeiaf}; Minsuk Kahng {Minsuk Kahng Dblpbfxidbd}; Fred Hohman {Fred Hohman Dblpbjjxcgij}; Jamie Morgenstern {Jamie Morgenstern Dblpgexigba}; Duen Horng Chau {Duen Horng Chau Dblpbaxcgha}
+Calibration of Encoder Decoder Models for Neural Machine Translation | Aviral Kumar {Aviral Kumar Dblpcacxhjgb}; Sunita Sarawagi {Sunita Sarawagi Dblpsxsunitasarawagi}
+Step-wise Sensitivity Analysis: Identifying Partially Distributed Representations for Interpretable Deep Learning | Botty Dimanov {Botty Dimanov Dblpcfjxfjja}; Mateja Jamnik {Mateja Jamnik Dblpebxbdjc}
+Handling Bias in AI Using Simulation | Daniel McDuff {Daniel McDuff Dblpgdxjgag}; Roger Cheng {Roger Cheng Dblpicxdcbg}; Ashish Kapoor {Ashish Kapoor Dblpjdxbgb}
+Inverting Layers of a Large Generator | David Bau {David Bau Dblpehxdgbe}; Jun-Yan Zhu {Jun-Yan Zhu Dblpbbhxehic}; William Peebles {William Peebles Dblpddgxfbci}; Hendrik Strobelt {Hendrik Strobelt Dblpghxhfch}; Jonas Wulff {Jonas Wulff Dblphjxhaja}; Bolei Zhou {Bolei Zhou Dblpegxiagg}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
+MAST: A Tool for Visualizing CNN Model Architecture Searches | Dylan Cashman {Dylan Cashman Dblpcagxaaef}; Adam Perer {Adam Perer Dblpbexdiic}; Hendrik Strobelt {Hendrik Strobelt Dblpghxhfch}
+Visualizations of Decision Regions in the Presence of Adversarial Examples | Grzegorz Swirszcz {Grzegorz Swirszcz Dblpfexgdeb}; Brendan O'Donoghue {Brendan O'Donoghue Dblpbbgxdfih}; Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}
+BertViz: A Tool for Visualizing Multi-Head Self-Attention in the BERT Model | Jesse Vig {Jesse Vig Dblpcexciia}
+Where To Be Adversarial Perturbations Added? Investigating and Manipulating Pixel Robustness Using Input Gradients | Jisung Hwang {Jisung Hwang Dblpdagxdbfc}; Younghoon Kim; Sanghyuk Chun {Sanghyuk Chun Dblpcbdxbajf}; Jaejun Yoo {Jaejun Yoo Dblpbebxiihiyb}; Ji-Hoon Kim {Ji-Hoon Kim Dblpfbxeagayc}; Dongyoon Han {Dongyoon Han Dblpbfbxiihg}
+Dissecting Pruned Neural Networks | Jonathan Frankle {Jonathan Frankle Dblpbgjxjhhg}; David Bau {David Bau Dblpehxdgbe}
+Monitoring Opaque Learning Systems | Leilani Gilpin {Leilani Gilpin Dblpcbfxiiei}
+Model Agnostic Globally Interpretable Explanations | Piyush Gupta {Piyush Gupta Dblpfhxgcjf}; Nikaash Puri {Nikaash Puri Dblpbhbxccda}; Sukriti Verma {Sukriti Verma Dblpcacxbhcj}; Pratiksha Agarwal {Pratiksha Agarwal Dblpcacxbjgc}; Balaji Krishnamurthy {Balaji Krishnamurthy Dblphjxbahg}
+Debugging Trained Machine Learning Models Using Flip Points | Roozbeh Yousefzadeh {Roozbeh Yousefzadeh Dblpcdixafgd}; Dianne O'Leary
+Universal Multi-Party Poisoning Attacks | Saeed Mahloujifar {Saeed Mahloujifar Dblpcaixaicf}; Ameer Mohammed; Mohammad Mahmoody {Mohammad Mahmoody Dblpfgxidci}
+Failing Loudly: An Empirical Study of Methods for Detecting Dataset Shift | Stephan Rabanser {Stephan Rabanser Dblpcbaxcdjj}; Stephan Guennemann; Zachary Lipton {Zachary Lipton Dblpbecxcidj}
+Empirically Measuring Concentration: Fundamental Limits on Intrinsic Robustness | Xiao Zhang {Xiao Zhang Dblpejxeehiybg}; Saeed Mahloujifar {Saeed Mahloujifar Dblpcaixaicf}; Mohammad Mahmoody {Mohammad Mahmoody Dblpfgxidci}; David Evans {David Evans Dblpexdavidevans}
+Taking a HINT: Leveraging Explanations to Make Vision and Language Models More Grounded | Ramprasaath R. Selvaraju {Ramprasaath R. Selvaraju Dblpbiixfjci}; Stefan Lee {Stefan Lee Dblpbfixfiaj}; Yilin Shen {Yilin Shen Dblpdaxdid}; Hongxia Jin {Hongxia Jin Dblpffxchij}; Shalini Ghosh {Shalini Ghosh Dblpefxedca}; Dhruv Batra {Dhruv Batra Dblpghxgfig}; Devi Parikh {Devi Parikh Dblpgexcbcb}
+Similarity of Neural Network Representations Revisited | Simon Kornblith {Simon Kornblith Dblpccaxeafj}; Mohammad Norouzi {Mohammad Norouzi Dblpbcxhgfjyc}; Honglak Lee {Honglak Lee Dblpfixcfgc}; Geoffrey Hinton {Geoffrey Hinton Dblpbaxdcei}
+NeuralVerification.jl: Algorithms for Verifying Deep Neural Networks | Changliu Liu {Changliu Liu Dblpbggxdfgd}; Tomer Arnon {Tomer Arnon Dblpcdixabcf}; Christopher Lazarus {Christopher Lazarus Dblpbiaxdfcb}; Mykel Kochenderfer {Mykel Kochenderfer Dblpdexcacj}
+Debugging Machine Learning via Model Assertions | Daniel Kang {Daniel Kang Dblpeaxgdaa}; Deepti Raghavan {Deepti Raghavan Dblpcbfxejda}; Peter Bailis {Peter Bailis Dblpehxiibg}; Matei Zaharia {Matei Zaharia Dblpdgxcbdd}
+The Scientific Method in the Science of Machine Learning | Jessica Zosa Forde {Jessica Zosa Forde Dblpcdjxiejg}; Michela Paganini {Michela Paganini Dblpcbaxcgaj}
+Operationalising Risk Management for Machine Learning: Building a Protocol-Driven System for Performance, Explainability, and Fairness | Imran Ahmed; Giles L. Colclough {Giles L. Colclough Dblpbgfxjbib}; Daniel First {Daniel First Dblpcdaxaife}; QuantumBlack contributors
+Building Models for Mobile Video Understanding | Franck Ngamkan; Geneviève Patterson {Geneviève Patterson Dblpbbhxeicj}
+Debugging Large Scale Deep Recommender Systems using uncertainty estimations and attention | Inbar Naor; Ofer Alper; Dan Friedman {Dan Friedman Dblpcafxjdig}; Gil Chamiel {Gil Chamiel Dblphgxdbci}
+Adversarial Examples for Electrocardiograms | Xintian Han {Xintian Han Dblpcddxebgh}; Yuxuan Hu {Yuxuan Hu Dblpbfhxchih}; Luca Foschini {Luca Foschini Dblpbbxcbchyc}; Lior Jankelson {Lior Jankelson Dblpcebxgiej}; Rajesh Ranganath {Rajesh Ranganath Dblpjhxhafh}
+Debuggable Machine Learning with ConX and Comet.ml | Cecelia Shao; Douglas Blank {Douglas Blank Dblpfcxeedh}
+Evidence Based Debugging with DRL-Monitor | Giang Dao {Giang Dao Dblpbdixbjge}; Minwoo Lee
+Black Box Attacks on Transformer Language Models | Vedant Misra {Vedant Misra Dblpcexifai}
+Improving Jobseeker-Employer Match Models at Indeed Through Process, Visualization, and Exploration | Benjamin Link {Benjamin Link Dblpcexbbbah}; Eric Lawrence; Rosemarie Scott; Aaron Pigeon; Jon Witte
+@session Talks and panels |
+@invited A New Perspective on Adversarial Perturbations | Aleksander Madry {Aleksander Madry Dblpghxcefe}
+@invited Verifiable Reinforcement Learning via Policy Extraction | Osbert Bastani {Osbert Bastani Dblpcbxbbchf}
+@invited Discovering Natural Bugs Using Adversarial Data Perturbations | Sameer Singh {Sameer Singh Dblpbdxdfgiyb}
+@invited "Debugging" Discriminatory ML Systems | Deborah Raji {Deborah Raji Dblpceaxedbj}
+@invited Safe and Reliable Machine Learning: Preventing and Identifying Failures | Suchi Saria {Suchi Saria Dblphcxcedd}
+@invited Better Code for Less Debugging with AutoGraph | Dan Moldovan {Dan Moldovan Dblpcajxjffb}
+@invited Don't debug your black box, replace it | Cynthia Rudin {Cynthia Rudin Dblpgcxgjdg}
+@talk Error terrain analysis for machine learning: Tool and visualizations | Besmira Nushi {Besmira Nushi Dblpbbhxejch}
+@panel The Future of ML Debugging | Aleksander Madry {Aleksander Madry Dblpghxcefe}; Cynthia Rudin {Cynthia Rudin Dblpgcxgjdg}; Dan Moldovan {Dan Moldovan Dblpcajxjffb}; Deborah Raji {Deborah Raji Dblpceaxedbj}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Sameer Singh {Sameer Singh Dblpbdxdfgiyb}; Suchi Saria {Suchi Saria Dblphcxcedd}; Himabindu Lakkaraju {Himabindu Lakkaraju Dblpgixjdhg}
+@session Organizers |
+@talk Organizing committee | Julius Adebayo {Julius Adebayo Dblpbegxbchb} [organizer]; Himabindu Lakkaraju {Himabindu Lakkaraju Dblpgixjdhg} [organizer]; Sarah Tan {Sarah Tan Dblpcahxicgc} [organizer]; Rich Caruana {Rich Caruana Dblpcxrichcaruana} [organizer]; Jacob Steinhardt {Jacob Steinhardt Dblpdfxbagcf} [organizer]; D. Sculley {D. Sculley Dblpsxdsculley} [organizer]

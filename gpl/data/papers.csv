@@ -1,0 +1,51 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,PAnDR: Fast Adaptation to New Environments from Offline Experiences via Decoupling Policy and Environment Representations,Sang Tong; Hongyao Tang; Yi Ma; Jianye HAO; YAN Zheng; Zhaopeng Meng; Boyan Li; Zhen Wang,,,gpl2022.txt
+1,2022,paper,Imitation Learning for Generalizable Self-driving Policy with Sim-to-real Transfer,Zoltán Lőrincz; Márton Szemenyei; Robert Moni,,,gpl2022.txt
+1,2022,paper,FlexiBiT: Flexible Inference in Sequential Decision Problems via Bidirectional Transformers,Micah Carroll; Jessy Lin; Orr Paradise; Raluca Georgescu; Mingfei Sun; David Bignell; Stephanie Milani; Katja Hofmann; Matthew Hausknecht; Anca Dragan; Sam Devlin,,,gpl2022.txt
+1,2022,paper,Learning Category-Level Generalizable Object Manipulation Policy via Generative Adversarial Self-Imitation Learning from Demonstrations,Hao Shen; Weikang Wan; He Wang,,,gpl2022.txt
+1,2022,paper,A Study of Off-Policy Learning in Environments with Procedural Content Generation,Andrew Ehrenberg; Robert Kirk; Minqi Jiang; Edward Grefenstette; Tim Rocktaeschel,,,gpl2022.txt
+1,2022,paper,Planning to Practice: Efficient Online Fine-Tuning by Composing Goals in Latent Space,Kuan Fang; Patrick Yin; Ashvin Nair; Sergey Levine,,,gpl2022.txt
+1,2022,paper,Learning Transferable Policies By Inferring Agent Morphology,Brandon Trabucco; mariano Phielipp; Glen Berseth,,,gpl2022.txt
+1,2022,paper,Using Deep Learning to Bootstrap Abstractions for Robot Planning,Naman Shah; Siddharth Srivastava,,,gpl2022.txt
+1,2022,paper,Don't Freeze Your Embedding: Lessons from Policy Finetuning in Environment Transfer,Victoria Dean; Daniel Toyama; Doina Precup,,,gpl2022.txt
+1,2022,paper,"Safer Autonomous Driving in a Stochastic, Partially-Observable Environment by Hierarchical Contingency Planning",Ugo Lecerf; Christelle Yemdji-Tchassi; Pietro Michiardi,,,gpl2022.txt
+1,2022,paper,Separating the World and Ego Models for Self-Driving,Vlad Sobal; Alfredo Canziani; Nicolas Carion; Kyunghyun Cho; Yann LeCun,,,gpl2022.txt
+1,2022,paper,Multi-objective evolution for Generalizable Policy Gradient Algorithms,Juan Jose Garau-Luis; Yingjie Miao; John Co-Reyes; Aaron Parisi; Jie Tan; Esteban Real; Aleksandra Faust,,,gpl2022.txt
+1,2022,paper,ShiftNorm: On Data Efficiency in Reinforcement Learning with Shift Normalization,Sicong Liu; Xi Zhang; Yushuo Li; Yifan Zhang; Jian Cheng,,,gpl2022.txt
+1,2022,paper,Improving performance on the ManiSkill Challenge via Super-convergence and Multi-Task Learning,Fabian Dubois; Eric Platon; Tom Sonoda,,,gpl2022.txt
+1,2022,paper,Multi-task Reinforcement Learning with Task Representation Method,Myungsik Cho; Whiyoung Jung; Youngchul Sung,,,gpl2022.txt
+1,2022,paper,Deep Sequenced Linear Dynamical Systems for Manipulation Policy Learning,Mohammad Nomaan Qureshi; Ben Eisner; David Held,,,gpl2022.txt
+1,2022,paper,Learning Robust Task Context with Hypothetical Analogy-Making,Shinyoung Joo; Sang Wan Lee,,,gpl2022.txt
+1,2022,paper,Silver-Bullet-3D at ManiSkill 2021: Learning-from-Demonstrations and Heuristic Rule-based Methods for Object Manipulation,Yingwei Pan; Yehao Li; Yiheng Zhang; Qi Cai; Fuchen Long; Zhaofan Qiu; Ting Yao; Tao Mei,,,gpl2022.txt
+1,2022,paper,Zero-Shot Reward Specification via Grounded Natural Language,Parsa Mahmoudieh; Deepak Pathak; Trevor Darrell,,,gpl2022.txt
+1,2022,paper,Reinforcement Learning for Location-Aware Warehouse Scheduling,Stelios Stavroulakis; Biswa Sengupta,,,gpl2022.txt
+1,2022,paper,A Probabilistic Perspective on Reinforcement Learning via Supervised Learning,Alexandre Piche; Rafael Pardinas; David Vazquez; Chris J Pal,,,gpl2022.txt
+1,2022,paper,Prompts and Pre-Trained Language Models for Offline Reinforcement Learning,Denis Tarasov; Vladislav Kurenkov; Sergey Kolesnikov,,,gpl2022.txt
+1,2022,paper,Compositional Multi-Object Reinforcement Learning with Linear Relation Networks,Davide Mambelli; Frederik Träuble; Stefan Bauer; Bernhard Schoelkopf; Francesco Locatello,,,gpl2022.txt
+1,2022,paper,Density Estimation For Conservative Q-Learning,Paul Daoudi; Ludovic Dos Santos; Merwan Barlier; Aladin Virmaux,,,gpl2022.txt
+1,2022,paper,Control of Two-way Coupled Fluid Systems with Differentiable Solvers,Brener Ramos; Felix Trost; Nils Thuerey,,,gpl2022.txt
+1,2022,paper,One-Shot Imitation with Skill Chaining using a Goal-Conditioned Policy in Long-Horizon Control,Hayato Watahiki; Yoshimasa Tsuruoka,,,gpl2022.txt
+1,2022,paper,Versatile Offline Imitation Learning via State-Occupancy Matching,Yecheng Jason Ma; Andrew Shen; Dinesh Jayaraman; Osbert Bastani,,,gpl2022.txt
+1,2022,paper,Let’s Handle It: Generalizable Manipulation of Articulated Objects,Zhutian Yang; Aidan Curtis,,,gpl2022.txt
+1,2022,paper,Revisiting Model-based Value Expansion,Daniel Palenicek; Michael Lutter; Jan Peters,,,gpl2022.txt
+1,2022,paper,An Empirical Study and Analysis of Learning Generalizable Manipulation Skill in the SAPIEN Simulator,Liu Kun; Huiyuan Fu; Zheng Zhang; Huanpu Yin,,,gpl2022.txt
+1,2022,paper,"Don't Change the Algorithm, Change the Data: Exploratory Data for Offline Reinforcement Learning",Denis Yarats; David Brandfonbrener; Hao Liu; Michael Laskin; Pieter Abbeel; Alessandro Lazaric; Lerrel Pinto,,,gpl2022.txt
+1,2022,paper,Learning Generalizable Dexterous Manipulation from Human Grasp Affordance,Yueh-Hua Wu; Jiashun Wang; Xiaolong Wang,,,gpl2022.txt
+1,2022,paper,Continuous Control on Time,Tianwei Ni; Eric Jang,,,gpl2022.txt
+1,2022,paper,A Minimalist Ensemble Method for Generalizable Offline Deep Reinforcement Learning,Kun Wu; Yinuo Zhao; Zhiyuan Xu; Zhen Zhao; Pei Ren; Zhengping Che; Chi Liu; Feifei Feng; Jian Tang,,,gpl2022.txt
+1,2022,paper,Know Thyself: Transferable Visual Control Policies Through Robot-Awareness,Edward Hu; Kun Huang; Oleh Rybkin; Dinesh Jayaraman,,,gpl2022.txt
+1,2022,paper,Sim-to-Lab-to-Real: Safe RL with Shielding and Generalization Guarantees,Kai-Chieh Hsu; Allen Z. Ren; Duy Nguyen; Anirudha Majumdar; Jaime Fernández Fisac,,,gpl2022.txt
+1,2022,session,Talks and panels,,,,gpl2022.txt
+1,2022,invited,Learning for contact rich tasks,Danica Kragic,Talks and panels,,gpl2022.txt
+1,2022,invited,Grounded Simulation Learning for Sim2Real,Peter Stone,Talks and panels,,gpl2022.txt
+1,2022,invited,Iterative Residual Policy for Generalizable Dynamic Manipulation of Deformable Objects,Shuran Song,Talks and panels,,gpl2022.txt
+1,2022,invited,Towards Safe and Efficient Learning and Control for Physical Human Robot Interaction,Nadia Figueroa,Talks and panels,,gpl2022.txt
+1,2022,invited,Robot Learning & Generalization in the Real World,Mrinal Kalakrishnan,Talks and panels,,gpl2022.txt
+1,2022,invited,Generalizing Dexterous Manipulation by Learning from Humans,Xiaolong Wang,Talks and panels,,gpl2022.txt
+1,2022,talk,ManiSkill Challenge Winner Presentation (Zhutian Yang & Aidan Curtis),Zhutian Yang,Talks and panels,,gpl2022.txt
+1,2022,talk,ManiSkill Challenge Winner Presentation (Fattonny),Kun Wu,Talks and panels,,gpl2022.txt
+1,2022,talk,ManiSkill Challenge Winner Presentation (EPIC Lab),Weikang Wan,Talks and panels,,gpl2022.txt
+1,2022,talk,ManiSkill Challenge Winner Presentation (Silver-Bullet-3D),Yingwei Pan,Talks and panels,,gpl2022.txt
+1,2022,panel,Panel Discussion,Young Min Kim; Peter Stone; Nadia Figueroa; Hao Su; Mrinal Kalakrishnan; Xiaolong Wang; Deepak Pathak; Ming Lin; Danfei Xu,Talks and panels,,gpl2022.txt
+1,2022,session,Organizers,,,,gpl2022.txt
+1,2022,talk,Organizing committee,Young Min Kim (organizer); Sergey Levine (organizer); Ming Lin (organizer); Tongzhou Mu (organizer); Ashvin Nair (organizer); Hao Su (organizer),Organizers,,gpl2022.txt

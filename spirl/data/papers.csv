@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Efficient off-policy meta-reinforcement learning via probabilistic context variables,Kate Rakelly; Aurick Zhou,,,spirl2019.txt
+1,2019,paper,Priors for exploration and robustness,Benjamin Eysenbach; Lisa Lee; Jacob Tyo,,,spirl2019.txt
+1,2019,session,Talks and panels,,,,spirl2019.txt
+1,2019,talk,Meta-reinforcement learning: Quo vadis?,Matthew Botvinick,Talks and panels,,spirl2019.txt
+1,2019,talk,Directions and challenges in multi-task reinforcement learning,Katja Hofmann,Talks and panels,,spirl2019.txt
+1,2019,talk,Self-supervised object-centric representations for reinforcement learning,Tejas Kulkarni,Talks and panels,,spirl2019.txt
+1,2019,talk,Task-agnostic priors for reinforcement learning,Karthik Narasimhan,Talks and panels,,spirl2019.txt
+1,2019,talk,"Learning and development of structured, causal priors",Jane Wang,Talks and panels,,spirl2019.txt
+1,2019,panel,Discussion Panel & Closing Remarks,Timothy Lillicrap; Tejas Kulkarni; Karthik Narasimhan; Jane Wang,Talks and panels,,spirl2019.txt
+1,2019,session,Organizers,,,,spirl2019.txt
+1,2019,talk,Organizing committee,Pierre-Luc Bacon (organizer); Marc Deisenroth (organizer); Chelsea Finn (organizer); Erin Grant (organizer); Thomas L Griffiths (organizer); Abhishek Gupta (organizer); Nicolas Heess (organizer); Michael L. Littman (organizer); Junhyuk Oh (organizer),Organizers,,spirl2019.txt

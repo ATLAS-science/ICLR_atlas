@@ -1,0 +1,5 @@
+# Global AI Cultures 2024, held with ICLR 2024
+# source: https://iclr.cc/virtual/2024/workshop/20576 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Rida Qadri {Rida Qadri Dblpcfhxhijf} [organizer]; Fernando Diaz {Fernando Diaz Dblpdixcefbyb} [organizer]; Arjun Subramonian {Arjun Subramonian Dblpcicxabgi} [organizer]; Sunipa Dev {Sunipa Dev Dblpcccxbgda} [organizer]; Georgina Born {Georgina Born Dblpchixbadc} [organizer]; Mary Gray [organizer]; Jessica Quaye {Jessica Quaye Dblpdeixgabi} [organizer]; Rachel Bergmann {Rachel Bergmann Dblpcjcxjich} [organizer]

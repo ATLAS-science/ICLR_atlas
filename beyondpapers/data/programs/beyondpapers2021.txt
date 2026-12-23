@@ -1,0 +1,13 @@
+# Beyond Static Papers 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2142 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Talk | Jeffrey Bigham {Jeffrey Bigham Dblpidxgibi}
+@talk Talk | David Ha {David Ha Dblpbigxiahj}
+@talk Talk | Hugo Larochelle {Hugo Larochelle Dblpigxdigc}
+@talk Talk | Falaah Arif Khan {Falaah Arif Khan Dblpcecxafea}
+@talk Talk | Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}
+@talk Talk | Lilian Weng {Lilian Weng Dblphaxbajei}
+@talk Talk | Terence Parr {Terence Parr Dblphfxiac}
+@session Organizers |
+@talk Organizing committee | Krishna Murthy Jatavallabhula {Krishna Murthy Jatavallabhula Dblpbjcxhdje} [organizer]; Bhairav Mehta {Bhairav Mehta Dblpccixiedf} [organizer]; Tegan Maharaj {Tegan Maharaj Dblpbicxccif} [organizer]; Amy Tabb {Amy Tabb Dblpedxjjh} [organizer]; Khimya Khetarpal {Khimya Khetarpal Dblpbigxdaei} [organizer]; Aditya Kusupati {Aditya Kusupati Dblpcdbxhggc} [organizer]; Anna Rogers {Anna Rogers Dblpcadxjegc} [organizer]; Sara Hooker {Sara Hooker Dblpcbaxcgbb} [organizer]; Breandan Considine {Breandan Considine Dblpcccxbhid} [organizer]; Devi Parikh {Devi Parikh Dblpgexcbcb} [organizer]; Derek Nowrouzezahrai {Derek Nowrouzezahrai Dblpdaxeccf} [organizer]; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd} [organizer]

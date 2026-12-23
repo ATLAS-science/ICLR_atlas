@@ -1,0 +1,18 @@
+# Wiki-M3L 2022, held with ICLR 2022
+# source: https://iclr.cc/virtual/2022/workshop/4551 (read 2026-12-23)
+Open Data | Omar Sanseviero {Omar Sanseviero Dblpddaxfajg}; Hady Elsahar {Hady Elsahar Dblpbeexghdj}
+Multimodality and Multilinguality - 1 | Lucia Specia {Lucia Specia Dblpcdxcjaa}; Preethi Jyothi {Preethi Jyothi Dblpabxjabe}
+Wikimedia and the community | Leila Zia {Leila Zia Dblpfcxdegh}; Andrew Lih {Andrew Lih Dblpbfjxgaai}; Caroline Becker {Caroline Becker Dblpbddxbjdi}
+Wikipedia Image/Caption Matching Competition | Miriam Redi {Miriam Redi Dblpifxjjjh}; Krishna Srinivasan {Krishna Srinivasan Dblpfaxbef}; Zhao He {Zhao He Dblpbfdxidjd}; Peng Lu; Miaou Miaou; Fabrizio Falchi {Fabrizio Falchi Dblpdcxegfj}; Nicola Messina {Nicola Messina Dblpcdexccgc}; Andrea Esuli {Andrea Esuli Dblphexecaj}; Davide Alessandro Coccomini {Davide Alessandro Coccomini Dblpcggxbhid}
+Secrets of large-scale vision and language model pre-training | Tom Duerig {Tom Duerig Dblpbhcxbacj}; Lijuan Wang {Lijuan Wang Dblpbexebbj}; Marcus Rohrbach {Marcus Rohrbach Dblpgfxhchb}
+Biases in AI an indeginous data sovereignty | Michael Running Wolf; Margaret Mitchell {Margaret Mitchell Dblpfgxcifg}
+Transformer-Based Multi-modal Proposal and Re-Rank for Wikipedia Image-Caption Matching | Nicola Messina {Nicola Messina Dblpcdexccgc}; Davide Alessandro Coccomini {Davide Alessandro Coccomini Dblpcggxbhid}; Fabrizio Falchi {Fabrizio Falchi Dblpdcxegfj}; Andrea Esuli {Andrea Esuli Dblphexecaj}
+Large-scale Bilingual Language-Image Contrastive Learning | Byungsoo Ko {Byungsoo Ko Dblpbjhxecjh}; Geonmo Gu {Geonmo Gu Dblpbgexfgje}
+Considerations for Multilingual Wikipedia Research | Isaac Johnson {Isaac Johnson Dblpbgfxdcac}; Emily Lescak {Emily Lescak Dblpdbixajhj}
+@session Talks and panels |
+@talk Multimodality and large-scale vision | Tom Duerig {Tom Duerig Dblpbhcxbacj}
+@talk Florence-VL overview | Lijuan Wang {Lijuan Wang Dblpbexebbj}
+@talk Multitask and Reliable Vision and Language Models | Marcus Rohrbach {Marcus Rohrbach Dblpgfxhchb}
+@talk Multimodality and Multilinguality - 2 | Jason Baldridge {Jason Baldridge Dblpjaxggbh}
+@session Organizers |
+@talk Organizing committee | Miriam Redi {Miriam Redi Dblpifxjjjh} [organizer]; Yannis Kalantidis {Yannis Kalantidis Dblpddxigjd} [organizer]; Krishna Srinivasan {Krishna Srinivasan Dblpfaxbef} [organizer]; Yacine Jernite {Yacine Jernite Dblpbdjxbdci} [organizer]; Tiziano Piccardi {Tiziano Piccardi Dblpbeexfdfh} [organizer]; Diane Larlus {Diane Larlus Dblpeixeadd} [organizer]; Stéphane Clinchant {Stéphane Clinchant Dblpjhxcjba} [organizer]; Lucie-Aimée Kaffee {Lucie-Aimée Kaffee Dblpcaexjfdg} [organizer]

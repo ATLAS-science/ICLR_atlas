@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Explaining Multiclass Classifiers with Categorical Values: A Case Study in Radiography,Luca Franceschi; Cemre Zor; Muhammad Bilal Zafar; Gianluca Detommaso; Cedric Archambeau; Tamas Madl; Michele Donini; Matthias Seeger,,,tml4h2023.txt
+1,2023,paper,CGXplain: Rule-Based Deep Neural Network Explanations Using Dual Linear Programs,Konstantin Hemker; Zohreh Shams; Mateja Jamnik,,,tml4h2023.txt
+1,2023,paper,Considerations for Distribution Shift Robustness in Health,Arno Blaas; Andrew Miller; Luca Zappella; Joern-Henrik Jacobsen; Christina Heinze-Deml,,,tml4h2023.txt
+1,2023,paper,Do Tissue Source Sites leave identifiable Signatures in Whole Slide Images beyond staining?,Muhammad Dawood; Piotr Keller; Fayyaz ul Amir Minhas,,,tml4h2023.txt
+1,2023,paper,Post-hoc Saliency Methods Fail to Capture Latent Feature Importance in Time Series Data,Maresa Schröder; Alireza Zamanian; Narges Ahmidi,,,tml4h2023.txt
+1,2023,paper,Why Deep Surgical Models Fail?: Revisiting Surgical Action Triplet Recognition through the Lens of Robustness,Yanqi Cheng; Lihao Liu; Shujun Wang; Yueming Jin; Carola-Bibiane Schönlieb; Angelica Aviles-Rivero,,,tml4h2023.txt
+1,2023,paper,Conformal Prediction Masks: Visualizing Uncertainty in Medical Imaging,Gilad Kutiel; Regev Cohen; Michael Elad; Daniel Freedman; Ehud Rivlin,,,tml4h2023.txt
+1,2023,paper,XMI-ICU: Explainable Machine Learning Model for Pseudo-Dynamic Prediction of Mortality and Heart Attack in the ICU,Munib Mesinovic; Peter Watkinson; Tingting Zhu,,,tml4h2023.txt
+1,2023,paper,Enhancing Healthcare Model Trustworthiness through Theoretically Guaranteed One-Hidden-Layer CNN Purification,Hanxiao Lu; Zeyu Huang; Ren Wang,,,tml4h2023.txt
+1,2023,paper,Self-Supervised Predictive Coding with Multimodal Fusion for Patient Deterioration Prediction in Fine-grained Time Resolution,Kwanhyung Lee; John Won; Heejung Hyun; Sangchul Hahn; Edward Choi; Joohyung Lee,,,tml4h2023.txt
+1,2023,paper,Safe Exploration in Dose Finding Clinical Trials with Heterogeneous Participants,Isabel Chien; Javier Hernandez; Richard E Turner,,,tml4h2023.txt
+1,2023,paper,ExBEHRT: Extended Transformer for Electronic Health Records,Maurice Rupp; Oriane Peter; Thirupathi Pattipaka,,,tml4h2023.txt
+1,2023,paper,Privacy-preserving machine learning for healthcare: open challenges and future perspectives,Alejandro Guerra-Manzanares; Leopoldo Julian Lechuga Lopez; Michail Maniatakos; Farah Shamout,,,tml4h2023.txt
+1,2023,paper,A Kernel Density Estimation based Quality Metric for Quality Assessment of Obstetric Ultrasound Video,Jong Kwon; Jianbo Jiao; Alice Self; J. Alison Noble; Aris Papageorghiou,,,tml4h2023.txt
+1,2023,paper,Learn2Agree: Fitting with Multiple Annotators without Objective Ground Truth,Chongyang Wang; Yuan Gao; Chenyou Fan; Junjie Hu; Tin Lun Lam; Nic Lane; Nadia Berthouze,,,tml4h2023.txt
+1,2023,paper,GEOMETRY-BASED END-TO-END SEGMENTATION OF CORONARY ARTERY IN COMPUTED TOMOGRAPHY ANGIOGRAPH,Xiaoyu Yang; Lijian Xu; Simon Yu; Qing Xia; Hongsheng Li; Shaoting Zhang,,,tml4h2023.txt
+1,2023,paper,Cross-domain Microscopy Cell Counting by Disentangled Transfer Learning,Zuhui Wang; Zhaozheng Yin,,,tml4h2023.txt
+1,2023,paper,Stasis: Reinforcement Learning Simulators for Human-Centric Real-World Environments,Georgios Efstathiadis; Patrick Emedom-Nnamdi; Arinbjörn Kolbeinsson; Jukka-Pekka Onnela; Junwei Lu,,,tml4h2023.txt
+1,2023,session,Organizers,,,,tml4h2023.txt
+1,2023,talk,Organizing committee,Hao Chen (organizer); Luyang Luo (organizer); Daguang Xu (organizer); Varut Vardhanabhuti (organizer); Yuyin Zhou (organizer); Jing Qin (organizer); Yueming Jin (organizer); Marius George Linguraru (organizer); Pheng-Ann Heng (organizer); Le Lu (organizer); Danny Chen (organizer); Kwang-Ting Cheng (organizer),Organizers,,tml4h2023.txt

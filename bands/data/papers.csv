@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,How to Backdoor Diffusion Models?,Sheng-Yen Chou; Pin-Yu Chen; Tsung-Yi Ho,,,bands2023.txt
+1,2023,paper,Removing Backdoor Behaviors with Unlabeled Data,Lu Pang; Tao Sun; Haibin Ling; Chao Chen,,,bands2023.txt
+1,2023,paper,BITE: Textual Backdoor Attacks with Iterative Trigger Injection,Jun Yan; Vansh Gupta; Xiang Ren,,,bands2023.txt
+1,2023,paper,Learning the Wrong Lessons: Inserting Trojans During Knowledge Distillation,Leonard Tang; Tom Shlomi; Alexander Cai,,,bands2023.txt
+1,2023,paper,Learning to Backdoor Federated Learning,Henger Li; Chen Wu; Sencun ZHU; Zizhan Zheng,,,bands2023.txt
+1,2023,paper,Secure Federated Learning against Model Poisoning Attacks via Client Filtering,Duygu Nur Yaldiz; Tuo Zhang; Salman Avestimehr,,,bands2023.txt
+1,2023,paper,Unlearning Backdoor Attacks in Federated Learning,Chen Wu; Sencun ZHU; Prasenjit Mitra,,,bands2023.txt
+1,2023,paper,Rethinking the Necessity of Labels in Backdoor Removal,Zidi Xiong; Dongxian Wu; Yifei Wang; Yisen Wang,,,bands2023.txt
+1,2023,paper,Backdoor Attacks Against Transformers with Attention Enhancement,Weimin Lyu; Songzhu Zheng; Haibin Ling; Chao Chen,,,bands2023.txt
+1,2023,paper,BackdoorBox: A Python Toolbox for Backdoor Learning,Yiming Li; Mengxi Ya; Yang Bai; Yong Jiang; Shu-Tao Xia,,,bands2023.txt
+1,2023,paper,On the Existence of a Trojaned Twin Model,Songzhu Zheng; Yikai Zhang; Lu Pang; Weimin Lyu; Mayank Goswami; Anderson Schneider; Yuriy Nevmyvaka; Haibin Ling; Chao Chen,,,bands2023.txt
+1,2023,paper,DABS: Data-Agnostic Backdoor attack at the Server in Federated Learning,Wenqiang Sun; Sen Li; Yuchang Sun; Jun Zhang,,,bands2023.txt
+1,2023,paper,Exploring Vulnerabilities of Semi-Supervised Learning to Simple Backdoor Attacks,Marissa Connor; Vincent Emanuele,,,bands2023.txt
+1,2023,paper,Augmentation Backdoors,Joseph Rance; Yiren Zhao; I Shumailov; Robert Mullins,,,bands2023.txt
+1,2023,paper,Salient Conditional Diffusion for Backdoors,Brandon May; Joseph Tatro; Piyush Kumar; Nathan Shnidman,,,bands2023.txt
+1,2023,session,Organizers,,,,bands2023.txt
+1,2023,talk,Organizing committee,Guanhong Tao (organizer); Kaiyuan Zhang (organizer); Shawn Shan (organizer); Emily Wenger (organizer); Rui Zhu (organizer); Eugene Bagdasaryan (organizer); Naren Sarayu Manoj (organizer); Taylor Kulp-McDowall (organizer); Yousra Aafer (organizer); Shiqing Ma (organizer); Xiangyu Zhang (organizer),Organizers,,bands2023.txt

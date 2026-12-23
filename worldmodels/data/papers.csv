@@ -1,0 +1,189 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Oral # 2 From Foresight to Forethought: VLM-IN-THE- LOOP Policy Steering via Latent Aligment,Yilin Wu; Michelle Zhao,,,worldmodels2025.txt
+1,2025,paper,Recurrent world model with tokenized latent states,Guangyao Zhai; Xingyuan Zhang; Nassir Navab,,,worldmodels2025.txt
+1,2025,paper,Effectively Designing 2-Dimensional Sequence Models for Multivariate Time Series,Daniel Cao; Ali Behrouz; Ali Parviz; Mahdi Karami; Michele Santacatterina; Ramin Zabih,,,worldmodels2025.txt
+1,2025,paper,Stress-Testing Offline Reward-Free Reinforcement Learning: A Case for Planning with Latent Dynamics Models,Vlad Sobal; Wancong Zhang; Kyunghyun Cho; Randall Balestriero; Tim G. J. Rudner; Yann LeCun,,,worldmodels2025.txt
+1,2025,paper,Accelerating Goal-Conditioned RL Algorithms and Research,Michał Bortkiewicz; Władysław Pałucki; Vivek Myers; Tadeusz Dziarmaga; Tomasz Arczewski; Łukasz Kuciński; Benjamin Eysenbach,,,worldmodels2025.txt
+1,2025,paper,"COMPARATIVE STUDY OF WORLD MODELS, NVAE- BASED HIERARCHICAL MODELS, AND NOISYNET- AUGMENTED MODELS IN CARRACING-V2",Vidyavarshini Jayashankar; Banafsheh Rekabdar,,,worldmodels2025.txt
+1,2025,paper,Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models,Victor Weixin Liang; Lili Yu; Liang Luo; Srini Iyer; Ning Dong; Chunting Zhou; Gargi Ghosh; Mike Lewis; Scott Yih; Luke Zettlemoyer; Victoria Lin,,,worldmodels2025.txt
+1,2025,paper,LEARNING FROM LESS: SINDY SURROGATES IN RL,Aniket Dixit; Muhammad Ibrahim Khan; Faizan Ahmed; James Brusey,,,worldmodels2025.txt
+1,2025,paper,Masked Generative Priors Improve World Models Sequence Modelling Capabilities,Cristian Meo; Mircea Lică; Zarif Ikram; Akihiro Nakano; Vedant Shah; Aniket Rajiv Didolkar; Dianbo Liu; Anirudh Goyal; Justin Dauwels,,,worldmodels2025.txt
+1,2025,paper,Latent Action Learning Requires Supervision in the Presence of Distractors,Alexander Nikulin; Ilya Zisman; Denis Tarasov; Lyubaykin Nikita; Andrei Polubarov; Igor Kiselev; Vladislav Kurenkov,,,worldmodels2025.txt
+1,2025,paper,Do Vision-Language Models Have Internal World Models? Towards an Atomic Evaluation,Qiyue Gao; Xinyu Pi; Kevin Liu; Junrong Chen; Ruolan Yang; Xinqi Huang; Xinyu Fang; Lu Sun; Gautham Kishore; Bo Ai; Stone Tao; Mengyang Liu; Jiaxi Yang; Chao-Jung Lai; Chuanyang Jin; Jiannan Xiang; Benhao Huang; David Danks; Hao Su; Tianmin Shu; Ziqiao Ma; Lianhui Qin; Zhiting Hu,,,worldmodels2025.txt
+1,2025,paper,BEYOND SINGLE-STEP: MULTI-FRAME ACTION- CONDITIONED VIDEO GENERATION FOR REINFORCE- MENT LEARNING ENVIRONMENTS,Zongyue Li; Sikuan Yan; Yunpu Ma; Yusong Li; Xing Lyu; Matthias Schubert,,,worldmodels2025.txt
+1,2025,paper,Trajectory World Models for Heterogeneous Environments,Shaofeng Yin; Jialong Wu; Siqiao Huang; Xingjian Su; Xu He; Jianye HAO; Mingsheng Long,,,worldmodels2025.txt
+1,2025,paper,SEAL: SEmantic-Augmented Imitation Learning via Language Model,Chengyang GU; Yuxin Pan; Haotian Bai; Hui Xiong; Yize Chen,,,worldmodels2025.txt
+1,2025,paper,Decentralized Transformers with Centralized Aggregation are Sample-Efficient Multi-Agent World Models,Yang Zhang; Chenjia Bai; Bin Zhao; Junchi Yan; Xiu Li; Xuelong Li,,,worldmodels2025.txt
+1,2025,paper,FROM FORESIGHT TO FORETHOUGHT: VLM-IN-THE- LOOP POLICY STEERING VIA LATENT ALIGNMENT,Yilin Wu; Ran Tian; Gokul Swamy; Andrea Bajcsy,,,worldmodels2025.txt
+1,2025,paper,Accelerating Model-Based Reinforcement Learning with State-Space World Models,Elie Aljalbout; Maria Krinner; Angel Romero; Davide Scaramuzza,,,worldmodels2025.txt
+1,2025,paper,Programmatic Video Prediction Using Large Language Models,Hao Tang; Kevin Ellis; Suhas Lohit; Michael Jones; Moitreya Chatterjee,,,worldmodels2025.txt
+1,2025,paper,Pre-Trained Video Generative Models as World Simulators,Haoran He; Yang Zhang; Liang Lin; Zhongwen Xu; Ling Pan,,,worldmodels2025.txt
+1,2025,paper,Emergent Stack Representations in Modeling Counter Languages Using Transformers,Utkarsh Tiwari; Aviral Gupta; Michael Hahn,,,worldmodels2025.txt
+1,2025,paper,Temporal Difference Flows,Jesse Farebrother; Matteo Pirotta; Andrea Tirinzoni; Remi Munos; Alessandro Lazaric; Ahmed Touati,,,worldmodels2025.txt
+1,2025,paper,Mixture-of-Mamba: Enhancing Multi-Modal State-Space Models with Modality-Aware Sparsity,Victor Weixin Liang; Junhong Shen; Genghan Zhang; Ning Dong; Luke Zettlemoyer; Lili Yu,,,worldmodels2025.txt
+1,2025,paper,MS-SSM: A Multi-Scale State Space Model for Enhanced Sequence Modeling,Mahdi Karami; Ali Behrouz; Peilin Zhong; Razvan Pascanu; Vahab Mirrokni,,,worldmodels2025.txt
+1,2025,paper,PINT: Physics-Informed Neural Time Series Models with Applications to Long-term Inference on WeatherBench 2m-Temperature Data,Keonvin Park; Jisu Kim; Jaemin Seo,,,worldmodels2025.txt
+1,2025,paper,Text2World: Benchmarking World Modeling Capabilities of Large Language Models via Program Synthesis,Mengkang Hu; Tianxing Chen; Yude Zou; Yuheng Lei; Qiguang Chen; Ming Li; Qiwei Liang; Yao Mu; Hongyuan Zhang; Wenqi Shao; Ping Luo,,,worldmodels2025.txt
+1,2025,paper,DIALOGUES BETWEEN ADAM AND EVE: EXPLORATION OF UNKNOWN CIVILIZATION LANGUAGE BY LLM,Wang Xu; Fengzhou Wang; Yiquan Wang,,,worldmodels2025.txt
+1,2025,paper,Model-based Offline Reinforcement Learning with Lower Expectile Q-Learning,Kwanyoung Park; Youngwoon Lee,,,worldmodels2025.txt
+1,2025,paper,RADI: LLMs as World Models for Robotic Action Decomposition and Imagination,Dongqi Zuo; Chuan Zhou; Yandong Guo; Xiao He; Mingming Gong,,,worldmodels2025.txt
+1,2025,paper,Combining Unsupervised and Offline RL via World Models,Daniel Khapun; Dan Rosenbaum,,,worldmodels2025.txt
+1,2025,paper,Generalist World Model Pre-Training for Efficient Reinforcement Learning,Yi Zhao; Aidan Scannell; Yuxin Hou; Tianyu Cui; Le Chen; Dieter Büchler; Arno Solin; Juho Kannala; Joni Pajarinen,,,worldmodels2025.txt
+1,2025,paper,A Virtual Reality-Integrated System for Behavioral Analysis in Neurological Decline,Chen Zhang; Jiaxin Shi; Yanan Sui,,,worldmodels2025.txt
+1,2025,paper,Improving Transformer World Models for Data-Efficient RL,Antoine Dedieu; Joseph Ortiz; Xinghua Lou; Carter Wendelken; Wolfgang Lehrach; J. Swaroop Guntupalli; Miguel Lazaro-Gredilla; Kevin Murphy,,,worldmodels2025.txt
+1,2025,paper,Object-Centric Latent Action Learning,Albina Klepach; Alexander Nikulin; Ilya Zisman; Denis Tarasov; Alexander Derevyagin; Andrei Polubarov; Lyubaykin Nikita; Vladislav Kurenkov,,,worldmodels2025.txt
+1,2025,paper,"Memory Helps, but Confabulation Misleads: Understanding Streaming Events in Videos with MLLMs",Gengyuan Zhang; Mingcong Ding; Tong Liu; Yao Zhang; Volker Tresp,,,worldmodels2025.txt
+1,2025,paper,HEP-JEPA: A foundation model for collider physics,Jai Bardhan; Radhikesh Agrawal; Abhiram Tilak; Cyrin Neeraj; Subhadip Mitra,,,worldmodels2025.txt
+1,2025,paper,Transformers Use Causal World Models in Maze-Solving Tasks,Alexander Spies; William Edwards; Michael Ivanitskiy; Adrians Skapars; Tilman Räuker; Katsumi Inoue; Alessandra Russo; Murray Shanahan,,,worldmodels2025.txt
+1,2025,paper,Adapting a World Model for Trajectory Following in a 3D Game,Marko Tot; Shu Ishida; Abdelhak Lemkhenter; David Bignell; Pallavi Choudhury; Chris Lovett; Luis França; Matheus de Mendonça; Tarun Gupta; Darren Gehring; Sam Devlin; Sergio Valcarcel Macua; Raluca Georgescu,,,worldmodels2025.txt
+1,2025,paper,Scaling Laws for Pre-training Agents and World Models,Tim Pearce; Tabish Rashid; David Bignell; Raluca Georgescu; Sam Devlin; Katja Hofmann,,,worldmodels2025.txt
+1,2025,paper,BiD: Behavioral Agents in Dynamic Auctions,Weitong Zhang; Chengqi Zang; Mark Schmidt; Richard Blythman,,,worldmodels2025.txt
+1,2025,paper,World Modeling Makes a Better Planner: Dual Preference Optimization for Embodied Task Planning,Siyin Wang; Zhaoye Fei; Qinyuan Cheng; Shiduo Zhang; Panpan Cai; Jinlan Fu; Xipeng Qiu,,,worldmodels2025.txt
+1,2025,paper,A Proposal for Networks Capable of Continual Learning,Zeki Doruk Erden; Boi Faltings,,,worldmodels2025.txt
+1,2025,paper,Scalable Humanoid Whole-Body Control via Differentiable Neural Network Dynamics,Yu Lei; Zhengyi Luo; Tairan He; Jinkun Cao; Guanya Shi; Kris Kitani,,,worldmodels2025.txt
+1,2025,paper,Scaling Inference-Time Search with Vision Value Model for Improved Visual Comprehension,Xiyao Wang; Zhengyuan Yang; Linjie Li; Hongjin Lu; Yuancheng Xu; Chung-Ching Lin; Kevin Lin; Furong Huang; Lijuan Wang,,,worldmodels2025.txt
+1,2025,paper,TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets,Yuzhe Yang; Yifei Zhang; Minghao Wu; Kaidi Zhang; Yunmiao Zhang; Honghai Yu; Yan Hu; Wang Benyou,,,worldmodels2025.txt
+1,2025,paper,Object-Centric World Model for Language-Guided Manipulation,Youngjoon Jeong; Junha Chun; Soonwoo Cha; Taesup Kim,,,worldmodels2025.txt
+1,2025,paper,Reward-free World Models for Online Imitation Learning,Shangzhe Li; Zhiao Huang; Hao Su,,,worldmodels2025.txt
+1,2025,paper,HuWo: Building Physical Interaction World Models for Humanoid Robot Locomotion,Han Zheng; Yi Cheng; Hang Liu; Linqi Ye; Houde Liu,,,worldmodels2025.txt
+1,2025,paper,Distribution Recovery in Compact Diffusion World Models via Conditioned Frame Interpolation,Sam Gijsen; Kerstin Ritter,,,worldmodels2025.txt
+1,2025,paper,Fixed-Point RNNs: From Diagonal to Dense in a Few Iterations,Sajad Movahedi; Felix Sarnthein; Nicola Muca Cirone; Antonio Orvieto,,,worldmodels2025.txt
+1,2025,paper,Pushing the Limit of Sample-Efficient Offline Reinforcement Learning,Peng Cheng; Zhihao Wu; Jianxiong Li; Ziteng He; Haoran Xu; Wei Sun; Youfang Lin; Xianyuan Zhan,,,worldmodels2025.txt
+1,2025,paper,Unifying Causal and Object-centric Representation Learning allows Causal Composition,Avinash Kori; Ben Glocker; David Ha; Francesco Locatello,,,worldmodels2025.txt
+1,2025,paper,Object-Centric Representations Generalize Better Compositionally with Less Compute,Ferdinand Kapl; Amir Mohammad Karimi Mamaghan; Max Horn; Carsten Marr; Stefan Bauer; Andrea Dittadi,,,worldmodels2025.txt
+1,2025,paper,Latent Representation Encoding and Multimodal Biomarkers for Post-Stroke Speech Assessment,Giulia Sanguedolce; Dragos-Cristian Gruia; Patrick Naylor; Fatemeh Geranmayeh,,,worldmodels2025.txt
+1,2025,paper,Knowledge Graphs as World Models for Material-Aware Obstacle Handling in Autonomous Vehicles,Ayush Bheemaiah; Seungyong Yang,,,worldmodels2025.txt
+1,2025,paper,When do neural networks learn world models?,Tianren Zhang; Guanyu Chen; Feng Chen,,,worldmodels2025.txt
+1,2025,paper,Reframing LLM Finetuning Through the Lens of Bayesian Optimization,Bojana Ranković; Ryan-Rhys Griffiths; Philippe Schwaller,,,worldmodels2025.txt
+1,2025,paper,ACT-Bench: Towards Action Controllable World Models for Autonomous Driving,Hidehisa Arai; Keishi Ishihara; Tsubasa Takahashi; Yu Yamaguchi,,,worldmodels2025.txt
+1,2025,paper,ACDiT: Interpolating Autoregressive Conditional Modeling and Diffusion Transformer,Jinyi Hu; Shengding Hu; Yuxuan Song; Yufei Huang; Mingxuan Wang; Hao Zhou; Zhiyuan Liu; Wei-Ying Ma; Maosong Sun,,,worldmodels2025.txt
+1,2025,paper,Revisiting the Othello World Model Hypothesis,Yifei Yuan; Anders Søgaard,,,worldmodels2025.txt
+1,2025,paper,Reconstructing Dynamics from Steady Spatial Patterns with Partial Observations,Xinyue Luo; Xuzhe Qian; Yu Chen; Huaxiong Huang; Jin Cheng,,,worldmodels2025.txt
+1,2025,paper,Generating Symbolic World Models via Test-time Scaling of Large Language Models,Zhouliang Yu; Yuhuan Yuan; Tim Xiao; Fuxiang Xia; Jie Fu; Ge Zhang; Ge lin; Weiyang Liu,,,worldmodels2025.txt
+1,2025,session,Talks and panels,,,,worldmodels2025.txt
+1,2025,invited,& Nicklas Hansen (UCSD),Xiaolong Wang; Nick Hansen,Talks and panels,,worldmodels2025.txt
+1,2025,invited,Keynote #2 Chelsea Finn (Stanford & Physical Intelligent),Chelsea Finn,Talks and panels,,worldmodels2025.txt
+1,2025,invited,Keynote #3 Tim Rocktäschel (UCL & Google DeepMind) & Jack Parker-Holder (Google DeepMind),Tim Rocktaeschel,Talks and panels,,worldmodels2025.txt
+1,2025,invited,Keynote #4 Furong Huang (University of Maryland),Furong Huang,Talks and panels,,worldmodels2025.txt
+1,2025,invited,Keynote #5 Jeff Clune (UBC),Jeff Clune,Talks and panels,,worldmodels2025.txt
+1,2025,invited,Keynote # 7 Stefano Ermon (Stanford University),Stefano Ermon,Talks and panels,,worldmodels2025.txt
+1,2025,invited,Keynote # 8 Jakob Foerster (Oxford University),Jakob Nicolaus Foerster,Talks and panels,,worldmodels2025.txt
+1,2025,invited,Keynote # 9 Tom Everitt (Google DeepMind),Tom Everitt,Talks and panels,,worldmodels2025.txt
+1,2025,talk,Oral #1 Improving Transformer World Models for Data-Efficient RL,Joseph Ortiz,Talks and panels,,worldmodels2025.txt
+1,2025,talk,Oral # 4 Scalable Humanoid Whole-Body Control via Differentiable Neural Network Dynamics,Yu Lei,Talks and panels,,worldmodels2025.txt
+1,2025,talk,Oral #5 Masked Generative Priors Improve World Models Sequence Modelling Capabilities,Zarif Ikram,Talks and panels,,worldmodels2025.txt
+1,2025,talk,Newton - A Small Benchmark for Interactive Foundation World Models,Spruce Campbell,Talks and panels,,worldmodels2025.txt
+1,2025,talk,Utilizing World Models for Adaptively Covariate Acquisition Under Limited Budget for Causal Decision Making Problem,Haocheng Yang,Talks and panels,,worldmodels2025.txt
+1,2025,talk,Improving World Models using Supervision with Co-Evolving Linear Probes,Andrii Zahorodnii,Talks and panels,,worldmodels2025.txt
+1,2025,panel,Current Development and Future Challenge of World Models,Tim Rocktaeschel; Jürgen Schmidhuber; Jeff Clune; Stefano Ermon; Kun Zhang; Furong Huang; David Ha; Elahe Arani,Talks and panels,,worldmodels2025.txt
+1,2025,session,Organizers,,,,worldmodels2025.txt
+1,2025,talk,Organizing committee,Mengyue Yang (organizer); Haoxuan Li (organizer); Firas Laakom (organizer); Xidong Feng (organizer); Jiaxin Shi (organizer); Zhu Li (organizer); Guohao Li (organizer); Francesco Faccio (organizer); Jürgen Schmidhuber (organizer),Organizers,,worldmodels2025.txt
+2,2026,paper,GridWM-Judge: Evaluating Vision-Language Model Judges in Grid Worlds via World Model Deficits,Qinan Zhang; Qihang Jin,,,worldmodels2026.txt
+2,2026,paper,Cross-View World Models,Rishabh Sharma; Gijs Hogervorst; Wayne Mackey; David Heeger; Stefano Martiniani,,,worldmodels2026.txt
+2,2026,paper,Environment Maps: Structured Environmental Representations for Long-Horizon Agents,Yenchia Feng; Chirag Sharma; Karime Maamari,,,worldmodels2026.txt
+2,2026,paper,Neural Computers,Mingchen Zhuge; Changsheng Zhao; Haozhe Liu; Zijian Zhou; Shuming Liu; Wenyi Wang; Ernie Chang; Gael Le Lan; Junjie Fei; Wenxuan Zhang; Yasheng SUN; Yunyang Xiong; Zechun Liu; Zhipeng Cai; Yining Yang; Yuandong Tian; Yangyang Shi; Vikas Chandra; Jürgen Schmidhuber,,,worldmodels2026.txt
+2,2026,paper,[Tiny Paper] Integrating Simulation and Chain-of-thought Reasoning in Multimodal-Language Models For Physical Reasoning,YingQiao Wang; Eric Bigelow; Tomer Ullman; Yujin Tang; Sebastian Risi,,,worldmodels2026.txt
+2,2026,paper,"LatentGS: Probabilistic Densification for Efficient, Compact, and Faster 3D Gaussian Splatting",Shuja Khalid; Mohamed Ibrahim; Yang Liu,,,worldmodels2026.txt
+2,2026,paper,ProgressLM: Towards Progress Reasoning in Vision-Language Models,Jianshu Zhang; Chengxuan Qian; Haosen Sun; Haoran Lu; Dingcheng Wang; Letian Xue; Han Liu,,,worldmodels2026.txt
+2,2026,paper,PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation,Wenlong Huang; Yu-Wei Chao; Arsalan Mousavian; Ming-Yu Liu; Dieter Fox; Kaichun Mo; Li Fei-Fei,,,worldmodels2026.txt
+2,2026,paper,Compositional Planning with Jumpy World Models,Jesse Farebrother; Matteo Pirotta; Andrea Tirinzoni; Marc G Bellemare; Alessandro Lazaric; Ahmed Touati,,,worldmodels2026.txt
+2,2026,paper,Active World-Model with 4D-informed Re- trieval for Exploration and Awareness,Elaheh Vaezpour; Amirhosein Javadi; Tara Javidi,,,worldmodels2026.txt
+2,2026,paper,Robustness in the Face of Partial Identifiability in Reward Learning Problems,Filippo Lazzati; Alberto Maria Metelli,,,worldmodels2026.txt
+2,2026,paper,Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation,Jacob Levy; Tyler Westenbroek; Kevin Huang; Fernando Palafox; Patrick Yin; Shayegan Omidshafiei; Dong-Ki Kim; Abhishek Gupta; David Fridovich-Keil,,,worldmodels2026.txt
+2,2026,paper,Evidential Latent World Models for Safe Model-based Reinforcement Learning,Alisson Henrique Kolling; Junior Costa De Jesus; Victor Augusto Kich; Ricardo Bedin Grando; Matheus Gonçalves Mateus; Rodrigo da Silva Guerra; Paulo L. J. Drews-Jr,,,worldmodels2026.txt
+2,2026,paper,CausalSpatial: A Benchmark for Object-Centric Causal Spatial Reasoning,Wenxin Ma; Chenlong Wang; Ruisheng Yuan; Hao Chen; Nanru Dai; Yijun Yang; Chengxin Qian; Zhao-Yang Wang; Alan Yuille; Jieneng Chen,,,worldmodels2026.txt
+2,2026,paper,Action Shapley: A training data selection metric for Training World Models for Reinforcement Learning,Rajat Ghosh; Debojyoti Dutta,,,worldmodels2026.txt
+2,2026,paper,"VisGym: Diverse, Customizable, Scalable Environments for Multimodal Agents",Zirui Wang; Junyi Zhang; Jiaxin Ge; Long Lian; Letian Fu; Lisa Dunlap; Ken Goldberg; XuDong Wang; Ion Stoica; David M. Chan; Sewon Min; Joseph E. Gonzalez,,,worldmodels2026.txt
+2,2026,paper,[Tiny Paper] Intrinsic-Energy Joint Embedding Predictive Architectures Induce Quasimetric Spaces,Anthony Kobanda; Waris Radji,,,worldmodels2026.txt
+2,2026,paper,MULTI-COMPONENT OUTCOME PREDICTION FOR ENTERPRISE ROUTING VIA HIERARCHICAL CREDIT ASSIGNMENT,Mysore supreeth; Atik Faysal; Manish Mehta; Sunil Kothari; Tao Liu,,,worldmodels2026.txt
+2,2026,paper,Learning Evolving Latent Strategies for Multi-Agent Language Systems without Model Fine-Tuning,Wenlong Tang,,,worldmodels2026.txt
+2,2026,paper,Spiking Neural Networks for Continuous Control: Neuromorphic Reinforcement Learning in Conventional Computing,Jessica Hunter; Md Maruf Hossain Shuvo; Krishna Roy,,,worldmodels2026.txt
+2,2026,paper,Do LLMs Build Spatial World Models? Evidence from Grid-World Maze Tasks,Weijiang Li; Yilin Zhu; Rajarshi Das; Parijat Dube,,,worldmodels2026.txt
+2,2026,paper,the Mouth is Not the Brain: Bridging Energy-Based World Models and Language Generation,Junichiro Niimi,,,worldmodels2026.txt
+2,2026,paper,RigidBench: Evaluating Rigid-Body Physics in Video Generation Models,Swarnim Jain; Shangzhe Wu,,,worldmodels2026.txt
+2,2026,paper,A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents,Raghu Arghal; Phoebe Chen; Niall Dalton; Evgenii Kortukov; Calum McNamara; Angelos Nalmpantis; Moksh Nirvaan; Gabriele Sarti; Mario Giulianelli,,,worldmodels2026.txt
+2,2026,paper,Hierarchical Latent Action Model,Hanjung Kim; Lerrel Pinto; Seon Joo Kim,,,worldmodels2026.txt
+2,2026,paper,Cognitive Digital Twin Framework: Modeling and Real-Time Decision Making,Yangyang Zhang; Mengtong Li; Xinyu Wang; Zhihao Lin; Xiang Luo; Ernie Tian; Ning Lyu; Zhiguo Tao; Xiaotong Ding; Aaron Wang,,,worldmodels2026.txt
+2,2026,paper,CausalSliders: Graph-Guided LoRA Interventions for Causally Consistent Image Editing,Aditi Tiwari; Akshit Bhalla; Darshan Ganesh Prasad; Heng Ji,,,worldmodels2026.txt
+2,2026,paper,Reward-Forcing: Autoregressive Video Generation with Reward Feedback,Jingran Zhang; Ning Li; Yuanhao Ban; Andrew Bai; Justin Cui,,,worldmodels2026.txt
+2,2026,paper,Model Predictive Control with Differentiable World Models for Offline Reinforcement Learning,Rohan Deb; Stephen J. Wright; Arindam Banerjee,,,worldmodels2026.txt
+2,2026,paper,Rethinking Video Generation Model for the Embodied World,Yufan Deng; Zilin Pan; Hongyu Zhang; Xiaojie Li; Huruoqing; Yufei Ding; Yiming Zou; Yan Zeng; Daquan Zhou,,,worldmodels2026.txt
+2,2026,paper,Lifting Ego World Models for Planning and Control,Alex N Wang; Trevor Darrell; Pavel Izmailov; Yutong Bai; Amir Bar,,,worldmodels2026.txt
+2,2026,paper,Structure from Diffusion: Taming Video Diffusion Models for Camera Pose Estimation in Dynamic Videos,Sihan Liu; Zhuoyuan Wu; Heng Yu; Jun Gao; Jose M. Alvarez,,,worldmodels2026.txt
+2,2026,paper,Identity-GRPO: Optimizing Multi-Human Identity-preserving Video Generation via Reinforcement Learning,Xiangyu Meng; Zixian Zhang; Zhenghao Zhang; Junchao Liao; Long Qin; Weizhi Wang,,,worldmodels2026.txt
+2,2026,paper,Bootstrapped Mixed Rewards for RL Post-Training: Injecting Canonical Action Order,Prakhar Gupta; Vaibhav Gupta,,,worldmodels2026.txt
+2,2026,paper,World-Gymnast: Training Robots with Reinforcement Learning in a World Model,Ansh Kumar Sharma; Yixiang Sun; Ninghao Lu; Yunzhe Zhang; Jiarao Liu; Sherry Yang,,,worldmodels2026.txt
+2,2026,paper,Instance-Dependent Continuous-Time Reinforcement Learning via Maximum Likelihood Estimation,Runze Zhao; Yue Yu; Ruhan Wang; Chunfeng Huang; Dongruo Zhou,,,worldmodels2026.txt
+2,2026,paper,Physical Informed Driving World Models,Zhuoran Yang; Yanyong Zhang,,,worldmodels2026.txt
+2,2026,paper,"[Tiny Paper] Shortcut World Models: Learning to Leap, Not Step",Pranav Lakshmanan; Paras Chopra,,,worldmodels2026.txt
+2,2026,paper,SpaRRTa: A Synthetic Benchmark for Evaluating Spatial Intelligence in Visual Foundation Models,Turhan Can Kargin; Wojciech Jasiński; Adam Pardyl; Bartosz Michał Zieliński; Marcin Przewięźlikowski,,,worldmodels2026.txt
+2,2026,paper,H-WM: Robotic Task and Motion Planning Guided by Hierarchical World Model,Wenyuan Chen; Jinbang Huang; Oscar Pang; Zhiyuan Li; Xiao Hu; Lingfeng Zhang; Zhanguang Zhang; Mark Coates; Tongtong Cao; Xingyue Quan; Yingxue Zhang,,,worldmodels2026.txt
+2,2026,paper,Model-Based Meta-Learning for Algorithm Discovery,Theo Wolf; Alexander David Goldie; Jarek Luca Liesen; Uljad Berdica; Mattie Fellows; Jakob Nicolaus Foerster,,,worldmodels2026.txt
+2,2026,paper,LaMo: A Latent Motion World Model for Long-Horizon Prediction,Azwar Abdulsalam; Christopher Hoang; Mengye Ren,,,worldmodels2026.txt
+2,2026,paper,BlockMamba: Efficient Scalable Structured Sparsity for Mamba,Harshvardhan Mestha; Khaleelulla Khan Nazeer; David Kappel; Anand Subramoney,,,worldmodels2026.txt
+2,2026,paper,[Tiny Paper] Toward Pixel-Grounded World Models for Powered Descent: A Rocket Landing Benchmark and Expert Baseline,Charles Duong; Aviral Vaidya; Aditya Iyer; Lucas Maes; Aidan LaBella; Randall Balestriero,,,worldmodels2026.txt
+2,2026,paper,Latent Imagination Thinking: Beyond Recursive Models for Reasoning,Karim Farid; Jelena Bratulić; Sudhanshu Mittal; Cordelia Schmid; Thomas Brox,,,worldmodels2026.txt
+2,2026,paper,Understanding Early Collapse in Predictive World-Model Pretraining,Sofiane Ennadir; Levente Zólyomi; Oleg Smirnov,,,worldmodels2026.txt
+2,2026,paper,Next Embedding Prediction Makes World Models Stronger,George Bredis; Nikita Balagansky; Daniil Gavrilov; Ruslan Rakhimov,,,worldmodels2026.txt
+2,2026,paper,Toward World Models for Epidemiology,Zeeshan Memon; Yiqi Su; Christo Kurisummoottil Thomas; Walid Saad; Liang Zhao; Naren Ramakrishnan,,,worldmodels2026.txt
+2,2026,paper,WestWorld: A Knowledge-Encoded Scalable Trajectory World Model for Diverse Robotics,Yuchen Wang; Jiangtao Kong; Sizhe Wei; Xiaochang Li; Haohong Lin; Hongjue Zhao; Tianyi Zhou; Lu Gan; Huajie Shao,,,worldmodels2026.txt
+2,2026,paper,What Do World Models Learn in RL? Probing Latent Representations in Learned Environment Simulators,Xinyu Zhang,,,worldmodels2026.txt
+2,2026,paper,[TINY PAPER] Temporal Reversal Asymmetry: A Physics-Inspired Metric for Evaluating World Models,Kanpat Vesessook; Kevin Yang,,,worldmodels2026.txt
+2,2026,paper,EGO-FLIGHT: Egocentric Grounding of Order for Frame-Level Inference in General Human Timelines,Jiahang He; Anya Singh; Jai Relan; Varun Nair,,,worldmodels2026.txt
+2,2026,paper,[Tiny Paper] Safe Streaming Flow Planning by Aligning Generation with Execution,Seunghwan Jang; Jeongyong Yang; Siddharth Ancha; SooJean Han,,,worldmodels2026.txt
+2,2026,paper,DexSIM: Real-time Dexterous Simulation with Unified Causal Video Diffusion,Adam Lee,,,worldmodels2026.txt
+2,2026,paper,EvoWorld: Evolving Panoramic World Generation with Explicit 3D Memory,Jiahao Wang; Luoxin Ye; Taiming Lu; Junfei Xiao; Jiahan Zhang; Yuxiang Guo; Xijun Liu; Rama Chellappa; Cheng Peng; Alan Yuille; Jieneng Chen,,,worldmodels2026.txt
+2,2026,paper,A Lightweight Library for Energy-Based Joint-Embedding Predictive Architectures,Basile Terver; Randall Balestriero; Megi Dervishi; David Fan; Quentin Garrido; Tushar Nagarajan; Koustuv Sinha; Wancong Zhang; Michael Rabbat; Yann LeCun; Amir Bar,,,worldmodels2026.txt
+2,2026,paper,"Dyna-Think: Synergizing Reasoning, Acting, and World Model Simulation in AI Agents",Xiao Yu; Baolin Peng; Ruize Xu; Michel Galley; Hao Cheng; Suman Nath; Jianfeng Gao; Zhou Yu,,,worldmodels2026.txt
+2,2026,paper,Reinforcement Learning with World Models for Optimizing Alzheimer’s Disease Treatment Timing and Dosing,David Scott Lewis; Enrique Zueco,,,worldmodels2026.txt
+2,2026,paper,[Tiny Paper] Modular Training-Free Construction of Executable 3D Worlds from Narrative Text,Sanchit Singh,,,worldmodels2026.txt
+2,2026,paper,PREDICTING CAMERA POSE FROM PERSPECTIVE DESCRIPTIONS FOR SPATIAL REASONING,Xuejun Zhang; Aditi Tiwari; Zhenhailong Wang; Heng Ji,,,worldmodels2026.txt
+2,2026,paper,Seemingly Simple Planning Problems are Computationally Challenging: The Countdown Game,Michael Katz; Harsha Kokel; Sarath Sreedharan,,,worldmodels2026.txt
+2,2026,paper,Visual Generation Unlocks Human-Like Reasoning through Multimodal World Models,Jialong Wu; Xiaoying Zhang; Hongyi Yuan; XiangCheng Zhang; Tianhao Huang; Changjing He; Chaoyi Deng; Renrui Zhang; Youbin Wu; Mingsheng Long,,,worldmodels2026.txt
+2,2026,paper,World Action Models are Zero-shot Policies,Seonghyeon Ye; Yunhao Ge; Kaiyuan Zheng; Shenyuan Gao; Sihyun Yu; George Kurian; Suneel Indupuru; You Liang Tan; Chuning Zhu; Jiannan Xiang; Ayaan Naveed Malik; Kyungmin Lee; William Liang; Nadun Ranawaka Arachchige; Jiasheng Gu; Yinzhen Xu; Guanzhi Wang; Fengyuan Hu; Avnish Narayan; Johan Bjorck; Jing Wang; Gwanghyun Kim; Dantong Niu; Ruijie Zheng; Yuqi Xie; Jimmy Wu; Qi Wang; Danfei Xu; Yilun Du; Ryan Julian; Yevgen Chebotar; Scott Reed; Jan Kautz; Yuke Zhu; Linxi Fan; Joel Jang,,,worldmodels2026.txt
+2,2026,paper,Dreamer-CDP: Improving Reconstruction-free World Models Via Continuous Deterministic Representation Prediction [Tiny Paper],Michael Hauri; Friedemann Zenke,,,worldmodels2026.txt
+2,2026,paper,Consistent Video World Model With Geometry-Aware Rotary Position Embedding,Chendong Xiang; Jiajun Liu; Jintao Zhang; Xiao Yang; Zhengwei Fang; Shizun Wang; Zijun Wang; Yingtian Zou; Hang Su; Jun Zhu,,,worldmodels2026.txt
+2,2026,paper,Planning with Unified Multimodal Models,Yihao Sun; Zhilong Zhang; Yang Yu; Pierre-Luc Bacon,,,worldmodels2026.txt
+2,2026,paper,"CausalPhysics: Unifying Semantic Reasoning, Physical Dynamics, and Counterfactual Simulation in World Models",Mysore supreeth; Manish Mehta,,,worldmodels2026.txt
+2,2026,paper,Motion Attribution for Video Generation,Xindi Wu; Despoina Paschalidou; Jun Gao; Antonio Torralba; Laura Leal-Taixé; Olga Russakovsky; Sanja Fidler; Jonathan Lorraine,,,worldmodels2026.txt
+2,2026,paper,Learning Navigable World Models via Latent Energy Shaping,Luiz Facury de Souza; Jose Geraldo Fernandes; Pedro Robles Dutenhefner; Wagner Meira Jr.,,,worldmodels2026.txt
+2,2026,paper,Towards Practical World Model-based Reinforcement Learning for Vision-Language-Action Models,Zhilong Zhang; Haoxiang Ren; Yihao Sun; Yifei Sheng; Haonan Wang; Zhichao Wu; Haoxin Lin; Pierre-Luc Bacon; Yang Yu,,,worldmodels2026.txt
+2,2026,paper,PhysLang: a Small Diagnostic Framework for Language-Grounded World Modeling,Noor Mairukh Khan Arnob; Azmine Toushik Wasi,,,worldmodels2026.txt
+2,2026,paper,What Drives Compositional Generalization? The Importance of Continuous Training Objectives in Visual Generative Models,Karim Farid; Rajat Sahay; Yumna Alnaggar; Simon Schrodi; Volker Fischer; Cordelia Schmid; Thomas Brox,,,worldmodels2026.txt
+2,2026,paper,Multi-scale Predictive Representations for Goal-conditioned Reinforcement Learning,Valliappan CA; David Meger; Sai Rajeswar; Pietro Mazzaglia,,,worldmodels2026.txt
+2,2026,paper,Beyond Patient Invariance: Learning Cardiac Dynamics via Action-Conditioned JEPAs,Jose Geraldo Fernandes; Luiz Facury de Souza; Pedro Robles Dutenhefner; Wagner Meira Jr.,,,worldmodels2026.txt
+2,2026,paper,FluIDWorld: Fluid-like Interactive Dynamics for 4D Worlds,Hyeongju Mun; In-Hwan Jin; Sohyeong Kim; Kyeongbo Kong,,,worldmodels2026.txt
+2,2026,paper,[Tiny Paper] Probabilistic Dreaming for World Models,Gavin Y. Wong,,,worldmodels2026.txt
+2,2026,paper,Parallel Stochastic Gradient-Based Planning for World Models,Michael Psenka; Michael Rabbat; Aditi S. Krishnapriyan; Yann LeCun; Amir Bar,,,worldmodels2026.txt
+2,2026,paper,Model Space Reasoning as Search in Feedback Space for Planning Domain Generation,James Oswald; Daniel Obolensky; Volodymyr Varha; Vasilije Dragovic; Kavitha Srinivas; Harsha Kokel; Michael Katz; Shirin Sohrabi,,,worldmodels2026.txt
+2,2026,paper,Uncertainty-Aware Robotic World Model Makes Offline Model-Based Reinforcement Learning Work on Real Robots,Chenhao Li; Andreas Krause; Marco Hutter,,,worldmodels2026.txt
+2,2026,paper,World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry,Yuejiang Liu; Fan Feng; Lingjing Kong; Weifeng Lu; Jinzhou Tang; XiangCheng Zhang; Kun Zhang; Kevin Murphy; Chelsea Finn; Yilun Du,,,worldmodels2026.txt
+2,2026,paper,Mnemo: Policy Learning Accelerated by Experience,Xingrui Gu; Chuyi Jiang,,,worldmodels2026.txt
+2,2026,paper,Safe Context Switching for Agents in the Wild: Mitigating Subspace Interference via Orthogonal Adaptation,Akash Das; Ishan Roy,,,worldmodels2026.txt
+2,2026,paper,Speedup Patch: Learning a Plug-and-Play Policy to Accelerate Embodied Manipulation,Zhichao Wu; Junyin Ye; Zhilong Zhang; Yihao Sun; Haoxin Lin; Haoxiang Ren; Jiaheng Luo; Lei Yuan; Yang Yu,,,worldmodels2026.txt
+2,2026,paper,VFMF: Dense Forecasting by Generating Foundation Model Features,Gabrijel Boduljak; Yushi Lan; Christian Rupprecht; Andrea Vedaldi,,,worldmodels2026.txt
+2,2026,paper,Grounding Generated Videos in Feasible Plans via World Models,Christos Ziakas; Amir Bar; Alessandra Russo,,,worldmodels2026.txt
+2,2026,paper,Hierarchical World Models for Strategic AI Agents: Bridging Simulation and Reality through Multi-Fidelity Learning,Mysore supreeth; Atik Faysal; Manish Mehta; Sunil Kothari,,,worldmodels2026.txt
+2,2026,paper,[Tiny Paper] GEST-Engine: Controllable Multi-Actor Video Synthesis with Perfect Spatiotemporal Annotations,Nicolae Cudlenco; Mihai Masala; Marius Leordeanu,,,worldmodels2026.txt
+2,2026,paper,"Tree of Options: Temporally Extended World Modeling, Planning, and Execution with Large Language Models",Xiaoling Zeng; Dingyang Chen; Qi Zhang,,,worldmodels2026.txt
+2,2026,paper,Ctrl-World: A Controllable Generative World Model for Robot Manipulation,Yanjiang Guo; Lucy Xiaoyang Shi; Jianyu Chen; Chelsea Finn,,,worldmodels2026.txt
+2,2026,paper,Coherence‑Validated Causal World Models for Multi‑Scale Alzheimer’s Disease Progression and Pharmacologic Reversal,David Scott Lewis; Enrique Zueco,,,worldmodels2026.txt
+2,2026,paper,Computer-Using World Model,Yiming Guan; Rui Yu; John Zhang; Lu Wang; Chaoyun Zhang; Liqun Li; Bo Qiao; Si Qin; He Huang; Fangkai Yang; Pu Zhao; Lukas Wutschitz; Samuel Kessler; Huseyin A Inan; Robert Sim; Saravan Rajmohan; Qingwei Lin; Dongmei Zhang,,,worldmodels2026.txt
+2,2026,paper,stable-worldmodel-v1: Reproducible World Modeling Research and Evaluation [Tiny Paper],Lucas Maes; Quentin Le Lidec; Dan Haramati; Nassim Massaudi; Damien Scieur; Yann LeCun; Randall Balestriero,,,worldmodels2026.txt
+2,2026,paper,ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction,Qineng Wang; Wenlong Huang; Yu Zhou; Hang Yin; Tianwei Bao; Jianwen Lyu; Weiyu Liu; Ruohan Zhang; Jiajun Wu; Li Fei-Fei; Manling Li,,,worldmodels2026.txt
+2,2026,paper,World Models as Execution Simulators for Automated Program Repair,Mysore supreeth; Atik Faysal; Manish Mehta; Sunil Kothari,,,worldmodels2026.txt
+2,2026,paper,Self-Improving World Models via Asymmetric Forward-Inverse Consistency,Yuejiang Liu; Lingjing Kong; Fan Feng; Weifeng Lu; Jinzhou Tang; XiangCheng Zhang; Kun Zhang; Kevin Murphy; Yilun Du; Chelsea Finn,,,worldmodels2026.txt
+2,2026,session,Talks and panels,,,,worldmodels2026.txt
+2,2026,invited,Talk,Jürgen Schmidhuber,Talks and panels,,worldmodels2026.txt
+2,2026,invited,Talk,Sarah Parisot,Talks and panels,,worldmodels2026.txt
+2,2026,invited,Talk,Sergey Levine,Talks and panels,,worldmodels2026.txt
+2,2026,invited,Mido Assran (Meta FAIR),Mahmoud Assran,Talks and panels,,worldmodels2026.txt
+2,2026,invited,Talk,Michael Rabbat,Talks and panels,,worldmodels2026.txt
+2,2026,invited,Talk,Jiajun Wu,Talks and panels,,worldmodels2026.txt
+2,2026,invited,Kevin Murphy (Google DeepMind),Shixiang Gu,Talks and panels,,worldmodels2026.txt
+2,2026,invited,Talk,Hao Su,Talks and panels,,worldmodels2026.txt
+2,2026,talk,Talk,Frederic Sala,Talks and panels,,worldmodels2026.txt
+2,2026,talk,[Tiny Paper] Training-Free Construction of Executable 3D Worlds from Narrative Text,Sanchit Singh,Talks and panels,,worldmodels2026.txt
+2,2026,panel,Panel Discussion,Sarah Parisot; Shixiang Gu; Frederic Sala; Kevin Murphy; Michael Rabbat,Talks and panels,,worldmodels2026.txt
+2,2026,session,Organizers,,,,worldmodels2026.txt
+2,2026,talk,Organizing committee,Mengyue Yang (organizer); Xidong Feng (organizer); Nick Hansen (organizer); Francesco Faccio (organizer); Dima Damen (organizer),Organizers,,worldmodels2026.txt

@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,On Adversarial Robustness: A Neural Architecture Search perspective,Chaitanya Devaguptapu; Devansh Agarwal; Gaurav Mittal; Pulkit Gopalani; Vineeth N. Balasubramanian,,,s2dolad2021.txt
+1,2021,paper,Submodular Mutual Information for Targeted Data Subset Selection,Suraj Kothawade; Vishal Kaushal; Ganesh Ramakrishnan; Jeff A. Bilmes; Rishabh K. Iyer,,,s2dolad2021.txt
+1,2021,paper,Deep Kernels with Probabilistic Embeddings for Small-Data Learning,Ankur Mallick; Chaitanya Dwivedi; Bhavya Kailkhura; Gauri Joshi; Thomas Yong-Jin Han,,,s2dolad2021.txt
+1,2021,paper,Towards Robustness to Label Noise in Text Classification via Noise Modeling,Siddhant Garg; Goutham Ramakrishnan; Varun Thumbe,,,s2dolad2021.txt
+1,2021,session,Talks and panels,,,,s2dolad2021.txt
+1,2021,talk,"Google Brain Montréal, Adjunct Professor at Université de Montréal and a Canada CIFAR Chair",Hugo Larochelle,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Voice2Series: Reprogramming Acoustic Models for Time Series Classification,Huck Yang,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Density Approximation in Deep Generative Models with Kernel Transfer Operators,Zhichun Huang,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Adversarial Data Augmentation Improves Unsupervised Machine Learning,Chia-Yi Hsu,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Data-Efficient Training of Autoencoders for Mildly Non-Linear Problems,Muhammad Al-Digeil,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Min-Entropy Sampling Might Lead to Better Generalization in Deep Text Classification,Nimrah Shakeel,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Frank M. Freimann Professor of Computer Science & Engineering and Director of Lucy Family Institute for Data and Society at the University of Notre Dame,Nitesh Chawla,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Talk,Bharath Hariharan,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Leveraging Unlabelled Data through Semi-supervised Learning to Improve the Performance of a Marine Mammal Classification System,Mark Thomas,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Continuous Weight Balancing,Daniel J Wu,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Boosting Classification Accuracy of Fertile Sperm Cell Images leveraging cDCGAN,Dipam Paul,Talks and panels,,s2dolad2021.txt
+1,2021,talk,DeepSMOTE: Deep Learning for Imbalanced Data,Bartosz Krawczyk,Talks and panels,,s2dolad2021.txt
+1,2021,talk,Senior Research Scientist on the Ethical AI team at Google,Alex Hanna,Talks and panels,,s2dolad2021.txt
+1,2021,session,Organizers,,,,s2dolad2021.txt
+1,2021,talk,Organizing committee,Colin Bellinger (organizer); Roberto Corizzo (organizer); Vincent Dumoulin (organizer); Nathalie Japkowicz (organizer),Organizers,,s2dolad2021.txt

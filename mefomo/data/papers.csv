@@ -1,0 +1,134 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Accelerating Neural Self-Improvement via Bootstrapping,Kazuki Irie; Jürgen Schmidhuber,,,mefomo2023.txt
+1,2023,paper,Mini-Batch Optimization of Contrastive Loss,Kartik Sreenivasan; Keon Lee; Jeong-Gwan Lee; Anna Lee; Jaewoong Cho; Jy-yong Sohn; Dimitris Papailiopoulos; Kangwook Lee,,,mefomo2023.txt
+1,2023,paper,On the Role of Attention in Prompt-tuning,Samet Oymak; Ankit Singh Rawat; Mahdi Soltanolkotabi; Christos Thrampoulidis,,,mefomo2023.txt
+1,2023,paper,LOOPED TRANSFORMERS AS PROGRAMMABLE COMPUTERS,Angeliki Giannou; Shashank Rajput; Jy-yong Sohn; Kangwook Lee; Jason Lee; Dimitris Papailiopoulos,,,mefomo2023.txt
+1,2023,paper,Diffusion Models are Minimax Optimal Distribution Estimators,Kazusato Oko; Akiyama Shunta; Taiji Suzuki,,,mefomo2023.txt
+1,2023,paper,The Effects of Pretraining Task Diversity on In-Context Learning of Ridge Regression,Allan Raventos; Mansheej Paul; Feng Chen; Surya Ganguli,,,mefomo2023.txt
+1,2023,paper,Conservative Prediction via Transductive Confidence Minimization,Caroline Choi; Fahim Tajwar; Yoonho Lee; Huaxiu Yao; Ananya Kumar; Chelsea Finn,,,mefomo2023.txt
+1,2023,paper,Controlled assessment of CLIP-style language-aligned vision models in prediction of brain & behavioral data,Colin Conwell; Jacob Prince; Christopher Hamblin; George Alvarez,,,mefomo2023.txt
+1,2023,paper,The Independent Compositional Subspace Hypothesis for the Structure of CLIP's Last Layer,Max Wolff; Wieland Brendel; Stuart Wolff,,,mefomo2023.txt
+1,2023,paper,Exploring Demonstration Ensembling for In-context Learning,Muhammad Khalifa; Lajanugen Logeswaran; Moontae Lee; Honglak Lee; Lu Wang,,,mefomo2023.txt
+1,2023,paper,A Tale of Two Circuits: Grokking as Competition of Sparse and Dense Subnetworks,William Merrill; Nikolaos Tsilivis; Aman Shukla,,,mefomo2023.txt
+1,2023,paper,A Comprehensive Benchmark of Human-Like Relational Reasoning for Text-to-Image Foundation Models,Colin Conwell; Tomer Ullman,,,mefomo2023.txt
+1,2023,paper,Objectives Matter: Understanding the Impact of Self-Supervised Objectives on Vision Transformer Representations,Shashank Shekhar; Florian Bordes; Pascal Vincent; Ari Morcos,,,mefomo2023.txt
+1,2023,paper,Robustness of edited neural networks,Davis Brown; Charles Godfrey; Cody Nizinski; Jonathan Tu; Henry Kvinge,,,mefomo2023.txt
+1,2023,paper,Exploring the Representation Manifolds of Stable Diffusion Through the Lens of Intrinsic Dimension,Henry Kvinge; Davis Brown; Charles Godfrey,,,mefomo2023.txt
+1,2023,paper,Towards Understanding Chain-of-Thought Prompting: An Empirical Study of What Matters,Boshi Wang; Sewon Min; Xiang Deng; Jiaming Shen; You Wu; Luke Zettlemoyer; Huan Sun,,,mefomo2023.txt
+1,2023,paper,SemDeDup: Data-efficient learning at web-scale through semantic deduplication,Amro Kamal; Kushal Tirumala; Daniel Simig; Surya Ganguli; Ari Morcos,,,mefomo2023.txt
+1,2023,paper,Effective Data Augmentation With Diffusion Models,Brandon Trabucco; Kyle Doherty; Max Gurinas; Ruslan Salakhutdinov,,,mefomo2023.txt
+1,2023,paper,Text-to-Image Diffusion Models are Zero-Shot Classifiers,Kevin Clark; Priyank Jaini,,,mefomo2023.txt
+1,2023,paper,Simple Hardware-Efficient Long Convolutions for Sequence Modeling,Dan Fu; Elliot Epstein; Eric Nguyen; Armin Thomas; Michael Zhang; Tri Dao; Atri Rudra; Christopher Re,,,mefomo2023.txt
+1,2023,paper,Understanding HTML with Large Language Models,Izzeddin Gur; Ofir Nachum; Yingjie Miao; Mustafa Safdari; Austin Huang; Aakanksha Chowdhery; Sharan Narang; Noah Fiedel; Aleksandra Faust,,,mefomo2023.txt
+1,2023,paper,Instruction-Finetuned Foundation Models for Multimodal Web Navigation,Hiroki Furuta; Ofir Nachum; Kuang-Huei Lee; Yutaka Matsuo; Shixiang Gu; Izzeddin Gur,,,mefomo2023.txt
+1,2023,paper,Out-of-context Meta-learning in Large Language Models,Dmitrii Krasheninnikov; Egor Krasheninnikov; David Krueger,,,mefomo2023.txt
+1,2023,paper,What Happens to the Source Domain in Transfer Learning?,Amal Alnouri; Bilal Alsallakh,,,mefomo2023.txt
+1,2023,paper,Modality-Aware Adaptation of Contrastive Language-Image Models,Alexander Long; Thalaiyasingam Ajanthan; Anton Hengel,,,mefomo2023.txt
+1,2023,paper,TabRet: Pre-training Transformer-based Tabular Models for Unseen Columns,Soma Onishi; Kenta Oono; Kohei Hayashi,,,mefomo2023.txt
+1,2023,paper,Do Video-Language Foundation Models have a Sense of Time?,Piyush Nitin Bagad; Makarand Tapaswi; Cees G Snoek,,,mefomo2023.txt
+1,2023,paper,What Contrastive Learning Learns Beyond Class-wise Features?,Xingyuming Liu; Yifei Wang; Yisen Wang,,,mefomo2023.txt
+1,2023,paper,Look Globally and Locally: Inter-Intra Contrastive Learning from Unlabeled Videos,David Fan; Deyu Yang; Xinyu Li; Vimal Bhat; Rohith MV,,,mefomo2023.txt
+1,2023,paper,Improving Foundation Models for Few-Shot Learning via Multitask Finetuning,Zhuoyan Xu; Zhenmei Shi; Junyi Wei; Yin Li; Yingyu Liang,,,mefomo2023.txt
+1,2023,paper,A Kernel-Based View of Language Model Fine-Tuning,Sadhika Malladi; Alexander Wettig; Dingli Yu; Danqi Chen; Sanjeev Arora,,,mefomo2023.txt
+1,2023,paper,Variable Discretization for Self-Supervised Learning,Chuang Niu; Wenjun Xia; Ge Wang,,,mefomo2023.txt
+1,2023,paper,Empirical Analysis of the Strengths and Weaknesses of PEFT Techniques for LLMs,George Pu; Anirudh Jain; Jihan Yin; Russell Kaplan,,,mefomo2023.txt
+1,2023,paper,AWE: Adaptive weight-space ensembling for few-shot fine-tuning,Jean-Christophe Gagnon-Audet; David J Schwab; Ricardo Monti,,,mefomo2023.txt
+1,2023,paper,Z-ICL: Zero-Shot In-Context Learning with Pseudo-Demonstrations,Xinxi Lyu; Sewon Min; Iz Beltagy; Luke Zettlemoyer; Hannaneh Hajishirzi,,,mefomo2023.txt
+1,2023,paper,Variational prompt tuning improves generalization of vision-language foundation models,Mohammad Mahdi Derakhshani; Enrique Sanchez; Adrian Bulat; Victor Guilherme Turrisi da Costa; Cees G Snoek; Georgios Tzimiropoulos; Brais Martinez,,,mefomo2023.txt
+1,2023,paper,Aligning Foundation Models for Language with Preferences through $f$-divergence Minimization,Dongyoung Go; Tomek Korbak; Germàn Kruszewski; Jos Rozen; Nahyeon Ryu; Marc Dymetman,,,mefomo2023.txt
+1,2023,paper,"The SSL Interplay: Augmentations, Inductive Bias, and Generalization",Vivien Cabannes; Bobak Kiani; Randall Balestriero; Yann LeCun; Alberto Bietti,,,mefomo2023.txt
+1,2023,paper,Retrieval of Soft Prompt Enhances Zero-Shot Task Generalization,Seonghyeon Ye; Joel Jang; Doyoung Kim; Yongrae Jo; Minjoon Seo,,,mefomo2023.txt
+1,2023,paper,Guess the Instruction! Flipped Learning Makes Language Models Stronger Zero-Shot Learners,Seonghyeon Ye; Doyoung Kim; Joel Jang; Joongbo Shin; Minjoon Seo,,,mefomo2023.txt
+1,2023,paper,"Project with Source, Probe with Target: Extracting Useful Features for Adaptation to Distribution Shifts",Annie Chen; Yoonho Lee; Amrith Setlur; Sergey Levine; Chelsea Finn,,,mefomo2023.txt
+1,2023,paper,Why Can GPT Learn In-Context? Language Models Implicitly Perform Gradient Descent as Meta-Optimizers,Damai Dai; Yutao Sun; Li Dong; Yaru Hao; Shuming Ma; Zhifang Sui; Furu Wei,,,mefomo2023.txt
+1,2023,paper,Towards Foundation Models with Mathematical Understanding,Peter Belcak; Roger Wattenhofer,,,mefomo2023.txt
+1,2023,paper,Principled Reinforcement Learning with Human Feedback from Pairwise or $K$-wise Comparisons,Banghua Zhu; Jiantao Jiao; Michael Jordan,,,mefomo2023.txt
+1,2023,paper,Broken Neural Scaling Laws,Ethan Caballero; Kshitij Gupta; Irina Rish; David Krueger,,,mefomo2023.txt
+1,2023,paper,Coordinating Multiple Vision-Language Models for Visual Reasoning,Liangyu Chen; Bo Li; Sheng Shen; Jingkang Yang; Chunyuan Li; Kurt Keutzer; Trevor Darrell; Ziwei Liu,,,mefomo2023.txt
+1,2023,session,Talks and panels,,,,mefomo2023.txt
+1,2023,invited,Leveraging Multiple Models and Multiple Tasks,Yann Dauphin,Talks and panels,,mefomo2023.txt
+1,2023,invited,"AI Safety, RLHF, and Self-Supervision",Jared Kaplan,Talks and panels,,mefomo2023.txt
+1,2023,invited,Lenka Zdeborová): Insights from exactly solvable high-dimensional models,Lenka Zdeborova,Talks and panels,,mefomo2023.txt
+1,2023,invited,Task-specific Skill Localization in Fine-tuned Language Models,Sanjeev Arora,Talks and panels,,mefomo2023.txt
+1,2023,invited,Understanding Neural Scaling Laws,Yasaman Bahri,Talks and panels,,mefomo2023.txt
+1,2023,invited,Analyzing Training Objectives and Trajectories in Language Pre-training,Danqi Chen,Talks and panels,,mefomo2023.txt
+1,2023,invited,"Faster Neural Network Training, Algorithmically",Jonathan Frankle,Talks and panels,,mefomo2023.txt
+1,2023,session,Organizers,,,,mefomo2023.txt
+1,2023,talk,Organizing committee,Ananya Kumar (organizer); Tengyu Ma (organizer); Tiffany Vlaar (organizer); Aditi Raghunathan (organizer); Hanie Sedghi (organizer); Yamini Bansal (organizer); Sang Michael Xie (organizer); Percy Liang (organizer); Mathilde Caron (organizer),Organizers,,mefomo2023.txt
+2,2024,paper,Prompting a Pretrained Transformer Can Be a Universal Approximator,Aleksandar Petrov; Adel Bibi; Philip Torr,,,mefomo2024.txt
+2,2024,paper,Can Mamba Learn How To Learn? A Comparative Study on In-Context Learning Tasks,Jongho Park; Jaden Park; Zheyang Xiong; Nayoung Lee; Jaewoong Cho; Samet Oymak; Kangwook Lee; Dimitris Papailiopoulos,,,mefomo2024.txt
+2,2024,paper,Robust CLIP: Unsupervised Adversarial Fine-tuning of Vision Embeddings for Robust Large Vision-Language Models,Christian Schlarmann; Naman Singh; Francesco Croce; Matthias Hein,,,mefomo2024.txt
+2,2024,paper,Iterative Preference Learning from Human Feedback: Bridging Theory and Practice for RLHF under KL-constraint,Wei Xiong; Hanze Dong; Chenlu Ye; Ziqi Wang; Han Zhong; Heng Ji; Nan Jiang; Tong Zhang,,,mefomo2024.txt
+2,2024,paper,Outliers with Opposing Signals Have an Outsized Effect on Neural Network Optimization,Elan Rosenfeld; Andrej Risteski,,,mefomo2024.txt
+2,2024,paper,"Editing Large Language Models: Problems, Methods, and Opportunities",Yunzhi Yao; Peng Wang; Bozhong Tian; Siyuan Cheng; Zhoubo Li; Shumin Deng; Huajun Chen; Ningyu Zhang,,,mefomo2024.txt
+2,2024,paper,Pre-training and In-context Learning IS Bayesian Inference a la De Finetti,Naimeng Ye; Hanming Yang; Andrew Siah; Hongseok Namkoong,,,mefomo2024.txt
+2,2024,paper,Linear Alignment of Vision-language Models for Image Captioning,Fabian Paischer; Markus Hofmarcher; Sepp Hochreiter; Thomas Adler,,,mefomo2024.txt
+2,2024,paper,Self-Supervised Open-Ended Classification with Small Visual Language Models,Mohammad Mahdi Derakhshani; Ivona Najdenkoska; Cees G Snoek; Marcel Worring; Yuki Asano,,,mefomo2024.txt
+2,2024,paper,Simple linear attention language models balance the recall-throughput tradeoff,Simran Arora; Sabri Eyuboglu; Michael Zhang; Aman Timalsina; Silas Alberti; James Y Zou; Atri Rudra; Christopher Re,,,mefomo2024.txt
+2,2024,paper,Best Arm Identification for Prompt Learning under a Limited Budget,Chengshuai Shi; Kun Yang; Jing Yang; Cong Shen,,,mefomo2024.txt
+2,2024,paper,Generalization Error Analysis for Sparse Mixture-of-Experts: A Preliminary Study,Jinze Zhao; Peihao Wang; Zhangyang Wang,,,mefomo2024.txt
+2,2024,paper,Do Diffusion Models Learn Semantically Meaningful and Efficient Representations?,Qiyao Liang; Ziming Liu; Ila Fiete,,,mefomo2024.txt
+2,2024,paper,Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications,Boyi Wei; Kaixuan Huang; Yangsibo Huang; Tinghao Xie; Xiangyu Qi; Mengzhou Xia; Prateek Mittal; Mengdi Wang; Peter Henderson,,,mefomo2024.txt
+2,2024,paper,Does Data Contamination Make a Difference? Insights from Intentionally Contamination Pre-training Data For Language Models,Minhao Jiang; Ken Liu; Ming Zhong; Rylan Schaeffer; Siru Ouyang; Jiawei Han; Sanmi Koyejo,,,mefomo2024.txt
+2,2024,paper,Multi-Task Inference: Can Large Language Models Follow Multiple Instructions at Once?,Guijin Son; Sangwon Baek; Sangdae Nam; Ilgyun Jeong; Seungone Kim,,,mefomo2024.txt
+2,2024,paper,QuRating: Selecting High-Quality Data for Training Language Models,Alexander Wettig; Aatmik Gupta; Saumya Malik; Danqi Chen,,,mefomo2024.txt
+2,2024,paper,On the Representation Gap Between Modern RNNs and Transformers: The Curse of Memory Efficiency and the Fix of In-Context Retrieval,Kaiyue Wen; Xingyu Dang; Kaifeng Lyu,,,mefomo2024.txt
+2,2024,paper,TOWARDS AN EMPIRICAL UNDERSTANDING OF MOE DESIGN CHOICES,Dongyang Fan; Bettina Messmer; Martin Jaggi,,,mefomo2024.txt
+2,2024,paper,What makes vision transformers robust towards bit-flip attack?,Xuan Zhou; Souvik Kundu; Peter Beerel,,,mefomo2024.txt
+2,2024,paper,On provable length and compositional generalization,Kartik Ahuja; Amin Mansouri,,,mefomo2024.txt
+2,2024,paper,Eliciting Latent Knowledge from Quirky Language Models,Alex Mallen; Nora Belrose,,,mefomo2024.txt
+2,2024,paper,The Effect of Model Capacity on the Emergence of In-Context Learning,Berkan Ottlik; Narutatsu Ri; Daniel Hsu; Clayton Sanford,,,mefomo2024.txt
+2,2024,paper,MathSensei: Mathematical Reasoning with a Tool-Augmented Large Language Model,Debrup DAS; Debopriyo Banerjee; Somak Aditya; Ashish Kulkarni,,,mefomo2024.txt
+2,2024,paper,Preserving Principal Subspaces to Reduce Catastrophic Forgetting in Fine-tuning,Jörg Franke; Michael Hefenbrock; Frank Hutter,,,mefomo2024.txt
+2,2024,paper,Transformers Learn Nonlinear Features In Context,Juno Kim; Taiji Suzuki,,,mefomo2024.txt
+2,2024,paper,Towards an Improved Understanding and Utilization of Maximum Manifold Capacity Representations,Rylan Schaeffer; Berivan Isik; Dhruv Pai; Andres Carranza; Victor Lecomte; Alyssa Unell; Mikail Khona; Thomas Yerxa; Yann LeCun; SueYeon Chung; Andrey Gromov; Ravid Shwartz-Ziv; Sanmi Koyejo,,,mefomo2024.txt
+2,2024,paper,Backward Chaining Circuits in a Transformer Trained on a Symbolic Reasoning Task,Jannik Brinkmann; Abhay Sheshadri; Victor Levoso; Paul Swoboda; Christian Bartelt,,,mefomo2024.txt
+2,2024,paper,Selecting Large Language Model to Fine-tune via Rectified Scaling Law,Haowei Lin; Baizhou Huang; Haotian Ye; Qinyu Chen; Zihao Wang; Sujian Li; Jianzhu Ma; Xiaojun Wan; James Y Zou; Yitao Liang,,,mefomo2024.txt
+2,2024,paper,Zero-Shot Recognition with Guided Cropping,Piyapat Saranrittichai; Mauricio Munoz; Volker Fischer; Chaithanya Kumar Mummadi,,,mefomo2024.txt
+2,2024,paper,Few-Shot Adaptation of Vision-Language Foundation Models via Dual-Path Inference,Ce Zhang; Simon Stepputtis; Katia Sycara; Yaqi Xie,,,mefomo2024.txt
+2,2024,paper,SparQ Attention: Bandwidth-Efficient LLM Inference,Luka Ribar; Ivan Chelombiev; Luke Hudlass-Galley; Charles Blake; Carlo Luschi; Douglas Orr,,,mefomo2024.txt
+2,2024,paper,Understanding and Improving In-Context Learning on Vision-language Models,Shuo Chen; Zhen Han; Bailan He; Mark Buckley; Philip Torr; Volker Tresp; Jindong Gu,,,mefomo2024.txt
+2,2024,paper,Scaling Laws for Downstream Task Performance of Large Language Models,Berivan Isik; Natalia Ponomareva; Hussein Hazimeh; Dimitris Paparas; Sergei Vassilvitskii; Sanmi Koyejo,,,mefomo2024.txt
+2,2024,paper,Transformers' Spectral Bias and The Symmetric Group,Itay Lavie; Guy Gur-Ari; Zohar Ringel,,,mefomo2024.txt
+2,2024,paper,Asymmetry in Low-Rank Adapters of Foundation Models,Jiacheng Zhu; Kristjan Greenewald; Kimia Nadjahi; Haitz Sáez de Ocáriz Borde; Rickard Gabrielsson; Leshem Choshen; Marzyeh Ghassemi; Mikhail Yurochkin; Justin Solomon,,,mefomo2024.txt
+2,2024,paper,Benchmarking and Building Long-Context Retrieval Models with LoCo and M2-BERT,Jon Saad-Falcon; Dan Fu; Simran Arora; Neel Guha; Christopher Re,,,mefomo2024.txt
+2,2024,paper,MoE-Mamba: Efficient Selective State Space Models with Mixture of Experts,Maciej Pióro; Kamil Ciebiera; Krystian Król; Jan Ludziejewski; Michał Krutul; Jakub Krajewski; Szymon Antoniak; Piotr Miłoś; Marek Cygan; Sebastian Jaszczur,,,mefomo2024.txt
+2,2024,paper,Concept-aware Data Construction Improves In-context Learning of Language Models,Michal Štefánik; Marek Kadlčík; Petr Sojka,,,mefomo2024.txt
+2,2024,paper,Uncovering Mesa-Optimization Algorithms in Transformers,Johannes von Oswald; Eyvind Niklasson; Maximilian Schlegel; Alexander Meulemans; Seijin Kobayashi; Nicolas Zucchet; Nino Scherrer; Nolan Miller; Mark Sandler; Blaise Aguera y Arcas; Max Vladymyrov; Razvan Pascanu; Joao Sacramento,,,mefomo2024.txt
+2,2024,paper,How Well Does GPT-4V(ision) Adapt to Distribution Shifts? A Preliminary Investigation,Zhongyi Han; Guanglin Zhou; Rundong He; Jindong Wang; Tailin Wu; Yilong Yin; Salman Khan; Lina Yao; Tongliang Liu; Kun Zhang,,,mefomo2024.txt
+2,2024,paper,Scaling Laws for Fine-Grained Mixture of Experts,Jan Ludziejewski; Jakub Krajewski; Kamil Adamczewski; Maciej Pióro; Michał Krutul; Szymon Antoniak; Kamil Ciebiera; Krystian Król; Tomasz Odrzygóźdź; Piotr Sankowski; Marek Cygan; Sebastian Jaszczur,,,mefomo2024.txt
+2,2024,paper,Is Mamba Capable of In-Context Learning?,Riccardo Grazzi; Julien Siems; Simon Schrodi; Thomas Brox; Frank Hutter,,,mefomo2024.txt
+2,2024,paper,Investigating Uncertainty Calibration of Aligned Language Models under the Multiple-Choice Setting,Guande He; Peng Cui; Jianfei Chen; Wenbo Hu; Jun Zhu,,,mefomo2024.txt
+2,2024,paper,Fourier Circuits in Neural Networks: Unlocking the Potential of Large Language Models in Math Reasoning and Modular Arithmetic,Jiuxiang Gu; Chenyang Li; Yingyu Liang; Zhenmei Shi; Zhao Song; Tianyi Zhou,,,mefomo2024.txt
+2,2024,paper,Lessons from Identifiability for Understanding Large Language Models,Patrik Reizinger; Szilvia Ujváry; Anna Mészáros; Anna Kerekes; Wieland Brendel; Ferenc Huszar,,,mefomo2024.txt
+2,2024,paper,Prometheus-Vision: Vision-Language Model as a Judge for Fine-Grained Evaluation,Seongyun Lee; Seungone Kim; Sue Park; Geewook Kim; Minjoon Seo,,,mefomo2024.txt
+2,2024,paper,Provably Robust DPO: Aligning Language Models with Noisy Feedback,Sayak Ray Chowdhury; Anush Kini; Nagarajan Natarajan,,,mefomo2024.txt
+2,2024,paper,In-Context Data Distillation with TabPFN,Junwei Ma; Valentin Thomas; Guangwei Yu; Anthony Caterini,,,mefomo2024.txt
+2,2024,paper,Transformers Can Achieve Length Generalization But Not Robustly,Yongchao Zhou; Uri Alon; Xinyun Chen; Xuezhi Wang; Rishabh Agarwal; Denny Zhou,,,mefomo2024.txt
+2,2024,paper,Scalable Ensembling For Mitigating Reward Overoptimisation,Ahmed Ahmed; Rafael Rafailov; Stepan Sharkov; Xuechen Li; Sanmi Koyejo,,,mefomo2024.txt
+2,2024,paper,tinyBenchmarks: evaluating LLMs with fewer examples,Felipe Polo; Lucas Weber; Leshem Choshen; Yuekai Sun; Gongjun Xu; Mikhail Yurochkin,,,mefomo2024.txt
+2,2024,paper,ShERPA: Leveraging Neuron Alignment for Knowledge-preserving Fine-tuning,Dongkyu Cho; Jinseok Yang; Jun Seo; Seohui Bae; Dongwan Kang; Soyeon Park; Hyeokjun Choe; Woohyung Lim,,,mefomo2024.txt
+2,2024,paper,Eureka-Moments in Transformers: Multi-Step Tasks Reveal Softmax Induced Optimization Problems,David Hoffmann; Simon Schrodi; Jelena Bratulić; Nadine Behrmann; Volker Fischer; Thomas Brox,,,mefomo2024.txt
+2,2024,paper,Quantified Task Misalignment to Inform PEFT: An Exploration of Domain Generalization and Catastrophic Forgetting in CLIP,Laura Niss; Kevin Vogt-Lowell; Theodoros Tsiligkaridis,,,mefomo2024.txt
+2,2024,paper,Predicting Grokking Long Before it Happens: A look into the loss landscape of models which grok,Tikeng Notsawo Pascal Junior; Hattie Zhou; Mohammad Pezeshki; Irina Rish; Guillaume Dumas,,,mefomo2024.txt
+2,2024,paper,LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression,Huiqiang Jiang; Qianhui Wu; Xufang Luo; Dongsheng Li; Chin-Yew Lin; Yuqing Yang; Lili Qiu,,,mefomo2024.txt
+2,2024,paper,"I'm not Racist but…"": Discovering Bias in the Internal Knowledge of Large Language Models",Abel Salinas; Louis Penafiel; Robert McCormack; Fred Morstatter,,,mefomo2024.txt
+2,2024,paper,LangBridge: Multilingual Reasoning Without Multilingual Supervision,Dongkeun Yoon; Joel Jang; Sungdong Kim; Seungone Kim; Sheikh Shafayat; Minjoon Seo,,,mefomo2024.txt
+2,2024,paper,"Two Effects, One Trigger: On the Modality Gap, Object Bias, and Information Imbalance in Contrastive Vision-Language Representation Learning",Simon Schrodi; David Hoffmann; Max Argus; Volker Fischer; Thomas Brox,,,mefomo2024.txt
+2,2024,paper,Unsupervised Domain Adaptation within Deep Foundation Latent Spaces,Dmitry Kangin; Plamen Angelov,,,mefomo2024.txt
+2,2024,paper,On Fairness Implications and Evaluations of Low-Rank Adaptation of Large Models,Ken Liu; Zhoujie Ding; Berivan Isik; Sanmi Koyejo,,,mefomo2024.txt
+2,2024,paper,Dual Operating Modes of In-Context Learning,Ziqian Lin; Kangwook Lee,,,mefomo2024.txt
+2,2024,paper,Dichotomy in Compositional Reasoning: Scaling and Limitations of LLMs in Composite Task,Zhuoyan Xu; Zhenmei Shi; Yingyu Liang,,,mefomo2024.txt
+2,2024,paper,Can Generative Multimodal Models Count to Ten?,Sunayana Rane; Alexander Ku; Jason Baldridge; Ian Tenney; Thomas L. Griffiths; Been Kim,,,mefomo2024.txt
+2,2024,paper,Orchid: Flexible and Data-Adaptive Convolution for Sequence Modeling,Mahdi Karami; Ali Ghodsi,,,mefomo2024.txt
+2,2024,paper,Attributing Mode Collapse in the fine-tuning of Large Language Models,Laura O'Mahony; Leo Grinsztajn; Hailey Schoelkopf; Stella R Biderman,,,mefomo2024.txt
+2,2024,paper,Massive Activations in Large Language Models,Mingjie Sun; Xinlei Chen; J Kolter; Zhuang Liu,,,mefomo2024.txt
+2,2024,paper,GistScore: Learning Better Representations for In-Context Example Selection with Gist Bottlenecks,Shivanshu Gupta; Clemens Rosenbaum; Ethan Elenberg,,,mefomo2024.txt
+2,2024,paper,Shortened LLaMA: A Simple Depth Pruning for Large Language Models,Bo-Kyeong Kim; Geonmin Kim; Tae-Ho Kim; Thibault Castells; Shinkook Choi; Junho Shin; Hyoung-Kyu Song,,,mefomo2024.txt
+2,2024,paper,Direct Alignment of Draft Model for Speculative Decoding with Chat-Fine-tuned LLMs,Raghavv Goel; Mukul Gagrani; Wonseok Jeon; Junyoung Park; Mingu Lee; Christopher Lott,,,mefomo2024.txt
+2,2024,paper,BlackMamba: Mixture of Experts for State-Space Models,Quentin Anthony; Yury Tokpanov; Paolo Glorioso; Beren Millidge,,,mefomo2024.txt
+2,2024,paper,Perplexed by Perplexity: Perplexity-Based Pruning with Small Reference Models,Zachary Ankner; Cody Blakeney; Kartik Sreenivasan; Max M Marion; Matthew Leavitt; Mansheej Paul,,,mefomo2024.txt
+2,2024,session,Talks and panels,,,,mefomo2024.txt
+2,2024,panel,"Panel Discussion (Sasha Rush, Yuandong Tian, Hannaneh Hajishirzi, Jacob Steinhardt, Aditi Raghunathan)",Aditi Raghunathan; Sasha Rush; Yuandong Tian; Hannaneh Hajishirzi; Jacob Steinhardt,Talks and panels,,mefomo2024.txt
+2,2024,session,Organizers,,,,mefomo2024.txt
+2,2024,talk,Organizing committee,Sang Michael Xie (organizer); Ananya Kumar (organizer); Sewon Min (organizer); Sadhika Malladi (organizer); Lucio Dery (organizer); Aditi Raghunathan (organizer); Tengyu Ma (organizer); Percy Liang (organizer),Organizers,,mefomo2024.txt

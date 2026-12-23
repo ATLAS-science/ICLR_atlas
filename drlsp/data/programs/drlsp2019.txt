@@ -1,0 +1,14 @@
+# DRL Meets SP 2019, held with ICLR 2019
+# source: https://iclr.cc/virtual/2019/workshop/630 (read 2026-12-23)
+# source: https://openreview.net/ (the accepted papers of the workshop, read 2026-12-23)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Connecting the Dots Between MLE and RL for Sequence Generation | Bowen Tan {Bowen Tan Dblpbjdxhifb}; Zhiting Hu {Zhiting Hu Dblpbdexeadb}; Zichao Yang {Zichao Yang Dblpahxihah}; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}
+Learning proposals for sequential importance samplers using reinforced variational inference | Zafarali Ahmed {Zafarali Ahmed Dblpccdxeiec}; Arjun Karuvally {Arjun Karuvally Dblpcbfxfajc}; Doina Precup {Doina Precup Dblppxdoinaprecup}; Simon Gravel {Simon Gravel Dblpjdxhifb}
+Learning Neurosymbolic Generative Models via Program synthesis | Halley Young {Halley Young Dblpcdbxfbcg}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Mayur Naik {Mayur Naik Dblpjcxghje}
+Neural Program Planner for Structured Predictions | Jacob Biloki {Jacob Biloki Dblpcefxejjj}; Chen Liang {Chen Liang Dblpdfxdccb}; Ni Lao {Ni Lao Dblpicxcid}
+Buy 4 REINFORCE Samples, Get a Baseline for Free! | Wouter Kool {Wouter Kool Dblpbdaxcegdyb}; Herke van Hoof {Herke van Hoof Dblpbcdxghfj}; Max Welling {Max Welling Dblpbgxccig}
+Robust Reinforcement Learning for Autonomous Driving | Yesmina Jaâfra {Yesmina Jaâfra Dblpcdcxdbib}; Jean Luc Laurent {Jean Luc Laurent Dblpcdcxdbgg}; Aline Deruyver {Aline Deruyver Dblphjxfjic}; Mohamed Saber Naceur {Mohamed Saber Naceur Dblpgixcjhi}
+Multi-agent query reformulation: Challenges and the role of diversity | Rodrigo Nogueira {Rodrigo Nogueira Dblpbhfxbfef}; Jannis Bulian {Jannis Bulian Dblpajxbajgh}; Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}
+A Study of State Aliasing in Structured Prediction with RNNs | Layla El Asri {Layla El Asri Dblpbcaxciih}; Adam Trischler {Adam Trischler Dblpbhhxjbdh}
+@session Organizers |
+@talk Organizing committee | Chen Liang {Chen Liang Dblpdfxdccb} [organizer]; Ni Lao {Ni Lao Dblpicxcid} [organizer]; Wang Ling {Wang Ling Dblpjbxhgfb} [organizer]; Zita Marinho {Zita Marinho Dblpbhfxbeca} [organizer]; Yuandong Tian {Yuandong Tian Dblptxyuandongtian} [organizer]; Lu Wang [organizer]; Jason D Williams {Jason D Williams Dblpcixfbch} [organizer]; Audrey Durand {Audrey Durand Dblphaxjiae} [organizer]; Andre Martins {Andre Martins Dblpmxandreftmartins} [organizer]

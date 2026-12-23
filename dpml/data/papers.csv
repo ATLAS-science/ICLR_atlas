@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Federated Learning with Taskonomy,Hadi Jamali-Rad; Mohammad Abdizadeh; Attila Szabó,,,dpml2021.txt
+1,2021,paper,Privacy Amplification via Iteration for Shuffled and Online PNSGD,Matteo Sordello; Zhiqi Bu; Jinshuo Dong; Weijie J Su,,,dpml2021.txt
+1,2021,paper,TenSEAL: A Library for Encrypted Tensor Operations Using Homomorphic Encryption,Ayoub Benaissa; Bilal Retiat; Bogdan Cebere; Alaa Eddine Belfedhal,,,dpml2021.txt
+1,2021,paper,Smoothness Matrices Beat Smoothness Constants: Better Communication Compression Techniques for Distributed Optimization,Mher Safaryan; Filip Hanzely; Peter Richtarik,,,dpml2021.txt
+1,2021,paper,Leveraging Public Data for Practical Private Query Release,Terrance Liu; Giuseppe Vietri; Thomas Steinke; Jonathan Ullman; Steven Wu,,,dpml2021.txt
+1,2021,paper,A Better Bound Gives a Hundred Rounds: Enhanced Privacy Guarantees via f-Divergences,Shahab Asoodeh; Jiachun Liao; Flávio P. Calmon; Oliver Kosut; Lalitha Sankar,,,dpml2021.txt
+1,2021,paper,Federated Learning's Blessing: FedAvg has Linear Speedup,Zhaonan Qu; Kaixiang Lin; Zhaojian Li; Jiayu Zhou; Zhengyuan Zhou,,,dpml2021.txt
+1,2021,paper,Distributed Gaussian Differential Privacy Via Shuffling,Kan Chen; Qi Long,,,dpml2021.txt
+1,2021,paper,AsymmetricML: An Asymmetric Decomposition Framework for Privacy-Preserving DNN Training and Inference,Yue Niu; Salman Avestimehr,,,dpml2021.txt
+1,2021,paper,Layer-wise Characterization of Latent Information Leakage in Federated Learning,Fan Mo; Anastasia Borovykh; Mohammad Malekzadeh; Hamed Haddadi; Soteris Demetriou,,,dpml2021.txt
+1,2021,paper,CAUSALLY CONSTRAINED DATA SYNTHESIS FOR PRIVATE DATA RELEASE,Varun Chandrasekaran; Darren Edge; Somesh Jha; Amit Sharma; Cheng Zhang; Shruti Tople,,,dpml2021.txt
+1,2021,paper,MPCLeague: Robust 4-party Computation for Privacy-Preserving Machine Learning,Nishat Koti; Arpita Patra; Ajith Suresh,,,dpml2021.txt
+1,2021,paper,Computing Differential Privacy Guarantees for Heterogeneous Compositions Using FFT,Antti Koskela; Antti Honkela,,,dpml2021.txt
+1,2021,paper,Membership Inference Attack on Graph Neural Networks,Iyiola Emmanuel Olatunji; Wolfgang Nejdl; Megha Khosla,,,dpml2021.txt
+1,2021,paper,Privacy and Integrity Preserving Training Using Trusted Hardware,Seyedeh Hanieh Hashemi; Yongqin Wang; Murali Annavaram,,,dpml2021.txt
+1,2021,paper,Practical Defences Against Model Inversion Attacks for Split Neural Networks,Tom Titcombe; Adam Hall; Pavlos Papadopoulos; Daniele Romanini,,,dpml2021.txt
+1,2021,paper,UNDERSTANDING CLIPPED FEDAVG: CONVERGENCE AND CLIENT-LEVEL DIFFERENTIAL PRIVACY,Xinwei Zhang; Xiangyi Chen; Jinfeng Yi; Steven Wu; Mingyi Hong,,,dpml2021.txt
+1,2021,paper,Meta Federated Learning,Omid Aramoon; Gang Qu; Pin-Yu Chen; Yuan Tian,,,dpml2021.txt
+1,2021,paper,"Talk Less, Smile More: Reducing Communication with Distributed Auto-Differentiation",Bradley Baker; Vince Calhoun; Barak Pearlmutter; Sergey Plis,,,dpml2021.txt
+1,2021,paper,Does Differential Privacy Defeat Data Poisoning?,Matthew Jagielski; Alina Oprea,,,dpml2021.txt
+1,2021,paper,PyVertical: A Vertical Federated Learning Framework for Multi-headed SplitNN,Daniele Romanini; Adam Hall; Pavlos Papadopoulos; Tom Titcombe; Abbas Ismail; Tudor Cebere; Robert Sandmann; Robin Roehm; Michael Hoeh,,,dpml2021.txt
+1,2021,paper,On Privacy and Confidentiality of Communications in Organizational Graphs,Masoumeh Shafieinejad; Huseyin Inan; Marcello Hasegawa; Robert Sim,,,dpml2021.txt
+1,2021,paper,Towards Prior-Free Approximately Truthful One-Shot Auction Learning via Differential Privacy,Daniel Reusche; Nicolás Della Penna,,,dpml2021.txt
+1,2021,paper,FedGraphNN: A Federated Learning System and Benchmark for Graph Neural Networks,Chaoyang He; Keshav Balasubramanian; Emir Ceyani; Yu Rong; Junzhou Huang; Murali Annavaram; Salman Avestimehr,,,dpml2021.txt
+1,2021,paper,Direct Federated Neural Architecture Search,Anubhav Garg; Amit Saha; Debojyoti Dutta,,,dpml2021.txt
+1,2021,paper,Differentially Private Multi-Task Learning,Shengyuan Hu; Steven Wu; Virginia Smith,,,dpml2021.txt
+1,2021,paper,A Graphical Model Perspective on Federated Learning,Christos Louizos; Matthias Reisser; Joseph Soriaga; Max Welling,,,dpml2021.txt
+1,2021,paper,FedPandemic: A Cross-Device Federated Learning Approach Towards Elementary Prognosis of Diseases During a Pandemic,Aman Priyanshu; Rakshit Naidu,,,dpml2021.txt
+1,2021,paper,Towards Causal Federated Learning - For enhanced robustness and privacy,Sreya Francis; Irene Tenison; Irina Rish,,,dpml2021.txt
+1,2021,paper,Personalized Federated Learning: A Unified Framework and Universal Optimization Techniques,Filip Hanzely; Boxin Zhao; Mladen Kolar,,,dpml2021.txt
+1,2021,paper,Gradient-Masked Federated Optimization,Irene Tenison; Sreya Francis; Irina Rish,,,dpml2021.txt
+1,2021,paper,Prior-Free Auctions for the Demand Side of Federated Learning,Andreas Haupt; Vaikkunth Mugunthan,,,dpml2021.txt
+1,2021,paper,Heterogeneous Zero-Shot Federated Learning with New Classes for Audio Classification,Gautham Krishna Gudur; Satheesh Perepu,,,dpml2021.txt
+1,2021,paper,SWIFT: Super-fast and Robust Privacy-Preserving Machine Learning,Nishat Koti; Mahak Pancholi; Arpita Patra; Ajith Suresh,,,dpml2021.txt
+1,2021,session,Talks and panels,,,,dpml2021.txt
+1,2021,talk,Biased Client Selection for Improved Convergence of Federated Learning,Gauri Joshi,Talks and panels,,dpml2021.txt
+1,2021,talk,Frequency Estimation in Local and Multiparty Differential Privacy,Graham Cormode,Talks and panels,,dpml2021.txt
+1,2021,talk,Inference Risks for Machine Learning,David Evans,Talks and panels,,dpml2021.txt
+1,2021,talk,Syft: A Platform for Universally Deployable Structured Transparency,Adam Hall,Talks and panels,,dpml2021.txt
+1,2021,session,Organizers,,,,dpml2021.txt
+1,2021,talk,Organizing committee,Fatemehsadat Mireshghallah (organizer); Praneeth Vepakomma (organizer); Ayush Chopra (organizer); Vivek Sharma (organizer); Abhishek Singh (organizer); Adam Smith (organizer); Ramesh Raskar (organizer); Gautam Kamath (organizer); Reza Shokri (organizer),Organizers,,dpml2021.txt

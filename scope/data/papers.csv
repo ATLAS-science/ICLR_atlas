@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,The Curse of Depth in Large Language Models,Wenfang Sun; Xinyuan Song; Pengxiang Li; Lu Yin; Yefeng Zheng; Shiwei Liu,,,scope2025.txt
+1,2025,paper,SageAttention2: Efficient Attention with Smoothing Q and Per-thread Quantization,Jintao Zhang; Haofeng Huang; Pengle Zhang; Jia wei; Jun Zhu; Jianfei Chen,,,scope2025.txt
+1,2025,paper,Effortless Efficiency: Low-Cost Pruning of Diffusion Models,Yang Zhang; Er Jin; Yanfei Dong; Ashkan Khakzar; Philip Torr; Johannes Stegmaier; Kenji Kawaguchi,,,scope2025.txt
+1,2025,paper,Llamba: Scaling Distilled Recurrent Models for Efficient Language Processing,Aviv Bick; Tobias Katsch; Nimit Sohoni; Arjun Desai; Albert Gu,,,scope2025.txt
+1,2025,paper,M2R2: EFFICIENT TRANSFORMERS WITH MIXTURE OF MULTI-RATE RESIDUALS,Nikhil Bhendawade; Mahyar Najibi; Devang Naik; Irina Belousova,,,scope2025.txt
+1,2025,paper,ResQ: Mixed-Precision Quantization of Large Language Models with Low-Rank Residuals,Utkarsh Saxena; Sayeh Sharify; Kaushik Roy; Xin Wang,,,scope2025.txt
+1,2025,paper,UniForm: A Reuse Attention Mechanism for Efficient Transformers on Resource-Constrained Edge Devices,Seul-Ki Yeom; Tae-Ho Kim,,,scope2025.txt
+1,2025,paper,OPPA: OPtimizing PArallelism for Language Model Training,Apivich Hemachandra; Yizhan Han; See-Kiong Ng; Bryan Kian Hsiang Low,,,scope2025.txt
+1,2025,paper,A Unified Approach to Routing and Cascading for LLMs,Jasper Dekoninck; Maximilian Baader; Martin Vechev,,,scope2025.txt
+1,2025,paper,Neuromorphic Principles for Efficient Large Language Models on Intel Loihi 2,Steven Abreu; Sumit Shrestha; Rui-Jie Zhu; Jason Eshraghian,,,scope2025.txt
+1,2025,paper,Inference Optimal VLMs Need Fewer Visual Tokens and More Parameters,Kevin Li; Sachin Goyal; João D Semedo; Zico Kolter,,,scope2025.txt
+1,2025,paper,Fast Gradient Computation for RoPE Attention in Almost Linear Time,Yifang Chen; Jiayan Huo; Xiaoyu Li; Yingyu Liang; Zhenmei Shi; Zhao Song,,,scope2025.txt
+1,2025,paper,DARS : ROBUST SPARSE FINE-TUNING WITH REGULARIZED SUBSPACE DISALIGNMENT,Sumin Park; Noseong Park,,,scope2025.txt
+1,2025,paper,Towards Infinite-Long Prefix in Transformers,Yingyu Liang; Zhenmei Shi; Zhao Song; Chiwun Yang,,,scope2025.txt
+1,2025,paper,ChamaleonLLM: Batch-Aware Dynamic Low-Rank Adaptation via Inference-Time Clusters,Kamer Yuksel; Hassan Sawaf,,,scope2025.txt
+1,2025,paper,FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Foundation Models,Raghav Singhal; Kaustubh Ponkshe; Praneeth Vepakomma,,,scope2025.txt
+1,2025,paper,Graph Low-Rank Adapters of High Regularity for Graph Neural Networks and Graph Transformers,Pantelis Papageorgiou; Haitz Sáez de Ocáriz Borde; Anastasis Kratsios; Michael Bronstein,,,scope2025.txt
+1,2025,paper,In-batch Ensemble Drafting: Robust Speculative Decoding for LVLMs,Minjae Lee; Wonjun Kang; Byeongkeun Ahn; Christian Classen; Minghao Yan; Hyung Koo; Kangwook Lee,,,scope2025.txt
+1,2025,paper,"Yes, Q-learning Helps Offline In-Context RL",Denis Tarasov; Alexander Nikulin; Ilya Zisman; Albina Klepach; Andrei Polubarov; Lyubaykin Nikita; Alexander Derevyagin; Igor Kiselev; Vladislav Kurenkov,,,scope2025.txt
+1,2025,paper,Relevance Isn't All You Need: Scaling RAG Systems With Inference-Time Compute Via Multi-Criteria Reranking,Will LeVine; Bijan Varjavand,,,scope2025.txt
+1,2025,paper,QMambaExtend: Improving Long-Context Extension of Memory-Efficient Mamba Models,Seyedarmin Azizi; Souvik Kundu; Mohammad Sadeghi; Massoud Pedram,,,scope2025.txt
+1,2025,paper,Compositional Subspace Representation Fine-tuning for Adaptive Large Language Models,Andy Zhou; Ron Arel,,,scope2025.txt
+1,2025,paper,Low-Rank Continual Personalization of Diffusion Models,Łukasz Staniszewski; Katarzyna Zaleska; Kamil Deja,,,scope2025.txt
+1,2025,paper,Acceleration Multiple Heads Decoding for LLM via Dynamic Tree Attention,Zhendong Zhang,,,scope2025.txt
+1,2025,paper,Initialization using Update Approximation is a Silver Bullet for Extremely Efficient Low-Rank Fine-Tuning,Kaustubh Ponkshe; Raghav Singhal; Eduard Gorbunov; Alexey Tumanov; Samuel Horváth; Praneeth Vepakomma,,,scope2025.txt
+1,2025,paper,Fixed-Point RNNs: From Diagonal to Dense in a Few Iterations,Sajad Movahedi; Felix Sarnthein; Nicola Muca Cirone; Antonio Orvieto,,,scope2025.txt
+1,2025,paper,Domain-Invariant Prompt Learning for Vision-Language Models,Arsham Gholamzadeh Khoee; Yinan Yu; Robert Feldt,,,scope2025.txt
+1,2025,paper,AdaPTS: Adapting Univariate Foundation Models to Probabilistic Multivariate Time Series Forecasting,Abdelhakim Benechehab; Vasilii Feofanov; Giuseppe Paolo; Albert Thomas; Maurizio Filippone; Balázs Kégl,,,scope2025.txt
+1,2025,paper,Universal LLM Routing with Correctness-Based Representation,Wittawat Jitkrittum; Harikrishna Narasimhan; Ankit Singh Rawat; Jeevesh Juneja; Zifeng Wang; Chen-Yu Lee; Pradeep Shenoy; Rina Panigrahy; Aditya Krishna Menon; Sanjiv Kumar,,,scope2025.txt
+1,2025,paper,Conformal Transformations for Symmetric Power Transformers,Saurabh Kumar; Jacob Buckman; Carles Gelada; Xiaowen Zhang,,,scope2025.txt
+1,2025,paper,SPAM: SPIKE-AWARE ADAM WITH MOMENTUM RESET FOR STABLE LLM TRAINING,Tianjin Huang; Ziquan Zhu; Gaojie Jin; Lu Liu; Zhangyang Wang; Shiwei Liu,,,scope2025.txt
+1,2025,paper,STIV: SCALABLE TEXT AND IMAGE CONDITIONED VIDEO GENERATION,Zongyu Lin; Wei Liu; Chen Chen; Jiasen Lu; Wenze Hu; Tsu-Jui Fu; Jesse Allardice; Zhengfeng Lai; Liangchen Song; Bowen Zhang; Cha Chen; Yiran Fei; Yifan Jiang; Lezhi Li; Yizhou Sun; Kai-Wei Chang; Yinfei Yang,,,scope2025.txt
+1,2025,paper,MixER: Better Mixture of Experts Routing for Hierarchical Meta-Learning,Roussel Desmond Nzoyem; Grant Stevens; Amarpal Sahota; David Barton; Tom Deakin,,,scope2025.txt
+1,2025,paper,N-Gram Induction Heads for In-Context RL: Improving Stability and Reducing Data Needs,Ilya Zisman; Alexander Nikulin; Viacheslav Sinii; Denis Tarasov; Lyubaykin Nikita; Andrei Polubarov; Igor Kiselev; Vladislav Kurenkov,,,scope2025.txt
+1,2025,paper,PENCIL: Long Thoughts with Short Memory,Chenxiao Yang; Nathan Srebro; David McAllester; Zhiyuan Li,,,scope2025.txt
+1,2025,paper,Margin-aware Preference Optimization for Aligning Diffusion Models without Reference,Jiwoo Hong; Sayak Paul; Noah Lee; Kashif Rasul; James Thorne; Jongheon Jeong,,,scope2025.txt
+1,2025,paper,Efficient Distributed Optimization under Heavy-Tailed Noise,Su Lee; Manzil Zaheer; Tian Li,,,scope2025.txt
+1,2025,paper,Linear-MoE: Linear Sequence Modeling Meets Mixture-of-Experts,Weigao Sun; Disen Lan; Tong Zhu; Xiaoye Qu; Yu Cheng,,,scope2025.txt
+1,2025,paper,Overtrained Language Models Are Harder to Fine-Tune,Jacob Springer; Sachin Goyal; Kaiyue Wen; Tanishq Kumar; Xiang Yue; Sadhika Malladi; Graham Neubig; Aditi Raghunathan,,,scope2025.txt
+1,2025,paper,Grams: Gradient Descent with Adaptive Momentum Scaling,Yang Cao; Xiaoyu Li; Zhao Song,,,scope2025.txt
+1,2025,paper,Stable-SPAM: How to Train in 4-Bit More Stably than 16-Bit Adam,Tianjin Huang; Haotian Hu; Zhenyu Zhang; Gaojie Jin; Xiang Li; Li Shen; Tianlong Chen; Lu Liu; Qingsong Wen; Zhangyang Wang; Shiwei Liu,,,scope2025.txt
+1,2025,paper,Efficient Open-set Test Time Adaptation of Vision Language Models,Manogna Sreenivas; Soma Biswas,,,scope2025.txt
+1,2025,paper,Enhanced Continual Learning of Vision-Language Models with Model Fusion,Haoyuan Gao; Zicong Zhang; Yuqi Wei; Linglan Zhao; Guilin Li; Yexin Li; Linghe Kong; Weiran Huang,,,scope2025.txt
+1,2025,paper,DLO: Dynamic Layer Operation for Efficient Vertical Scaling of LLMs,Zhen Tan; Daize Dong; Xinyu Zhao; Jianing Cai; Jie Peng; Yu Cheng; Tianlong Chen,,,scope2025.txt
+1,2025,paper,AsymLoRA: Unlocking the Power of Multimodal LLMs via Asymmetric LoRA,Xuyang Wei; Chunlin Tian; Li Li,,,scope2025.txt
+1,2025,paper,Mixture-of-Mamba: Enhancing Multi-Modal State-Space Models with Modality-Aware Sparsity,Victor Weixin Liang; Junhong Shen; Genghan Zhang; Ning Dong; Luke Zettlemoyer; Lili Yu,,,scope2025.txt
+1,2025,paper,Revisiting Associative Recall in Modern Recurrent Models,Destiny Okpekpe; Antonio Orvieto,,,scope2025.txt
+1,2025,paper,Layer Normalization Improves Length Generalization,Ruining Li; Gabrijel Boduljak; Jinghao Zhou,,,scope2025.txt
+1,2025,paper,KV Prediction for Improved Time to First Token,Maxwell Horton; Qingqing Cao; Chenfan Sun; Yanzi Jin; Sachin Mehta; Mohammad Rastegari; Moin Nabi,,,scope2025.txt
+1,2025,paper,Adaptive Length Image Tokenization via Recurrent Allocation,Shivam Duggal; Phillip Isola; Antonio Torralba; William Freeman,,,scope2025.txt
+1,2025,paper,RecurFormer: Not All Transformer Heads Need Self-Attention,Ruiqing Yan; Linghan Zheng; Xingbo Du; Han Zou; Yufeng Guo; Jianfei Yang,,,scope2025.txt
+1,2025,paper,Training Domain Draft Models for Speculative Decoding: Best Practices and Insights,Fenglu Hong; Ravi Raju; Jonathan Li; Bo Li; Urmish Thakker; Avinash Ravichandran; Swayambhoo Jain; Changran Hu,,,scope2025.txt
+1,2025,paper,Context Is All You Need: Efficient Retrieval Augmented Generation for Domain Specific AI,Peixi Xiong; Chaunte W. Lacewell; Sameh Gobriel; Nilesh Jain,,,scope2025.txt
+1,2025,paper,XAMBA: Enabling Efficient State Space Models on Resource-Constrained Neural Processing Units,Arghadip Das; Arnab Raha; Shamik Kundu; Soumendu Ghosh; Deepak Mathaikutty; Vijay Raghunathan,,,scope2025.txt
+1,2025,paper,LANTERN++: Enhanced Relaxed Speculative Decoding with Static Tree Drafting for Visual Auto-regressive Models,Sihwan Park; Doohyuk Jang; Sung-Yub Kim; Souvik Kundu; Eunho Yang,,,scope2025.txt
+1,2025,paper,Attention Is All You Need For Mixture-of-Depths Routing,Advait Gadhikar; Souptik Kumar Majumdar; Niclas Popp; Piyapat Saranrittichai; Martin Rapp; Lukas Schott,,,scope2025.txt
+1,2025,session,Organizers,,,,scope2025.txt
+1,2025,talk,Organizing committee,Souvik Kundu (organizer); Tianlong Chen (organizer); Shiwei Liu (organizer); Haizhong Zheng (organizer); Amir Yazdanbakhsh (organizer); Beidi Chen (organizer); Yingyan Celine Lin (organizer),Organizers,,scope2025.txt

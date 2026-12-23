@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,An Overview and Case Study of the Clinical AI Model Development Life Cycle for Healthcare Systems,Charles J. Lu; Julia A. Strout; Romane Gauriau; Brad C. Wright; Fabiola Bezerra De Carvalho Marcruz; Varun Buch; Katherine P. Andriole,,,ai4ah2020.txt
+1,2020,paper,Towards Fully-Automated Carotid Plaque Risk Prediction Using 3-D Freehand Ultrasound,Branislav Holländer; Stefania Paperini; Mina Sedra; Jacob Eckert,,,ai4ah2020.txt
+1,2020,paper,IROF: a low resource evaluation metric for explanation methods,Laura Rieger; Lars Kai Hansen,,,ai4ah2020.txt
+1,2020,paper,Optimizing Medical Treatment for Sepsis in Intensive Care: from Learning to Pre-Trial,Luchen Li; Ignacio Albert-Smet; Aldo A. Faisal,,,ai4ah2020.txt
+1,2020,paper,Predicting Unplanned Readmissions with Highly Unstructured Data,Constanza Fierro; Jorge Pérez; Javier Mora,,,ai4ah2020.txt
+1,2020,paper,Assessing Robustness to Noise: Low-Cost Head CT Triage,Sarah Hooper; Jared Dunnmon; Matthew Lungren; Sanjiv Sam Gambhir; Christopher Ré; Adam Wang; Bhavik Patel,,,ai4ah2020.txt
+1,2020,paper,Towards a robust and affordable approach for automated malaria diagnosis from microscopy images,Liang Liang; Bill Sun,,,ai4ah2020.txt
+1,2020,paper,Towards a predictive spatio-temporal representation of brain data,Tiago Azevedo; Luca Passamonti; Pietro Liò; Nicola Toschi,,,ai4ah2020.txt
+1,2020,paper,XGMix: Local-Ancestry Inference with Stacked XGBoost,Arvind Kumar; Daniel Mas Montserrat; Carlos Bustamante; Alexander Ioannidis,,,ai4ah2020.txt
+1,2020,paper,Teacher-Student Domain Adaptation for Biosensor Models,Lawrence Phillips; David B. Grimes; Yihan Li,,,ai4ah2020.txt
+1,2020,paper,Stereo Endoscopic Image Super-Resolution Using Disparity-Constrained Parallel Attention,Tianyi Zhang; Yun Gu; Xiaolin Huang; Enmei Tu; Jie Yang,,,ai4ah2020.txt
+1,2020,paper,Image Quality Transfer Enhances the Contrast and Resolution of Low-Field MRI in African Paediatric Epilepsy Patients,Matteo Figini; Hongxiang Lin; Godwin Ogbole; Felice D'Arco; David W Carmichael; Stefano B Blumberg; Ryutaro Tanno; Enrico Kaden; Biobele J Brown; Ikeoluwa Lagunju; Helen J Cross; Delmiro Fernandez-Reyes; Daniel C Alexander,,,ai4ah2020.txt
+1,2020,paper,Teacher-student chain for efficient semi-supervised histology image classification,Shayne Shaw; Maciej Pajak; Aneta Lisowska; Sotirios A Tsaftaris; Alison Q O'Neil,,,ai4ah2020.txt
+1,2020,paper,Understanding the robustness of deep neural network classifiers for breast cancer screening,Witold Oleszkiewicz; Stanisław Jastrzębski; Taro Makino; Tomasz Trzciński; Linda Moy; Kyunghyun Cho; Laura Heacock; Krzysztof J. Geras,,,ai4ah2020.txt
+1,2020,paper,Uncertainty Estimation in Cancer Survival Prediction,Hrushikesh Loya; Pranav Poduval; Deepak Anand; Neeraj Kumar; Amit Sethi,,,ai4ah2020.txt
+1,2020,paper,Heterogeneity loss to handle intersubject and intrasubject variability,Shubham Goswami; Suril Mehta; Dhruva Sahrawat; Anubha Gupta; Ritu Gupta,,,ai4ah2020.txt
+1,2020,paper,Breast Cancer Detection Using Convolutional Neural Networks,Simon Hadush Nrea; Abiot Sinamo Boltena; Yaecob Girmay Gezahegn; Gebrekirstos Hagos; Getnet Asfaw; Abel Kahsay,,,ai4ah2020.txt
+1,2020,paper,"Train, Learn, Expand, Repeat",Abhijeet Parida; Aadhithya Sankar; Rami Eisawy; Tom Finck; Benedikt Wiestler; Franz Pfister; Julia Moosbauer,,,ai4ah2020.txt
+1,2020,paper,Improve robustness of DNN for ECG signal classification: a noise-to-signal ratio perspective,Linhai Ma; Liang Liang,,,ai4ah2020.txt
+1,2020,paper,Weakly Supervised Context Encoder using DICOM metadata in Ultrasound Imaging,Szu-Yeu Hu; Shuhang Wang; Viksit Kumar; Anthony Samir,,,ai4ah2020.txt
+1,2020,paper,Fully Automated Hand Hygiene Monitoring in Operating Room using 3D Convolutional Neural Network,Minjee Kim; Joonmyeong Choi; Namkug Kim,,,ai4ah2020.txt
+1,2020,session,Talks and panels,,,,ai4ah2020.txt
+1,2020,invited,Clinician's view of the potential of AI for healthcare,Chris Paton,Talks and panels,,ai4ah2020.txt
+1,2020,invited,Knowledge graphs and representation learning for Electronic Health Records,Edward Choi,Talks and panels,,ai4ah2020.txt
+1,2020,invited,Disentangled representation learning in medical imaging,Sotirios A Tsaftaris,Talks and panels,,ai4ah2020.txt
+1,2020,session,Organizers,,,,ai4ah2020.txt
+1,2020,talk,Organizing committee,Alison Q O'Neil (organizer); Aneta Lisowska (organizer); Tewodros Bekele (organizer); Ashenafi Gutema (organizer); Emanuele Trucco (organizer),Organizers,,ai4ah2020.txt

@@ -1,0 +1,5 @@
+# SCI-FM 2025, held with ICLR 2025
+# source: https://iclr.cc/virtual/2025/workshop/23983 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Jiaheng Liu {Jiaheng Liu Dblpccfxbjgc} [organizer]; Riza Batista-Navarro {Riza Batista-Navarro Dblpjcxbbece} [organizer]; Qian Liu [organizer]; Niklas Muennighoff {Niklas Muennighoff Dblpcibxghef} [organizer]; Ge Zhang {Ge Zhang Dblphaxgdggyj} [organizer]

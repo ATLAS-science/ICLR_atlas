@@ -1,0 +1,23 @@
+# ML4IoT 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12835 (read 2026-12-23)
+Variational Component Decoder for Source Extraction from Nonlinear Mixture | Shujie Zhang {Shujie Zhang Dblpbjxifaa}; Tianyue Zheng {Tianyue Zheng Dblpcafxcjbi}; Zhe Chen; Sinno Pan {Sinno Pan Dblpiaxfebc}; Jun Luo
+Multi-Knowledge Fusion Network For Time Series Representation Learning | Sagar Srinivas Sakhinana; Shivam Gupta {Shivam Gupta Dblpcjxiidayc}; Sudhir Aripirala; Rajat sarkar {Rajat sarkar Dblpddjxhehj}; Venkataramana Runkana {Venkataramana Runkana Dblpahxiiad}
+AnomalyBERT: Self-Supervised Transformer for Time Series Anomaly Detection using Data Degradation Scheme | Yungi Jeong {Yungi Jeong Dblpdegxihfd}; Eunseok Yang {Eunseok Yang Dblpdegxihjg}; Jung Hyun Ryu {Jung Hyun Ryu Dblpcccxdhej}; Imseong Park {Imseong Park Dblpdegxidhd}; Myungjoo Kang {Myungjoo Kang Dblpgexfgfh}
+An Efficient Semi-Automated Scheme for LiDAR Annotation and A Benchmark Infrastructure Dataset | Aotian Wu {Aotian Wu Dblpcfexgccc}; Pan He {Pan He Dblpcgxihdaye}; Xiao Li; Ke Chen; Sanjay Ranka {Sanjay Ranka Dblprxsanjayranka}; Anand Rangarajan
+NetFlick: Adversarial Flickering Attacks on Deep Learning Based Video Compression | Jung-Woo Chang {Jung-Woo Chang Dblpdexhabd}; Nojan Sheybani {Nojan Sheybani Dblpdccxjceg}; Shehzeen Hussain {Shehzeen Hussain Dblpcchxccah}; Mojan Javaheripi {Mojan Javaheripi Dblpccjxebhh}; Seira Hidano {Seira Hidano Dblphixfehe}; Farinaz Koushanfar {Farinaz Koushanfar Dblpkxfarinazkoushanfar}
+A NEW FRAMEWORK FOR TRAINING IN-NETWORK LEARNING MODELS OVER DISCRETE CHANNELS | Matei Moldoveanu {Matei Moldoveanu Dblpcjbxegdf}; Abdellatif Zaidi {Abdellatif Zaidi Dblpahxdbbd}; Abderrezak Rachedi {Abderrezak Rachedi Dblprxabderrezakrachedi}
+SpectraNet: multivariate forecasting and imputation under distribution shifts and missing data | Cristian Challu {Cristian Challu Dblpcdaxefih}; Peihong Jiang {Peihong Jiang Dblpcfexbebj}; Yingnian Wu {Yingnian Wu Dblpbixfgi}; Laurent Callot {Laurent Callot Dblpcfaxcffb}
+FedConceptEM: Robust Federated Learning Under Diverse Distribution Shifts | Yongxin Guo {Yongxin Guo Dblpidxihcjyb}; Xiaoying Tang {Xiaoying Tang Dblpbdexjhbeyc}; Tao Lin {Tao Lin Dblpgexeejcye}
+FedEBA+: Towards Fair and Effective Federated Learning via Entropy-based Model | Lin Wang {Lin Wang Dblpbhxghcj}; Zhichao Wang {Zhichao Wang Dblpcfdxjhci}; Xiaoying Tang {Xiaoying Tang Dblpbdexjhbeyc}
+Centaur: Federated Learning for Constrained Edge Devices | Fan Mo {Fan Mo Dblpahxehcgye}; Mohammad Malekzadeh {Mohammad Malekzadeh Dblpbfdxcidi}; Soumyajit Chatterjee {Soumyajit Chatterjee Dblpbcfxbgab}; Fahim Kawsar {Fahim Kawsar Dblpjixbicg}; Akhil Mathur {Akhil Mathur Dblpjjxcbea}
+Encoding Expert Knowledge into Federated Learning Using Weak Supervision | Sebastian Caldas {Sebastian Caldas Dblpcdcxbhjj}; Mononito Goswami {Mononito Goswami Dblpcedxdhhb}; Artur Dubrawski {Artur Dubrawski Dblphgxei}
+Async-HFL: Efficient and Robust Asynchronous Federated Learning in Hierarchical IoT Networks | Xiaofan Yu {Xiaofan Yu Dblpfexifbdyb}; Lucy Cherkasova {Lucy Cherkasova Dblpiixebda}; Harshvardhan Harshvardhan; Quanling Zhao {Quanling Zhao Dblpdcdxdajg}; Emily Ekaireb {Emily Ekaireb Dblpdcdxdafh}; Xiyuan Zhang {Xiyuan Zhang Dblpbdhxjfidyb}; Arya Mazumdar {Arya Mazumdar Dblphhxgafa}; Tajana Rosing {Tajana Rosing Dblpsxtajanasimunic}
+SHELL: Simple solution witH ELegant detaiLs to Sub-Nyquist Modulation Recognition | Kebin Wu {Kebin Wu Dblpbghxbhdh}; Yu Tian; Ebtesam Almazrouei {Ebtesam Almazrouei Dblpbgexgefg}; Faouzi Bader {Faouzi Bader Dblphcxchdc}
+NELoRa-Bench: A Benchmark for Neural-enhanced LoRa Demodulation | Jialuo Du {Jialuo Du Dblpcfgxcahe}; Yidong Ren {Yidong Ren Dblpcecxcaca}; Mi Zhang {Mi Zhang Dblpiexcfbjyc}; Yunhao Liu {Yunhao Liu Dblpchxcead}; Zhichao Cao {Zhichao Cao Dblpafxhfeiyb}
+@session Talks and panels |
+@invited Talk | Kristen Grauman {Kristen Grauman Dblpfhxeffd}
+@invited Talk | Pradeep Natarajan {Pradeep Natarajan Dblpjfxfjhi}
+@invited Eric P. Xing | Eric P Xing {Eric P Xing Dblpdgxdiff}
+@talk Building Embodied Autonomous Agents by Ruslan Salakhutdinov | Russ Salakhutdinov {Russ Salakhutdinov Dblpgcxfiie}
+@session Organizers |
+@talk Organizing committee | Xinyu Zhang [organizer]; Tauhidur Rahman {Tauhidur Rahman Dblpbixbagej} [organizer]; Yuan Yuan [organizer]; Ke Sun [organizer]; Yuanyuan Yang {Yuanyuan Yang Dblpbaxcadb} [organizer]; Brad Campbell {Brad Campbell Dblpcbxbafcc} [organizer]; Zhiting Hu {Zhiting Hu Dblpbdexeadb} [organizer]

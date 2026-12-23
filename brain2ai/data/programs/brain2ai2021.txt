@@ -1,0 +1,11 @@
+# Brain2AI 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2135 (read 2026-12-23)
+Intel: Constraining the AI solution space with biological principles | Mike Davies; Vy Vo
+NVIDIA & Caltech: Bridging the gap between Artificial and Human Intelligence | Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}; Mariya Toneva {Mariya Toneva Dblpbgaxeghh}
+University of Alberta: Do we need to understand the brain before AI can benefit? | Alona Fyshe {Alona Fyshe Dblpdaxdgga}; Shailee Jain {Shailee Jain Dblpbjhxgiih}
+OIST: What can we learn from the brain for future AI? | Kenji Doya {Kenji Doya Dblpaaxbaa}; Shinji Nishimoto {Shinji Nishimoto Dblpghxhccd}
+@session Talks and panels |
+@talk Jack Gallant, UC Berkeley: Neuroscience and AI/ML: Examples from studies of navigation and attention | Alexander Huth {Alexander Huth Dblpeexiiga}
+@panel Panel discussion w/ Allyson Ettinger, Alona Fyshe, Andrea Martin, Dmitry Krotov, Kimberly Statchenfeld, Josh Tenenbaum | Allyson Ettinger {Allyson Ettinger Dblpbgfxahfi}; Alona Fyshe {Alona Fyshe Dblpdaxdgga}; Andrea E. Martin {Andrea E. Martin Dblpbfhxfgaj}; Dmitry Krotov {Dmitry Krotov Dblpbicxcdeb}; Joshua B Tenenbaum {Joshua B Tenenbaum Dblptxjoshuabtenenbaum}; Kimberly Stachenfeld {Kimberly Stachenfeld Dblpebdxgcgj}; Leila Wehbe {Leila Wehbe Dblpbcfxedfj}
+@session Organizers |
+@talk Organizing committee | Shinji Nishimoto {Shinji Nishimoto Dblpghxhccd} [organizer]; Leila Wehbe {Leila Wehbe Dblpbcfxedfj} [organizer]; Alexander Huth {Alexander Huth Dblpeexiiga} [organizer]; Javier Turek {Javier Turek Dblpdhxiaaa} [organizer]; Nicole Beckage {Nicole Beckage Dblpbhgxabdb} [organizer]; Vy Vo {Vy Vo Dblpchfxdiff} [organizer]; Mariya Toneva {Mariya Toneva Dblpbgaxeghh} [organizer]; Hsiang-Yun Chien {Hsiang-Yun Chien Dblpcibxggja} [organizer]; Shailee Jain {Shailee Jain Dblpbjhxgiih} [organizer]; Richard Antonello {Richard Antonello Dblpdihxcaag} [organizer]

@@ -1,0 +1,52 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Reinforcement Learning with Chromatic Networks for Compact Architecture Search,Xingyou Song; Krzysztof Choromanski; Jack Parker-Holder; Yunhao Tang; Wenbo Gao; Aldo Pacchiano; Tamas Sarlos; Deepali Jain; Yuxiang Yang,,,nasiclr2020.txt
+1,2020,paper,AOWS: adaptive and optimal network width search with latency constraints,Maxim Berman; Leonid Pishchulin; Ning Xu; Matthew Blaschko; Gerard Medioni,,,nasiclr2020.txt
+1,2020,paper,Towards Modular Neural Architecture Search,Lars Boecking; Patrick Philipp; Cedric Kulbach,,,nasiclr2020.txt
+1,2020,paper,schuBERT: Optimizing Elements of BERT,Ashish Khetan; Zohar Karnin,,,nasiclr2020.txt
+1,2020,paper,Variational Depth Search in ResNets,Javier Antoran; James Urquhart Allingham; José Miguel Hernández-Lobato,,,nasiclr2020.txt
+1,2020,paper,A Constructive Prediction of the Generalization Error Across Scales,Jonathan Rosenfeld; Amir Rosenfeld; Yonatan Belinkov; Nir Shavit,,,nasiclr2020.txt
+1,2020,paper,Transfer Neural Architecture Search,Martin Wistuba,,,nasiclr2020.txt
+1,2020,paper,A Closer Look at Reinforcement Learning for Neural Network Architecture Search,James A. Preiss; Eugen Hotaj; Hanna Mazzawi,,,nasiclr2020.txt
+1,2020,paper,DARC: Differentiable ARchitecture Compression,Shashank Singh; Ashish Khetan; Zohar Karnin,,,nasiclr2020.txt
+1,2020,paper,PruneNet: Channel Pruning via Global Importance,Ashish Khetan; Zohar Karnin,,,nasiclr2020.txt
+1,2020,paper,FG-SAS: Fine-Grained Stochastic Architecture Search,Shraman Ray Chaudhuri; Yair Movshovitz-Attias; Elad Eban; Max Moroz; Hanhan Li,,,nasiclr2020.txt
+1,2020,paper,DMS: Differentiable Dimension Search for Binary Neural Networks,Yuhang Li; Ruihao Gong; Fengwei Yu; Xin Dong; Xianglong Liu,,,nasiclr2020.txt
+1,2020,paper,ReLU Code Space: A Basis for Rating Network Quality Besides Accuracy,Natalia Shepeleva; Werner Zellinger; Michal Lewandowski; Bernhard Moser,,,nasiclr2020.txt
+1,2020,paper,Differential Evolution for Neural Architecture Search,Noor Awad; Neeratyoy Mallik; Frank Hutter,,,nasiclr2020.txt
+1,2020,paper,Towards an Understanding of Stochastic Differentiable Neural Architecture Search,Gabriel Meyer-Lee; Nick Cheney,,,nasiclr2020.txt
+1,2020,session,Talks and panels,,,,nasiclr2020.txt
+1,2020,invited,Invited talk,Isabelle Guyon,Talks and panels,,nasiclr2020.txt
+1,2020,invited,Invited talk,Song Han,Talks and panels,,nasiclr2020.txt
+1,2020,invited,Invited talk,Ameet Talwalkar,Talks and panels,,nasiclr2020.txt
+1,2020,invited,AutoML at Google and Future Directions,Quoc V. Le,Talks and panels,,nasiclr2020.txt
+1,2020,panel,Panel discussion,Quoc V. Le; Song Han; Ameet Talwalkar; Isabelle Guyon,Talks and panels,,nasiclr2020.txt
+1,2020,session,Organizers,,,,nasiclr2020.txt
+1,2020,talk,Organizing committee,Frank Hutter (organizer); Aaron Klein (organizer); Liam Li (organizer); Jan Hendrik Metzen (organizer); Nikhil Naik (organizer); Arber Zela (organizer),Organizers,,nasiclr2020.txt
+2,2021,paper,How Powerful are Performance Predictors in Neural Architecture Search?,Colin White; Arber Zela,,,nasiclr2021.txt
+2,2021,paper,Overfitting in Bayesian Optimization: an empirical study and early-stopping solution,Huibin Shen; Anastasia Makarova,,,nasiclr2021.txt
+2,2021,paper,One-Shot Neural Architecture Search Via Compressive Sensing,Minsu Cho; Mohammadreza Soltani; Chinmay Hegde,,,nasiclr2021.txt
+2,2021,paper,On Adversarial Robustness: A Neural Architecture Search perspective,Chaitanya Devaguptapu; Devansh Agarwal; Gaurav Mittal; Pulkit Gopalani; Vineeth N. Balasubramanian,,,nasiclr2021.txt
+2,2021,paper,MONCAE: Multi-Objective Neuroevolution of Convolutional Autoencoders,Daniel Dimanov; Emili Balaguer-Ballester,,,nasiclr2021.txt
+2,2021,paper,Flexible Multi-task Networks by Learning Parameter Allocation,Krzysztof Maziarz; Efi Kokiopoulou,,,nasiclr2021.txt
+2,2021,paper,Contributor Talk 2,Colin White; Arber Zela,,,nasiclr2021.txt
+2,2021,paper,Making Differentiable Architecture Search less local,Erik Bodin; Zhenwen Dai,,,nasiclr2021.txt
+2,2021,paper,Tensorizing Neural Architecture Search in the Supernet,Hansi Yang; James Kwok; Quanming Yao,,,nasiclr2021.txt
+2,2021,paper,Rethinking NAS Operations for Diverse Tasks,Nicholas Roberts; Mikhail Khodak,,,nasiclr2021.txt
+2,2021,paper,Cost-aware Adversarial Best Arm Identification,Nikita Ivkin; Valerio Perrone; Giovanni Zappella; Zohar Karnin,,,nasiclr2021.txt
+2,2021,session,Talks and panels,,,,nasiclr2021.txt
+2,2021,invited,Talk,Fabio Carlucci,Talks and panels,,nasiclr2021.txt
+2,2021,invited,Talk,Xuanyi Dong,Talks and panels,,nasiclr2021.txt
+2,2021,invited,Talk,Margret Keuper,Talks and panels,,nasiclr2021.txt
+2,2021,invited,Talk,Jeff Clune,Talks and panels,,nasiclr2021.txt
+2,2021,talk,HardCoRe-NAS: Hard Constrained diffeRentiable Neural Architecture Search,Niv Nayman,Talks and panels,,nasiclr2021.txt
+2,2021,talk,Width transfer: on the (in)variance of width optimization,Ting-Wu Chin,Talks and panels,,nasiclr2021.txt
+2,2021,talk,Measuring Uncertainty through Bayesian Learning of Deep Neural Network Structure,Zhijie Deng,Talks and panels,,nasiclr2021.txt
+2,2021,talk,AlphaNet: Improved Training of Supernet with Alpha-Divergence,Dilin Wang,Talks and panels,,nasiclr2021.txt
+2,2021,talk,Contributor Talk 1,Niv Nayman,Talks and panels,,nasiclr2021.txt
+2,2021,talk,A multi-objective perspective on tuning hardware and hyperparameters,David Salinas,Talks and panels,,nasiclr2021.txt
+2,2021,talk,Simulation-based Scoring for Model-based Asynchronous Hyperparameter and Neural Architecture Search,Matthias Seeger,Talks and panels,,nasiclr2021.txt
+2,2021,talk,AutoHAS: Efficient Hyperparameter and Architecture Search,Xuanyi Dong,Talks and panels,,nasiclr2021.txt
+2,2021,talk,Recovering Quantitative Models of Human Information Processing with Differentiable Architecture Search,Sebastian Musslick,Talks and panels,,nasiclr2021.txt
+2,2021,talk,How does Weight Sharing Help in Neural Architecture Search?,Yuge Zhang,Talks and panels,,nasiclr2021.txt
+2,2021,session,Organizers,,,,nasiclr2021.txt
+2,2021,talk,Organizing committee,Arber Zela (organizer); Aaron Klein (organizer); Frank Hutter (organizer); Liam Li (organizer); Jan Hendrik Metzen (organizer); Jovita Lukasik (organizer),Organizers,,nasiclr2021.txt

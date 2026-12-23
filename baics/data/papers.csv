@@ -1,0 +1,52 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,From heuristic to optimal models in naturalistic visual search,Angela Radulescu; Bas van Opheusden; Frederick Callaway; Thomas Griffiths; James Hillis,,,baics2020.txt
+1,2020,paper,Public Self-consciousness for Endowing Consistent Persona to Dialogue Agents,Hyunwoo Kim; Byeongchang Kim; Gunhee Kim,,,baics2020.txt
+1,2020,paper,Reinforcement Learning through Active Inference,Alexander D Tschanz; Beren Millidge; Anil Seth; Christopher Buckley,,,baics2020.txt
+1,2020,paper,Global-Local Network for Learning Depth Via Interaction,Antonio Loquercio; Alexey Dosovitskiy; Davide Scaramuzza,,,baics2020.txt
+1,2020,paper,Entropy Minimization In Emergent Languages,Eugene Kharitonov; Rahma Chaabouni; Diane Bouchacourt; Marco Baroni,,,baics2020.txt
+1,2020,paper,What can human minimal videos tell us about dynamic recognition models?,Guy Ben-Yosef; Gabriel Kreiman; Shimon Ullman,,,baics2020.txt
+1,2020,paper,Probabilistic Successor Features Allow for Flexible Behaviour,Jesse Geerts; Kimberly Stachenfeld; Neil Burgess,,,baics2020.txt
+1,2020,paper,Levels of Analysis for Machine Learning,Jessica Hamrick; Shakir Mohamed,,,baics2020.txt
+1,2020,paper,Coarse-to-Fine Curriculum Learning for Classification,Otilia Stretcu; Anthony Platanios; Tom Mitchell; Barnabas Poczos,,,baics2020.txt
+1,2020,paper,Ecological Semantics: Programming Environments for Situated Language Understanding,Ronen Tamari; Gabriel Stanovsky; Dafna Shahaf; Reut Tsarfaty,,,baics2020.txt
+1,2020,paper,Analyzing acoustic word embeddings,Yevgen Matusevych; Herman Kamper; Sharon Goldwater,,,baics2020.txt
+1,2020,paper,Convolutional Neural Networks as a Model of Visual Activity in The Brain: Greater Contribution of Architecture Than Learned Weights,Anna Truzzi; Rhodri Cusack,,,baics2020.txt
+1,2020,paper,Can neural network language models understand spatial perspective?,Carolyn J Anderson; Tessa Masis,,,baics2020.txt
+1,2020,paper,Learning Intuitive Physics Through Objects,Luis S Piloto; Ari Weinstein; Peter Battaglia; Matthew Botvinick,,,baics2020.txt
+1,2020,paper,Learning Hierarchical Syntactic Transformations with Encoder-Decoder Networks,Max A Nelson,,,baics2020.txt
+1,2020,paper,Towards Curiosity-Driven Learning of Physical Dynamics,Michael Lingelbach; Damian Mrowca; Nick Haber; Li Fei-Fei; Daniel Yamins,,,baics2020.txt
+1,2020,paper,Deep Active Inference for Autonomous Robot Navigation,Ozan Catal; Tim Verbelen; Cedric De Boom; Bart Dhoedt; Samuel T Wauthier,,,baics2020.txt
+1,2020,paper,Weakly-Supervised Trajectory Segmentation for Learning Reusable Skills,Parsa Mahmoudieh; Trevor Darrell; Deepak Pathak,,,baics2020.txt
+1,2020,paper,On Systematic Generalization of Sequence to Sequence Models,Prabhu Prakash Kagitha,,,baics2020.txt
+1,2020,paper,CognitiveCNN: Mimicking Human Cognitive Models to resolve Texture-Shape Bias,Satyam Mohla; Anshul Nasery; Biplab Banerjee; Subhasis Chaudhuri,,,baics2020.txt
+1,2020,paper,A Neuro-AI Interface for Evaluating Generative Adversarial Networks,Zhengwei Wang; Qi She; Alan Smeaton; Tomas Ward; Graham Healy,,,baics2020.txt
+1,2020,paper,Exploring Exploration: Comparing Children with RL agents in Unified Environments,Eliza Kosoy; Jasmine Collins; David Chan; Jessica Hamrick; Sandy H Huang; John F Canny; Alison Gopnik,,,baics2020.txt
+1,2020,paper,Brain-like replay for continual learning with artificial neural networks,Gido M van de Ven; Hava Siegelmann; Andreas Tolias,,,baics2020.txt
+1,2020,paper,Product Kanerva Machines: Factorized Bayesian Memory,Adam Marblestone; Yan Wu; Greg Wayne,,,baics2020.txt
+1,2020,paper,Model Zoology and Neural Taskonomy for Better Characterizing Mouse Visual Cortex,Colin Conwell; Michael Buice; Andrei Barbu; George Alvarez,,,baics2020.txt
+1,2020,paper,Towards modeling the developmental variability of human attention,Daniel Yamins; Kun Ho Kim; Megumi Sano; Julian De Freitas; Nick Haber,,,baics2020.txt
+1,2020,paper,Theory of Mind with Guilt Aversion Facilitates Cooperative Reinforcement Learning,Dung Nguyen; Svetha Venkatesh; Truyen Tran,,,baics2020.txt
+1,2020,paper,Cognitive Architectures for Introspecting Deep Reinforcement Learning Agents,Konstantinos Mitsopoulos; Sterling Somers; Christian Lebiere; Robert Thomson,,,baics2020.txt
+1,2020,paper,Mental models for neural models,Owen Lewis,,,baics2020.txt
+1,2020,paper,Relaxed Graph Matching for Analogical Reasoning,Simon Segert; Mariano Tepper; Javier S Turek; Jonathan Cohen,,,baics2020.txt
+1,2020,paper,On Memory in Human and Artificial Language Processing Systems,Aida Nematzadeh; Sebastian Ruder; Dani Yogatama,,,baics2020.txt
+1,2020,paper,Causal Learning by a Robot with Semantic-Episodic Memory in an Aesop's Fable Experiment,Ajaz A Bhat,,,baics2020.txt
+1,2020,paper,Learning robust visual representations using data augmentation invariance,Alex Hernández-García; Peter König; Tim C. Kietzmann,,,baics2020.txt
+1,2020,paper,Curiosity Increases Equality in Competitive Resource Allocation,Bernadette K Bucher; Siddharth Singh; Clelia de Mulatier; Kostas Daniilidis; Vijay Balasubramanian,,,baics2020.txt
+1,2020,paper,The perceptual boost of visual attention is task-dependent in naturalistic settings,Freddie Bickford Smith; Xiaoliang Luo; Brett Roads; Bradley Love,,,baics2020.txt
+1,2020,paper,Attention Driven Dynamic Memory Maps,Himanshu Sahni; Shray Bansal; Charles Isbell,,,baics2020.txt
+1,2020,paper,Deep Learning Needs a Prefrontal Cortex,Jacob L Russin; Randall O'Reilly; Yoshua Bengio,,,baics2020.txt
+1,2020,paper,Active World Model Learning in Agent-rich Environments with Progress Curiosity,Kun Ho Kim; Megumi Sano; Julian De Freitas; Nick Haber; Daniel Yamins,,,baics2020.txt
+1,2020,paper,Toward A Neuro-Inspired Creative Decoder,Payel Das; Brian Quanz; Pin-Yu Chen; Jae-wook Ahn; Dhruv Shah,,,baics2020.txt
+1,2020,paper,"What does a pruned deep neural network ""forget""?",Sara Hooker; Aaron Courville; Andrea Frome; Yann Dauphin,,,baics2020.txt
+1,2020,paper,Modeling Conversation Context by Adapting Cognitive Architectures,Sashank Santhanam; Samira Shaikh,,,baics2020.txt
+1,2020,paper,Simulated sleep helps to generalize knowledge in a spiking network trained with spike-timing dependent plasticity,Timothy Tadros; Giri Krishnan; Maxim Bazhenov,,,baics2020.txt
+1,2020,paper,Toward Human-like Object Naming in Artificial Neural Systems,Tiwalayo Eisape; Roger Levy; Joshua B. Tenenbaum; Noga Zaslavsky,,,baics2020.txt
+1,2020,session,Talks and panels,,,,baics2020.txt
+1,2020,invited,"Not playing by the rules: Play, problems, and human cognition",Laura Schulz,Talks and panels,,baics2020.txt
+1,2020,invited,Representation Learning in the Hippocampal-Entorhinal circuit,Kim Stachenfeld,Talks and panels,,baics2020.txt
+1,2020,invited,Bridging intelligent robotics and cognitive science,Leslie Kaelbling,Talks and panels,,baics2020.txt
+1,2020,invited,Autism-Inspired AI for Visuospatial and Social Reasoning,Maithilee Kunda,Talks and panels,,baics2020.txt
+1,2020,invited,Cognitive technologies for making the invisible visible,Judy Fan,Talks and panels,,baics2020.txt
+1,2020,session,Organizers,,,,baics2020.txt
+1,2020,talk,Organizing committee,Jessica Hamrick (organizer); Aida Nematzadeh (organizer); Kaylee Burns (organizer); Emmanuel Dupoux (organizer); Alison Gopnik (organizer); Joshua B. Tenenbaum (organizer),Organizers,,baics2020.txt

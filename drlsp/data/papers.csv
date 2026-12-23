@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Connecting the Dots Between MLE and RL for Sequence Generation,Bowen Tan; Zhiting Hu; Zichao Yang; Ruslan Salakhutdinov; Eric P. Xing,,,drlsp2019.txt
+1,2019,paper,Learning proposals for sequential importance samplers using reinforced variational inference,Zafarali Ahmed; Arjun Karuvally; Doina Precup; Simon Gravel,,,drlsp2019.txt
+1,2019,paper,Learning Neurosymbolic Generative Models via Program synthesis,Halley Young; Osbert Bastani; Mayur Naik,,,drlsp2019.txt
+1,2019,paper,Neural Program Planner for Structured Predictions,Jacob Biloki; Chen Liang; Ni Lao,,,drlsp2019.txt
+1,2019,paper,"Buy 4 REINFORCE Samples, Get a Baseline for Free!",Wouter Kool; Herke van Hoof; Max Welling,,,drlsp2019.txt
+1,2019,paper,Robust Reinforcement Learning for Autonomous Driving,Yesmina Jaâfra; Jean Luc Laurent; Aline Deruyver; Mohamed Saber Naceur,,,drlsp2019.txt
+1,2019,paper,Multi-agent query reformulation: Challenges and the role of diversity,Rodrigo Nogueira; Jannis Bulian; Massimiliano Ciaramita,,,drlsp2019.txt
+1,2019,paper,A Study of State Aliasing in Structured Prediction with RNNs,Layla El Asri; Adam Trischler,,,drlsp2019.txt
+1,2019,session,Organizers,,,,drlsp2019.txt
+1,2019,talk,Organizing committee,Chen Liang (organizer); Ni Lao (organizer); Wang Ling (organizer); Zita Marinho (organizer); Yuandong Tian (organizer); Lu Wang (organizer); Jason D Williams (organizer); Audrey Durand (organizer); Andre Martins (organizer),Organizers,,drlsp2019.txt

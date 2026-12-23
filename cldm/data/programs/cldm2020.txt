@@ -1,0 +1,31 @@
+# CLDM 2020, held with ICLR 2020
+# source: https://causalrlworkshop.github.io/ (read 2026-12-23)
+Optimization approaches for counterfactual risk minimization with continuous actions | Houssam Zenati {Houssam Zenati Dblpcbfxechj}; Alberto Bietti {Alberto Bietti Dblpbggxgegb}; Matthieu Martin {Matthieu Martin Dblpfcxbacjj}; Eustache Diemert {Eustache Diemert Dblpbjxehad}; Julien Mairal {Julien Mairal Dblpejxgfff}
+Off-policy Policy Evaluation Under Unobserved Confounding | Ramtin Keramati {Ramtin Keramati Dblpcccxbigd}; Hongseok Namkoong {Hongseok Namkoong Dblpbjbxggia}; Steve Yadlowsky {Steve Yadlowsky Dblpbfixefib}; Emma Brunskill {Emma Brunskill Dblpchxbchh}
+Learning Group Structure and Disentangled Representations of Dynamical Environments | Robin Quessard {Robin Quessard Dblpcfjxbchg}; Thomas D. Barrett {Thomas D. Barrett Dblpceixicgd}; William R. Clements {William R. Clements Dblpcebxgjgc}
+Out-of-Distribution Generalization via Risk Extrapolation | David Krueger {David Krueger Dblpbecxcheb}; Ethan Caballero {Ethan Caballero Dblpbhcxbcbd}; Jörn-Henrik Jacobsen {Jörn-Henrik Jacobsen Dblpbiaxffcg}; Rémi Le Priol {Rémi Le Priol Dblpbjjxgdcf}; Jonathan Binas {Jonathan Binas Dblpbbgxehga}; Amy Zhang {Amy Zhang Dblpedxchfeyb}; Aaron Courville {Aaron Courville Dblpfgxbgii}
+Optimization of Treatment Assignment with Generalization Guarantees | Artem Betlei {Artem Betlei Dblpcdbxbaad}; Eustache Diemert {Eustache Diemert Dblpbjxehad}; Massih-Reza Amini {Massih-Reza Amini Dblpjjxggg}
+Towards intervention-centric causal reasoning in learning agents | Benjamin Lansdell {Benjamin Lansdell Dblpbfhxdchd}
+Individual Treatment Effect in Presence of Observable Interference | Thibaud Rahier {Thibaud Rahier Dblpceaxihbc}; Amelie Heliou {Amelie Heliou Dblpbidxgeaf}; Matthieu Martin {Matthieu Martin Dblpfcxbacjj}; Christophe Renaudin {Christophe Renaudin Dblpjgxbahe}; Eustache Diemert {Eustache Diemert Dblpbjxehad}
+Unsupervised scene understanding via competition of experts | Julius von Kügelgen {Julius von Kügelgen Dblpccdxfggg}; Ivan Ustyuzhaninov {Ivan Ustyuzhaninov Dblpbicxceia}; Peter Gehler {Peter Gehler Dblpdhcxeffd}; Matthias Bethge {Matthias Bethge Dblphhxdaaf}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+Multi-Environment Functional Causal Models using Gaussian Processes | Vishwali Mhasawade {Vishwali Mhasawade Dblpcchxchdf}; Rumi Chunara {Rumi Chunara Dblpbdaxaeha}
+Off-policy Evaluation in Infinite-Horizon Reinforcement Learning with Latent Confounders | Andrew Bennett {Andrew Bennett Dblpfhxgdia}; Nathan Kallus {Nathan Kallus Dblpbecxcjaa}; Lihong Li {Lihong Li Dblplxlihongli}; Ali Mousavi {Ali Mousavi Dblpcexjyd}
+Algorithmic Recourse From Counterfactual Explanations to Interventions | Amir-Hossein Karimi {Amir-Hossein Karimi Dblpbicxcdadyf}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Isabel Valera {Isabel Valera Dblpbcgxbhgi}
+Resolving Spurious Correlations in Causal Models of Environments via Interventions | Sergei Volodin {Sergei Volodin Dblpcdgxfifc}; Nevan Wichers {Nevan Wichers Dblpcccxbhji}; Jeremy Nixon {Jeremy Nixon Dblpccixicfg}
+Gradient-Based Neural DAG Learning with Interventions | Philippe Brouillard {Philippe Brouillard Dblpcecxhjci}; Alexandre Drouin {Alexandre Drouin Dblpbbhxdigb}; Sébastien Lachapelle {Sébastien Lachapelle Dblpccexaaia}; Alexandre Lacoste {Alexandre Lacoste Dblpfjxgcdj}; Simon Lacoste-Julien {Simon Lacoste-Julien Dblpjexeeg}
+Cycles in Causal Learning | Katie Everett {Katie Everett Dblpchaxjjjb}; Ian Fischer {Ian Fischer Dblpbhxfgaa}
+Invariant Causal Prediction for Block MDPs | Amy Zhang {Amy Zhang Dblpedxchfeyb}; Clare Lyle {Clare Lyle Dblpbjcxbjba}; Shagun Sodhani {Shagun Sodhani Dblpbhdxfbbb}; Angelos Filos {Angelos Filos Dblpcecxjcdi}; Marta Kwiatkowska {Marta Kwiatkowska Dblpkxmartazkwiatkowska}; Joelle Pineau {Joelle Pineau Dblppxjoellepineau}; Yarin Gal {Yarin Gal Dblpghxjahg}; Doina Precup {Doina Precup Dblppxdoinaprecup}
+Causal Induction from Visual Observations for Goal Directed Tasks | Suraj Nair {Suraj Nair Dblpfcxfbfcyd}; Yuke Zhu {Yuke Zhu Dblpbddxbhhc}; Silvio Savarese {Silvio Savarese Dblpfaxdfhi}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+Causal Modeling for Fairness in Dynamical Systems | Elliot Creager {Elliot Creager Dblpbicxcaff}; David Madras {David Madras Dblpbiixgcbb}; Toniann Pitassi {Toniann Pitassi Dblppxtpitassi}; Richard Zemel {Richard Zemel Dblpbgxgdgg}
+Neural Causal Induction from Interventions | Nan Rosemary Ke {Nan Rosemary Ke Dblpbcaxfcjb}; Danilo Rezende {Danilo Rezende Dblpdbxbbbah}; Jovana Mitrović {Jovana Mitrovic Dblpbhgxfbbe}; Jane Wang {Jane Wang Dblpiixbahfh}; Martin Szummer {Martin Szummer Dblpsxmartinszummer}
+Human dynamic control under changing goals | Zachary J Davis; Neil R Bramley {Neil R Bramley Dblpbhgxabjh}; Bob Rehder {Bob Rehder Dblpahxgbfh}; Todd Gureckis {Todd Gureckis Dblpjjxgaib}
+Learning transferable task schemas by representing causal invariances | Tamas Madarasz {Tamas Madarasz Dblpbhgxabff}; Timothy E. Behrens {Timothy E. Behrens Dblpbhxgfbd}
+@session Talks and panels |
+@invited Causality for Machine Learning | Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+@invited Reinforcement Learning in Hindsight | Lars Buesing {Lars Buesing Dblpbgxeefd}
+@invited On Causality, Agency, Out-of-Distribution Generalization and Conscious Processing | Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+@invited Domain adaptation by inferring separating sets of features | Sara Magliacane {Sara Magliacane Dblpbcaxfcfg}
+@invited Understanding "why": The role of causality in cognition | Tobias Gerstenberg {Tobias Gerstenberg Dblpbddxafgb}
+@invited Causal Learning in Children: When children are better learners than adults - or AI | Alison Gopnik {Alison Gopnik Dblpejxcaii}
+@session Organizers |
+@talk Organizing committee | Rosemary Nan Ke [organizer]; Anirudh Goyal {Anirudh Goyal Dblpbhcxbadj} [organizer]; Jane Wang {Jane Wang Dblpiixbahfh} [organizer]; Stefan Bauer {Stefan Bauer Dblpefxjbba} [organizer]; Silvia Chiappa {Silvia Chiappa Dblpegxhaaa} [organizer]; Jovana Mitrovic {Jovana Mitrovic Dblpbhgxfbbe} [organizer]; Theophane Weber {Theophane Weber Dblpbhxhccf} [organizer]; Danilo Rezende {Danilo Rezende Dblpdbxbbbah} [organizer]

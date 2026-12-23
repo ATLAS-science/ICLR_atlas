@@ -1,0 +1,86 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,"Universal Sharpness Dynamics in Neural Network Training: Fixed Point Analysis, Edge of Stability, and Route to Chaos",Dayal Singh Kalra; Tianyu He; Maissam Barkeshli,,,bgpt2024.txt
+1,2024,paper,Catapults in SGD: spikes in the training loss and their impact on generalization through feature learning,Libin Zhu; Chaoyue Liu; Adityanarayanan Radhakrishnan; Misha Belkin,,,bgpt2024.txt
+1,2024,paper,What Can Transformer Learn with Varying Depth? Case Studies on Sequence Learning Tasks,Xingwu Chen; Difan Zou,,,bgpt2024.txt
+1,2024,paper,Promises and Pitfalls of Generative Masked Language Modeling: Theoretical Framework and Practical Guidelines,Yuchen Li; Alexandre Kirchmeyer; Aashay Mehta; Yilong Qin; Boris Dadachev; Kishore Papineni; Sanjiv Kumar; Andrej Risteski,,,bgpt2024.txt
+1,2024,paper,Interpreting Grokked Transformers in Complex Modular Arithmetic,Hiroki Furuta; Gouki Minegishi; Yusuke Iwasawa; Yutaka Matsuo,,,bgpt2024.txt
+1,2024,paper,ResNet-Induced Convex Integration Model: a Novel Robust Framework through the Regularity of Optimal Transport,Kuo Gai; Sicong Wang; Shihua Zhang,,,bgpt2024.txt
+1,2024,paper,How Can Graph Neural Networks Learn to Perform Latent Representation Inference?,Hongyi Guo; Zhaoran Wang,,,bgpt2024.txt
+1,2024,paper,A resource model for neural scaling laws,Jinyeop Song; Ziming Liu; Max Tegmark; Jeff Gore,,,bgpt2024.txt
+1,2024,paper,Implicit Bias and Fast Convergence Rates for Self-attention,Bhavya Vasudeva; Puneesh Deora; Christos Thrampoulidis,,,bgpt2024.txt
+1,2024,paper,Transformers Learn Nonlinear Features In Context: Nonconvex Mean-field Dynamics on the Attention Landscape,Juno Kim; Taiji Suzuki,,,bgpt2024.txt
+1,2024,paper,Generalization Bounds for Magnitude Based Pruning,Etash Guha; Prasanjit Dubey; Xiaoming Huo,,,bgpt2024.txt
+1,2024,paper,Fundamental Benefit of Alternating Updates in Minimax Optimization,Jaewook Lee; Hanseul Cho; Chulhee Yun,,,bgpt2024.txt
+1,2024,paper,GNN-VPA: A Variance-Preserving Aggregation Strategy for Graph Neural Networks,Lisa Schneckenreiter; Richard Freinschlag; Florian Sestak; Johannes Brandstetter; Günter Klambauer; Andreas Mayr,,,bgpt2024.txt
+1,2024,paper,Implicit regularization of multi-task learning and finetuning in overparameterized neural networks,Jack Lindsey; Samuel Lippl,,,bgpt2024.txt
+1,2024,paper,Long-Range Synthetic Knowledge Graph Benchmarks for Double-Equivariant Models,Bruna Jasinowodolinski; Yucheng Zhang; Jincheng Zhou; Beatrice Bevilacqua; Bruno Ribeiro,,,bgpt2024.txt
+1,2024,paper,Meta Prompting for AGI Systems,Yifan Zhang; Yang Yuan; Andrew Yao,,,bgpt2024.txt
+1,2024,paper,Towards Understanding Neural Collapse: The Effects of Batch Normalization and Weight Decay,Leyan Pan; Xinyuan Cao,,,bgpt2024.txt
+1,2024,paper,Momentum Gradient Descent over single-neuron linear network: rich behaviors of limiting Sharpness,WenJie Zhou; Bohan Wang; Wei Chen; Zhi-Ming Ma; Xueqi Cheng,,,bgpt2024.txt
+1,2024,paper,Implicit Bias of AdamW: $\ell_\infty$-Norm Constrained Optimization,Shuo Xie; Zhiyuan Li,,,bgpt2024.txt
+1,2024,paper,On the Diminishing Returns of Width for Continual Learning,Etash Guha; Vihan Lakshman,,,bgpt2024.txt
+1,2024,paper,Distributed Reward-Free Exploration: A Provably Efficient Policy Optimization Algorithm,Hongyi Guo; Zhuoran Yang; Zhaoran Wang,,,bgpt2024.txt
+1,2024,paper,Conformal Prediction Sets Improve Human Decision Making,Jesse Cresswell; Yi Sui; Bhargava Kumar; Noël Vouitsis,,,bgpt2024.txt
+1,2024,paper,Anchor Function for Studying Language Models,Zhongwang Zhang; Zhiwei Wang; Zhiqin Xu,,,bgpt2024.txt
+1,2024,paper,No Free Prune: Information-Theoretic Barriers to Pruning at Initialization,Kevin Luo; Tanishq Kumar; Mark Sellke,,,bgpt2024.txt
+1,2024,paper,CatCode: A Comprehensive Evaluation Framework for LLMs On the Mixture of Code and Text,Zhenru Lin; Yiqun Yao; Yang Yuan,,,bgpt2024.txt
+1,2024,paper,Understanding multimodal contrastive learning through pointwise mutual information,Toshimitsu Uesaka; Taiji Suzuki; Yuhta Takida; Chieh-Hsin Lai; Naoki Murata; Yuki Mitsufuji,,,bgpt2024.txt
+1,2024,paper,Optimizing for ROC Curves on Class-Imbalanced Data by Training over a Family of Loss Functions,Kelsey Lieberman; Shuai Yuan; Swarna Ravindran; Carlo Tomasi,,,bgpt2024.txt
+1,2024,paper,The best algorithm for adversarial training,Nikolaos Tsilivis; Natalie Frank; Julia Kempe,,,bgpt2024.txt
+1,2024,paper,Understanding Sub-domain Alignment for Domain Adaptation,Yiling Liu; Juncheng Dong; Ziyang Jiang; Ahmed Aloui; Keyu Li; Michael Klein; Vahid Tarokh; David Carlson,,,bgpt2024.txt
+1,2024,paper,Binding Dynamics in Rotating Features,Sindy Löwe; Francesco Locatello; Max Welling,,,bgpt2024.txt
+1,2024,paper,Do Diffusion Models Learn Semantically Meaningful and Efficient Representations?,Qiyao Liang; Ziming Liu; Ila Fiete,,,bgpt2024.txt
+1,2024,paper,Robust Sparse Mean Estimation via Incremental Learning,Jianhao Ma; Rui Chen; Yinghui He; Salar Fattahi; Wei Hu,,,bgpt2024.txt
+1,2024,paper,Towards a Theoretical Understanding of Model Collapse,Elvis Dohmatob; Yunzhen Feng; Julia Kempe,,,bgpt2024.txt
+1,2024,paper,Towards Understanding Clean Generalization and Robust Overfitting in Adversarial Training,Binghui Li; Yuanzhi Li,,,bgpt2024.txt
+1,2024,paper,Simplicity Bias of Transformers to Learn Low Sensitivity Functions,Bhavya Vasudeva; Deqing Fu; Tianyi Zhou; Elliott Kau; Youqi Huang; Vatsal Sharan,,,bgpt2024.txt
+1,2024,paper,"HyperAgent: A Simple, Scalable, Efficient and Provable Reinforcement Learning Framework for Complex Environments",Yingru Li; Jiawei Xu; Lei Han; Zhi-Quan Luo,,,bgpt2024.txt
+1,2024,paper,Weisfeiler–Leman at the margin: When more expressivity matters,Billy Franks; Christopher Morris; Ameya Velingker; Floris Geerts,,,bgpt2024.txt
+1,2024,paper,On the Relationship Between Small Initialization and Flatness in Deep Networks,Soo Min Kwon; Lijun Ding; Laura Balzano; Qing Qu,,,bgpt2024.txt
+1,2024,paper,Bridging Lottery ticket and Grokking: Is Weight Norm Sufficient to Explain Delayed Generalization?,Gouki Minegishi; Yusuke Iwasawa; Yutaka Matsuo,,,bgpt2024.txt
+1,2024,paper,Optimization Effectiveness versus Generalization Capability of Stochastic Optimization Algorithms for Deep Learning,Toki Tahmid Inan; Mingrui Liu; Amarda Shehu,,,bgpt2024.txt
+1,2024,paper,FROM GENERALIZATION ANALYSIS TO OPTIMIZATION DESIGNS FOR STATE SPACE MODELS,Fusheng Liu; Qianxiao Li,,,bgpt2024.txt
+1,2024,paper,Cumulative Reasoning with Large Language Models,Yifan Zhang; Jingqin Yang; Yang Yuan; Andrew Yao,,,bgpt2024.txt
+1,2024,paper,Counting on Algorithmic Capacity: The Interplay between Mixing and Memorization in Toy Models of Transformers,Freya Behrens; Luca Biggio; Lenka Zdeborova,,,bgpt2024.txt
+1,2024,paper,Measuring Sharpness in Grokking,Jack Miller; Patrick Gleeson; Noam Levi; Charles O'Neill; Thang Bui,,,bgpt2024.txt
+1,2024,paper,Low-Rank Robust Graph Contrastive Learning,Yancheng Wang; Yingzhen Yang,,,bgpt2024.txt
+1,2024,paper,Active Few-Shot Fine-Tuning,Jonas Hübotter; Bhavya; Lenart Treven; Yarden As; Andreas Krause,,,bgpt2024.txt
+1,2024,paper,On Different Faces of Model Scaling in Supervised and Self-Supervised Learning,Matteo Gamba; Arna Ghosh; Kumar Agrawal; Blake A Richards; Hossein Azizpour; Mårten Björkman,,,bgpt2024.txt
+1,2024,paper,Breaking the Dimension Dependence in Sketching for Distributed Learning,Berivan Isik; Qiaobo Li; Mayank Shrivastava; Arindam Banerjee; Sanmi Koyejo,,,bgpt2024.txt
+1,2024,paper,On the Representation Gap Between Modern RNNs and Transformers: The Curse of Memory Efficiency and the Fix of In-Context Retrieval,Kaiyue Wen; Xingyu Dang; Kaifeng Lyu,,,bgpt2024.txt
+1,2024,paper,OMPO: A Unified Framework for Reinforcement Learning under Policy and Dynamics Shifts,Yu Luo; Tianying Ji; Fuchun Sun; Jianwei Zhang; Huazhe Xu; Xianyuan Zhan,,,bgpt2024.txt
+1,2024,paper,Towards an Improved Understanding and Utilization of Maximum Manifold Capacity Representations,Rylan Schaeffer; Berivan Isik; Dhruv Pai; Andres Carranza; Victor Lecomte; Alyssa Unell; Mikail Khona; Thomas Yerxa; Yann LeCun; SueYeon Chung; Andrey Gromov; Ravid Shwartz-Ziv; Sanmi Koyejo,,,bgpt2024.txt
+1,2024,paper,On Learning Modular Polynomials,Darshil Doshi; Tianyu He; Aritra Das; Andrey Gromov,,,bgpt2024.txt
+1,2024,paper,Towards Principled Graph Transformers,Luis Müller; Daniel Kusuma; Christopher Morris,,,bgpt2024.txt
+1,2024,paper,How Uniform Random Weights Induce Non- uniform Bias: Typical Interpolating Neural Networks Generalize with Narrow Teachers,Gon Buzaglo; Itamar Harel; Mor Shpigel Nacson; Alon Brutzkus; Nathan Srebro; Daniel Soudry,,,bgpt2024.txt
+1,2024,paper,ADOPT: Modified Adam Can Converge with the Optimal Rate with Any Hyperparameters,Shohei Taniguchi; Masahiro Suzuki; Yusuke Iwasawa; Yutaka Matsuo,,,bgpt2024.txt
+1,2024,paper,"Training Dynamics of Multi-Head Softmax Attention: Emergence, Convergence, and Optimality",Siyu Chen; Heejune Sheen; Zhuoran Yang; Tianhao Wang,,,bgpt2024.txt
+1,2024,paper,Bridging Empirics and Theory: Unveiling Asymptotic Universality Across Gaussian and Gaussian Mixture Inputs in Deep Learning,Jaeyong Bae; Hawoong Jeong,,,bgpt2024.txt
+1,2024,paper,Variational Linearized Laplace Approximation for Bayesian Deep Learning,Luis A. Ortega; Simon Rodriguez Santana; Daniel Hernández-Lobato,,,bgpt2024.txt
+1,2024,paper,What Causes Polysemanticity? An Alternative Origin Story of Mixed Selectivity from Incidental Causes,Victor Lecomte; Kushal Thaman; Rylan Schaeffer; Naomi Bashkansky; Trevor Chow; Sanmi Koyejo,,,bgpt2024.txt
+1,2024,paper,Addressing Sample Inefficiency in Multi-View Representation Learning,Arna Ghosh; Kumar Agrawal; Adam Oberman; Blake A Richards,,,bgpt2024.txt
+1,2024,paper,Simulating the Implicit Effect of Learning Rates in Gradient Descent,Adrian Goldwaser; Bruno Mlodozeniec; Hong Ge,,,bgpt2024.txt
+1,2024,paper,Provably Efficient Maximum Entropy Pure Exploration in Reinforcement Learning,Hongyi Guo; Yufeng Zhang; Zhuoran Yang; Zhaoran Wang,,,bgpt2024.txt
+1,2024,paper,Weisfeiler and Leman Go Loopy: A New Hierarchy for Graph Representational Learning,Raffaele Paolino; Sohir Maskey; Pascal Welke; Gitta Kutyniok,,,bgpt2024.txt
+1,2024,paper,Why do Learning Rates Transfer? Reconciling Optimization and Scaling Limits for Deep Learning,Alexandru Meterez; Lorenzo Noci; Thomas Hofmann; Antonio Orvieto,,,bgpt2024.txt
+1,2024,paper,TRAVERSING CHEMICAL SPACE WITH LATENT POTENTIAL FLOWS,Guanghao Wei; Yining Huang; Chenru Duan; Yue Song; Yuanqi Du,,,bgpt2024.txt
+1,2024,paper,Stability Analysis of Various Symbolic Rule Extraction Methods from Recurrent Neural Network,Neisarg Dave; Daniel Kifer; C. Giles; Ankur Mali,,,bgpt2024.txt
+1,2024,paper,Scaling laws and Zipf's law in AlphaZero,Oren Neumann; Claudius Gros,,,bgpt2024.txt
+1,2024,paper,GenEFT: Understanding Statics and Dynamics of Model Generalization via Effective Theory,David Baek; Ziming Liu; Max Tegmark,,,bgpt2024.txt
+1,2024,paper,On the Theory of Skill-based Reinforcement Learning: Distribution Recovery and Generalization,Hongyi Guo; Xiaoyu Chen; Sirui Zheng; Zhuoran Yang; Zhaoran Wang,,,bgpt2024.txt
+1,2024,paper,A Coefficient Makes SVRG Effective,Yida Yin; Zhiqiu Xu; Zhiyuan Li; Trevor Darrell; Zhuang Liu,,,bgpt2024.txt
+1,2024,paper,On the Theory of Cross-Modality Distillation with Contrastive Learning,Hangyu Lin; Chen Liu; Chengming Xu; Zhengqi Gao; Yanwei Fu; Yuan Yao,,,bgpt2024.txt
+1,2024,paper,Improving Implicit Regularization of SGD with Preconditioning for Least Square Problems,Junwei Su; Difan Zou; Chuan Wu,,,bgpt2024.txt
+1,2024,paper,Implicit Regularization of Gradient Flow for One-layer Softmax Attention,Heejune Sheen; Siyu Chen; Tianhao Wang; Huibin Zhou,,,bgpt2024.txt
+1,2024,paper,In-context Newton’s method for regression: Transformers can provably converge,Angeliki Giannou; Liu Yang; Tianhao Wang; Dimitris Papailiopoulos; Jason Lee,,,bgpt2024.txt
+1,2024,paper,PAC-Chernoff Bounds: Understanding Generalization in the Interpolation Regime,Andres Masegosa; Luis A. Ortega,,,bgpt2024.txt
+1,2024,paper,Is robust overfitting inevitable? - An approximation viewpoint,Zhongjie Shi; Fanghui Liu; Yuan Cao; Johan Suykens,,,bgpt2024.txt
+1,2024,paper,Stochastic restarting to overcome overfitting in neural networks,Yeongwoo Song; Youngkyoung Bae; Hawoong Jeong,,,bgpt2024.txt
+1,2024,paper,Analytical Solution of Three-layer Network with Matrix Exponential Activation Function,Kuo Gai; Shihua Zhang,,,bgpt2024.txt
+1,2024,session,Talks and panels,,,,bgpt2024.txt
+1,2024,invited,Theory on Training Dynamics of Transformers,Yingbin Liang,Talks and panels,,bgpt2024.txt
+1,2024,invited,Transformers learn in-context by implementing gradient descent,Suvrit Sra,Talks and panels,,bgpt2024.txt
+1,2024,invited,Knowledge Distillation as Semiparametric Inference,Lester Mackey,Talks and panels,,bgpt2024.txt
+1,2024,invited,Capitalizing on Generative AI: Diffusion Models Towards High-Dimensional Generative Optimization,Mengdi Wang,Talks and panels,,bgpt2024.txt
+1,2024,session,Organizers,,,,bgpt2024.txt
+1,2024,talk,Organizing committee,Wei Chen (organizer); Christa Cuchiero (organizer); Hadi Daneshmand (organizer); Stefanie Jegelka (organizer); Zelda Mariet (organizer); Andre Niyongabo Rubungo (organizer); Jiaye Teng (organizer); Bohan Wang (organizer); Bohang Zhang (organizer); Jingzhao Zhang (organizer),Organizers,,bgpt2024.txt

@@ -1,0 +1,30 @@
+# NAS 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2145 (read 2026-12-23)
+How Powerful are Performance Predictors in Neural Architecture Search? | Colin White {Colin White Dblpbdgxjbgc}; Arber Zela {Arber Zela Dblpccdxfhhi}
+Overfitting in Bayesian Optimization: an empirical study and early-stopping solution | Huibin Shen {Huibin Shen Dblpbbixgahd}; Anastasia Makarova {Anastasia Makarova Dblpceexccah}
+One-Shot Neural Architecture Search Via Compressive Sensing | Minsu Cho {Minsu Cho Dblpjdxehec}; Mohammadreza Soltani {Mohammadreza Soltani Dblpbfaxfgdd}; Chinmay Hegde {Chinmay Hegde Dblpdjxcafg}
+On Adversarial Robustness: A Neural Architecture Search perspective | Chaitanya Devaguptapu {Chaitanya Devaguptapu Dblpcebxhahb}; Devansh Agarwal {Devansh Agarwal Dblpcghxdjjh}; Gaurav Mittal {Gaurav Mittal Dblpjixgceg}; Pulkit Gopalani {Pulkit Gopalani Dblpdahxicjf}; Vineeth N. Balasubramanian {Vineeth N. Balasubramanian Dblpiixegjb}
+MONCAE: Multi-Objective Neuroevolution of Convolutional Autoencoders | Daniel Dimanov {Daniel Dimanov Dblpcejxjgib}; Emili Balaguer-Ballester {Emili Balaguer-Ballester Dblpgfxgbdg}
+Flexible Multi-task Networks by Learning Parameter Allocation | Krzysztof Maziarz {Krzysztof Maziarz Dblpbjexcjhb}; Efi Kokiopoulou {Efi Kokiopoulou Dblpafxjga}
+Contributor Talk 2 | Colin White {Colin White Dblpbdgxjbgc}; Arber Zela {Arber Zela Dblpccdxfhhi}
+Making Differentiable Architecture Search less local | Erik Bodin {Erik Bodin Dblpcadxicja}; Zhenwen Dai {Zhenwen Dai Dblphcxdjfe}
+Tensorizing Neural Architecture Search in the Supernet | Hansi Yang {Hansi Yang Dblpcfcxfdfe}; James Kwok {James Kwok Dblpkxjamestinyaukwok}; Quanming Yao {Quanming Yao Dblpbfixbabe}
+Rethinking NAS Operations for Diverse Tasks | Nicholas Roberts {Nicholas Roberts Dblpcajxfdic}; Mikhail Khodak {Mikhail Khodak Dblpbjjxccce}
+Cost-aware Adversarial Best Arm Identification | Nikita Ivkin {Nikita Ivkin Dblpbhaxacfb}; Valerio Perrone {Valerio Perrone Dblpcacxbcjh}; Giovanni Zappella {Giovanni Zappella Dblpicxiebb}; Zohar Karnin {Zohar Karnin Dblpbgxeafb}
+@session Talks and panels |
+@invited Talk | Fabio Carlucci {Fabio Carlucci Dblpbghxcfbd}
+@invited Talk | Xuanyi Dong {Xuanyi Dong Dblpbjixbfcc}
+@invited Talk | Margret Keuper {Margret Keuper Dblpjfxhfij}
+@invited Talk | Jeff Clune {Jeff Clune Dblpejxchjj}
+@talk HardCoRe-NAS: Hard Constrained diffeRentiable Neural Architecture Search | Niv Nayman {Niv Nayman Dblpcdjxfjdg}
+@talk Width transfer: on the (in)variance of width optimization | Ting-Wu Chin {Ting-Wu Chin Dblpbjjxigda}
+@talk Measuring Uncertainty through Bayesian Learning of Deep Neural Network Structure | Zhijie Deng {Zhijie Deng Dblpcajxejfj}
+@talk AlphaNet: Improved Training of Supernet with Alpha-Divergence | Dilin Wang {Dilin Wang Dblpbecxhadf}
+@talk Contributor Talk 1 | Niv Nayman {Niv Nayman Dblpcdjxfjdg}
+@talk A multi-objective perspective on tuning hardware and hyperparameters | David Salinas {David Salinas Dblpjjxhaid}
+@talk Simulation-based Scoring for Model-based Asynchronous Hyperparameter and Neural Architecture Search | Matthias Seeger {Matthias Seeger Dblpedxfidc}
+@talk AutoHAS: Efficient Hyperparameter and Architecture Search | Xuanyi Dong {Xuanyi Dong Dblpbjixbfcc}
+@talk Recovering Quantitative Models of Human Information Processing with Differentiable Architecture Search | Sebastian Musslick {Sebastian Musslick Dblpbjaxheid}
+@talk How does Weight Sharing Help in Neural Architecture Search? | Yuge Zhang {Yuge Zhang Dblpcfgxbbeg}
+@session Organizers |
+@talk Organizing committee | Arber Zela {Arber Zela Dblpccdxfhhi} [organizer]; Aaron Klein {Aaron Klein Dblpbhixdcib} [organizer]; Frank Hutter {Frank Hutter Dblpijxfdid} [organizer]; Liam Li {Liam Li Dblpccixhibg} [organizer]; Jan Hendrik Metzen {Jan Hendrik Metzen Dblpjdxbhbc} [organizer]; Jovita Lukasik {Jovita Lukasik Dblpcffxeidd} [organizer]

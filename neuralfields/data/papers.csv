@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Compressing multidimensional weather and climate data into neural networks,Langwen Huang; Torsten Hoefler,,,neuralfields2023.txt
+1,2023,paper,CROM: Continuous Reduced-Order Modeling of PDEs Using Implicit Neural Representations,Peter Yichen Chen; Jinxu Xiang; Dong Heon Cho; Yue Chang; G. A. Pershing; Henrique Teles Maia; Maurizio M. Chiaramonte; Kevin Carlberg; Eitan Grinspun,,,neuralfields2023.txt
+1,2023,session,Talks and panels,,,,neuralfields2023.txt
+1,2023,invited,Generative Models for 3D Objects and Scenes,Eric Chan,Talks and panels,,neuralfields2023.txt
+1,2023,invited,Deep neural operators can serve as accurate surrogates for shape optimization: A case study for airfoils,Khemraj Shukla,Talks and panels,,neuralfields2023.txt
+1,2023,invited,Generalization in Neural Radiance Fields,Xiaolong Wang,Talks and panels,,neuralfields2023.txt
+1,2023,invited,Neural Radiance Fields in the Real World,Matthew Tancik,Talks and panels,,neuralfields2023.txt
+1,2023,invited,Editing 3D Scenes with Instructions and beyond,Angjoo Kanazawa,Talks and panels,,neuralfields2023.txt
+1,2023,talk,Simulating Physics with Implicit Neural Spatial Representations,Peter Yichen Chen,Talks and panels,,neuralfields2023.txt
+1,2023,talk,Neural Time Fields for Physics-Informed Motion Planning,Ruiqi Ni,Talks and panels,,neuralfields2023.txt
+1,2023,session,Organizers,,,,neuralfields2023.txt
+1,2023,talk,Organizing committee,Hyunjik Kim (organizer); Emilien Dupont (organizer); Jonathan Schwarz (organizer); Thu Nguyen-Phuoc (organizer); Srinath Sridhar (organizer); Vincent Sitzmann (organizer),Organizers,,neuralfields2023.txt

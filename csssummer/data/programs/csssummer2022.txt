@@ -1,0 +1,20 @@
+# CSS 2022, held with ICLR 2022
+# source: https://iclr.cc/virtual/2022/workshop/9069 (read 2026-12-23)
+Pre-Trained Multilingual Sequence-to-Sequence Models: A Hope for Low-Resource Language Translation? | En-Shiun Annie Lee {En-Shiun Annie Lee Dblpbaxifba}; Sarubi Thillainathan {Sarubi Thillainathan Dblpdbgxjiid}; Shravan Nayak {Shravan Nayak Dblpcfixbbaf}; Surangika Ranathunga {Surangika Ranathunga Dblpegxbaeib}; David Ifeoluwa Adelani {David Ifeoluwa Adelani Dblpcdaxgjhd}; Ruisi Su {Ruisi Su Dblpceixhfdb}; Arya D. McCarthy {Arya D. McCarthy Dblpcbjxfhbc}
+Explainable AI: Object Recognition With Help From Background | Raza Hashmi; Li Qiang {Li Qiang Dblpgjxfdgg}
+Phoning BERT: Phone-Aware BERT for ASR Error Correction | Tian Huey Teh {Tian Huey Teh Dblpchcxffij}; Emily McMilin {Emily McMilin Dblpbdcxiejf}
+@session Talks and panels |
+@talk GAETS: A Graph Autoencoder Time Series Approach Towards Battery Parameter Estimation | Edward Els Kosasih
+@talk Towards Efficient Convolutional Neural Architecture Design | Mats Richter {Mats Richter Dblpdjexheji}
+@talk Causing Gender Pronouns | Emily McMilin {Emily McMilin Dblpbdcxiejf}
+@talk Safe regions for OOD detection | Andrija Djurisic {Andrija Djurisic Dblpdcjxfjgj}
+@talk Temporal Jigsaw: Spatial Temporal Relation in Spatial Domain | Fatemeh Siar {Fatemeh Siar Dblpchcxhbab}
+@talk How Robustness Transfers from Self-Supervised Representation Learning to Downstream Tasks | Laura F. Nern
+@talk IFACD: Intermediate Features Augmented Contrastive Distillation | Edwin Arkel Rios {Edwin Arkel Rios Dblpciexafjh}
+@talk Bank Note Recognition for the visually impaired (case of Ethiopian bank note) | Nuredin Ali {Nuredin Ali Dblpciexajaj}
+@talk Go with the flow: The distribution of information processing in multi-path networks | Krupal Shah {Krupal Shah Dblpcihxegcj}
+@talk Bag-level Classification Network for Infrared Target Detection | Connor H McCurley {Connor H McCurley Dblpcdixacbh}
+@talk Interpretable Unsupervised Learning with Pattern Discovery & Disentanglement (PDD) | Peiyuan Zhou {Peiyuan Zhou Dblpcdhxgbha}
+@talk Topology and geometry of gridworld dynamics in learned representations | Thomas F Burns {Thomas F Burns Dblpdbbxfajg}
+@session Organizers |
+@talk Organizing committee | Rosanne Liu {Rosanne Liu Dblpcbixgefd} [organizer]; Krystal Maughan {Krystal Maughan Dblpchfxdfee} [organizer]; Thomas F Burns {Thomas F Burns Dblpdbbxfajg} [organizer]; Ching Lam Choi {Ching Lam Choi Dblpciixafac} [organizer]; Arun Raja {Arun Raja Dblpcidxfjfg} [organizer]

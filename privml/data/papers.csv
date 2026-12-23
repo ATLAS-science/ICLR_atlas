@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,WAVES: Benchmarking the Robustness of Image Watermarks,Tahseen Rabbani; Bang An; Mucong Ding; Aakriti Agrawal; Yuancheng Xu; Chenghao Deng; Sicheng Zhu; Abdirisak Mohamed; Yuxin Wen; Tom Goldstein; Furong Huang,,,privml2024.txt
+1,2024,paper,Efficient Private Federated Non-Convex Optimization With Shuffled Model,Lingxiao Wang; Xingyu Zhou; Kumar Kshitij Patel; Lawrence Tang; Aadirupa Saha,,,privml2024.txt
+1,2024,paper,Guarding Multiple Secrets: Enhanced Summary Statistic Privacy for Data Sharing,Shuaiqi Wang; Rongzhe Wei; Mohsen Ghassemi; Eleonora Kreacic; Vamsi Potluru,,,privml2024.txt
+1,2024,paper,Having your Privacy Cake and Eating it Too: Platform-supported Auditing of Social Media Algorithms for Public Interest,Basileal Imana; Aleksandra Korolova; John Heidemann,,,privml2024.txt
+1,2024,paper,Differentially Private Latent Diffusion Models,Saiyue Lyu; Michael Liu; Margarita Vinaroz; Mijung Park,,,privml2024.txt
+1,2024,paper,Confidential-DPproof : Confidential Proof of Differentially Private Training,Ali Shahin Shamsabadi; Gefei Tan; Tudor Cebere; Aurélien Bellet; Hamed Haddadi; Nicolas Papernot; Xiao Wang; Adrian Weller,,,privml2024.txt
+1,2024,paper,Subsampling is not Magic: Why Large Batch Sizes Work for Differentially Private Stochastic Optimisation,Ossi Räisä; Joonas Jälkö; Antti Honkela,,,privml2024.txt
+1,2024,paper,Byzantine Robustness and Partial Participation Can Be Achieved Simultaneously: Just Clip Gradient Differences,Grigory Malinovsky; Eduard Gorbunov; Samuel Horváth; Peter Richtarik,,,privml2024.txt
+1,2024,paper,Langevin Unlearning,Eli Chien; Haoyu Wang; Ziang Chen; Pan Li,,,privml2024.txt
+1,2024,paper,The Privacy Power of Correlated Noise in Decentralized Learning,Youssef Allouah; Anastasia Koloskova; Anastasiia Koloskova; Aymane El Firdoussi; Martin Jaggi; Rachid Guerraoui,,,privml2024.txt
+1,2024,paper,Personalized Differential Privacy for Ridge Regression,Krishna Acharya; Franziska Boenisch; Rakshit Naidu; Juba Ziani,,,privml2024.txt
+1,2024,paper,PrE-Text: Training Language Models on Private Federated Data in the Age of LLMs,Charlie Hou; Akshat Shrivastava; Hongyuan Zhan; Rylan Conway; Trang Le; Adithya Sagar; Giulia Fanti; Daniel Lazar,,,privml2024.txt
+1,2024,paper,DNA: Differential privacy Neural Augmentation for contact tracing,Rob Romijnders; Christos Louizos; Yuki Asano; Max Welling,,,privml2024.txt
+1,2024,paper,Linearizing Models for Efficient yet Robust Private Inference,Sreetama Sarkar; Souvik Kundu; Peter Beerel,,,privml2024.txt
+1,2024,paper,Cache Me If You Can: The Case For Retrieval Augmentation in Federated Learning,Aashiq Muhamed; Pratiksha Thaker; Mona Diab; Virginia Smith,,,privml2024.txt
+1,2024,paper,Gradient-Congruity Guided Federated Sparse Training,Chris Xing Tian; Yibing Liu; Haoliang Li; Ray Cheung; Shiqi Wang,,,privml2024.txt
+1,2024,paper,Fed Up with Complexity: Simplifying Many-Task Federated Learning with NTKFedAvg,Aashiq Muhamed; Meher Mankikar; Virginia Smith,,,privml2024.txt
+1,2024,paper,Communication Efficient Differentially Private Federated Learning Using Second-Order Information,Mounssif Krouka; Antti Koskela; Tejas Kulkarni,,,privml2024.txt
+1,2024,paper,Balancing Privacy and Performance for Private Federated Learning Algorithms,Xiangjian Hou; Sarit Khirirat; Mohammad Yaqub; Samuel Horváth,,,privml2024.txt
+1,2024,paper,Online Experimentation under Privacy Induced Identity Fragmentation,Shiv Shankar; Ritwik Sinha; Madalina Fiterau,,,privml2024.txt
+1,2024,paper,Data Forging Is Harder Than You Think,Mohamed Suliman; Swanand Kadhe; Anisa Halimi; Douglas Leith; Nathalie Baracaldo; Ambrish Rawat,,,privml2024.txt
+1,2024,paper,Differentially Private Best Subset Selection Via Integer Programming,Kayhan Behdin; Peter Prastakos; Rahul Mazumder,,,privml2024.txt
+1,2024,paper,Federated Unlearning: a Perspective of Stability and Fairness,Jiaqi Shao; Tao Lin; Xuanyu Cao; Bing Luo,,,privml2024.txt
+1,2024,paper,PRIVACY-PRESERVING DATA RELEASE LEVERAGING OPTIMAL TRANSPORT AND PARTICLE GRADIENT DESCENT,Konstantin Donhauser; Javier Abad; Neha Hulkund; Fanny Yang,,,privml2024.txt
+1,2024,paper,Posterior Probability-based Label Recovery Attack in Federated Learning,Rui Zhang; Song Guo; Ping Li,,,privml2024.txt
+1,2024,paper,FairProof : Confidential and Certifiable Fairness for Neural Networks,Chhavi Yadav; Amrita Roy Chowdhury; Dan Boneh; Kamalika Chaudhuri,,,privml2024.txt
+1,2024,paper,Understanding Practical Membership Privacy of Deep Learning,Marlon Tobaben; Gauri Pradhan; Yuan He; Joonas Jälkö; Antti Honkela,,,privml2024.txt
+1,2024,paper,Efficient Language Model Architectures for Differentially Private Federated Learning,Jae H Ro; Srinadh Bhojanapalli; Zheng Xu; Yanxiang Zhang; Ananda Theertha Suresh,,,privml2024.txt
+1,2024,session,Talks and panels,,,,privml2024.txt
+1,2024,invited,Talk,Nicolas Berkouk,Talks and panels,,privml2024.txt
+1,2024,invited,Talk,Janel Thamkul,Talks and panels,,privml2024.txt
+1,2024,invited,Talk,Will Bullock,Talks and panels,,privml2024.txt
+1,2024,invited,Talk,Daniel Ramage,Talks and panels,,privml2024.txt
+1,2024,invited,Talk,Rachel Cummings,Talks and panels,,privml2024.txt
+1,2024,invited,Talk,Kobbi Nissim,Talks and panels,,privml2024.txt
+1,2024,invited,Dan Kifer,Daniel Kifer,Talks and panels,,privml2024.txt
+1,2024,panel,Panel Discussion,Niloofar Mireshghallah,Talks and panels,,privml2024.txt
+1,2024,session,Organizers,,,,privml2024.txt
+1,2024,talk,Organizing committee,Zheng Xu (organizer); Sewoong Oh (organizer); Salman Avestimehr (organizer); Tian Li (organizer); Niloofar Mireshghallah (organizer); Florian Tramer (organizer),Organizers,,privml2024.txt

@@ -1,0 +1,7 @@
+# RTML 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12827 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@panel Panel Discussion | He He {He He Dblpaixigbiyb}; Diyi Yang {Diyi Yang Dblphaxbbbef}; Ben Zhao {Ben Zhao Dblpedxhebc}; Roger Grosse {Roger Grosse Dblpcgxhafi}; Himabindu Lakkaraju {Himabindu Lakkaraju Dblpgixjdhg}
+@session Organizers |
+@talk Organizing committee | Yu Cheng [organizer]; Boxin Wang {Boxin Wang Dblpcdgxgdbj} [organizer]; Bo Li {Bo Li Dblpfaxdeacycg} [organizer]; Tom Goldstein {Tom Goldstein Dblpcfxibie} [organizer]; Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif} [organizer]; Yejin Choi {Yejin Choi Dblpijxfhjyb} [organizer]

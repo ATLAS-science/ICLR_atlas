@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Campolina: A Deep Neural Framework for Accurate Segmentation of Nanopore Signals,Sara Bakić; Kresimir Friganovic; Bryan Hooi; Mile Sikic,,,ai4na2025.txt
+1,2025,paper,Flexible Models of Functional Annotations to Variant Effects using Accelerated Linear Algebra,Alan Amin; Andres Potapczynski; Andrew Gordon Wilson,,,ai4na2025.txt
+1,2025,paper,SPACE: Your Genomic Profile Predictor is a Powerful DNA Foundation Model,Jiwei Zhu; Zhao Yang; Bing Su,,,ai4na2025.txt
+1,2025,paper,EvoFlow-RNA: Generating and Representing non-coding RNA with a Language Model,Sawan Patel; Zhangzhi Peng; Keith Fraser; Adam Friedman; Pranam Chatterjee; Sherwood Yao,,,ai4na2025.txt
+1,2025,paper,Protriever: End-to-End Differentiable Protein Homology Search for Fitness Prediction,Ruben Weitzman; Peter Mørch Groth; Aoi Otani; Yarin Gal; Debora Marks; Pascal Notin,,,ai4na2025.txt
+1,2025,paper,Crypto-ncRNA: Non-coding RNA (ncRNA) Based Encryption Algorithm,Wang Xu; Yiquan Wang; Tin-Yeh Huang,,,ai4na2025.txt
+1,2025,paper,arowana: a transformer-based training framework for RNA basecalling and modification detection,Yuk Kei Wan; Christopher Hendra; Bing Chia; Wei Chew; Jonathan Goeke,,,ai4na2025.txt
+1,2025,paper,ProtRNA: A Protein-derived RNA Language Model by Cross-Modality Transfer Learning,Ruoxi Zhang; Ben Ma; Gang Xu; Jianpeng Ma,,,ai4na2025.txt
+1,2025,paper,Bayesian Approximation of RNA Folding Times,Dominik Scheuer; Frederic Runge; Jörg Franke; Michael Wolfinger; Christoph Flamm; Frank Hutter,,,ai4na2025.txt
+1,2025,paper,Decision Tree Induction with Dynamic Feature Generation: A Framework for Interpretable DNA Sequence Analysis,Nicolas Huynh; Krzysztof Kacprzyk; Ryan Sheridan; David Bentley; Mihaela van der Schaar,,,ai4na2025.txt
+1,2025,paper,Zero-Shot Extrapolation in State-Space Models for Long-Range Genomics,Matvei Popov; Aymen Kallala; Anirudha Ramesh,,,ai4na2025.txt
+1,2025,paper,MoXGATE: Modality-Aware Cross-Attention for Multi-Omic Gastrointestinal Cancer Subtype Classification,Sajib Acharjee Dip; Uddip Acharjee Shuvo; Dipanwita Mallick; Abrar Rahman Abir; Liqing Zhang,,,ai4na2025.txt
+1,2025,paper,Re-purposing GNNome: Genome Assembly Postprocessing (GAP),Joshua Teo; Martin Schmitz,,,ai4na2025.txt
+1,2025,paper,Benchmarking Fine-Tuned RNA Language Models for Branch Point Prediction,Pablo Ruiz; Ali Saadat; Timothy Tran; Oliver Smedt; Peng Zhang; Jacques Fellay,,,ai4na2025.txt
+1,2025,paper,FFPEnet: Somatic variant calling in FFPE tumor samples using deep transfer learning,Kiran Krishnamachari; Anders Skanderup,,,ai4na2025.txt
+1,2025,paper,A Comprehensive Library for RNA Structure-Function Modeling,Luis Wyss; Vincent Mallet; Carlos Oliver; Wissam Karroucha; Karsten Borgwardt,,,ai4na2025.txt
+1,2025,paper,Character-level Tokenizations as Powerful Inductive Biases for RNA Foundational Models,Adrian Morales-Pastor; Raquel Vázquez-Reza; Miłosz Wieczór; Clàudia Valverde; Manel Gil-Sorribes; Bertran Miquel-Oliver; Alvaro Ciudad Serrano; Alexis Molina,,,ai4na2025.txt
+1,2025,paper,VirProBERT: A Sequence Language Model for Predicting Viral Hosts,Blessy Antony; Maryam Haghani; Anuj Karpatne; T. Murali,,,ai4na2025.txt
+1,2025,paper,HARMONY: A Multi-Representation Framework for RNA Property Prediction,Junjie Xu; Artem Moskalev; Tommaso Mansi; Mangal Prakash; Rui Liao,,,ai4na2025.txt
+1,2025,paper,RiboGen: RNA Sequence and Structure Co-Generation with Equivariant Multiflow,Dana Rubin; Allan Costa; Joseph Jacobson; Manvitha Ponnapati,,,ai4na2025.txt
+1,2025,paper,InfoSEM: A Deep Generative Model with Informative Priors for Gene Regulatory Network Inference,Tianyu Cui; Song-Jun Xu; Artem Moskalev; Shuwei Li; Tommaso Mansi; Mangal Prakash; Rui Liao,,,ai4na2025.txt
+1,2025,paper,From Mutation to Degradation: Predicting Nonsense-Mediated Decay with NMDEP,Ali Saadat; Jacques Fellay,,,ai4na2025.txt
+1,2025,paper,Accelerating Aptamer Discovery using a Transformer Based T-5 Model: A Preliminary Study,Soniya -; Runjhun Narayan; Apurva Narayan,,,ai4na2025.txt
+1,2025,paper,GENATATOR: de novo Gene Annotation With DNA Language Model,Aleksei Shmelev; Artem Shadskiy; Yuri Kuratov; Mikhail Burtsev; Olga Kardymon; Veniamin Fishman,,,ai4na2025.txt
+1,2025,paper,HyperGenie: A method for predicting enzymatic gene essentiality using hypergraph neural networks and genome-scale metabolic models,Panagiotis Ioannou; Iulia Duta; Suraj Verma; Pietro Cicuta; Pietro Lio; Claudio Angione,,,ai4na2025.txt
+1,2025,paper,siRNA-mRNA dual diffusion model for RNAi drug design,Zhiqi Ma; Xubin Zheng,,,ai4na2025.txt
+1,2025,paper,Differentiable Folding for Nearest Neighbor Model Optimization,Ryan Krueger; Sharon Aviran; David Mathews; Jeffrey Zuber; Max Ward,,,ai4na2025.txt
+1,2025,paper,scContrast: A contrastive learning based approach for encoding single-cell gene expression data,Winston Li; Ghulam Murtaza; Ritambhara Singh,,,ai4na2025.txt
+1,2025,paper,RNAlign: Alignment of tumor and cell line transcriptomes using conditional VAEs,Jacob Alvarez; Kiran Krishnamachari; Anders Skanderup,,,ai4na2025.txt
+1,2025,paper,Understanding DNA Discrete Diffusion for Engineering Regulatory DNA Sequences,Anirban Sarkar; Yijie Kang; Nirali Somia; Peter Koo,,,ai4na2025.txt
+1,2025,paper,Gumbel-Softmax Score and Flow Matching for Discrete Biological Sequence Generation,Sophia Tang; Yinuo Zhang; Alexander Tong; Pranam Chatterjee,,,ai4na2025.txt
+1,2025,paper,Enhancing DNA Foundation Models to Address Masking Inefficiencies,Monireh Safari; Pablo Millan Arias; Scott C Lowe; Lila Kari; Angel Chang; Graham W Taylor,,,ai4na2025.txt
+1,2025,paper,Long-range gene expression prediction with token alignment of large language model,Edouardo Honig; Huixin Zhan; Zijun Frank Zhang; Yingnian Wu,,,ai4na2025.txt
+1,2025,paper,On inputs to deep learning for RNA 3D structure prediction,Marcell Szikszai; Marcin Magnus; Sachin Kadyan; Elena Rivas,,,ai4na2025.txt
+1,2025,paper,RNAGym: Benchmarks for RNA Fitness and Structure Prediction,Rohit Arora; Murphy Angelo; Christian Choe; Aaron Kollasch; Fiona Qu; Courtney Shearer; Ruben Weitzman; Artem Gazizov; Sarah Gurev; Erik Xie; Debora Marks; Pascal Notin,,,ai4na2025.txt
+1,2025,paper,AI in RNA Therapeutics and Drug Discovery,Jacob Uszkoreit; Patrick Schwab; Pranam Chatterjee,,,ai4na2025.txt
+1,2025,session,Talks and panels,,,,ai4na2025.txt
+1,2025,talk,Deep learning innovations for accurate genomic analysis,Kishwar Shafin,Talks and panels,,ai4na2025.txt
+1,2025,talk,Virtual Cells and Digital Twins: AI in Personalized Medicine,Charlotte Bunne,Talks and panels,,ai4na2025.txt
+1,2025,talk,AI for RNA-Targeted Small Molecule Drug Discovery,Stephan Eismann,Talks and panels,,ai4na2025.txt
+1,2025,talk,Learning to Generate and Score Protein-RNA Complexes,Wengong Jin,Talks and panels,,ai4na2025.txt
+1,2025,talk,From Molecules to Meaning: AI at the Heart of Nanopore Sequencing,Sam Davis,Talks and panels,,ai4na2025.txt
+1,2025,talk,Towards multimodal tissue models: Predicting spatial transcriptomics from whole-slide imaging,Hui Ting Grace Yeo,Talks and panels,,ai4na2025.txt
+1,2025,session,Organizers,,,,ai4na2025.txt
+1,2025,talk,Organizing committee,Ivona Martinović (organizer); Lovro Vrček (organizer); Chaitanya Joshi (organizer); Tin Vlašić (organizer); Agata Kilar (organizer); Bruno Trentini (organizer); Max Ward (organizer); Maria Brbic (organizer); Bryan Hooi (organizer); Fran Supek (organizer); Pietro Lio (organizer); Elena Rivas (organizer); Mile Sikic (organizer),Organizers,,ai4na2025.txt

@@ -1,0 +1,256 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,PROflow: An iterative refinement model for PROTAC-induced structure prediction,Bo Qiang; Wenxian Shi; Yuxuan Song; Menghua Wu,,,gembio2024.txt
+1,2024,paper,Generative Active Learning for the Search of Small-molecule Protein Binders,Maksym Korablyov; Chenghao Liu; Moksh Jain; Almer M. van der Sloot; Eric Jolicoeur; Edward Ruediger; Andrei Cristian Nica; Emmanuel Bengio; Kostiantyn Lapchevskyi; Daniel St-Cyr; Doris Alexandra Schuetz; Victor Ion Butoi; Jarrid Rector-Brooks; Simon Blackburn; Leo Feng; Hadi Nekoei; Sai Krishna Gottipati; Priyesh Vijayan; Prateek Gupta; Ladislav Rampásek; Sasikanth Avancha; Pierre-Luc Bacon; William L. Hamilton; Brooks Paige; Sanchit Misra; Stanislaw Kamil Jastrzebski; Bharat Kaul; Doina Precup; José Miguel Hernández-Lobato; Marwin Segler; Michael Bronstein; Anne Marinier; Mike Tyers; Yoshua Bengio,,,gembio2024.txt
+1,2024,paper,Few-Shot prediction of the experimental functional measurements for proteins with single point mutations,Michael Bikman; Rachel Kolodny; Margarita Osadchy,,,gembio2024.txt
+1,2024,paper,Accurate predictions of enzymatic biochemistry as an enabler for generation of de-novo sequences,Raman Samusevich; Petr Kouba; Roman Bushuiev; Anton Bushuiev; Josef Sivic; Tomas Pluskal,,,gembio2024.txt
+1,2024,paper,Epitope-specific antibody design using diffusion models on the latent space of ESM embeddings,Tomer Cohen; Dina Schneidman,,,gembio2024.txt
+1,2024,paper,The Protein Engineering Tournament: An Open Science Benchmark for Protein Modeling and Design,Chase Armer; Henning Redestig; Erika DeBenedictis; Hassan Kane; Dana Cortade; Peter Kelly; Adil Yusuf; TJ Brunette,,,gembio2024.txt
+1,2024,paper,Towards Generative RNA Design with Tertiary Interactions,Sharat Patil; Frederic Runge; Jörg Franke; Frank Hutter,,,gembio2024.txt
+1,2024,paper,PepMLM: Target Sequence-Conditioned Generation of Peptide Binders via Masked Language Modeling,Tianlai Chen; Sarah Pertsemlidis; Pranam Chatterjee,,,gembio2024.txt
+1,2024,paper,DiffTopo: Fold exploration using coarse grained protein topology representations,Yangyang Miao; Bruno Correia,,,gembio2024.txt
+1,2024,paper,DiffPaSS – Differentiable and scalable pairing of biological sequences using soft scores,Umberto Lupo; Damiano Sgarbossa; Martina Milighetti; Anne-Florence Bitbol,,,gembio2024.txt
+1,2024,paper,Accelerating the Generation of Molecular Conformations with Progressive Distillation of Equivariant Latent Diffusion Models,Romain Lacombe; Neal Vaidya,,,gembio2024.txt
+1,2024,paper,Re-evaluating Retrosynthesis Algorithms with Syntheseus,Krzysztof Maziarz; Austin Tripp; Guoqing Liu; Megan Stanley; Shufang Xie; Piotr Gaiński; Philipp Seidl; Marwin Segler,,,gembio2024.txt
+1,2024,paper,SynFlowNet: Towards Molecule Design with Guaranteed Synthesis Pathways,Miruna Cretu; Charles Harris; Julien Roy; Emmanuel Bengio; Pietro Lio,,,gembio2024.txt
+1,2024,paper,PROTEIN FITNESS LANDSCAPE NAVIGATION IS BOOSTED VIA INCORPORATING EVOLUTIONARY INFORMATION INTO MACHINE LEARNING MODELS,Mehrsa Mardikoraem; Daniel Woldring,,,gembio2024.txt
+1,2024,paper,Contrastive RNA Representation Learning Through Maximizing Mutual Information Between Splice Isoforms,Philip Fradkin; Ruian Shi; Keren Isaev; Caitlin Harrigan; Quaid Morris; BO Wang; Brendan Frey; Leo J Lee,,,gembio2024.txt
+1,2024,paper,A proteome-scale masked language model for fast protein-protein interaction prediction,Cyril Malbranke; Anne-Florence Bitbol,,,gembio2024.txt
+1,2024,paper,Ophiuchus: Scalable Modeling of Protein Structures through Hierarchical Coarse-graining SO(3)-Equivariant Autoencoders,Allan Costa; Ilan Mitnikov; Mario Geiger; Manvitha Ponnapati; Tess Smidt; Joseph Jacobson,,,gembio2024.txt
+1,2024,paper,Fine-tuning Pocket-conditioned 3D Molecule Generation via Reinforcement Learning,Daeseok Lee; Yongjun Cho,,,gembio2024.txt
+1,2024,paper,Green fluorescent protein engineering with a biophysics-based protein language model,Sam Gelman; Bryce Johnson; Chase Freschlin; Sameer D'Costa; Anthony Gitter; Philip Romero,,,gembio2024.txt
+1,2024,paper,Programmable Protein Stabilization with Language Model-Derived Peptide Guides,Lauren Hong; Tianzheng Ye; Tian Wang; Divya Srijay; Lin Zhao; Sophia Vincoff; Tianlai Chen; Matthew DeLisa; Pranam Chatterjee,,,gembio2024.txt
+1,2024,paper,Protein language models are biased by unequal sequence sampling across the tree of life,Frances Ding; Jacob Steinhardt,,,gembio2024.txt
+1,2024,paper,How well do generative protein models generate?,Han Spinner; Aaron Kollasch; Debora Marks,,,gembio2024.txt
+1,2024,paper,Demystify the Secret Function in Protein Sequence via Conditional Diffusion Models,Yaoyao Xu; Xuxi Chen; Tong Wang; Huan He; Tianlong Chen; Manolis Kellis,,,gembio2024.txt
+1,2024,paper,Development of A Molecular Exchange Mechanism-based Biomolecular Neural Network,Muhtasim Ishmum Khan; Moshiur Rahman; Md. Shahriar Karim,,,gembio2024.txt
+1,2024,paper,Equivariant Pretrained Transformer for Unified Geometric Learning on Multi-Domain 3D Molecules,Rui Jiao; Xiangzhe Kong; Ziyang Yu; Wenbing Huang; Yang Liu,,,gembio2024.txt
+1,2024,paper,A High-Throughput Human Display Screen to Identify Target-Specific Binder Proteins via Chimeric Antigen Receptors,Lin Zhao; Aditya Mohan; Anoop Patel; Pranam Chatterjee,,,gembio2024.txt
+1,2024,paper,PPI-Llama2: De Novo Generation of Binding Proteins Conditioned On Target Sequence Alone,Yinuo Zhang; Phil He; Ashley Hsu; Sophia Vincoff; Pranam Chatterjee,,,gembio2024.txt
+1,2024,paper,Active learning to discover pairwise genetic interactions via representation learning,Moksh Jain; Alisandra Denton; Shawn Whitfield; Aniket Rajiv Didolkar; Berton Earnshaw; Jason Hartford,,,gembio2024.txt
+1,2024,paper,Generative Flows on Discrete State-Spaces: Enabling Multimodal Flows with Applications to Protein Co-Design,Andrew Campbell; Jason Yim; Regina Barzilay; Tom Rainforth; Tommi Jaakkola,,,gembio2024.txt
+1,2024,paper,Diverse Hits in de Novo Molecule Design: A Diversity-based Comparison of Goal-directed Generators,Philipp Renz; Sohvi Luukkonen; Günter Klambauer,,,gembio2024.txt
+1,2024,paper,Evolution-Inspired Loss Functions for Protein Representation Learning,Chengyue Gong; Adam Klivans; James Loy; Tianlong Chen; Qiang Liu; Daniel Jesus Diaz,,,gembio2024.txt
+1,2024,paper,Unveiling the Entangled Landscape of Artificial Knotted Proteins,Eva Klimentová; Petr Simecek,,,gembio2024.txt
+1,2024,paper,On Recovering Higher-order Interactions from Protein Language Models,Darin Tsui; Amirali Aghazadeh,,,gembio2024.txt
+1,2024,paper,A New Ultra-High-Throughput Assay for Measuring Protein Fitness,Vikram Sundar; Boqiang Tu; Lindsey Guan; Kevin Esvelt,,,gembio2024.txt
+1,2024,paper,CLIPZyme: Reaction-Conditioned Virtual Screening of Enzymes,Peter Mikhael; Itamar Chinn; Regina Barzilay,,,gembio2024.txt
+1,2024,paper,GeoDirDock: Guiding Docking Along Geodesic Paths,Raúl Miñán; Javier Sáenz; Alvaro Ciudad Serrano; Alexis Molina,,,gembio2024.txt
+1,2024,paper,Dirichlet Flow Matching with Applications to DNA Sequence Design,Hannes Stärk; Bowen Jing; Chenyu Wang; Gabriele Corso; Bonnie Berger; Regina Barzilay; Tommi Jaakkola,,,gembio2024.txt
+1,2024,paper,Revealing data leakage in protein interaction benchmarks,Anton Bushuiev; Roman Bushuiev; Jiri Sedlar; Tomas Pluskal; Jiri Damborsky; Stanislav Mazurenko; Josef Sivic,,,gembio2024.txt
+1,2024,paper,Evaluating predictive patterns of antigen specific B cells by single cell transcriptome and antibody repertoire sequencing,Lena Erlach; Raphael Kuhn; Andreas Agrafiotis; Danielle Shlesinger; Alexander Yermanos; Sai Reddy,,,gembio2024.txt
+1,2024,paper,Structure-Informed Protein Language Model,Zuobai Zhang; Jiarui Lu; Vijil Chenthamarakshan; Aurelie Lozano; Payel Das; Jian Tang,,,gembio2024.txt
+1,2024,paper,Future-proof vaccine design with a generative model of antibody cross-reactivity,Sarah Gurev; Noor Youssef; Hannah Pierce-Hoffman; Debora Marks,,,gembio2024.txt
+1,2024,paper,Generative Humanization for Therapeutic Antibodies,Cade Gordon; Aniruddh Raghu; Peyton Greenside; Hunter Elliott,,,gembio2024.txt
+1,2024,paper,F$^3$low: Frame-to-Frame Coarse-grained Molecular Dynamics with SE(3) Guided Flow Matching,Shaoning Li; Yusong Wang; Mingyu Li; Bin Shao; Nanning Zheng; Zhang Jian; Jian Tang,,,gembio2024.txt
+1,2024,paper,Multi-objective generative AI for designing novel brain-targeting small molecules,Ayush Noori; Iñaki Arango; William Byrd; Nada Amin,,,gembio2024.txt
+1,2024,paper,Equivariant amortized inference of poses for cryo-EM,Larissa de Ruijter; Gabriele Cesa,,,gembio2024.txt
+1,2024,paper,Towards Structure-based Drug Design with Protein Flexibility,Arne Schneuing; Ilia Igashov; Thomas Castiglione; Michael Bronstein; Bruno Correia,,,gembio2024.txt
+1,2024,paper,Antibody Design with Constrained Bayesian Optimization,Yimeng Zeng; Hunter Elliott; Phillip Maffettone; Peyton Greenside; Osbert Bastani; Jacob Gardner,,,gembio2024.txt
+1,2024,paper,RetroGFN: Diverse and Feasible Retrosynthesis using GFlowNets,Piotr Gaiński; Michał Koziarski; Krzysztof Maziarz; Marwin Segler; Jacek Tabor; Marek Śmieja,,,gembio2024.txt
+1,2024,paper,AceGen: A TorchRL-based toolkit for reinforcement learning in generative chemistry,Albert Bou; Morgan Thomas; Sebastian Dittert; Carles Ramírez; Maciej Majewski; Ye Wang; Shivam Patel; Gary Tresadern; Mazen Ahmad; Vincent Moens; Woody Sherman; Simone Sciabola; Gianni De Fabritiis,,,gembio2024.txt
+1,2024,paper,"Low N, High N Protein Engineering",Gabriel Abrahams; Carlos Outeiral; Harrison Steel; Charlotte Deane,,,gembio2024.txt
+1,2024,paper,How to Go With the Flow: an Analysis of Flow Matching Molecular Docking Performance With Priors of Varying Information Content,Dina A. Sharon; Yining Huang; Motolani Oyewole; Sammy Mustafa,,,gembio2024.txt
+1,2024,paper,Preference optimization of protein language models as a multi-objective binder design paradigm,Pouria Mistani; Venkatesh Mysore,,,gembio2024.txt
+1,2024,paper,AI-accelerated biocatalyst engineering by rapid microfluidic sequence-function mapping,Maximilian Gantz; Simon Mathis; Friederike E.H. Nintzel; Paul Zurek; Tanja Knaus; Elie Patel; Daniel Boros; Friedrich-Maximilian Weberling; Elliot J. Medcalf; Jacob Moss; Michael Herger; Tomasz Kaminski; Francesco Mutti; Pietro Lio; Florian Hollfelder,,,gembio2024.txt
+1,2024,paper,p-IgGen: A Paired Antibody Generative Language Model,Oliver Turnbull; Dino Oglic; Charlotte Deane,,,gembio2024.txt
+1,2024,paper,Diffusion Generative Models for Molecule Optimization,Xiaochuan Zha; xinyangao; Wenxue Hui; Zonghua Luo,,,gembio2024.txt
+1,2024,paper,Protein binding affinity prediction under multiple substitutions applying eGNNs on residue and atomic graphs combined with language model information: eGRAL,Arturo Fiorellini-Bernardis; Sebastien Boyer; Christoph Brunken; Bakary Diallo; Karim Beguir; Nicolas Carranza; Oliver Bent,,,gembio2024.txt
+1,2024,paper,Graph-Based Forward Synthesis Prediction of Biocatalyzed Reactions,Peter Mikhael; Itamar Chinn; Regina Barzilay,,,gembio2024.txt
+1,2024,paper,CLASSIC: A platform for high throughput mapping of genetic design spaces in mammalian cells and ML guided prediction of gene circuit behavior,Kshitij Rai; Ronan O'Connell; Pankaj Mehta; Ankit B Patel; Caleb Bashor,,,gembio2024.txt
+1,2024,paper,Evolution Guided Generative Flow Networks,Zarif Ikram; Ling Pan; Dianbo Liu,,,gembio2024.txt
+1,2024,paper,Improved motif-scaffolding with SE(3) flow matching,Jason Yim; Andrew Campbell; Emile Mathieu; Andrew Y. K. Foong; Michael Gastegger; Jose Jimenez-Luna; Sarah Lewis; Victor Garcia Satorras; Bas Veeling; Frank Noe; Regina Barzilay; Tommi Jaakkola,,,gembio2024.txt
+1,2024,paper,Model-based reinforcement learning for protein backbone design,Frédéric Renard; Cyprien Courtot; Alfredo Reichlin; Oliver Bent,,,gembio2024.txt
+1,2024,paper,COMPUTATIONAL DESIGN OF NOVEL AMPAR AND NMDAR PEPTIDE MODULATORS,Khondamir Rustamov; Kamila Nebesnaya; Artyom Baev,,,gembio2024.txt
+1,2024,paper,Physics-informed geometric regularization of heterogeneous reconstructions in cryo-EM,Victor Prins; Willem Diepeveen; Erik Bekkers; Ozan Öktem,,,gembio2024.txt
+1,2024,paper,RNAFlow: RNA Structure & Sequence Co-Design via Inverse Folding-Based Flow Matching,Divya Nori; Wengong Jin,,,gembio2024.txt
+1,2024,paper,Antibody sequence optimization with gradient-guided discrete walk-jump sampling,Zarif Ikram; Dianbo Liu; M Saifur Rahman,,,gembio2024.txt
+1,2024,paper,Machine learning of force fields towards molecular dynamics simulations of proteins at DFT accuracy,Christoph Brunken; Sebastien Boyer; Mustafa Omar; Bakary Diallo; Karim Beguir; Nicolas Carranza; Oliver Bent,,,gembio2024.txt
+1,2024,paper,Fusing Neural and Physical: Augment Protein Conformation Sampling with Tractable Simulations,Jiarui Lu; Zuobai Zhang; Bozitao Zhong; Chence Shi; Jian Tang,,,gembio2024.txt
+1,2024,paper,Pairing interacting protein sequences using masked language modeling,Damiano Sgarbossa; Umberto Lupo; Anne-Florence Bitbol,,,gembio2024.txt
+1,2024,paper,Towards DNA-Encoded Library Generation with GFlowNets,Michał Koziarski; Mohammed Abukalam; Vedant Shah; Louis Vaillancourt; Doris Alexandra Schuetz; Moksh Jain; Almer M. van der Sloot; Mathieu Bourgey; Anne Marinier; Yoshua Bengio,,,gembio2024.txt
+1,2024,paper,DyMol: Dynamic Many-Objective Molecular Optimization with Objective Decomposition and Progressive Optimization,Dong-Hee Shin; Young-Han Son; Deok-Joong Lee; JiWung Han; Tae-Eui Kam,,,gembio2024.txt
+1,2024,paper,3D Inverse Design of RNA using Deep Learning,Christian Choe; Gina EL Nesr; Ana Espeleta; Rhiju Das; Possu Huang,,,gembio2024.txt
+1,2024,paper,RNA-Protein Interaction Classification via Sequence Embeddings,Dominika Matus; Frederic Runge; Jörg Franke; Lars Gerne; Michael Uhl; Frank Hutter; Rolf Backofen,,,gembio2024.txt
+1,2024,session,Talks and panels,,,,gembio2024.txt
+1,2024,talk,$\textit{In vitro}$ VALIDATED ANTIBODY DESIGN AGAINST MULTIPLE THERAPEUTIC ANTIGENS USING GENERATIVE INVERSE FOLDING,Amir Shanehsazzadeh,Talks and panels,,gembio2024.txt
+1,2024,talk,DNA-Diffusion: Leveraging Generative Models for Controlling Chromatin Accessibility and Gene Expression via Synthetic Regulatory Elements,Simon Senan,Talks and panels,,gembio2024.txt
+1,2024,talk,EvoSBDD: Latent Evolution for Accurate and Efficient Structure-Based Drug Design,Danny Reidenbach,Talks and panels,,gembio2024.txt
+1,2024,session,Organizers,,,,gembio2024.txt
+1,2024,talk,Organizing committee,Chenghao Liu (organizer); Jarrid Rector-Brooks (organizer); Jason Yim (organizer); Soojung Yang (organizer); Sidney Lisanza (organizer); Francesca-Zhoufan Li (organizer); Pranam Chatterjee (organizer); Tommi Jaakkola (organizer); Regina Barzilay (organizer); David Baker (organizer); Frances Arnold (organizer); Yoshua Bengio (organizer),Organizers,,gembio2024.txt
+2,2025,paper,Reinforcement learning on structure-conditioned categorical diffusion for protein inverse folding,Yasha Ektefaie; Olivia Viessmann; Siddharth Narayanan; Drew Dresser; J. Kim; Armen Mkrtchyan,,,gembio2025.txt
+2,2025,paper,Programmable Protein Stabilization with Language Model-Derived Peptide Guides,Lauren Hong; Tian Wang; Divya Srijay; Howard Liu; Rio Watson; Lin Zhao; Sophia Vincoff; Tianlai Chen; Kseniia Kholina; Shrey Goel; Matthew DeLisa; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,EquiJump: Protein Dynamics Simulation via SO(3)-Equivariant Stochastic Interpolants,Allan Costa; Ilan Mitnikov; Franco Pellegrini; Ameya Daigavane; Mario Geiger; Zhonglin Cao; Karsten Kreis; Tess Smidt; Emine Kucukbenli; Joseph Jacobson,,,gembio2025.txt
+2,2025,paper,Inverse problems with experiment-guided AlphaFold,Sai Advaith Maddipatla; Nadav Bojan; Meital Bojan; Sanketh Vedula; Ailie Marx; Paul Schanda; Alexander Bronstein,,,gembio2025.txt
+2,2025,paper,Compositional Flows for 3D Molecule and Synthesis Pathway Co-design,Tony Shen; Seonghwan Seo; Ross Irwin; Kieran Didi; Simon Olsson; Woo Youn Kim; Martin Ester,,,gembio2025.txt
+2,2025,paper,Fast and Accurate Antibody Sequence Design via Structure Retrieval,Xingyi Zhang; Kun XIE; Ningqiao Huang; Wei Liu; Peilin Zhao; Sibo Wang; Kangfei Zhao; Biaobin Jiang,,,gembio2025.txt
+2,2025,paper,Multiplexed DNA Assembly from Oligo-pools,Shaozhong Zou; Zhien Wu; Chunfu Xu,,,gembio2025.txt
+2,2025,paper,Decoding the Mechanistic Impact of Genetic Variation on Regulatory Sequences with Deep Learning,Evan Seitz; Peter Koo; Justin Kinney; David McCandlish,,,gembio2025.txt
+2,2025,paper,A generalized protein design foundation model enables generation of functional de novo proteins,Timothy Riley; Oleg Matusovsky; Mohammad Parsa; Pourya Kalantari; Kooshiar Azimian; Kathy Wei,,,gembio2025.txt
+2,2025,paper,SOAPI: Siamese-guided generation of Off-Target-Avoiding Protein Interactions,Sophia Vincoff; Oscar Davis; Alexander Tong; Joey Bose; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,Guided Sequence-Structure Generative Modeling for Iterative Antibody Optimization,Aniruddh Raghu; Sebastian W. Ober; Maxwell Kazman; Hunter Elliott,,,gembio2025.txt
+2,2025,paper,Interpreting and Steering Protein Language Models through Sparse Autoencoders,Edith Natalia Villegas Garcia; Alessio ansuini,,,gembio2025.txt
+2,2025,paper,Residue-level text conditioning for protein language model mutation effect prediction,Dan Berenberg; Nate Gruver; Alan Amin; Peter Mørch Groth; Tianlai Chen; Harsh Srivastava; Pascal Notin; Debora Marks; Andrew Gordon Wilson; Kyunghyun Cho; Richard Bonneau,,,gembio2025.txt
+2,2025,paper,RNAGym: Benchmarks for RNA Fitness and Structure Prediction,Rohit Arora; Murphy Angelo; Christian Choe; Aaron Kollasch; Fiona Qu; Courtney Shearer; Ruben Weitzman; Artem Gazizov; Sarah Gurev; Erik Xie; Debora Marks; Pascal Notin,,,gembio2025.txt
+2,2025,paper,Preferential Multi-Objective Bayesian Optimization for Drug Discovery,Tai Dang; Long-Hung Pham; Sang Truong; Ari Glenn; Wendy Nguyen; Edward Pham; Jeffrey Glenn; Sanmi Koyejo; Thang Luong,,,gembio2025.txt
+2,2025,paper,Steering Generative Models with Experimental Data for Protein Fitness Optimization,Jason Yang; Wenda Chu; Daniel Khalil; Raul Astudillo; Bruce Wittmann; Frances Arnold; Yisong Yue,,,gembio2025.txt
+2,2025,paper,Flow-Based Fragment Identification via Contrastive Learning of Binding Site-Specific Latent Representations,Rebecca M Neeser; Ilia Igashov; Arne Schneuing; Michael Bronstein; Philippe Schwaller; Bruno Correia,,,gembio2025.txt
+2,2025,paper,Programming co-folding to design binders for intrinsically disordered epitopes,Jakub Lála; Daniele Visco; Stefano Angioletti-Uberti,,,gembio2025.txt
+2,2025,paper,Piloting Structure-Based Drug Design via Modality-Specific Optimal Schedule,Keyue Qiu; Yuxuan Song; Zhehuan Fan; Peidong Liu; Zhe Zhang; Mingyue Zheng; Hao Zhou; Wei-Ying Ma,,,gembio2025.txt
+2,2025,paper,Action-Minimization Meets Generative Modeling: Efficient Transition Path Sampling with the Onsager-Machlup Functional,Sanjeev Raja; Martin Sipka; Michael Psenka; Tobias Kreiman; Michal Pavelka; Aditi Krishnapriyan,,,gembio2025.txt
+2,2025,paper,Gumbel-Softmax Score and Flow Matching for Discrete Biological Sequence Generation,Sophia Tang; Yinuo Zhang; Alexander Tong; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,Sampling Protein Language Models for Functional Protein Design,Jeremie Theddy Darmawan; Yarin Gal; Pascal Notin,,,gembio2025.txt
+2,2025,paper,Test-Time View Selection for Multi-Modal Decision Making,Eeshaan Jain; Johann Wenckstern; Benedikt von Querfurth; Charlotte Bunne,,,gembio2025.txt
+2,2025,paper,From Minimal Data To Maximal Insight: A Machine Learning Guided Platform For Peptide Discovery,Pouriya Bayat; Spencer Perkins; Sebastian Clancy; Sahil Patel; Richard Yin; Krištof Bozovičar; Idorenyin IWE; Mohammad Simchi; Ilan Zeisler; Serena Singh; Vivian White; Matthew Xie; Sean Palter; Keith Pardee,,,gembio2025.txt
+2,2025,paper,Antibody design using preference optimization and structural inference,Archit Vasan; Gautham Dharuman; Ozan Gokdemir; Heng Ma; Arvind Ramanathan,,,gembio2025.txt
+2,2025,paper,Guided Generation of B-cell Receptors with Conditional Walk-Jump Sampling,Taylor Joren; Sarah Robinson; Homa MohammadiPeyhani; Sai Pooja Mahajan; Edith Lee; Stephen Lillington; Qixin Bei; Saeed Saremi; Jae Hyeon Lee; Richard Bonneau; Isidro Hotzel; Vladimir Gligorijevic; Simon Kelow; Nathan Frey,,,gembio2025.txt
+2,2025,paper,Implicit Bayesian Markov Decision Process for Resource-Efficient Experimental Design in Drug Discovery,Tianchi Chen; Jan Bíma; Sean Wu; Otto Ritter; Bo Yuan; Bingjia Yang; Xiang Yu,,,gembio2025.txt
+2,2025,paper,Towards Protein Sequence & Structure Co-Design with Multi-Modal Language Models,Stephen Zhewen Lu; Jiarui Lu; Hongyu Guo; Jian Tang,,,gembio2025.txt
+2,2025,paper,A Guided Design Framework for the Optimization of Therapeutic-like Antibodies,Amy Wang; Zhe Sang; Samuel Stanton; Jennifer L Hofmann; Saeed Izadi; Eliott Park; Jan Ludwiczak; Matthieu Kirchmeyer; Darcy Davidson; Andrew Maier; Tom Pritsky; Nathan Frey; Franziska Seeger; Andrew Watkins,,,gembio2025.txt
+2,2025,paper,SYNEVO: towards synthetic evolution of biomolecules via aligning protein language models to biological hardware,Maria Artigues-Lleixà; Eduard Sune Morote; Filippo Stocco; Noelia Ferruz; Marc Güell,,,gembio2025.txt
+2,2025,paper,AI-guided data-scarce engineering of RfxCas13d to create a cell selection tool,Han Spinner; Ayush Noori; Debora Marks; George Church; Lisa Riedmayr,,,gembio2025.txt
+2,2025,paper,Towards Scaling Laws for Language Model Powered Evolutionary Algorithms: Case Study on Molecular Optimization,Tigran Fahradyan; Filya Geikyan; Philipp Guevorguian; Hrant Khachatrian,,,gembio2025.txt
+2,2025,paper,CAMP: COMBINATORIAL ENGINEERING OF PROTEINS,Manvitha Ponnapati; Brian Lynch; Sapna Sinha; Edward Boyden; Joseph Jacobson,,,gembio2025.txt
+2,2025,paper,A data guided approach to building an ML ready protein expression dataset,Catherine Baranowski; Han Spinner; Peter Kelly,,,gembio2025.txt
+2,2025,paper,OPUS-GO: Unlocking Residue-level Insights from Sequence-level Annotations Using Biological Language Models,Gang Xu; Ying Lv; Ruoxi Zhang; Xinyuan Xia; Qinghua Wang; Jianpeng Ma,,,gembio2025.txt
+2,2025,paper,MeMDLM: De Novo Membrane Protein Design with Property-Guided Discrete Diffusion,Shrey Goel; Vishrut Thoutam; Edgar M. Marroquin; Aaron Gokaslan; Arash Firouzbakht; Sophia Vincoff; Volodymyr Kuleshov; Huong Kratochvil; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,Few-shot active learning for de novo dual-target peptide design with high bio-activity,Tianxu Lv; Bing He; Yuran Jia; Xiang pan; Jianhua Yao,,,gembio2025.txt
+2,2025,paper,Scaling Deep Learning Solutions for Transition Path Sampling,Jungyoon Lee; Michael Plainer; Yuanqi Du; Lars Holdijk; Rob Brekelmans; Carla P Gomes; Dominique Beaini; Kirill Neklyudov,,,gembio2025.txt
+2,2025,paper,Large Drug Discovery Model,Ilia Igashov; Arne Schneuing; Adrian Dobbelstein; Irina Morozova; Rebecca M Neeser; Evgenia Elizarova; Philippe Schwaller; Michael Bronstein; Bruno Correia,,,gembio2025.txt
+2,2025,paper,Scaling Sparse Autoencoders to Interpret Protein Structure Prediction,John Jingxuan Yang; David Yang; Nithin Parsan,,,gembio2025.txt
+2,2025,paper,TCR-TRANSLATE: CONDITIONAL GENERATION OF REAL ANTIGEN- SPECIFIC T-CELL RECEPTOR SEQUENCES,Dhuvarakesh Karthikeyan; Colin Raffel; Benjamin Vincent; Alex Rubinsteyn,,,gembio2025.txt
+2,2025,paper,Structural modeling of antibody variant epitope specificity with complementary experimental and computational techniques,Eva Smorodina; Victor Greiff; Puneet Rawat; Rahmad Akbar; Oliver Crook; Khang Quý; Brij Mehta; Fridtjof Lund-Johansen,,,gembio2025.txt
+2,2025,paper,PickPocket Enables Binding Site Prediction at the Proteome Scale,Stelina Tarasi; Laura Malo; Alexis Molina,,,gembio2025.txt
+2,2025,paper,ACTIVE LEARNING ON SYNTHONS FOR MOLECULAR DESIGN,Tom Grigg; Mason Burlage; Oliver Scott; Dominique Sydow; Liam Wilbraham,,,gembio2025.txt
+2,2025,paper,PepTune: De Novo Generation of Therapeutic Peptides with Multi-Objective-Guided Discrete Diffusion,Sophia Tang; Yinuo Zhang; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,Conformation-specific Design: a New Benchmark and Algorithm with Application to Engineer a Constitutively Active MAP Kinase,Jacob Stern; Siba Alharbi; Anandsukeerthi Sandholu; Stefan Arold; Dennis Della Corte,,,gembio2025.txt
+2,2025,paper,An evaluation of unconditional 3D molecular generation methods,Martin Buttenschoen; Yael Ziv; Garrett M Morris; Charlotte Deane,,,gembio2025.txt
+2,2025,paper,A Data-Driven Approach to Antigen-Antibody Complex Structure Modeling Using Labeled VHH Antibodies,Takashi Nagata; Hiroyuki Yamazaki; Ryota Maeda; Hirofumi Tsuruta; Ryotaro Tamura; Akihiro Imura,,,gembio2025.txt
+2,2025,paper,A latent back-projection network for novel projection synthesis for improved Cryo-ET,Robert Kiewisz; Gabriel Meyer-Lee; Tristan Bepler,,,gembio2025.txt
+2,2025,paper,Structure-based synthetic data augmentation for protein language models,Alex Lee; Ava Amini; Kevin K Yang; Sarah Alamdari; Chentong Wang; Reza Abbasi-Asl,,,gembio2025.txt
+2,2025,paper,Molecular Property Prediction using Pretrained-BERT and Bayesian Active Learning: A Data-Efficient Approach to Drug Design,Muhammad Arslan Masood; Samuel Kaski; Tianyu Cui,,,gembio2025.txt
+2,2025,paper,Structure-Aware Language Models Trained on Ultra-Mega-Scale Metagenomic Data Improve Protein Folding Stability Prediction,Yehlin Cho; Kotaro Tsuboyama; Gabriel Rocklin; Sergey Ovchinnikov,,,gembio2025.txt
+2,2025,paper,Tensor-DTI: Enhancing Biomolecular Interaction Prediction with Contrastive Embedding Learning,Manel Gil-Sorribes; Alvaro Ciudad Serrano; Alexis Molina,,,gembio2025.txt
+2,2025,paper,"GROQ-seq: A Collaborative, Open Data Approach to Addressing Protein Function Prediction",David Ross; Han Spinner; Simon dOelsnitz; Svetlana Ikonomova; Olga Vasilyeva; Nina Alperovich; Kristen Sheldon; Courtney Tretheway; Dana Cortade; Erika DeBenedictis; Peter Kelly,,,gembio2025.txt
+2,2025,paper,moPPIt: De Novo Generation of Motif-Specific Peptide Binders via Conditional Uniform Discrete Diffusion,Tong Chen; Yinuo Zhang; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,Addressing Model Overcomplexity in Drug-Drug Interaction Prediction With Molecular Fingerprints,Manel Gil-Sorribes; Alexis Molina,,,gembio2025.txt
+2,2025,paper,Learning Representations of Instruments for Partial Identification of Treatment Effects,Jonas Schweisthal; Dennis Frauen; Maresa Schröder; Konstantin Hess; Niki Kilbertus; Stefan Feuerriegel,,,gembio2025.txt
+2,2025,paper,Mol-MoE: Training Preference-Guided Routers for Molecule Generation,Diego Calanzone; Pierluca D'Oro; Pierre-Luc Bacon,,,gembio2025.txt
+2,2025,paper,RNA-EFM : Energy based Flow Matching for Protein-conditioned RNA Sequence-Structure Co-design,Abrar Abir; Liqing Zhang,,,gembio2025.txt
+2,2025,paper,Reframing Retreival-Augmented Generation for *in silico* optimization of antibody solubility,Lena Erlach; Rohit Singh; Bonnie Berger; Sai Reddy,,,gembio2025.txt
+2,2025,paper,FLOWR -- Flow Matching for Structure- and Interaction-Aware De Novo Ligand Generation,Julian Cremer; Ross Irwin; Alessandro Tibo; Jon Paul Janet; Simon Olsson; Djork-Arné Clevert,,,gembio2025.txt
+2,2025,paper,Assessing Quantization and Efficient Fine-Tuning for Protein Language Models,Sebastian Clancy; Ilan Zeisler; Pouriya Bayat; Matthew Xie; Vivian White; Spencer Perkins; Sepehr Bayat; Keith Pardee,,,gembio2025.txt
+2,2025,paper,Repurposing AlphaFold3-like Protein Folding Models for Antibody Sequence and Structure Co-design,Nianzu Yang; Jian Ma; Songlin Jiang; Huaijin Wu; Shuangjia Zheng; Wengong Jin; Junchi Yan,,,gembio2025.txt
+2,2025,paper,Substrate-aware Zero-Shot Predictors for Non-Native Enzyme Activities,Francesca-Zhoufan Li; Lukas Alexander Radtke; Kadina Johnston; Chenghao Liu; Yisong Yue; Frances Arnold,,,gembio2025.txt
+2,2025,paper,Molecular design using graph Bayesian optimization with shortest-path kernels,Yilin Xie; Shiqiang Zhang; Jixiang Qing; Ruth Misener; Calvin Tsay,,,gembio2025.txt
+2,2025,paper,Higher-Order Molecular Learning: The Cellular Transformer,Melih Barsbey; Rubén Ballester; Andac Demir; Carles Casacuberta; Pablo Hernández-García; David Pujol-Perich; Sarper Yurtseven; Sergio Escalera; Claudio Battiloro; Mustafa Hajij; Tolga Birdal,,,gembio2025.txt
+2,2025,paper,AffinityFlow: Guided Flows for Antibody Affinity Maturation,Can Chen; Karla-Luise Herpoldt; Chenchao Zhao; Zichen Wang; Marcus Collins; Shang Shang; Ron Benson,,,gembio2025.txt
+2,2025,paper,Gradient GA: Gradient Genetic Algorithm for Drug Molecular Design,Chris Zhuang; Debadyuti Mukherjee; Yingzhou Lu; Tianfan Fu; Ruqi Zhang,,,gembio2025.txt
+2,2025,paper,GENERATIVE PROTEIN DESIGN FOR OVERLAPPING GENES,Chenling Xu; Jennifer Chlebek; Jonathan Allen; Hunter Nisonoff; Dan Park,,,gembio2025.txt
+2,2025,paper,IgCraft: A versatile sequence generation framework for antibody discovery and engineering,Matthew Greenig; Haowen Zhao; Vladimir Radenkovic; Aubin Ramon; Pietro Sormanni,,,gembio2025.txt
+2,2025,paper,Bio2Token: All-atom tokenization of any biomolecular structure with Mamba,Andrew Liu; Axel Elaldi; Nathan Russell; Olivia Viessmann,,,gembio2025.txt
+2,2025,paper,Hierarchical Protein Backbone Generation with Latent and Structure Diffusion,Jason Yim; Marouane Jaakik; Ge Liu; Jacob Gershon; Karsten Kreis; David Baker; Regina Barzilay; Tommi Jaakkola,,,gembio2025.txt
+2,2025,paper,Sequence-based protein models for the prediction of mutations across priority viruses,Sarah Gurev; Noor Youssef; Navami Jain; Debora Marks,,,gembio2025.txt
+2,2025,paper,Exploring zero-shot structure-based protein fitness prediction,Arnav Sharma; Anthony Gitter,,,gembio2025.txt
+2,2025,paper,Design of Ligand-Binding Proteins with Atomic Flow Matching,Junqi Liu; Shaoning Li; Chence Shi; Zhi Yang; Jian Tang,,,gembio2025.txt
+2,2025,paper,EVOLUTIONARY POLICY GRADIENT BASED OPTIMIZATION FOR SMALL MOLECULE DRUG DISCOVERY,Tehemton Khairabadi; Vishal Pagidipally,,,gembio2025.txt
+2,2025,paper,Metalorian: De Novo Generation of Heavy Metal-Binding Peptides with Classifier-Guided Diffusion Sampling,Yinuo Zhang; Divya Srijay; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,Protein structure predictors implicitly define binding energy functions,Divya Nori; Caroline Uhler; Wengong Jin,,,gembio2025.txt
+2,2025,paper,SweetBERT: exploring BERT-based models for IUPAC glycan nomenclature modeling,Irene Rubia-Rodríguez; Henrik Nielsen; Garry Gippert; Kristian Barrett; Bernard Henrissat; Ole Winther,,,gembio2025.txt
+2,2025,paper,Targeting Aggregating Proteins with Language Model-Designed Degraders,Rio Watson; Kishan Patel; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,De Novo Design of Antigen-Specific Antibodies Using Structural Constraint-Based Generative Language Model,Yuran Jia; Bing He; Tianxu Lv; Yang Xiao; Tianyi Zhao; Jianhua Yao,,,gembio2025.txt
+2,2025,paper,It Takes Two to Tango: Directly Optimizing for Constrained Synthesizability in Generative Molecular Design,Jeff Guo; Philippe Schwaller,,,gembio2025.txt
+2,2025,paper,Scalable and Cost-Efficient de Novo Template-Based Molecular Generation,Piotr Gaiński; Oussama Boussif; Dmytro Shevchuk; Andrei Rekesh; Ali Parviz; Mike Tyers; Robert Batey; Michał Koziarski,,,gembio2025.txt
+2,2025,paper,Why risk matters for protein binder design,Tudor-Stefan Cotet; Igor Krawczuk,,,gembio2025.txt
+2,2025,paper,All-Atom Protein Generation with Latent Diffusion,Amy Lu; Wilson Yan; Sarah Robinson; Simon Kelow; Kevin K Yang; Vladimir Gligorijevic; Kyunghyun Cho; Richard Bonneau; Pieter Abbeel; Nathan Frey,,,gembio2025.txt
+2,2025,paper,Sesame: Opening the door to protein pockets,Raúl Miñán; Carles Perez-Lopez; Javier Iglesias-Fernández; Alvaro Ciudad Serrano; Alexis Molina,,,gembio2025.txt
+2,2025,paper,FragFM: Efficient Fragment-Based Molecular Generation via Discrete Flow Matching,Joongwon Lee; Seonghwan Kim; Woo Youn Kim,,,gembio2025.txt
+2,2025,paper,GLID$^2$E: A Gradient-Free Lightweight Fine-tune Approach for Discrete Sequence Design,Hanqun Cao; Haosen Shi; Chenyu Wang; Sinno Jialin Pan; Pheng-Ann Heng,,,gembio2025.txt
+2,2025,paper,Towards More Accurate Full-Atom Antibody Co-Design,Jiayang Wu; Xingyi Zhang; Xiangyu Dong; Kun XIE; Ziqi Liu; Wensheng Gan; Sibo Wang; Le Song,,,gembio2025.txt
+2,2025,paper,Efficient Molecular Conformer Generation with SO(3) Averaged Flow-Matching and Reflow,Zhonglin Cao; Mario Geiger; Allan Costa; Danny Reidenbach; Karsten Kreis; Tomas Geffner; Franco Pellegrini; Guoqing Zhou; Emine Kucukbenli,,,gembio2025.txt
+2,2025,paper,A Mammalian High-Throughput Assay to Screen AI-Designed Protein Degraders,Lin Zhao; Aastha Pal; Tong Chen; Pranam Chatterjee,,,gembio2025.txt
+2,2025,paper,Aligning Chemical and Protein Language Models with Continuous Feedback using Energy Rank Alignment,Shriram Chennakesavalu; Frank Hu; Sebastian Ibarraran; Grant M. Rotskoff,,,gembio2025.txt
+2,2025,paper,AlphaSAXS: Reconstructing Protein Structure with Physiologically Relevant Conformations from X-ray Scattering Data,Feng Yu; Stephanie Prince; Andrew Tritt; Kanupriya Pande; Greg Hura; Oliver Ruebel; Susan Tsutakawa,,,gembio2025.txt
+2,2025,session,Talks and panels,,,,gembio2025.txt
+2,2025,talk,Preventing cell-to-cell tranmission of disordered proto-fibrils of $\alpha$-Synuclein,Akshay Chenna,Talks and panels,,gembio2025.txt
+2,2025,talk,ESM-Effect: An Effective and Efficient Fine-Tuning Framework towards accurate prediction of Mutation's Functional Effect,Moritz Glaser,Talks and panels,,gembio2025.txt
+2,2025,talk,Engineering modular bacteriophage genomes for targeted bacterial elimination,Sriharshita Musunuri,Talks and panels,,gembio2025.txt
+2,2025,session,Organizers,,,,gembio2025.txt
+2,2025,talk,Organizing committee,Chenghao Liu (organizer); Jarrid Rector-Brooks (organizer); Soojung Yang (organizer); Sidney Lisanza (organizer); Francesca-Zhoufan Li (organizer); Hannes Stärk (organizer); Jacob Gershon (organizer); Lauren Hong (organizer); Pranam Chatterjee (organizer); Tommi Jaakkola (organizer); Regina Barzilay (organizer); David Baker (organizer); Frances Arnold (organizer); Yoshua Bengio (organizer),Organizers,,gembio2025.txt
+3,2026,paper,CausalBind: Causal Concept Alignment for Protein-Ligand Virtual Screening,Loka Li; Jin Tian; Kun Zhang,,,gembio2026.txt
+3,2026,paper,Lyrebird: Toward Robust and Generalizable 3D Molecular Conformer Generation via Equivariant Flows,Vedanth M. Nilabh; Elias L Mann,,,gembio2026.txt
+3,2026,paper,A novel combinatorial high-throughput assay of small molecules and their protein targets,Simon P Shen; Brian B. Liau,,,gembio2026.txt
+3,2026,paper,How to make the most of your masked language model for protein engineering,Calvin McCarter; Nick Bhattacharya; Sebastian W. Ober; Hunter Elliott,,,gembio2026.txt
+3,2026,paper,"Efficient, Few-shot Directed Evolution with Energy Rank Alignment",Sebastian Ibarraran; Shriram Chennakesavalu; Frank Hu; Grant M. Rotskoff,,,gembio2026.txt
+3,2026,paper,IN SILICO GENERATIVE DESIGN OF CHEMICALLY MODIFIED RNA SEQUENCES FOR FUNCTIONAL PREDICTION,Mahule Roy; Subhas Roy,,,gembio2026.txt
+3,2026,paper,FoldSAE: Learning To Steer Protein Folding Through Sparse Representations,Wojciech Zarzecki; Paulina Szymczak; Ewa Szczurek; Kamil Deja,,,gembio2026.txt
+3,2026,paper,Mechanisms of AI Protein Folding in ESMFold,Kevin Lu; Jannik Brinkmann; Stefan T. Huber; Aaron Mueller; Yonatan Belinkov; David Bau; Chris Wendler,,,gembio2026.txt
+3,2026,paper,Synthesis-constrained discrete diffusion for ionizable lipid generation,Rohin Maganti; Rahul Maganti; Mohamad-Gabriel Alameh,,,gembio2026.txt
+3,2026,paper,Hybrid interpretable biophysical modeling of fluorescent protein biosensor function,John N. Koberstein; Alison G. Tebo; Srinivas C Turaga,,,gembio2026.txt
+3,2026,paper,TOWARDS UNDERSTANDING HYBRID PROTEIN LANGUAGE MODEL DESIGN: A SYSTEMATIC ABLATION AND INTERPRETABILITY STUDY,Yash Semlani; Nauman Javed; Frederick Hoffman; Krithik Ramesh,,,gembio2026.txt
+3,2026,paper,JUST ADD STRUCTURE: PROTEIN LANGUAGE MODELS COMBINED WITH STRUCTURAL EQUIVARIANCE EXCEL AT PROTEIN TASKS,Qurat ul ain; Yee Whye Teh; Carlos Outeiral; Matteo Cagiada; Charlotte Deane,,,gembio2026.txt
+3,2026,paper,Accelerating Scientific Discovery with Autonomous Goal-evolving Agents,Yuanqi Du; Botao Yu; Tianyu Liu; Tony Shen; Junwu Chen; Jan G. Rittig; Kunyang Sun; Yikun Zhang; Cassandra Masschelein; Yingze Wang; Haorui Wang; Haojun Jia; Chao Zhang; Hongyu Zhao; Martin Ester; Teresa Head-Gordon; Carla P Gomes; Huan Sun; Chenru Duan; Philippe Schwaller; Wengong Jin,,,gembio2026.txt
+3,2026,paper,Discovery of Bioresorbable Polymer Suture Coatings for Controlled Tissue Regeneration with Multimodal Foundation Models,Raghav Ramji,,,gembio2026.txt
+3,2026,paper,TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation,Hanqun Cao; Aastha Pal; Sophia Tang; Yinuo Zhang; Jingjie Zhang; Pheng-Ann Heng; Pranam Chatterjee,,,gembio2026.txt
+3,2026,paper,AReUReDi: Annealed Rectified Updates for Refining Discrete Flows with Multi-Objective Guidance,Tong Chen; Yinuo Zhang; Sophia Vincoff; Pranam Chatterjee,,,gembio2026.txt
+3,2026,paper,The Mechanistic Invariance Test: Genomic Language Models Fail To Learn Positional Regulatory Logic,Bryan Cheng; Jasper Zhang,,,gembio2026.txt
+3,2026,paper,ML-GUIDED MINING OF AN EXTENSIVELY VALIDATED SCFV LIBRARY FOR OPEN-SOURCE ENZYMES IN DIAGNOSTICS,Aishwarya Venkatramani; Jennifer Molloy,,,gembio2026.txt
+3,2026,paper,Conditional Monte Carlo Tree Diffusion for Designing Cell-Type-Specific and Biologically Faithful Regulatory DNA,Animesh Awasthi; Raphael Bednarsky; Moritz Schaefer; Christoph Bock,,,gembio2026.txt
+3,2026,paper,OmegAMP: Targeted AMP Discovery via Biologically Informed Generation,Diogo Soares; Leon Hetzel; Paulina Szymczak; Marcelo Der Torossian Torres; Johanna Sommer; Cesar de la Fuente-Nunez; Fabian J Theis; Stephan Günnemann; Ewa Szczurek,,,gembio2026.txt
+3,2026,paper,AF3Design: Selectivity–Aware Nanobody Design with AlphaFold3,Anisha Parsan; Robin Pan; Caroline Uhler; Wengong Jin,,,gembio2026.txt
+3,2026,paper,"PMO-Dock: Benchmarking Docking, Specificity and Generalization in Molecular Optimization",Gor Simonyan; Tatevik Abrahamyan; Narek Abelyan; Tigran Fahradyan; Hrant Khachatrian,,,gembio2026.txt
+3,2026,paper,Protein Autoregressive Modeling via Multiscale Structure Generation,Yanru Qu; Cheng-Yen Hsieh; Zaixiang Zheng; Ge Liu; Quanquan Gu,,,gembio2026.txt
+3,2026,paper,DeepPrime7: Predicting PE7 Prime Editing Efficiency Across PAM Variants,Yumin Cheong; Yunyoung Choi; Hui Kwon Kim; Hyongbum Henry Kim,,,gembio2026.txt
+3,2026,paper,Comparing Selectivity-Aware Generative AI and Library Screening in a Virtual DMT Cycle,Amit Kadan; Erika Lloyd; Andrew Wildman; Leo Zhang; Steffen Ridderbusch,,,gembio2026.txt
+3,2026,paper,Sample Efficient Generative Molecular Optimization with Joint Self-Improvement,Serra Korkmaz; Adam Izdebski; Jonathan Pirnay; Rasmus Møller-Larsen; Michal Kmicikiewicz; Pankhil Gawade; Dominik G. Grimm; Ewa Szczurek,,,gembio2026.txt
+3,2026,paper,"An Integrated Computational-Experimental Platform for Holistic mRNA Sequence Design, Build, Test, and Learn",Anmol Seth; Adam Snider; Celeste B Marsan; Vanessa Vang,,,gembio2026.txt
+3,2026,paper,Reading TEA leaves for de novo protein design,Lorenzo Pantolini; Janani Durairaj,,,gembio2026.txt
+3,2026,paper,CHIMERA-Bench: A Benchmark Dataset for Epitope-Specific Antibody Design,Mansoor Ahmed; Nadeem Taj; Imdad Ullah Khan; Hemanth Venkateswara; Murray Patterson,,,gembio2026.txt
+3,2026,paper,Hit Expansion via Localized Exploration of Synthesizable Chemical Space,Yidong Jin; Walter Virany; Andrew Lian; Amir Mehdi Soufi Enayati; Piotr Gaiński; Michał Koziarski,,,gembio2026.txt
+3,2026,paper,Accelerating Protein Molecular Dynamics Simulation with DeepJump,Allan Costa; Manvitha Ponnapati; Dana Rubin; Tess Smidt; Joseph Jacobson,,,gembio2026.txt
+3,2026,paper,Conditioning Protein Language Models Using High-Throughput Sequence-Fitness Data Collection,Sonia C. Yuan; Jason Yang; Jinbei Li; Bastian Vogeli; Simon R. Krarup; Emily D. Roberts; Bjarke Erichsen; Vanessa Hurtado Mujica; Kenan Jijakli; Søren Karst; Lei Yang; Alex Toftgaard Nielsen; Tyler Paz Korman; Frances Arnold,,,gembio2026.txt
+3,2026,paper,Design of phase-separating biosystem via joint diffusion and positive-unlabeled guidance,Peiran Jiang; Adrita Das; Weifeng Wu; Simran Sodhi; Huaiying Zhang; Jose Lugo-Martinez,,,gembio2026.txt
+3,2026,paper,PRISM: A Hybrid Diffusion-Reinforcement Learning Framework for 3D Structure-based De Novo Design,Sanaz Kazeminia; Lewis R. Vidler; Pushkar G. Ghanekar; Nele P Quast; Garrett M Morris,,,gembio2026.txt
+3,2026,paper,Bonobo: Efficient Library-Scale Generation for De Novo Antibody Design,Sebastian W. Ober; Nick Bhattacharya; Phillip Maffettone; Calvin McCarter; Hunter Elliott,,,gembio2026.txt
+3,2026,paper,AlphaFast: High-throughput AlphaFold 3 via GPU-accelerated MSA construction,Benjamin C. Perry; Jeonghyeon Kim; Philip Romero,,,gembio2026.txt
+3,2026,paper,Biologically-Grounded Multi-Encoder Architectures as Developability Oracles for Antibody Design,Simon J. Crouzet,,,gembio2026.txt
+3,2026,paper,Learning Adaptive Perturbation-Conditioned Contexts for Robust Transcriptional Response Prediction,Yinhua Piao; Hyomin Kim; Seonghwan Kim; Yunhak Oh; Junhyeok Jeon; Sang-Yeon Hwang; Jaechang Lim; Woo Youn Kim; Chanyoung Park; Sungsoo Ahn,,,gembio2026.txt
+3,2026,paper,SynLaD: Latent Diffusion for Generating Synthesizable Molecules Conditioned on 3D Pharmacophore Profiles,Miruna Cretu; John Bradshaw; Patricia Suriana; Saeed Saremi; Omar Mahmood; Kirill Shmilovich; Kangway V. Chuang; Vishnu Sresht; Colin A Grambow,,,gembio2026.txt
+3,2026,paper,Origin-1: Experimentally Validated Generative AI Platform for De Novo Antibody Design Against “Zero-Prior” Epitopes,Simon Levine-Gottreich; Paulina Kulytė; Jacob Stern; David Grayson; Jonathan Edward King; Umberto Lupo,,,gembio2026.txt
+3,2026,paper,On improving experimental binding affinity predictions with synthetic data,Kevin Ryczko; Phyo Phyo Kyaw Zin; Jordan Crivelli-Decker; Ly Le; Punit K Jha; Benjamin J. Shields; Pablo Lemos; Sasaank Bandi; Maarten Van Damme; Martin Ganahl; Andrea Bortolato,,,gembio2026.txt
+3,2026,paper,Boltz2ESI: Accurate Enzyme Specificity Prediction with Co-folding Foundation Model,Xiwei Cheng; Seonghwan Seo; Jihang Chen; Songlin Jiang; Pengkang Guo; Wengong Jin,,,gembio2026.txt
+3,2026,paper,SNOOPPI: Sequence-Normalized Database of On- and Off-Target Protein-Protein Interactions,Sophia Vincoff; Pranam Chatterjee,,,gembio2026.txt
+3,2026,paper,Generalized Multi-State Protein Design with AlphaFold3,Xiwei Cheng; Pengkang Guo; Seonghwan Seo; Casper A. Goverde; Wengong Jin,,,gembio2026.txt
+3,2026,paper,Scalable Inference-Time Annealing for Continuous Normalizing Flows,Daniel Peñaherrera; Rishal Aggarwal; David Ryan Koes,,,gembio2026.txt
+3,2026,paper,Conditionally Site-Independent Neural Evolution of Antibody Sequences,Stephen Zhewen Lu; Aakarsh Vermani; Kohei Sanno; Jiarui Lu; Frederick A Matsen; Milind Jagota; Yun S. Song,,,gembio2026.txt
+3,2026,paper,Modeling Static and Dynamic Protein Structure from 2D Infrared Spectrum with Stochastic Interpolant,Lee Cheuk Kit; Pietro Lio,,,gembio2026.txt
+3,2026,paper,S2S2Fun: Decoding Protein Function From Latent Structural Representations,Ge Tian; Yunting Hu; Jiaru Li; Jiayi Dou,,,gembio2026.txt
+3,2026,paper,PeptiVerse: A Unified Platform for Therapeutic Peptide Property Prediction,Yinuo Zhang; Sophia Tang; Tong Chen; Elizabeth H Mahood; Sophia Vincoff; Pranam Chatterjee,,,gembio2026.txt
+3,2026,paper,MutaGen: Implicitly Guided Protein Evolution from Ranked Feedback via Pair-Based Discrete Flow Matching,Itamar Chinn; Paolo L.B. Fischer; Michael A Sun; Tim Holtgrefe; Ilan Mitnikov; Mo Zhou; David Magrefty; Sara Zantou; Josephine K. Carscadden; Kaiyi Jiang; Young Joon Kim; Jen Ben Arye; Jonathan S. Gootenberg; Omar Abudayyeh; Regina Barzilay,,,gembio2026.txt
+3,2026,paper,mRNA-GPT: End-to-end Generative Design and Optimization of Full-length mRNA,Sizhen Li; Paul Chauvin; Ofek Gross; Michael Bailey; Sven Jager,,,gembio2026.txt
+3,2026,paper,Antibody design with steerable discrete diffusion,Hugh Yeh; Niksa Praljak; Zhijie Chen; Thomas M. Walsh; Juan L. Mendoza; Jun Huang; Andrew Ferguson,,,gembio2026.txt
+3,2026,paper,A Prospective Experimental Assessment of Structure-Based Drug Design: Are We There Yet?,Maximilian G. Schuh; Joshua Hesse; Konstantin Eckel; Quy Cong Van; Niklas Halbwedl; Frederik Weber; Andres Jäschke; Martin Zacharias; Stephan A. Sieber,,,gembio2026.txt
+3,2026,paper,Information-Theoretic Requirements for Gradient-Based Task Affinity Estimation in Multi-Task Learning,Jasper Zhang; Bryan Cheng,,,gembio2026.txt
+3,2026,paper,Mechanistic Interpretability of Antibody Language Models Using SAEs,Rebonto Haque; Oliver M. Turnbull; Anisha Parsan; Nithin Parsan; John Jingxuan Yang; Charlotte Deane,,,gembio2026.txt
+3,2026,paper,LieFlower: Controlling Protein Dynamics via Lie-Guided Discrete Flows,Manvitha Ponnapati; Tong Chen; Yinuo Zhang; Pranam Chatterjee,,,gembio2026.txt
+3,2026,paper,Machine learning-guided design of biomolecular condensates in an automated laboratory,Peiran Jiang; Weifeng Wu; Simran Sodhi; Huaiying Zhang; Jose Lugo-Martinez,,,gembio2026.txt
+3,2026,paper,A Unified Computational Framework for the Integration of AI Models in Structure-Based Drug Design,Luna Pianesi; Alexander Schoenhuth,,,gembio2026.txt
+3,2026,paper,Generative inverse design of RNA structure and function with gRNAde,Chaitanya K. Joshi; Edoardo Gianni; Samantha L. Y. Kwok; Simon V Mathis; Pietro Lio; Philipp Holliger,,,gembio2026.txt
+3,2026,paper,AbDD: Experimentally Validated Antibody Developability Optimization via Discrete Diffusion,Oliver M. Turnbull; Alexander Nicholas St John; Alec Nelson Thomas; Charlotte Deane,,,gembio2026.txt
+3,2026,paper,Search-Based Inference-Time Scaling for All-Atom Protein Binder Design,Kiwoong Yoo; Soorin Yim; Kyungwook Lee; Sungjoon Park; Jaehyeong Kong; Doyeong Hwang; Jongseong Jang; Kiyoung Kim,,,gembio2026.txt
+3,2026,paper,Antigen-specific Antibody Multi-modal Foundation Model for Functional Antibody Design,Zichen Wang; Runze Ma; Xiaoliang Shi; Zhongyue Zhang; Shuangjia Zheng,,,gembio2026.txt
+3,2026,paper,From Structure to Function: Preference Alignment for Function-Aware Protein Inverse Folding,Tamatgar Nilufer; Soobin Park; Yinghua Yao; Xixian Chen; Yuangang Pan,,,gembio2026.txt
+3,2026,paper,HallmarkAge: Binarized Hallmark-Aware Transcriptomic Clocks to Discover Aging Mechanisms,Saleem Abdul Fattah Ahmed Al Dajani; Elvira Kinzina; Juhyung Jung; Owen Mulledy; Gonzalo Cardenal-Antolin; Patrick T. Paine; Bohan Zhang; Dmitrii Glubokov; Alexander Tyshkovskiy; John R Williams; Jesse R. Poganik; Vadim N. Gladyshev; Jonathan S. Gootenberg; Omar Abudayyeh,,,gembio2026.txt
+3,2026,paper,Autoregressive Boltzmann Generators,Danyal Rehman; Charlie B. Tan; Yoshua Bengio; Joey Bose; Alexander Tong,,,gembio2026.txt
+3,2026,paper,Folding scFv--Antigen Complexes at Scale,Ravi Shah; Jeffrey Ouyang-Zhang; Zachary Cohen; Maria Rosaria Briglia; Chi Zhang; Adam Klivans; Daniel Jesus Diaz,,,gembio2026.txt
+3,2026,paper,Inference-Time Toxicity Mitigation in Protein Language Models via Logit-Diff Amplification,Manuel Fernández Burda; Santiago Aranguri; Iván Arcuschin; Enzo Ferrante,,,gembio2026.txt
+3,2026,paper,Inference-time optimization for experiment-grounded protein ensemble generation,Sai Advaith Maddipatla; Anar Rzayev; Marco Pegoraro; Ailie Marx; Martin Pacesa; Paul Schanda; Sanketh Vedula; Alexander Bronstein,,,gembio2026.txt
+3,2026,paper,GNMCADS: Sampling For Protein Conformation Diversity With Gaussian Network Model Based Condition Annealed Diffusion Sampler,Ahmed Selim Üzüm; Turkan Haliloglu,,,gembio2026.txt
+3,2026,paper,Synthetic RNA Evolution Enables Accurate Alignment-Free 3D Structure Prediction,Jörg Franke; Iris K. Tennie; Michael Uhl; Ryan Koksal; Dominika Matus; Frank Hutter; Rolf Backofen; Frederic Runge,,,gembio2026.txt
+3,2026,paper,"ECLIPSE: A Composable Pipeline for Predicting ecDNA Formation, Evolution, and Therapeutic Vulnerabilities in Cancer",Bryan Cheng; Jasper Zhang,,,gembio2026.txt
+3,2026,paper,Towards A Generative Protein Evolution Machine with DPLM-Evo,Xinyou Wang; Liang Hong; Jiasheng Ye; Zaixiang Zheng; Shujian Huang; Quanquan Gu,,,gembio2026.txt
+3,2026,paper,"Branching Flows: Discrete, Continuous, and Manifold Flow Matching with Splits and Deletions",Lukas Billera; Hedwig Nora Nordlinder; Jack Collier Ryder; Anton Oresten; Aron Stålmarck; Theodor Mosetti Björk; Ben Murrell,,,gembio2026.txt
+3,2026,paper,Structural plausibility without binding specificity: limits of AI-based antibody-antigen structure prediction scores,Eva Smorodina; Montader Ali; Klara Kropivšek; Leonardo Salicari; Samo Miklavc; Pietro Sormanni; Ario de Marco; Victor Greiff,,,gembio2026.txt
+3,2026,paper,Sequence Design and Phylogenetic Inference with Generative Flow Networks,Qichen Huang; Carlos Michel Mourra-Diaz; Xiaozhen Wen; David Payette,,,gembio2026.txt
+3,2026,paper,pCoMole: Pareto-Constrained Molecule Editing with Discrete Flows,Tong Chen; Maximilian Holsman; Lin Zhao; Yinuo Zhang; Pranam Chatterjee,,,gembio2026.txt
+3,2026,session,Organizers,,,,gembio2026.txt
+3,2026,talk,Organizing committee,Chenghao Liu (organizer); Jarrid Rector-Brooks (organizer); Soojung Yang (organizer); Sidney Lisanza (organizer); Jacob Gershon (organizer); Lauren Hong (organizer); Pranam Chatterjee (organizer); Yoshua Bengio (organizer),Organizers,,gembio2026.txt

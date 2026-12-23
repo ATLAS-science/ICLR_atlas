@@ -1,0 +1,25 @@
+# WeaSuL 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2144 (read 2026-12-23)
+Dependency Structure Misspecification in Multi-Source Weak Supervision Models | Salva Rühling Cachay {Salva Rühling Cachay Dblpciaxbabg}; Benedikt Boecking {Benedikt Boecking Dblpbegxabgi}; Artur Dubrawski {Artur Dubrawski Dblphgxei}
+AutoTriggER: Named Entity Recognition with Auxiliary Trigger Extraction | Dong-Ho Lee {Dong-Ho Lee Dblpgjxdjgc}; Ravi Kiran Selvam {Ravi Kiran Selvam Dblpchbxeeaf}; Sheikh Muhammad Sarwar {Sheikh Muhammad Sarwar Dblpjixbbcdj}; Bill Yuchen Lin {Bill Yuchen Lin Dblpbjaxefbi}; Mahak Agarwal {Mahak Agarwal Dblpdabxjffh}; Fred Morstatter {Fred Morstatter Dblpfbxjgih}; Jay Pujara {Jay Pujara Dblpgfxbabad}; Elizabeth Boschee {Elizabeth Boschee Dblpfexjcei}; James Allan {James Allan Dblpbaxefdh}; Xiang Ren {Xiang Ren Dblpdgxdgayb}
+Handling Long-Tail Queries with Slice-Aware Conversational Systems | Cheng Wang {Cheng Wang Dblpfexcagcyc}; Sun Kim {Sun Kim Dblpfdxbbbe}; Taiwoo Park {Taiwoo Park Dblpigxcaac}; Sajal Choudhary {Sajal Choudhary Dblpcafxdbah}; Sunghyun Park {Sunghyun Park Dblpiexjagi}; Young-Bum Kim {Young-Bum Kim Dblpehxefaa}; Ruhi Sarikaya {Ruhi Sarikaya Dblpgixfjfd}; Sungjin Lee {Sungjin Lee Dblpcjxdghb}
+TADPOLE: Task ADapted Pre-training via anOmaLy dEtection | Vivek Madan {Vivek Madan Dblpfcxbbegg}; Ashish Khetan {Ashish Khetan Dblpbhfxbhhf}; Zohar S. Karnin {Zohar S. Karnin Dblpbgxeafb}
+Active WeaSuL: Improving Weak Supervision with Active Learning | Samantha Biegel {Samantha Biegel Dblpcjbxdjhi}; Rafah El-Khatib {Rafah El-Khatib Dblpbcjxbefj}; Luiz Otávio Vilas Boas Oliveira {Luiz Otávio Vilas Boas Oliveira Dblpbixjhdh}; Max Baak {Max Baak Dblpcjbxecja}; Nanne Aben {Nanne Aben Dblpbifxiffe}
+Weakly Supervised Multi-task Learning for Concept-based Explainability | Catarina G. Belém {Catarina G. Belém Dblpdhhxdhfg}; Vladimir Balayan {Vladimir Balayan Dblpciaxaaeg}; Pedro Saleiro {Pedro Saleiro Dblpbefxjihb}; Pedro Bizarro {Pedro Bizarro Dblpbxpedrobizarro}
+Using system context information to complement weakly labeled data | Matthias Meyer {Matthias Meyer Dblpgixcidyf}; Michaela Wenner {Michaela Wenner Dblpcjixajbh}; Clément Hibert {Clément Hibert Dblpcjixbadb}; Fabian Walter {Fabian Walter Dblpbfjxajaa}; Lothar Thiele {Lothar Thiele Dblptxlotharthiele}
+Is Disentanglement all you need? Comparing Concept-based & Disentanglement Approaches | Dmitry Kazhdan {Dmitry Kazhdan Dblpcgdxbihc}; Botty Dimanov {Botty Dimanov Dblpcfjxfjja}; Helena Andrés-Terré {Helena Andrés-Terré Dblpcebxgijb}; Mateja Jamnik {Mateja Jamnik Dblpebxbdjc}; Pietro Liò {Pietro Liò Dblplxpietrolio}; Adrian Weller {Adrian Weller Dblphdxidce}
+Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks | Curtis G. Northcutt {Curtis G. Northcutt Dblpbfjxdgdc}; Anish Athalye {Anish Athalye Dblpcadxihja}; Jonas Mueller {Jonas Mueller Dblpbhixdcfa}
+@session Talks and panels |
+@invited Natural Language Understanding with Incidental Supervision | Dan Roth {Dan Roth Dblprxdanroth}
+@invited Weak Supervision for Cross-Lingual Semantic Analysis | Marine Carpuat {Marine Carpuat Dblphbxbich}
+@invited InfoSurgeon: Cross-media Weak Supervision for Knowledge-Element Level Fake News Detection | Heng Ji {Heng Ji Dblpgbxceaiyb}
+@invited Robust Deep Learning and Applications | Lu Jiang
+@invited Snorkel: Programmatically Labeling Training Data | Paroma Varma {Paroma Varma Dblpbiixgcdg}
+@talk Tabular Data Modeling via Contextual Embeddings | Xin Huang {Xin Huang Dblpjixfhgg}
+@talk Transformer Language Models as Universal Computation Engines | Kevin Lu {Kevin Lu Dblpbhxiibd}
+@talk Better Adaptation to Distribution Shifts with Robust Pseudo-Labeling | Evgenia Rusak {Evgenia Rusak Dblpcefxcffg}
+@talk CIGMO: Learning categorical invariant deep generative models from grouped data | Haruo Hosoya {Haruo Hosoya Dblpbdxgfga}
+@talk Pre-Training by Completing Points Cloud | Hanchen Wang {Hanchen Wang Dblpcecxfbfcyc}
+@talk Weakly-Supervised Group Disentanglement using Total Correlation | Linh Tran {Linh Tran Dblpbdaxiegf}
+@session Organizers |
+@talk Organizing committee | Benjamin Roth [organizer]; Barbara Plank {Barbara Plank Dblpegxfcb} [organizer]; Alex Ratner {Alex Ratner Dblpbiaxffbd} [organizer]; Katharina Kann {Katharina Kann Dblpbicxbjcd} [organizer]; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg} [organizer]; Michael Hedderich {Michael Hedderich Dblpccdxechc} [organizer]

@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,State Marginal Matching with Mixtures of Policies,Lisa Lee; Emilio Parisotto; Ben Eysenbach; Ruslan Salakhutdinov; Sergey Levine,,,tarl2019.txt
+1,2019,paper,"Generalized Skill Learning, Safety, and Exploration with Flow-Based Models",Alvin Zhang,,,tarl2019.txt
+1,2019,paper,Reinforcement Learning with Unknown Reward Functions,Ben Eysenbach; Jacob Tyo; Shixiang Gu; Ruslan Salakhutdinov; Zachary Lipton; Sergey Levine,,,tarl2019.txt
+1,2019,paper,Planning with Goal-Conditioned Policies,Soroush Nasiriany; Vitchyr Pong; Sergey Levine,,,tarl2019.txt
+1,2019,paper,Continual and Multi-Task Reinforcement Learning with Shared Episodic Memory,Artem Sorokin; Mikhail Burtsev,,,tarl2019.txt
+1,2019,paper,A Self-Supervised Method for Mapping Instructions to Robot Policies,Hsin-Wei Yu; Po-Yu Wu; Chih-An Tsao; You-An Shen; Shih-Hsuan Lin; Zhang-Wei Hong; Yi-Hsiang Chang; Chun-Yi Lee,,,tarl2019.txt
+1,2019,paper,Dynamics-Aware Unsupervised Skill Learning,Archit Sharma; Shixiang Gu; Karol Hausman; Sergey Levine; Vikash Kumar,,,tarl2019.txt
+1,2019,paper,Hierarchical Policy Learning is Sensitive to Goal Space Design,Zach Dwiel; Madhavun Candadai; Mariano Phielipp; Arjun Bansal,,,tarl2019.txt
+1,2019,paper,Unsupervised Discovery of Decision States through Intrinsic Control,Nirbhay Modhe; Mohit Sharma; Prithvijit Chattopadhyay; Abhishek Das; Devi Parikh; Dhruv Batra; Ramakrishna Vedantam,,,tarl2019.txt
+1,2019,paper,Insights on Visual Representations for Embodied Navigation Tasks,Erik Wijmans; Julian Straub; Dhruv Batra; Judy Hoffman; Ari Morcos,,,tarl2019.txt
+1,2019,paper,Variational State Encoding as Intrinsic Motivation in Reinforcement Learning,Martin Klissarov; Riashat Islam; Khimya Khetarpal; Doina Precup,,,tarl2019.txt
+1,2019,paper,Learning Latent Plans from Play Data,Corey Lynch; Mohi Khansari; Ted Xiao; Vikash Kumar; Jonathan Tompson; Sergey Levine; Pierre Sermanet,,,tarl2019.txt
+1,2019,paper,Exploration via Sample-Efficient Subgoal Design,Yijia Wang; Brian Bell; Matthias Poloczek; Daniel Jiang,,,tarl2019.txt
+1,2019,paper,Exploration via Flow-Based Intrinsic Rewards,Hsuan-Kung Yang; Po-Han Chiang; Min-Fong Hong; Chun-Yi Lee,,,tarl2019.txt
+1,2019,paper,Learning to Plan via Neural Exploration-Exploitation Trees,Binghong Chen; Bo Dai; Le Song,,,tarl2019.txt
+1,2019,paper,KeyIn: Discovering Subgoal Structure with Keyframe-based Video Prediction,Karl Pertsch; Oleh Rybkin; Jingyun Yang; Konstantinos Derpanis; Joseph Lim; Kostas Daniilidis; Andrew Jaegle,,,tarl2019.txt
+1,2019,paper,Task-Agnostic Constraining in Average Reward POMDPs,Guido Montufar; Johannes Rauh; Nihat Ay,,,tarl2019.txt
+1,2019,paper,Learning Robotic Manipulation Through Visual Planning and Acting,Angelina Wang; Thanard Kurutach; Kara Liu; Aviv Tamar; Pieter Abbeel,,,tarl2019.txt
+1,2019,paper,Automatic Curriculum Generation Via Task Perturbations For Reinforcement Learning,Srinivas Venkattaramanujam; Riashat Islam; Doina Precup,,,tarl2019.txt
+1,2019,paper,Symmetry-Based Disentangled Representation Learning requires Interaction with Environments,Hugo Caselles-Dupré; David Filliat; Michael Garcia Ortiz,,,tarl2019.txt
+1,2019,paper,Control What You Can: Intrinsically Motivated Reinforcement Learner with Task Planning Structure,Sebastian Blaes; Marin Vlastelica; Jia-Jie Zhu; Georg Martius,,,tarl2019.txt
+1,2019,paper,Training Dynamics Models for Accurate Long-Horizon Prediction,Ethan Knight; Joshua Achiam,,,tarl2019.txt
+1,2019,paper,Skew-Fit: State-Covering Self-Supervised Reinforcement Learning,Vitchyr Pong; Murtaza Dalal; Steven Lin; Ashvin Nair; Shikhar Bahl; Sergey Levine,,,tarl2019.txt
+1,2019,paper,Unsupervised Representation Learning by Latent Plans,Ge Yang; Amy Zhang; Ari Morcos; Roberto Calandra,,,tarl2019.txt
+1,2019,session,Talks and panels,,,,tarl2019.txt
+1,2019,invited,Internal Reward Predicates for Task Agnostic RL,Martin Riedmiller,Talks and panels,,tarl2019.txt
+1,2019,invited,What can we Learn from Unlabeled Interaction?,Chelsea Finn,Talks and panels,,tarl2019.txt
+1,2019,invited,Generalized Value Functions: Knowledge Representation for RL agents,Doina Precup,Talks and panels,,tarl2019.txt
+1,2019,invited,Directions and Challenges in Multi-Task Reinforcement Learning,Katja Hofmann,Talks and panels,,tarl2019.txt
+1,2019,invited,Curiosity-driven exploration of learned goal spaces: Discovering independently controllable features,Pierre-Yves Oudeyer,Talks and panels,,tarl2019.txt
+1,2019,invited,Intuitive experimentation in human and artificial agents,Neil Bramley,Talks and panels,,tarl2019.txt
+1,2019,session,Organizers,,,,tarl2019.txt
+1,2019,talk,Organizing committee,Danijar Hafner (organizer); Amy Zhang (organizer); Ahmed Touati (organizer); Deepak Pathak (organizer); Frederik Ebert (organizer); Rowan McAllister (organizer); Roberto Calandra (organizer); Marc G. Bellemare (organizer); Raia Hadsell (organizer); Alessandro Lazaric (organizer); Joelle Pineau (organizer),Organizers,,tarl2019.txt

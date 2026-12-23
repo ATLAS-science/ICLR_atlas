@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,From Intuition to Understanding: Using AI Peers to Overcome Physics Misconceptions,Ruben Weijers; Denton Wu; Hannah Betts; Tamara Jacod; Yuxiang Guan; Vidya Sujaya; Kushal Dev; William Delooze; Reihaneh Rabbany; Ying Wu; Jean-François Godbout; Kellin Pelrine,,,ai4chl2025.txt
+1,2025,paper,Extending a Clinical Pediatric Growth Chart App Using a Large Language Model,Alex Velez-Arce; Jesus Caraballo Anaya,,,ai4chl2025.txt
+1,2025,paper,Multimodal HIE Lesion Segmentation in Neonates: A Comparative Study of Loss Functions,Annayah Usman; Abdul Haseeb; Tahir Syed,,,ai4chl2025.txt
+1,2025,paper,AI in Yoruba STEM Education for Early Childhood Learning: A Study on Translation Quality and Context,Olanrewaju Lawal; Anthony Soronnadi; Olubayo Adekanmbi; Ife Adebara,,,ai4chl2025.txt
+1,2025,paper,Evaluating Speech To Text For Children With Speech Impairment,Ifeoluwa Adeyeye-Kayode; Anthony Soronnadi; Ife Adebara; Olubayo Adekanmbi,,,ai4chl2025.txt
+1,2025,paper,Utilizing Large Language Models for Adaptive Education in Children with Autism Spectrum Disorder,Alaa Hajjar; Osama Orabi; Hadi Salloum,,,ai4chl2025.txt
+1,2025,paper,Continuous Turing Test: A Sociological and Psychological Approach to Human-AI Distinction,Michelle Wang; Xinyu Hu,,,ai4chl2025.txt
+1,2025,paper,AlphaGo or beta-hCG: a reinforcement learning framework for assisted conception,Simon Hanassab; Elizaveta Sheremetyeva; Sonali Parbhoo; Scott Nelson; Waljit S. Dhillo; Ali Abbara; Thomas Heinis,,,ai4chl2025.txt
+1,2025,paper,LLM-Powered Personalized Education for Refugee Children: Adaptive Learning on Low-Resource Devices,Osama Orabi; Alaa Hajjar; Hadi Salloum,,,ai4chl2025.txt
+1,2025,paper,Towards Scalable Newborn Screening: Automated General Movement Assessment in Uncontrolled Settings,Daphné Chopard; Sonia Laguna; Kieran Chin-Cheong; Annika Dietz; Anna Badura; Sven Wellmann; Julia E Vogt,,,ai4chl2025.txt
+1,2025,paper,Predicting pulmonary hypertension in newborns: A multi-view VAE approach,Lucas Erlacher; Samuel Campillo; Holger Michel; Sven Wellmann; Thomas Sutter; Ece Ozkan; Julia E Vogt,,,ai4chl2025.txt
+1,2025,paper,MinorBench: A hand-built benchmark for content-based risks for children,Shaun Khoo; Gabriel Chua; Rachel Shong,,,ai4chl2025.txt
+1,2025,paper,FetalCSR: Multi-input Attention Fusion Network for Neural ODE-based Fetal Cortical Surface Reconstruction,Haoxiang Li; Mingxuan Liu; Xuguang Bai; Yi Liao; Jialan Zheng; Hongjia Yang; Zihan Li; Haibo Qu; Qiyuan Tian,,,ai4chl2025.txt
+1,2025,paper,Beyond Glucose-Only Assessment: Advancing Nocturnal Hypoglycemia Prediction in Children with Type 1 Diabetes,Marco Voegeli; Sonia Laguna; Heike Leutheuser; Marie-Anne Burckhardt; Julia E Vogt,,,ai4chl2025.txt
+1,2025,paper,When AI Falls Short: Assessing LLMs Support for Pediatric Cancer Caregivers,Wenjia Tan; Yuanhui Luo; Derek Wong,,,ai4chl2025.txt
+1,2025,paper,Assessing Large Language Models in Children's Education in Low-Resource Settings: Opportunities and Challenges,Ibomoiye Domor Mienye; George Obaido; Thabisile Obi,,,ai4chl2025.txt
+1,2025,paper,Understanding School Attendance Through Multimodal Modelling of Student Narratives,Tingrui Qiao; Caroline Walker; Chris Cunningham; Adam Jang-Jones; Susan Morton; Kane Meissel; Yun Sing Koh,,,ai4chl2025.txt
+1,2025,paper,Optimising Screen-Based Learning for Children with Neuropersonalised Acoustic Ostensive Signals,Kean Mun Lee; Priyadharshini Santhanakrishnan; Johann Kay Ann Tan; Manoj Ramanathan; Bisio Sole; Anna Kwa; Joan Ng; Tan Russell; Teo Rachel; Victoria Leong,,,ai4chl2025.txt
+1,2025,paper,Quantitative Evaluation of Multimodal LLMs in Pediatric Radiology Report Generation,Zhiguang Ding; Xu Cao,,,ai4chl2025.txt
+1,2025,paper,A PILOT STUDY ON THE IMPACT OF LLMS ON VIRTUAL TUTORING FOR LOW- TO MIDDLE-INCOME COUNTRIES,Nguyen Dat; Phi Nguyen; Viet Ngo; Son Long; Nguyen Minh; Long Tran,,,ai4chl2025.txt
+1,2025,paper,Prediction of Item Difficulty for Reading Comprehension Items by Creation of Annotated Item Repository,Radhika Kapoor; Sang Truong; Nick Haber; Benjamin Domingue; Maria Araceli Ruiz-Primo,,,ai4chl2025.txt
+1,2025,paper,Adaptive Transformation of Educational Content Using Large Language Models for Children with ADHD,Osama Orabi; Alaa Hajjar; Hadi Salloum,,,ai4chl2025.txt
+1,2025,paper,Human-Centered Ethical AI: Transforming Education and Healthcare for Displaced Children in Northern Nigeria,Ugochi Okafor; Godwin Adegbehingbe,,,ai4chl2025.txt
+1,2025,paper,What About the Children? Evaluating and Mitigating Ageism in Medical QA Benchmarks,Adil Bahaj; Mohamed Chetouani; Mounir Ghogho,,,ai4chl2025.txt
+1,2025,paper,AI-Based Early Detection of Developmental Delays in Children with Sickle Cell Disease (Ages 0–5),Comfort Oyindamola Akanni; Evan A. Adetoye,,,ai4chl2025.txt
+1,2025,paper,Towards an Explainable Longitudinal Representation Learning for Organizing Trajectories of Adolescent Mental Health Onset,Swanie Juhng; Siddharth Mangalik; Connor Lawhead; Daniel Klein; H. Schwartz,,,ai4chl2025.txt
+1,2025,session,Talks and panels,,,,ai4chl2025.txt
+1,2025,talk,Intelligent Technology-Driven Precision Assessment and Personalized Rehabilitation System for Children with Articulation Disorders,Jincai Feng,Talks and panels,,ai4chl2025.txt
+1,2025,session,Organizers,,,,ai4chl2025.txt
+1,2025,talk,Organizing committee,Xu Cao (organizer); Jintai Chen (organizer); Wenqian Ye (organizer); Yunsheng Ma (organizer); Ana Jojic (organizer); Sheng Li (organizer); Jimeng Sun (organizer); James Rehg (organizer),Organizers,,ai4chl2025.txt

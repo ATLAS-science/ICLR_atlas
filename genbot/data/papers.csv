@@ -1,0 +1,30 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone,Max Sobol Mark; Tian Gao; Georgia Gabriela Sampaio; Mohan Kumar Srirama; Archit Sharma; Chelsea Finn; Aviral Kumar,,,genbot2025.txt
+1,2025,paper,Latent Action Pretraining from Videos,Seonghyeon Ye; Joel Jang; Byeongguk Jeon; Se June Joo; Jianwei Yang; Baolin Peng; Ajay Mandlekar; Reuben Tan; Yu-Wei Chao; Bill Yuchen Lin; Lars Liden; Kimin Lee; Jianfeng Gao; Luke Zettlemoyer; Dieter Fox; Minjoon Seo,,,genbot2025.txt
+1,2025,paper,TraceVLA: Visual Trace Prompting Enhances Spatial-Temporal Awareness for Generalist Robotic Policies,Ruijie Zheng; Yongyuan Liang; Shuaiyi Huang; Jianfeng Gao; Hal Daumé III; Andrey Kolobov; Furong Huang; Jianwei Yang,,,genbot2025.txt
+1,2025,paper,RL Zero: Zero-Shot Language to Behaviors Without Any Supervision,Harshit Sikchi; Siddhant Agarwal; Pranaya Jajoo; Samyak Parajuli; Caleb Chuck; Max Rudolph; Peter Stone; Amy Zhang; Scott Niekum,,,genbot2025.txt
+1,2025,paper,Learning from Massive Human Videos for Universal Humanoid Pose Control,Jiageng Mao; Siheng Zhao; Siqi Song; Tianheng Shi; Junjie Ye; Mingtong Zhang; Haoran Geng; Jitendra Malik; Vitor Campagnolo Guizilini; Yue Wang,,,genbot2025.txt
+1,2025,paper,PEAR: Primitive Enabled Adaptive Relabeling for Boosting Hierarchical Reinforcement Learning,Utsav Singh; Vinay Purushothaman Namboodiri,,,genbot2025.txt
+1,2025,paper,Modality-Composable Diffusion Policy via Inference-Time Distribution-level Composition,Jiahang Cao; Qiang Zhang; Hanzhong Guo; Jiaxu Wang; Hao Cheng; Renjing Xu,,,genbot2025.txt
+1,2025,paper,SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation,Haoquan Fang; Markus Grotz; Wilbert Pumacay; Yi Ru Wang; Dieter Fox; Ranjay Krishna; Jiafei Duan,,,genbot2025.txt
+1,2025,paper,Learning Novel Skills from Language-Generated Demonstrations,Ao-Qun Jin; Tian-Yu Xiang; Xiao-Hu Zhou; Mei-Jiang Gui; Xiao-Liang Xie; Shi-Qi Liu; Shuang-Yi Wang; Yue Cao; Sheng-Bin Duan; Fu-Chao Xie; Zeng-Guang Hou,,,genbot2025.txt
+1,2025,paper,VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks,Shiduo Zhang; Zhe Xu; Peiju Liu; Xiaopeng Yu; Yuan Li; Qinghui Gao; Zhaoye Fei; Zhangyue Yin; Zuxuan Wu; Yugang Jiang; Xipeng Qiu,,,genbot2025.txt
+1,2025,paper,Solving New Tasks by Adapting Internet Video Knowledge,Calvin Luo; Zilai Zeng; Yilun Du; Chen Sun,,,genbot2025.txt
+1,2025,paper,AVID: Adapting Video Diffusion Models to World Models,Marc Rigter; Tarun Gupta; Agrin Hilmkil; Chao Ma,,,genbot2025.txt
+1,2025,paper,Diffusion Model Predictive Control,Stannis Zhou; Sivaramakrishnan Swaminathan; Rajkumar Vasudeva Raju; J. Swaroop Guntupalli; Wolfgang Lehrach; Joseph Ortiz; Antoine Dedieu; Miguel Lázaro-Gredilla; Kevin Murphy,,,genbot2025.txt
+1,2025,paper,FP3: A 3D Foundation Policy for Robotic Manipulation,Rujia Yang; Geng Chen; Chuan Wen; Yang Gao,,,genbot2025.txt
+1,2025,paper,ET-Plan-Bench: Embodied Task-level Planning Benchmark Towards Spatial-Temporal Cognition with Foundation Models,Lingfeng Zhang; Yuening Wang; Hongjian Gu; Atia Hamidizadeh; Zhanguang Zhang; Yuecheng Liu; Yutong Wang; David Gamaliel Arcos Bravo; Junyi Dong; Shunbo Zhou; Tongtong Cao; Yuzheng Zhuang; Yingxue Zhang; Jianye Hao,,,genbot2025.txt
+1,2025,paper,Sampling from Energy-based Policies using Diffusion,Vineet Jain; Tara Akhound-Sadegh; Siamak Ravanbakhsh,,,genbot2025.txt
+1,2025,paper,Offline Learning of Controllable Diverse Behaviors,Mathieu Petitbois; Rémy Portelas; Sylvain Lamprier; Ludovic Denoyer,,,genbot2025.txt
+1,2025,paper,Overcoming Slow Decision Frequencies in Continuous Control: Model-Based Sequence Reinforcement Learning for Model-Free Control,Devdhar Patel; Hava Siegelmann,,,genbot2025.txt
+1,2025,paper,DexTrack: Towards Generalizable Neural Tracking Control for Dexterous Manipulation from Human References,Xueyi Liu; Jianibieke Adalibieke; Qianwei Han; Yuzhe Qin; Li Yi,,,genbot2025.txt
+1,2025,paper,Bidirectional Decoding: Improving Action Chunking via Closed-Loop Resampling,Yuejiang Liu; Jubayer Hamid; Yoonho Lee; Annie Xie; Max Du; Chelsea Finn,,,genbot2025.txt
+1,2025,paper,EQM-MPD EQUIVARIANT ON-MANIFOLD MOTION PLANNING DIFFUSION,Evangelos Chatzipantazis; Nishanth Arun Rao; Kostas Daniilidis,,,genbot2025.txt
+1,2025,paper,Responsive Noise-Relaying Diffusion Policy: Responsive and Efficient Visuomotor Control,Zhuoqun Chen; Xiu Yuan; Tongzhou Mu; Hao Su,,,genbot2025.txt
+1,2025,paper,DemoGen: Synthetic Demonstration Generation for Data-Efficient Visuomotor Policy Learning,Zhengrong Xue; Shuying Deng; Zhenyang Chen; Yixuan Wang; Zhecheng Yuan; Huazhe Xu,,,genbot2025.txt
+1,2025,paper,Generative Quality Diversity Imitation Learning for Robot Skill Acquisition,Zhenglin Wan; Xingrui Yu; David Bossens; Yueming Lyu; Qing Guo; Flint Xiaofeng Fan; Ivor Tsang,,,genbot2025.txt
+1,2025,paper,Stem-OB: Generalizable Visual Imitation Learning with Stem-Like Convergent Observation through Diffusion Inversion,Kaizhe Hu; Zihang Rui; Yao He; Yuyao Liu; Pu Hua; Huazhe Xu,,,genbot2025.txt
+1,2025,paper,Environment as Policy: Generative Curriculum for Autonomous Racing,Jiaxu Xing; Hongze Wang; Nico Messikommer; Davide Scaramuzza,,,genbot2025.txt
+1,2025,paper,Contrastive Initial State Buffer for Reinforcement Learning,Nico Messikommer; Yunlong Song; Davide Scaramuzza,,,genbot2025.txt
+1,2025,session,Organizers,,,,genbot2025.txt
+1,2025,talk,Organizing committee,Ziwei Wang (organizer); Congyue Deng (organizer); Changliu Liu (organizer); Zhenyu Jiang (organizer); Haoran Geng (organizer); Huazhe Xu (organizer); Yansong Tang (organizer); Philip Torr (organizer); Ziwei Liu (organizer); Angelique Taylor (organizer); Yuke Zhu (organizer),Organizers,,genbot2025.txt

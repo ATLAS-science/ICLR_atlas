@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Experimental Standards for Deep Learning Research: A Natural Language Processing Perspective,Dennis Ulmer; Elisa Bassignana; Max Müller-Eberstein; Daniel Varab; Mike Zhang; Christian Hardmeier; Barbara Plank,,,mlevalstd2022.txt
+1,2022,paper,A Case for Better Evaluation Standards in NLG,Sebastian Gehrmann; Elizabeth Clark; Thibault Sellam,,,mlevalstd2022.txt
+1,2022,paper,Reproducibility and Rigor in ML (Panel),Sara Hooker; Rishabh Agarwal; Frank Schneider; Koustuv Sinha; Rotem Dror; Gael Varoquaux,,,mlevalstd2022.txt
+1,2022,paper,Slow vs Fast Science (Panel),Chelsea Finn; Oriol Vinyals; James Evans; Michela Paganini; Russ Poldrack,,,mlevalstd2022.txt
+1,2022,paper,A Siren Song of Open Source Reproducibility,Edward Raff; Andrew Farris,,,mlevalstd2022.txt
+1,2022,paper,Integrating Rankings into Quantized Scores in Peer Review,Yusha Liu; Yichong Xu; Nihar Shah; Aarti Singh,,,mlevalstd2022.txt
+1,2022,paper,Tradeoffs in Preventing Manipulation in Paper Bidding for Reviewer Assignment,Steven Jecmen; Nihar Shah; Fei Fang; Vincent Conitzer,,,mlevalstd2022.txt
+1,2022,paper,Incentives for Better Evaluation (Panel),Yoshua Bengio; Corinna Cortes; John Langford; Kyunghyun Cho; Xavier Bouthillier,,,mlevalstd2022.txt
+1,2022,paper,Does the Market of Citations Reward Reproducible Work?,Edward Raff,,,mlevalstd2022.txt
+1,2022,paper,What is Your Metric Telling You? Evaluating Classifier Calibration under Context-Specific Definitions of Reliability,John Kirchenbauer; Jacob Oaks; Eric Heim,,,mlevalstd2022.txt
+1,2022,paper,System Analysis for Responsible Design of Modern AI/ML Systems,Virginia Goodwin; Rajmonda Caceres,,,mlevalstd2022.txt
+1,2022,paper,A Brief Guide to Designing and Evaluating Human-Centered Interactive Machine Learning,Kory Mathewson; Patrick Pilarski,,,mlevalstd2022.txt
+1,2022,paper,deep-significance - Easy and Meaningful Statistical Significance Testing in the Age of Neural Networks,Dennis Ulmer; Christian Hardmeier; Jes Frellsen,,,mlevalstd2022.txt
+1,2022,paper,Reproducible Subjective Evaluation,Max Morrison; Brian Tang; Gefei Tan; Bryan Pardo,,,mlevalstd2022.txt
+1,2022,paper,Increasing Confidence in Adversarial Robustness Evaluations,Roland S. Zimmermann; Wieland Brendel; Florian Tramer; Nicholas Carlini,,,mlevalstd2022.txt
+1,2022,paper,Machine Learning State-of-the-Art with Uncertainties,Peter Steinbach; Steve Schmerler; Sebastian Starke; Mahnoor Tanveer; Felicita Purnama Dewi Gernhardt,,,mlevalstd2022.txt
+1,2022,paper,Setting Clear Expectations for Uncertainty Estimation,Victor Bouvier; Simona Maggio; Alexandre Abraham; Dreyfus-Schmidt Schmidt,,,mlevalstd2022.txt
+1,2022,paper,Rethinking Machine Learning Model Evaluation in Pathology,Aaditya Prakash; Dinkar Juyal; Syed Javed; Zahil Shanis; Shreya chakraborty; Harsha pokkalla,,,mlevalstd2022.txt
+1,2022,paper,Strengthening Subcommunities: Towards Sustainable Growth in AI Research,Andi Peng; Jessica Forde Jessica Forde; Yonadav Shavit; Jonathan Frankle,,,mlevalstd2022.txt
+1,2022,paper,A meta analysis of data-driven newsvendor approaches,Simone Buttler; Andreas Philippi; Nikolai Stein; Richard Pibernik,,,mlevalstd2022.txt
+1,2022,paper,CheckDST: Measuring Real-World Generalization of Dialogue State Tracking Performance,Hyundong Cho; Chinnadhurai Sankar; Christopher Lin; Kaushik Ram Sadagopan; Shahin Shayandeh; Asli Celikyilmaz; Jonathan May; Ahmad Beirami,,,mlevalstd2022.txt
+1,2022,paper,A Survey On Uncertainty Toolkits For Deep Learning,Maximilian Pintz; Joachim Sicking; Maximilian Poretschkin; Maram Akila,,,mlevalstd2022.txt
+1,2022,paper,A Revealing Large-Scale Evaluation of Unsupervised Anomaly Detection Algorithms,Maxime Alvarez; Jean-Charles Verdier; DJeff Kanda Nkashama; Froduald Kabanza; Marc Frappier; Pierre Martin Tardif,,,mlevalstd2022.txt
+1,2022,paper,Rethinking Streaming Machine Learning Evaluation,Shreya Shankar; Bernease Herman; Aditya Parameswaran,,,mlevalstd2022.txt
+1,2022,paper,Are Ground Truth Labels Reproducible? An Empirical Study,Ka Wong; Praveen Paritosh; Kurt Bollacker,,,mlevalstd2022.txt
+1,2022,paper,Incentivizing Empirical Science in Machine Learning: Problems and Proposals,Preetum Nakkiran; Misha Belkin,,,mlevalstd2022.txt
+1,2022,paper,Why External Validity Matters for Machine Learning Evaluation: Motivation and Open Problems,Thomas I. Liao; Rohan Taori; Ludwig Schmidt; Inioluwa Raji,,,mlevalstd2022.txt
+1,2022,paper,A Quality-Diversity-based Evaluation Strategy for Symbolic Music Generation,Berker Banar; Simon Colton,,,mlevalstd2022.txt
+1,2022,session,Talks and panels,,,,mlevalstd2022.txt
+1,2022,talk,Towards Yet Another Checklist for New Datasets,Stefan Larson,Talks and panels,,mlevalstd2022.txt
+1,2022,session,Organizers,,,,mlevalstd2022.txt
+1,2022,talk,Organizing committee,Rishabh Agarwal (organizer); Stephanie Chan (organizer); Xavier Bouthillier (organizer); Caglar Gulcehre (organizer); Jesse Dodge (organizer),Organizers,,mlevalstd2022.txt

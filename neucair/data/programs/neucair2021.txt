@@ -1,0 +1,13 @@
+# NeuCAIR 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2133 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Talk | Verena Rieser {Verena Rieser Dblphfxfgac}
+@invited Talk | Emily Dinan {Emily Dinan Dblpcbdxhjch}
+@invited Zachary Chase Lipton (CMU) | Zachary Lipton {Zachary Lipton Dblpbecxcidj}
+@invited Talk | Bing Liu
+@invited Talk | Alborz Geramifard {Alborz Geramifard Dblpdjxdcfa}
+@invited Talk | Dilek Hakkani-Tur {Dilek Hakkani-Tur Dblphxdilekzhakkanitur}
+@invited Talk | Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}
+@session Organizers |
+@talk Organizing committee | Ahmad Beirami {Ahmad Beirami Dblpebxjdgh} [organizer]; Asli Celikyilmaz {Asli Celikyilmaz Dblpbfxdhce} [organizer]; Yun-Nung Chen {Yun-Nung Chen Dblpaexjihi} [organizer]; Paul Crook {Paul Crook Dblpbbjxddfh} [organizer]; Orianna DeMasi {Orianna DeMasi Dblpbiaxbfed} [organizer]; Stephen Roller {Stephen Roller Dblpjgxbaija} [organizer]; Chinnadhurai Sankar {Chinnadhurai Sankar Dblpbffxafjc} [organizer]; Joao Sedoc {Joao Sedoc Dblpbhfxbbhc} [organizer]; Zhou Yu {Zhou Yu Dblpidxdcafyf} [organizer]

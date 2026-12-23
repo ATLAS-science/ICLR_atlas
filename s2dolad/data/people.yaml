@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alex-hanna-dblpcffxeiag, dblp: "255/4806"}
+  - {id: name:ankur-mallick-dblpbiaxcgdg, dblp: "180/2636"}
+  - {id: name:bartosz-krawczyk-dblpcgxbbahh, dblp: "26/11077"}
+  - {id: name:bharath-hariharan-dblpafxiebc, dblp: "05/8412"}
+  - {id: name:bhavya-kailkhura-dblpbdcxijdi, dblp: "132/8938"}
+  - {id: name:chaitanya-devaguptapu-dblpcebxhahb, dblp: "241/7071"}
+  - {id: name:chaitanya-dwivedi-dblpcdfxbgcg, dblp: "235/1626"}
+  - {id: name:chia-yi-hsu-dblpcchxcbfe, dblp: "227/2154"}
+  - {id: name:colin-bellinger-dblpecxjehh, dblp: "42/9477"}
+  - {id: name:daniel-j-wu-dblpchfxdhbd, dblp: "275/3713"}
+  - {id: name:devansh-agarwal-dblpcghxdjjh, dblp: "267/3997"}
+  - {id: name:dipam-paul-dblpchdxhjdh, dblp: "273/7937"}
+  - {id: name:ganesh-ramakrishnan-dblprxganeshramakrishnan, dblp: "r/GaneshRamakrishnan"}
+  - {id: name:gaurav-mittal-dblpjixgceg, dblp: "98/6246"}
+  - {id: name:gauri-joshi-dblpbbjxdihc, dblp: "119/3872"}
+  - {id: name:goutham-ramakrishnan-dblpcdexhjfd, dblp: "234/7953"}
+  - {id: name:huck-yang-dblpcdaxeabc, dblp: "230/4012"}
+  - {id: name:hugo-larochelle-dblpigxdigc, dblp: "86/3862"}
+  - {id: name:jeff-a-bilmes-dblpbxjeffabilmes, dblp: "b/JeffABilmes"}
+  - {id: name:muhammad-al-digeil-dblpdixhega, dblp: "38/7460"}
+  - {id: name:nathalie-japkowicz-dblpjxnjapkowicz, dblp: "j/NJapkowicz"}
+  - {id: name:nitesh-chawla-dblpcxniteshvchawla, dblp: "c/NiteshVChawla"}
+  - {id: name:pulkit-gopalani-dblpdahxicjf, dblp: "307/8295"}
+  - {id: name:rishabh-k-iyer-dblpdhxbafee, dblp: "37/10544"}
+  - {id: name:roberto-corizzo-dblpbejxjbjf, dblp: "149/9195"}
+  - {id: name:siddhant-garg-dblpicxiegh, dblp: "82/8467"}
+  - {id: name:suraj-kothawade-dblpccaxdijg, dblp: "220/3896"}
+  - {id: name:thomas-yong-jin-han-dblpcibxiiah, dblp: "281/8807"}
+  - {id: name:varun-thumbe-dblpcfhxhdhj, dblp: "257/7379"}
+  - {id: name:vincent-dumoulin-dblpbddxigag, dblp: "133/8606"}
+  - {id: name:vineeth-n-balasubramanian-dblpiixegjb, dblp: "88/4691"}
+  - {id: name:vishal-kaushal-dblpbhbxdfgi, dblp: "171/3568"}
+  - {id: name:zhichun-huang-dblpcehxgabg, dblp: "247/6016"}

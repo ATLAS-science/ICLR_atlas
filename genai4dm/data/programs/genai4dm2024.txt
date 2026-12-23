@@ -1,0 +1,7 @@
+# GenAI4DM 2024, held with ICLR 2024
+# source: https://iclr.cc/virtual/2024/workshop/20573 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Talk | Karthik Narasimhan {Karthik Narasimhan Dblpbehxadcc}
+@session Organizers |
+@talk Organizing committee | Bogdan Mazoure {Bogdan Mazoure Dblpcajxhgga} [organizer]; Lisa Lee {Lisa Lee Dblpjhxjead} [organizer]; Roberta Raileanu {Roberta Raileanu Dblpcbfxffhj} [organizer]; Yilun Du {Yilun Du Dblpcaexedhj} [organizer]; Walter Talbott {Walter Talbott Dblpcebxgajg} [organizer]; Katherine Metcalf {Katherine Metcalf Dblpbebxgeab} [organizer]; R Devon Hjelm {R Devon Hjelm Dblpbjfxfjci} [organizer]; Alexander Toshev {Alexander Toshev Dblpjgxcgih} [organizer]

@@ -1,0 +1,67 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,"Mix Early, Forget Less: Data Mixing During Pretraining Builds Resistance to Forgetting",Lawrence Feng; Gaurav Rohit Ghosal; Jacob Mitchell Springer; Ziqian Zhong; Aditi Raghunathan,,,spot2026.txt
+1,2026,paper,GEOMA: Geometric and Econometric Objectives for Multi-Reward Alignment,Taneesh Gupta; Pragya Srivastava; Rahul Madhavan; Karthikeyan Shanmugam; Aravindan Raghuveer,,,spot2026.txt
+1,2026,paper,CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing,Zarif Ikram; Arad Firouzkouhi; Stephen Tu; Mahdi Soltanolkotabi; Paria Rashidinejad,,,spot2026.txt
+1,2026,paper,Weight Decay Improves Language Model Plasticity,Tessa Han; Sebastian Bordt; Hanlin Zhang; Sham M. Kakade,,,spot2026.txt
+1,2026,paper,Beyond Scalar Critics: A Distributional Perspective on Reinforcement Learning with Verifiable Rewards for LLMs,Jinyi Liu; Yiboyun Chen; Hongyao Tang; Yi Ma; Shuyue Hu; Yang Chen; Fei Ni; Qiaosheng Zhang; LEI BAI; YAN Zheng; Jianye HAO,,,spot2026.txt
+1,2026,paper,Near-Optimal Regret for KL-Regularized Multi-Armed Bandits,Kaixuan Ji; Qingyue Zhao; Heyang Zhao; Qiwei Di; Quanquan Gu,,,spot2026.txt
+1,2026,paper,TOUCAN: Synthesizing 1.5M Tool-Agentic Data from Real-World MCP Environments,Zhangchen Xu; Adriana Meza Soria; Shawn Tan; Anurag Roy; Ashish Sunil Agrawal; Radha Poovendran; Rameswar Panda,,,spot2026.txt
+1,2026,paper,Making Complex Reasoning Student-Friendly: A Hybrid LLM-to-SLM Distillation Framework,Yongjin Yang; Yinghui He; Jiarui Liu; Zhijing Jin,,,spot2026.txt
+1,2026,paper,Federated Agent Reinforcement Learning,Canyu Chen; Kangyu Zhu; Zhaorun Chen; Zhanhui Zhou; Shizhe Diao; Yiping Lu; Tian Li; Manling Li; Dawn Song,,,spot2026.txt
+1,2026,paper,Reasoning as Compression: Unifying Budget Forcing via the Conditional Information Bottleneck,Fabio Valerio Massoli; Andrey Kuzmin; Arash Behboodi,,,spot2026.txt
+1,2026,paper,Reasoning Cache: Learning to Extrapolate to Long Lengths via Short-Length RL,Ian Wu; Yuxiao Qu; Amrith Setlur; Aviral Kumar,,,spot2026.txt
+1,2026,paper,Efficient RL Training for LLMs with Experience Replay,Charles Arnal; Vivien Cabannes; Taco Cohen; Julia Kempe; Rémi Munos,,,spot2026.txt
+1,2026,paper,DGPO: Decoupled Gradient Policy Optimization for RLVR in LLMs,Xiaoliang Fu; Jiaye Lin; Yangyi Fang; Cong Qin; Chaowen Hu; Binbin Zheng; Zekai Shao,,,spot2026.txt
+1,2026,paper,Prescriptive Scaling Reveals the Evolution of Language Model Capabilities,Hanlin Zhang; Jikai Jin; Vasilis Syrgkanis; Sham M. Kakade,,,spot2026.txt
+1,2026,paper,From Atomic to Composite: Reinforcement Learning Enables Generalization in Complementary Reasoning,Sitao Cheng; Xunjian Yin; Ruiwen Zhou; Yuxuan Li; Xinyi Wang; Liangming Pan; William Yang Wang; Victor Zhong,,,spot2026.txt
+1,2026,paper,A-3PO: Accelerating Asynchronous LLM Training with Staleness-aware Proximal Policy Approximation,Xiaocan Li; Zheng Shen; Shiliang Wu,,,spot2026.txt
+1,2026,paper,Training-Free Dynamic Upcycling of Expert Language Models,Eros Fanì; Oguzhan Ersoy,,,spot2026.txt
+1,2026,paper,F-GRPO: Don't Let Your Policy Learn the Obvious and Forget the Rare,Daniil Plyusov; Alexey Gorbatovski; Boris Shaposhnikov; Viacheslav Sinii; Alexey Malakhov; Daniil Gavrilov,,,spot2026.txt
+1,2026,paper,Privileged Information Distillation for Language Models,Emiliano Penaloza; Dheeraj Vattikonda; Nicolas Gontier; Alexandre Lacoste; Laurent Charlin; Massimo Caccia,,,spot2026.txt
+1,2026,paper,RL-VLA$^3$: Reinforcement Learning VLA Accelerating via Full Asynchronism,Zhong Guan; Haoran Sun; Yongjian Guo; Shuai Di; Xiaodong Bai; Jing Long; Tianyun Zhao; Luomingxi; Hongke Zhao; Likang Wu; Xiaotie Deng; Xi Xiao; Sheng Wen; Yicheng Gong; Junwu Xiong,,,spot2026.txt
+1,2026,paper,Scaling Reward Modeling without Human Supervision,Jingxuan Fan; Yueying Li; Zhenting Qi; Dinghuai Zhang; Kianté Brantley; Sham M. Kakade; Hanlin Zhang,,,spot2026.txt
+1,2026,paper,Maximum Likelihood Reinforcement Learning,Fahim Tajwar; Guanning Zeng; Yueer Zhou; Yuda Song; Daman Arora; Yiding Jiang; Jeff Schneider; Ruslan Salakhutdinov; Haiwen Feng; Andrea Zanette,,,spot2026.txt
+1,2026,paper,BugPilot: Complex Bug Generation for Efficient Learning of SWE Skills,Atharv Sonwane; Isadora White; Hyunji Lee; Matheus Pereira; Lucas Caccia; Minseon Kim; Zhengyan Shi; Chinmay Singh; Alessandro Sordoni; Marc-Alexandre Côté; Xingdi Yuan,,,spot2026.txt
+1,2026,paper,When Tokens Decay and Turns Amplify: A Dual-Granularity Framework for Multi-Turn Preference Optimization,Yangyi Fang; Jiaye Lin; Xiaoliang Fu; Haolin Shi; Cong Qin; Chaowen Hu,,,spot2026.txt
+1,2026,paper,Shape of Thought: When Distribution Matters More than Correctness in Reasoning Tasks,Abhranil Chandra; Ayush Agrawal; Arian Hosseini; Sebastian Fischmeister; Rishabh Agarwal; Navin Goyal; Aaron Courville,,,spot2026.txt
+1,2026,paper,QFT: Quantized Full-parameter Tuning of LLMs with Affordable Resources,Zhikai Li; Xiaoxuan Liu; Banghua Zhu; Zhen Dong; Kurt Keutzer,,,spot2026.txt
+1,2026,paper,Coverage Improvement and Fast Convergence of On-policy Preference Learning,Juno Kim; Jihun Yun; Jason D. Lee; Kwang-Sung Jun,,,spot2026.txt
+1,2026,paper,Escaping the Mode: Multi Answer Reinforcement Learning in LMs,Isha Puri; Mehul Damani; Idan Shenfeld; Marzyeh Ghassemi; Jacob Andreas; Yoon Kim,,,spot2026.txt
+1,2026,paper,Efficient and Stable Scaling of Reinforcement Learning for LLMs via Dynamic Allocation and Gradient Modulation,Yangyi Fang; Jiaye Lin; Xiaoliang Fu; Cong Qin; Haolin Shi; Chaowen Hu,,,spot2026.txt
+1,2026,paper,Entropy-Aware On-Policy Distillation of Language Models,Woogyeol Jin; Taywon Min; Yongjin Yang; Swanand Ravindra Kadhe; Yi Zhou; Dennis Wei; Nathalie Baracaldo; Kimin Lee,,,spot2026.txt
+1,2026,paper,DELTA4: Sparse Matrix-Vector Multiplication for Low Sparsity,Vladimír Macko; Vladimír Boža,,,spot2026.txt
+1,2026,paper,Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision,Dulhan Jayalath; Shashwat Goel; Thomas Foster; Parag Jain; Suchin Gururangan; Cheng Zhang; Anirudh Goyal; Alan Schelten,,,spot2026.txt
+1,2026,paper,V1: Unifying Generation and Self-Verification for Parallel Reasoners,Harman Singh; Xiuyu Li; Kusha Sareen; Monishwaran Maheswaran; Sijun Tan; Xiaoxia Wu; Junxiong Wang; Alpay Ariyak; Qingyang Wu; Samir Khaki; Rishabh Tiwari; Long Lian; Yucheng Lu; Boyi Li; Alane Suhr; Ben Athiwaratkun; Kurt Keutzer,,,spot2026.txt
+1,2026,paper,CLEANER: Self-Purified Trajectories Boost Agentic Reinforcement Learning,Tianshi Xu; Yuteng Chen; Meng Li,,,spot2026.txt
+1,2026,paper,Countdown-Code: A Testbed for Studying The Emergence and Generalization of Reward Hacking,Muhammad Khalifa; Zohaib Khan; Omer Tafveez; Hao Peng; Lu Wang,,,spot2026.txt
+1,2026,paper,Learning Useful Supervision for Reinforcement Learning in Reasoning Models,Liang Chen; Xueting Han; Li Shen; Jing Bai; Kam-Fai Wong,,,spot2026.txt
+1,2026,paper,Recontextualization Mitigates Specification Gaming without Modifying the Specification,Ariana Azarbal; Victor Gillioz; Vladimir Ivanov; Bryce Woodworth; Jacob Drori; Nevan Wichers; Aram Ebtekar; Alex Cloud; Alexander Matt Turner,,,spot2026.txt
+1,2026,paper,Learning Discriminative Process Reward Models without Step Labels,Kingsley Kim; Haolin Liu; Chen-Yu Wei,,,spot2026.txt
+1,2026,paper,Is the Importance Ratio Necessary for Stable Reinforcement Learning in LLMs?,Shuibai Zhang; Junhyuck Kim; Gyeongman Kim; Jaewoong Cho,,,spot2026.txt
+1,2026,paper,Towards Understanding the Benefits of Online Imitation Learning,Huaqing Zhang; Jingchu Gai; Juno Kim; Bingbin Liu; Andrej Risteski,,,spot2026.txt
+1,2026,paper,DIRICHLET-PRIOR SHAPING: GUIDING EXPERT SPECIALIZATION IN UPCYCLED MOES,Leyla Mirvakhabova; Babak Ehteshami Bejnordi; Gaurav Kumar; Hanxue Liang; Wanru Zhao; Paul N. Whatmough,,,spot2026.txt
+1,2026,paper,Reinforcement Learning via Self-Distillation,Jonas Hübotter; Frederike Lübeck; Lejs Deen Behric; Anton Baumann; Marco Bagatella; Daniel Marta; Ido Hakimi; Idan Shenfeld; Thomas Kleine Buening; Carlos Guestrin; Andreas Krause,,,spot2026.txt
+1,2026,paper,RL Excursions during Pre-training: How early is too early for On-policy Learning?,Rachit Bansal; Clara Mohri; Tian Qin; David Alvarez-Melis; Sham M. Kakade,,,spot2026.txt
+1,2026,paper,Scaling Search-Augmented LLM Reasoning via Adaptive Information Control,Siheng Xiong; Oguzhan Gungordu; Blair Johnson; James Clayton Kerce; Faramarz Fekri,,,spot2026.txt
+1,2026,paper,Execution-Grounded Credit Assignment for GRPO in Code Generation,Abhijit Kumar; Shikhar Gupta; Natalya Kumar,,,spot2026.txt
+1,2026,paper,Semantic Tube Prediction: Beating LLM Data Efficiency with JEPA,Hai Huang; Yann LeCun; Randall Balestriero,,,spot2026.txt
+1,2026,paper,Expanding the Capabilities of Reinforcement Learning via Text Feedback,Yuda Song; Lili Chen; Fahim Tajwar; Rémi Munos; Deepak Pathak; Drew Bagnell; Aarti Singh; Andrea Zanette,,,spot2026.txt
+1,2026,paper,Challenges in Inference-Time Scaling with Uncertainty-Aware Tree Search,Jacopo Minniti; Neil Band; Tim G. J. Rudner,,,spot2026.txt
+1,2026,paper,Hierarchical Agenda Reasoning for Strategic Multi-Turn Dialogue Agents,Marwa Abdulhai; Ryan Cheng; Aryansh Shrivastava; Aviral Kumar; Sergey Levine,,,spot2026.txt
+1,2026,paper,VerlTool: Towards Holistic Agentic Reinforcement Learning with Tool Use,Dongfu Jiang; Yi Lu; Zhuofeng Li; Zhiheng Lyu; Ping Nie; Haozhe Wang; Alex Su; Hui Chen; Kai Zou; Chao Du; Tianyu Pang; Wenhu Chen,,,spot2026.txt
+1,2026,paper,RewardFlow: Topology-Aware Reward Propagation on State Graphs for Agentic RL with Large Language Models,Xiao Feng; Bo Han; Zhanke Zhou; Jiaqi Fan; Jiangchao Yao; Ka Ho Li; Dahai Yu; Michael Ng,,,spot2026.txt
+1,2026,paper,Beyond Log Likelihood: Probability-Based Objectives for Supervised Fine-Tuning across the Model Capability Continuum,Gaotang Li; Ruizhong Qiu; Xiusi Chen; Heng Ji; Hanghang Tong,,,spot2026.txt
+1,2026,paper,TestSmith: Reinforcement Learning for Unit Test Generation with Synthetic Perturbations,Stanley Yu; Roger Jin,,,spot2026.txt
+1,2026,paper,On quantizing the state of the Muon optimizer,Aman Gupta; Rafael Celente; Abhishek Shivanna; Daniel Thomas Braithwaite; Gregory Dexter; Shao Tang; Hiroto Udagawa; Daniel Silva; Rohan Ramanath; Sathiya Keerthi,,,spot2026.txt
+1,2026,paper,Compute-Efficient GRPO Training,Rajat Ghosh; Vaishnavi Bhargava; Debojyoti Dutta,,,spot2026.txt
+1,2026,paper,Actor-Curator: Scalable Adaptive Curriculum Learning for LLM Post-Training,Zhengyao Gu; Jonathan Light; Raul Astudillo; Ziyu Ye; Langzhou He; Wei Cheng; Santiago Paternain; Philip S. Yu; Yisong Yue,,,spot2026.txt
+1,2026,paper,Reuse your FLOPs: Scaling RL on Hard Problems by Conditioning on Very Off-Policy Prefixes,Amrith Setlur; Zijian Wang; Andrew Cohen; Paria Rashidinejad; Sang Michael Xie,,,spot2026.txt
+1,2026,paper,Counterfactual Credit Assignment for Policy Optimization,Mykola Khandoga; Rui Yuan; Vinay kumar Sankarapu,,,spot2026.txt
+1,2026,paper,IsoCompute Playbook: Optimally Scaling Sampling Compute for LLM RL,Zhoujun Cheng; Yutao Xie; Yuxiao Qu; Amrith Setlur; Shibo Hao; Varad Pimpalkhute; Tongtong Liang; Feng Yao; Zhengzhong Liu; Eric P. Xing; Virginia Smith; Ruslan Salakhutdinov; Zhiting Hu; Taylor W. Killian; Aviral Kumar,,,spot2026.txt
+1,2026,paper,Sparse Attention for Efficient LLM Reinforcement Learning,Yang Zhou; Ranajoy Sadhukhan; Zhaofeng Sun; Zhuoming Chen; Souvik Kundu; Saket Dingliwal; Sai Muralidhar Jayanthi; Aram Galstyan; Haizhong Zheng; Beidi Chen,,,spot2026.txt
+1,2026,paper,Weight Space Detection of Backdoors in LoRA Adapters,David Puertolas Merenciano; Ekaterina Vasyagina; Raghav Dixit; Kevin Zhu; Ruizhe Li; Maheep Chaudhary,,,spot2026.txt
+1,2026,paper,Corecraft: Training Generalizable Agents on High-Fidelity RL Environments,Sushant Mehta,,,spot2026.txt
+1,2026,paper,NyoomFloat12: Lossless 12-bit Weight Compression for Post-Training Inference,Sylvie Liberman; Tianyi Zhang; Daniel Y Fu,,,spot2026.txt
+1,2026,paper,Jointly Reinforcing Diversity and Quality in Language Model Generations,Tianjian Li; Yiming Zhang; Ping Yu; Swarnadeep Saha; Daniel Khashabi; Jason E Weston; Jack Lanchantin; Tianlu Wang,,,spot2026.txt
+1,2026,session,Organizers,,,,spot2026.txt
+1,2026,talk,Organizing committee,Devvrit Khatri (organizer); Rishabh Tiwari (organizer); Lovish Madaan (organizer); Sewon Min (organizer); Gagan Jain (organizer); Nan Rosemary Ke (organizer); Kurt Keutzer (organizer); Prateek Jain (organizer),Organizers,,spot2026.txt

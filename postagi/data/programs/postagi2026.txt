@@ -1,0 +1,42 @@
+# Post-AGI 2026, held with ICLR 2026
+# source: https://iclr.cc/virtual/2026/workshop/10000800 (read 2026-12-23)
+# source: https://openreview.net/ (the accepted papers of the workshop, read 2026-12-23)
+Token Taxes: mitigating AGI's economic risks | Lucas Irwin {Lucas Irwin Dblpeacxdgcj}; Tung-Yu Wu {Tung-Yu Wu Dblpjgxjcja}; Fazl Barez {Fazl Barez Dblpdaixcffa}
+The Invisibility Hypothesis: Promises of AGI and the Future of the Global South | Leopoldo Julian Lechuga Lopez {Leopoldo Julian Lechuga Lopez Dblpdeexcbfb}; Luis Lara {Luis Lara Dblphfxdghe}
+Post-AGI Physical World Foundation Models: Event-Conditional Dynamics, Topology Transfer, and Risk-Limiting Guarantees | Linda Hong Cheng
+Email in the Era of LLMs | Dang Nguyen {Dang Nguyen Dblpbiixcgjj}; Harvey Yiyun Fu {Harvey Yiyun Fu Dblpdeixfjbd}; Peter West {Peter West Dblpbhjxefih}; Chenhao Tan {Chenhao Tan Dblpjfxidbe}; Ari Holtzman {Ari Holtzman Dblpcafxjacj}
+Goal-Directed Behaviour and its Implications for Superintelligence | Soumya Banerjee {Soumya Banerjee Dblpafxfgfe}; Roly Perera {Roly Perera Dblpchxcgfb}
+The Post-AGI Law Firm: Re-Pricing Trust and Restructuring Cross-Border Legal Services | David Scott Lewis; Haley Yi {Haley Yi Dblpebexhcja}
+ReasonBENCH: Benchmarking the (In)Stability of LLM Reasoning | Nearchos Potamitis {Nearchos Potamitis Dblpdhhxjhff}; Lars Henning Klein {Lars Henning Klein Dblpdhbxjiee}; Akhil Arora {Akhil Arora Dblpbbixdhbf}
+Forecasting Research Success Through Learned Comparison of Scientific Ideas | Srujan P Mule {Srujan P Mule Dblpedhxjecd}; Aniketh Garikaparthi {Aniketh Garikaparthi Dblpeafxggad}; Manasi Patwardhan {Manasi Patwardhan Dblpbhhxhdbf}
+Beyond the Answer: Decoding the Behavior of LLMs as Scientific Reasoners | Rohan Pandey {Rohan Pandey Dblpcffxifbc}; Eric Ye {Eric Ye Dblpdaaxiiei}; Michael Li {Michael Li Dblpebxjge}
+Silicon Reviewers: Simulating Expert Panels to Test Funding Mechanisms | Arul Murugan {Arul Murugan Dblpeddxfhae}; Saqib Mumtaz {Saqib Mumtaz Dblpdaaxcdbj}; Abhishek Nagaraj {Abhishek Nagaraj Dblpcccxghac}
+Policy myopia as a mechanism of GRADUAL DISEMPOWERMENT in Post-AGI governance, Circa 2049 | Subramanyam Sahoo {Subramanyam Sahoo Dblpdjaxjdaf}
+Participatory Governance for AGI Societal Impact: A Case Study of AI Ethics Community Reflexivity | Shiran Dudy {Shiran Dudy Dblpbgjxaede}; Yanan Long {Yanan Long Dblpdaaxebac}
+Recursive Oversight Decomposition: Domain-Specific Validation in Post-AGI Science | Abdul Wahid; Shreyas Ramachandran {Shreyas Ramachandran Dblpeabxjijj}
+AGI Needs Hunger: Metabolic Grounding as a Constraint on Artificial Agency | Sahil Gupta {Sahil Gupta Dblpbdhxggcd}
+Regulation-Aware Legal Digital Twins: Constrained World Models for Counterfactual Contract Performance, Compliance, and Damages | Haley Yi {Haley Yi Dblpebexhcja}
+Will AGI Accelerate Algorithmic Patriarchy? Digital Gender Circularity in the Generative AI Era | Linda Hong Cheng
+Agentic Uncertainty Reveals Agentic Overconfidence | Jean Kaddour {Jean Kaddour Dblpcdcxjfjc}; Srijan Patel {Srijan Patel Dblpecjxihih}; Gbetondji Jean-Sebastien Dovonon {Gbetondji Jean-Sebastien Dovonon Dblpdecxcjce}; Leo Richter {Leo Richter Dblpdjbxfdea}; Pasquale Minervini {Pasquale Minervini Dblpfixbabec}; Matt J. Kusner {Matt J. Kusner Dblpbcaxhhaa}
+How AI Impacts Skill Formation | Judy Hanwen Shen {Judy Hanwen Shen Dblpcbhxcced}; Alex Tamkin {Alex Tamkin Dblpcdhxidjf}
+The Verification Bottleneck: Managing Trust in Post-AGI Science | Arul Murugan {Arul Murugan Dblpeddxfhae}
+Alien Science: Sampling Coherent but Cognitively Unavailable Research Directions from Idea Atoms | Alejandro Hernandez {Alejandro Hernandez Dblpdfxgabh}; Martin Weiss {Martin Weiss Dblpbcxdcba}; Levin Brinkmann {Levin Brinkmann Dblpcehxjgjc}; Anirudh Goyal {Anirudh Goyal Dblpbhcxbadj}; Nasim Rahaman {Nasim Rahaman Dblpcccxdbgf}
+Efficiency vs Demand in AI Electricity: Implications for Post-AGI Scaling | Doyi Kim {Doyi Kim Dblpddfxcebd}; Jiseok Ahn {Jiseok Ahn Dblpedcxbbhe}; Haewon McJeon {Haewon McJeon Dblpedcxbdig}; Changick Kim {Changick Kim Dblpeaxfjjj}
+Stop Automating Peer Review Without Rigorous Evaluation | Joachim Baumann {Joachim Baumann Dblpdgxebieyc}; Jiaxin Pei {Jiaxin Pei Dblpccixffcg}; Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}; Dirk Hovy {Dirk Hovy Dblpicxibfj}
+Towards Equitable Post-AGI Futures: The Imperative for Multimodal AI Assurance in the Global South | Arijit Patra {Arijit Patra Dblpcafxfjib}; Tapabrata Chakraborti {Tapabrata Chakraborti Dblpbehxjjbh}
+Agentic Thought Collectives: Multi-Agent Communities for Open-ended Scientific Discovery | Prabhant Singh {Prabhant Singh Dblpcedxdffd}; Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef}
+When Stabilizers Destabilize: AGI and the Structural Vulnerability of Contribution-Based Welfare States | Paul Lürssen
+The Arbitration Legitimacy Stack: Due Process, Explainability, and Enforceability of AI-Augmented Awards in a Post-AGI World | Haley Yi {Haley Yi Dblpebexhcja}; David Scott Lewis
+Skills, Benchmarks, and Verification Are What AI-Assisted Research Needs | Patrik Reizinger {Patrik Reizinger Dblpcejxfebc}; Wieland Brendel {Wieland Brendel Dblpdhxbbbah}
+Sparking Scientific Creativity via LLM-Driven Interdisciplinary Inspiration | Priyanka Kargupta {Priyanka Kargupta Dblpcfhxighd}; Shuhaib Mehri {Shuhaib Mehri Dblpdfjxgjfd}; Dilek Hakkani-Tür {Dilek Hakkani-Tür Dblphxdilekzhakkanitur}; Jiawei Han {Jiawei Han Dblphxjiaweihan}
+Thinking About Thinking With Machines That Think | Zachary F. Mainen {Zachary F. Mainen Dblpbjxdacg}; Carlos Stein Brito {Carlos Stein Brito Dblpeaixdfag}; Mariana Amendoeira Duarte; Adrian Razvan Sandru; Kumar Neelabh {Kumar Neelabh Dblpeafxbgbi}; Margarida Lopes Gingeira; Mengjiao Zuo; Philippine Decaix; Dunya Yasser Assaf; Ariel Ziqian Xu
+Do Language Models Provide Useful Priors for Autonomous Scientific Search? A Calibration Study | Akarsh Jha
+Accelerating Scientific Discovery with Autonomous Goal-evolving Agents | Yuanqi Du {Yuanqi Du Dblpcggxcidh}; Botao Yu {Botao Yu Dblpbfaxcfjg}; Tianyu Liu {Tianyu Liu Dblpbdexbajjyf}; Tony Shen {Tony Shen Dblpcbixigcg}; Junwu Chen {Junwu Chen Dblpcgaxedab}; Jan G. Rittig {Jan G. Rittig Dblpdcbxjjfa}; Kunyang Sun {Kunyang Sun Dblpcfgxajjj}; Yikun Zhang {Yikun Zhang Dblpjexcgag}; Cassandra Masschelein {Cassandra Masschelein Dblpeaixbhce}; Yingze Wang {Yingze Wang Dblpgixhgfi}; Haorui Wang {Haorui Wang Dblpchcxjbad}; Haojun Jia {Haojun Jia Dblpdeexhijb}; Chao Zhang {Chao Zhang Dblpjexdabjybe}; Hongyu Zhao {Hongyu Zhao Dblpcgxgffeyd}; Martin Ester {Martin Ester Dblpexmartinester}; Teresa Head-Gordon {Teresa Head-Gordon Dblpeaxbdhe}; Carla P Gomes {Carla P Gomes Dblpgxcarlapgomes}; Huan Sun {Huan Sun Dblpddxcjfcyb}; Chenru Duan {Chenru Duan Dblpcjgxaaaf}; Philippe Schwaller {Philippe Schwaller Dblpcajxjgdc}; Wengong Jin {Wengong Jin Dblpbhdxggca}
+@session Talks and panels |
+@talk Future of Work with AI Agents | Diyi Yang {Diyi Yang Dblphaxbbbef}
+@talk Speculations on Scientific Discovery Post-AGI: What Becomes Easy and What Doesn't | Francesco Locatello {Francesco Locatello Dblpbjfxgahe}
+@talk The Implications of Large-Scale Test-Time Compute | Noam Brown {Noam Brown Dblpbejxbdcj}
+@talk Open-Ended, Quality Diversity, and AI-Generating Algorithms in the Era of Foundation Models | Jeff Clune {Jeff Clune Dblpejxchjj}
+@talk Advice for a (young) investigator in the first and last days of the Anthropocene | Jascha Sohl-Dickstein {Jascha Sohl-Dickstein Dblpfbxhbbh}
+@session Organizers |
+@talk Organizing committee | Donato Crisostomi {Donato Crisostomi Dblpdccxbaif} [organizer]; Andrea Santilli {Andrea Santilli Dblpbhjxhaei} [organizer]; Pratyusha Sharma {Pratyusha Sharma Dblpccixhjae} [organizer]; Valentina Pyatkin {Valentina Pyatkin Dblpcaexbbgf} [organizer]; Zorah Lähner {Zorah Lähner Dblpbhfxbgdf} [organizer]; Emanuele Rodolà {Emanuele Rodolà Dblpfexieab} [organizer]

@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Dependency Structure Misspecification in Multi-Source Weak Supervision Models,Salva Rühling Cachay; Benedikt Boecking; Artur Dubrawski,,,wsl2021.txt
+1,2021,paper,AutoTriggER: Named Entity Recognition with Auxiliary Trigger Extraction,Dong-Ho Lee; Ravi Kiran Selvam; Sheikh Muhammad Sarwar; Bill Yuchen Lin; Mahak Agarwal; Fred Morstatter; Jay Pujara; Elizabeth Boschee; James Allan; Xiang Ren,,,wsl2021.txt
+1,2021,paper,Handling Long-Tail Queries with Slice-Aware Conversational Systems,Cheng Wang; Sun Kim; Taiwoo Park; Sajal Choudhary; Sunghyun Park; Young-Bum Kim; Ruhi Sarikaya; Sungjin Lee,,,wsl2021.txt
+1,2021,paper,TADPOLE: Task ADapted Pre-training via anOmaLy dEtection,Vivek Madan; Ashish Khetan; Zohar S. Karnin,,,wsl2021.txt
+1,2021,paper,Active WeaSuL: Improving Weak Supervision with Active Learning,Samantha Biegel; Rafah El-Khatib; Luiz Otávio Vilas Boas Oliveira; Max Baak; Nanne Aben,,,wsl2021.txt
+1,2021,paper,Weakly Supervised Multi-task Learning for Concept-based Explainability,Catarina G. Belém; Vladimir Balayan; Pedro Saleiro; Pedro Bizarro,,,wsl2021.txt
+1,2021,paper,Using system context information to complement weakly labeled data,Matthias Meyer; Michaela Wenner; Clément Hibert; Fabian Walter; Lothar Thiele,,,wsl2021.txt
+1,2021,paper,Is Disentanglement all you need? Comparing Concept-based & Disentanglement Approaches,Dmitry Kazhdan; Botty Dimanov; Helena Andrés-Terré; Mateja Jamnik; Pietro Liò; Adrian Weller,,,wsl2021.txt
+1,2021,paper,Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks,Curtis G. Northcutt; Anish Athalye; Jonas Mueller,,,wsl2021.txt
+1,2021,session,Talks and panels,,,,wsl2021.txt
+1,2021,invited,Natural Language Understanding with Incidental Supervision,Dan Roth,Talks and panels,,wsl2021.txt
+1,2021,invited,Weak Supervision for Cross-Lingual Semantic Analysis,Marine Carpuat,Talks and panels,,wsl2021.txt
+1,2021,invited,InfoSurgeon: Cross-media Weak Supervision for Knowledge-Element Level Fake News Detection,Heng Ji,Talks and panels,,wsl2021.txt
+1,2021,invited,Robust Deep Learning and Applications,Lu Jiang,Talks and panels,,wsl2021.txt
+1,2021,invited,Snorkel: Programmatically Labeling Training Data,Paroma Varma,Talks and panels,,wsl2021.txt
+1,2021,talk,Tabular Data Modeling via Contextual Embeddings,Xin Huang,Talks and panels,,wsl2021.txt
+1,2021,talk,Transformer Language Models as Universal Computation Engines,Kevin Lu,Talks and panels,,wsl2021.txt
+1,2021,talk,Better Adaptation to Distribution Shifts with Robust Pseudo-Labeling,Evgenia Rusak,Talks and panels,,wsl2021.txt
+1,2021,talk,CIGMO: Learning categorical invariant deep generative models from grouped data,Haruo Hosoya,Talks and panels,,wsl2021.txt
+1,2021,talk,Pre-Training by Completing Points Cloud,Hanchen Wang,Talks and panels,,wsl2021.txt
+1,2021,talk,Weakly-Supervised Group Disentanglement using Total Correlation,Linh Tran,Talks and panels,,wsl2021.txt
+1,2021,session,Organizers,,,,wsl2021.txt
+1,2021,talk,Organizing committee,Benjamin Roth (organizer); Barbara Plank (organizer); Alex Ratner (organizer); Katharina Kann (organizer); Dietrich Klakow (organizer); Michael Hedderich (organizer),Organizers,,wsl2021.txt

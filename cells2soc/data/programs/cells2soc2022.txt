@@ -1,0 +1,33 @@
+# Cells to Societies 2022, held with ICLR 2022
+# source: https://iclr.cc/virtual/2022/workshop/4553 (read 2026-12-23)
+Collective Discussion | Ted Chiang {Ted Chiang Dblpddexhfih}; Christine Caldwell; Michael Mozer {Michael Mozer Dblpmxmichaelcmozer}; Jessica Flack
+HyperNCA: Growing Developmental Networks with Neural Cellular Automata | Elias Najarro {Elias Najarro Dblpcgjxjhbf}; Shyam Sudhakaran {Shyam Sudhakaran Dblpcdcxbice}; Claire Glanois {Claire Glanois Dblpcibxhbhe}; Sebastian Risi {Sebastian Risi Dblpibxhbid}
+Collective control of modular soft robots via embodied Spiking Neural Cellular Automata | Giorgia Nadizar {Giorgia Nadizar Dblpcjhxacfd}; Eric Medvet {Eric Medvet Dblpejxfjdh}; Stefano Nichele {Stefano Nichele Dblphjxifhb}; Sidney Pontes-Filho {Sidney Pontes-Filho Dblpccaxecij}
+A Unified Substrate for Body-Brain Co-evolution | Sidney Pontes-Filho {Sidney Pontes-Filho Dblpccaxecij}; Kathryn Walker {Kathryn Walker Dblpcgixbiie}; Elias Najarro {Elias Najarro Dblpcgjxjhbf}; Stefano Nichele {Stefano Nichele Dblphjxifhb}; Sebastian Risi {Sebastian Risi Dblpibxhbid}
+Learning to Share in Multi-Agent Reinforcement Learning | Yuxuan Yi {Yuxuan Yi Dblpdajxfiej}; Ge Li {Ge Li Dblpcexhbcyc}; Yaowei Wang {Yaowei Wang Dblpgixcjjcyb}; Zongqing Lu {Zongqing Lu Dblpjjxjgfyc}
+Non-linear dynamics of collective learning in uncertain environments | Wolfram Barfuss {Wolfram Barfuss Dblpbhgxfcdj}; Richard Mann {Richard Mann Dblpcbxehhc}
+Summarizing Societies: Agent Abstraction in Multi-Agent Reinforcement Learning | Matt Riemer; Maximilian Puelma Touzel {Maximilian Puelma Touzel Dblpbhexijih}; Amin Memarian {Amin Memarian Dblpeefxefcc}; Rupali Bhati {Rupali Bhati Dblpccdxedbd}; Irina Rish {Irina Rish Dblprxirinarish}
+Efficiently Evolving Swarm Behaviors Using Grammatical Evolution With PPA-style Behavior Trees | Aadesh Neupane {Aadesh Neupane Dblpcabxjjdj}; Michael Goodrich {Michael Goodrich Dblpgxmichaelagoodrich}
+Toward Evolutionary Autocurricula: Emergent Sociality from Inclusive Rewards | Andries Rosseau {Andries Rosseau Dblpebbxheia}; Raphael Avalos Martinez de Escobar; Ann Nowe {Ann Nowe Dblpjfxcdc}
+Continual Learning with Deep Artificial Neurons | Blake Camp {Blake Camp Dblpcaexfdfc}; Jaya Krishna Mandivarapu {Jaya Krishna Mandivarapu Dblpcaexfdad}; Rolando Estrada {Rolando Estrada Dblpjhxheec}
+Local Learning with Neuron Groups | Adeetya Patel {Adeetya Patel Dblpddhxjhji}; Michael Eickenberg {Michael Eickenberg Dblpbbhxhcgi}; Eugene Belilovsky {Eugene Belilovsky Dblpecxbbeef}
+Know Thy Student: Interactive Learning with Gaussian Processes | Rose Wang {Rose Wang Dblpcfjxbfaa}; Mike Wu {Mike Wu Dblphhxbedc}; Noah Goodman {Noah Goodman Dblpjgxbcbg}
+Goal-Guided Neural Cellular Automata: Learning to Control Self-Organising Systems | Shyam Sudhakaran {Shyam Sudhakaran Dblpcdcxbice}; Elias Najarro {Elias Najarro Dblpcgjxjhbf}; Sebastian Risi {Sebastian Risi Dblpibxhbid}
+Designing Neural Network Collectives | Namid Stillman {Namid Stillman Dblpcgcxggfg}; Zohar Neu
+@session Talks and panels |
+@talk Assisting scientific discovery in complex systems | Mayalen Etcheverry {Mayalen Etcheverry Dblpccgxhaid}
+@talk Differentiable self-organizing systems | Alexander Mordvintsev {Alexander Mordvintsev Dblpcacxccbg}
+@talk Natural Induction: Conditions for spontaneous adaptation in dynamical systems | Richard Watson
+@talk Open-Ended Evolution as an Emergent Self-Organizing Search Process | Germàn Kruszewski {Germàn Kruszewski Dblpbbhxebbc}
+@talk Digient education: how might we teach artificial lifeforms? | Ted Chiang {Ted Chiang Dblpddexhfih}
+@talk The accumulation of intelligence in societies via cumulative cultural evolution | Christine Caldwell
+@talk Human and machine learning across time scales | Michael Mozer {Michael Mozer Dblpmxmichaelcmozer}
+@talk Hourglass Emergence | Jessica Flack
+@talk The Wisdom of the Body: evolutionary origins and implications of multi-scale intelligence | Michael Levin {Michael Levin Dblpdjxbcjayb}
+@talk The Singularity will occur - and be collective | David Wolpert {David Wolpert Dblpffxjdbcyb}
+@talk A multiscale social model of intelligence | Blaise Aguera y Arcas {Blaise Aguera y Arcas Dblphbxgdhi}
+@panel Panel Discussion | Mayalen Etcheverry {Mayalen Etcheverry Dblpccgxhaid}; Alexander Mordvintsev {Alexander Mordvintsev Dblpcacxccbg}; Richard Watson; Olaf Witkowski {Olaf Witkowski Dblpbgdxicaf}
+@panel Panel Discussion | Ted Chiang {Ted Chiang Dblpddexhfih}; Christine Caldwell; Michael Mozer {Michael Mozer Dblpmxmichaelcmozer}; Jessica Flack; Mark Sandler {Mark Sandler Dblpsxmarksandler}
+@panel Panel Discussion | Michael Levin {Michael Levin Dblpdjxbcjayb}; David Wolpert {David Wolpert Dblpffxjdbcyb}; Blaise Aguera y Arcas {Blaise Aguera y Arcas Dblphbxgdhi}; Jan Feyereisl {Jan Feyereisl Dblpjexdhai}
+@session Organizers |
+@talk Organizing committee | Jan Feyereisl {Jan Feyereisl Dblpjexdhai} [organizer]; Olga Afanasjeva {Olga Afanasjeva Dblpcffxfagd} [organizer]; Jitka Cejkova {Jitka Cejkova Dblpbgdxibci} [organizer]; Martin Poliak {Martin Poliak Dblpbeixbjab} [organizer]; Mark Sandler {Mark Sandler Dblpsxmarksandler} [organizer]; Max Vladymyrov {Max Vladymyrov Dblpbbgxdafj} [organizer]

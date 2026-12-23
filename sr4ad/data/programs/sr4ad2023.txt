@@ -1,0 +1,13 @@
+# SR4AD 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12831 (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Scene Understanding beyond the Visible | Hang Qiu {Hang Qiu Dblpcaxbdadyb}
+@talk Vision-Centric Autonomous Driving: Perception, Prediction and Mapping | Hang Zhao
+@talk Robust Visual Perception for All Domains: Domain Synthesis, Adaptation, and Generalization | Dengxin Dai {Dengxin Dai Dblpjixigbg}
+@talk Towards Generative Photorealistic Simulation | Yiyi Liao {Yiyi Liao Dblpbdjxahgb}
+@talk Learning a Globally Scalable Driving Intelligence | Jamie Shotton {Jamie Shotton Dblpehxfhc}
+@talk Optimizing Internal Network Representations for Geometric and Semantic Perception | Christos Sakaridis {Christos Sakaridis Dblpbiixfifi}
+@talk Secure and Safe Autonomous Driving in Adversarial Environments | Bo Li
+@session Organizers |
+@talk Organizing committee | Hongyang Li [organizer]; Mengye Ren {Mengye Ren Dblpbgdxbjfc} [organizer]; Li Chen [organizer]; Chonghao Sima {Chonghao Sima Dblpdbhxaeef} [organizer]; Kashyap Chitta {Kashyap Chitta Dblpccaxdhgf} [organizer]; Holger Caesar {Holger Caesar Dblpbcfxhega} [organizer]; Ping Luo [organizer]; Wei Zhang [organizer]

@@ -1,0 +1,65 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Ditto: Fair and Robust Federated Learning Through Personalization,Tian Li; Shengyuan Hu; Ahmad Beirami; Virginia Smith,,,aisecure2021.txt
+1,2021,paper,RobustBench: a standardized adversarial robustness benchmark,Francesco Croce; Maksym Andriushchenko; Vikash Sehwag; Nicolas Flammarion; Mung Chiang; Prateek Mittal; Matthias Hein,,,aisecure2021.txt
+1,2021,paper,Hidden Backdoor Attack against Semantic Segmentation Models,Yiming Li; Yanjie Li; Yalei Lv; Yong Jiang; Shu-Tao Xia,,,aisecure2021.txt
+1,2021,paper,PatchGuard++: Efficient Provable Attack Detection against Adversarial Patches,Chong Xiang; Prateek Mittal,,,aisecure2021.txt
+1,2021,paper,Simple Transparent Adversarial Examples,Jaydeep Borkar; Pin-Yu Chen,,,aisecure2021.txt
+1,2021,paper,Reliably fast adversarial training via latent adversarial perturbation,Geon Yeong Park; Sang Wan Lee,,,aisecure2021.txt
+1,2021,paper,Safe Exploration Method for Reinforcement Learning under Existence of Disturbance,Yoshihiro Okawa; Tomotake Sasaki; Hitoshi Yanami; Toru Namerikawa,,,aisecure2021.txt
+1,2021,paper,Mind the box: $l_1$-APGD for sparse adversarial attacks on image classifiers,Francesco Croce; Matthias Hein,,,aisecure2021.txt
+1,2021,paper,Measuring Adversarial Robustness using a Voronoi-Epsilon Adversary,Hyeongji Kim; Pekka Parviainen; Ketil Malde,,,aisecure2021.txt
+1,2021,paper,Low Curvature Activations Reduce Overfitting in Adversarial Training,Vasu Singla; Sahil Singla; David Jacobs; Soheil Feizi,,,aisecure2021.txt
+1,2021,paper,Sparse Coding Frontend for Robust Neural Networks,Can Bakiskan; Metehan Cekic; Ahmet Dundar Sezer; Upamanyu Madhow,,,aisecure2021.txt
+1,2021,paper,What is Wrong with One-Class Anomaly Detection?,Junekyu Park; Jeong-Hyeon Moon; Namhyuk Ahn; Kyung-Ah Sohn,,,aisecure2021.txt
+1,2021,paper,Subnet Replacement: Deployment-stage backdoor attack against deep neural networks in gray-box setting,Xiangyu Qi; Jifeng Zhu; Chulin Xie; Yong Yang,,,aisecure2021.txt
+1,2021,paper,Bridging the Gap Between Adversarial Robustness and Optimization Bias,Fartash Faghri; Cristina Nader Vasconcelos; David J. Fleet; Fabian Pedregosa; Nicolas Le Roux,,,aisecure2021.txt
+1,2021,paper,"High-Robustness, Low-Transferability Fingerprinting of Neural Networks",Siyue Wang; Xiao Wang; Pin-Yu Chen; Pu Zhao; Xue Lin,,,aisecure2021.txt
+1,2021,paper,SHIFT INVARIANCE CAN REDUCE ADVERSARIAL ROBUSTNESS,Songwei Ge; Vasu Singla; Ronen Basri; David Jacobs,,,aisecure2021.txt
+1,2021,paper,Data Augmentation Can Improve Robustness,Sylvestre-Alvise Rebuffi; Sven Gowal; Dan A. Calian; Florian Stimberg; Olivia Wiles; Timothy A. Mann,,,aisecure2021.txt
+1,2021,paper,DP-InstaHide: Provably Defusing Poisoning and Backdoor Attacks with Differentially Private Data Augmentations,Eitan Borgnia; Jonas Geiping; Valeriia Cherepanova; Liam H Fowl; Arjun Gupta; Amin Ghiasi; Furong Huang; Micah Goldblum; Tom Goldstein,,,aisecure2021.txt
+1,2021,paper,Efficient Disruptions of Black-box Image Translation Deepfake Generation Systems,Nataniel Ruiz; Sarah A Bargal; Stanley Sclaroff,,,aisecure2021.txt
+1,2021,paper,"Poisoned classifiers are not only backdoored, they are fundamentally broken",Mingjie Sun; Siddhant Agarwal; Zico Kolter,,,aisecure2021.txt
+1,2021,paper,Imbalanced Gradients: A New Cause of Overestimated Adversarial Robustness,Linxi Jiang; James Bailey,,,aisecure2021.txt
+1,2021,paper,Safe Model-based Reinforcement Learning with Robust Cross-Entropy Method,Zuxin Liu; Hongyi Zhou; Baiming Chen; Sicheng Zhong; Martial Hebert; Ding Zhao,,,aisecure2021.txt
+1,2021,paper,Non-Singular Adversarial Robustness of Neural Networks,Chia-Yi Hsu; Pin-Yu Chen,,,aisecure2021.txt
+1,2021,paper,Adversarial Examples Make Stronger Poisons,Liam H Fowl; Micah Goldblum; Ping-yeh Chiang; Jonas Geiping; Tom Goldstein,,,aisecure2021.txt
+1,2021,paper,What Doesn't Kill You Makes You Robust(er): Adversarial Training against Poisons and Backdoors,Jonas Geiping; Liam H Fowl; Micah Goldblum; Michael Moeller; Tom Goldstein,,,aisecure2021.txt
+1,2021,paper,Baseline Pruning-Based Approach to Trojan Detection in Neural Networks,Peter Bajcsy; Michael Majurski,,,aisecure2021.txt
+1,2021,paper,Regularization Can Help Mitigate Poisoning Attacks... with the Right Hyperparameters,Javier Carnerero-Cano; Luis Muñoz-González; Phillippa Spencer; Emil C. Lupu,,,aisecure2021.txt
+1,2021,paper,$\delta$-CLUE: Diverse Sets of Explanations for Uncertainty Estimates,Dan Ley; Umang Bhatt; Adrian Weller,,,aisecure2021.txt
+1,2021,paper,On Improving Adversarial Robustness Using Proxy Distributions,Vikash Sehwag; Chong Xiang; Mung Chiang; Prateek Mittal,,,aisecure2021.txt
+1,2021,paper,Preventing Unauthorized Use of Proprietary Data: Poisoning for Secure Dataset Release,Liam H Fowl; Ping-yeh Chiang; Micah Goldblum; Jonas Geiping; Tom Goldstein,,,aisecure2021.txt
+1,2021,paper,Robustness from Perception,Saeed Mahloujifar; Chong Xiang; Vikash Sehwag; Prateek Mittal,,,aisecure2021.txt
+1,2021,paper,Fighting Gradients with Gradients: Dynamic Defenses against Adversarial Attacks,Dequan Wang; David Wagner; Trevor Darrell,,,aisecure2021.txt
+1,2021,paper,Moral Scenarios for Reinforcement Learning Agents,Dan Hendrycks; Mantas Mazeika; Andy Zou; Bo Li; Dawn Song,,,aisecure2021.txt
+1,2021,session,Talks and panels,,,,aisecure2021.txt
+1,2021,invited,Talk,Alina Oprea,Talks and panels,,aisecure2021.txt
+1,2021,invited,Talk,David Wagner,Talks and panels,,aisecure2021.txt
+1,2021,invited,Talk,Zico Kolter,Talks and panels,,aisecure2021.txt
+1,2021,invited,Talk,Alan Yuille,Talks and panels,,aisecure2021.txt
+1,2021,invited,Talk,Raquel Urtasun,Talks and panels,,aisecure2021.txt
+1,2021,invited,Talk,Ben Zhao,Talks and panels,,aisecure2021.txt
+1,2021,invited,Talk,Aleksander Madry,Talks and panels,,aisecure2021.txt
+1,2021,invited,Talk,Christopher Re,Talks and panels,,aisecure2021.txt
+1,2021,invited,Talk,Aditi Raghunathan,Talks and panels,,aisecure2021.txt
+1,2021,talk,FIRM: Detecting Adversarial Audios by Recursive Filters with Randomization,Guanhong Tao,Talks and panels,,aisecure2021.txt
+1,2021,talk,Accelerated Policy Evaluation with Adaptive Importance Sampling,Mengdi Xu,Talks and panels,,aisecure2021.txt
+1,2021,talk,Extracting Hyperparameter Constraints From Code,Ingkarat Rak-amnouykit,Talks and panels,,aisecure2021.txt
+1,2021,talk,Incorporating Label Uncertainty in Intrinsic Robustness Measures,Xiao Zhang,Talks and panels,,aisecure2021.txt
+1,2021,talk,Covariate Shift Adaptation for Adversarially Robust Classifier,Sudipan Saha,Talks and panels,,aisecure2021.txt
+1,2021,talk,Coordinated Attacks Against Federated Learning: A Multi-Agent Reinforcement Learning Approach,Wen Shen,Talks and panels,,aisecure2021.txt
+1,2021,talk,DEEP GRADIENT ATTACK WITH STRONG DP-SGD LOWER BOUND FOR LABEL PRIVACY,Sen Yuan,Talks and panels,,aisecure2021.txt
+1,2021,talk,Byzantine-Robust and Privacy-Preserving Framework for FedML,Seyedeh Hanieh Hashemi,Talks and panels,,aisecure2021.txt
+1,2021,talk,Doing More with Less: Improving Robustness using Generated Data,Sven Gowal,Talks and panels,,aisecure2021.txt
+1,2021,talk,Speeding Up Neural Network Verification via Automated Algorithm Configuration,Matthias König,Talks and panels,,aisecure2021.txt
+1,2021,talk,Poisoning Deep Reinforcement Learning Agents with In-Distribution Triggers,Clayton C Ashcraft,Talks and panels,,aisecure2021.txt
+1,2021,talk,Mitigating Adversarial Training Instability with Batch Normalization,Arvind Sridhar,Talks and panels,,aisecure2021.txt
+1,2021,talk,Provable defense by denoised smoothing with learned score function,Kyungmin Lee,Talks and panels,,aisecure2021.txt
+1,2021,talk,Detecting Adversarial Attacks through Neural Activations,Graham Annett,Talks and panels,,aisecure2021.txt
+1,2021,talk,GateNet: Bridging the gap between Binarized Neural Network and FHE evaluation,Cheng Fu,Talks and panels,,aisecure2021.txt
+1,2021,talk,Examining Trends in Out-of-Domain Confidence,Richard Liaw,Talks and panels,,aisecure2021.txt
+1,2021,talk,Boosting black-box adversarial attack via exploiting loss smoothness,Hoang Tran,Talks and panels,,aisecure2021.txt
+1,2021,panel,Panel Discussion #1,Alina Oprea; David Wagner; Adam Kortylewski; Christopher Re; Tom Goldstein,Talks and panels,,aisecure2021.txt
+1,2021,panel,Panel Discussion #2,Ben Zhao; Aleksander Madry; Aditi Raghunathan; Catherine Olsson,Talks and panels,,aisecure2021.txt
+1,2021,session,Organizers,,,,aisecure2021.txt
+1,2021,talk,Organizing committee,Xinyun Chen (organizer); Cihang Xie (organizer); Ali Shafahi (organizer); Bo Li (organizer); Ding Zhao (organizer); Tom Goldstein (organizer); Dawn Song (organizer),Organizers,,aisecure2021.txt

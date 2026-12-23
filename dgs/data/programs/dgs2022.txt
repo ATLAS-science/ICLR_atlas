@@ -1,0 +1,38 @@
+# DGM4HSD 2022, held with ICLR 2022
+# source: https://deep-gen-struct.github.io/iclr2022/ (read 2026-12-23)
+# source: https://iclr.cc/virtual/2022/workshop/4552 (read 2026-12-23)
+Bayesian Structure Learning with Generative Flow Networks | Tristan Deleu {Tristan Deleu Dblpbjcxbijg}; António Góis {António Góis Dblpcefxjaag}; Chris Emezue {Chris Emezue Dblpcgbxjifi}; Mansi Rankawat {Mansi Rankawat Dblpcbcxgadi}; Simon Lacoste-Julien {Simon Lacoste-Julien Dblpjexeeg}; Stefan Bauer {Stefan Bauer Dblpefxjbba}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Torsional Diffusion for Molecular Conformer Generation | Bowen Jing {Bowen Jing Dblpceixjdahyc}; Gabriele Corso {Gabriele Corso Dblpcgcxgejj}; Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Tommi Jaakkola {Tommi Jaakkola Dblpjxtommijaakkola}
+Denoising Diffusion Restoration Models | Bahjat Kawar {Bahjat Kawar Dblpciexbbfh}; Michael Elad {Michael Elad Dblpexmichaelelad}; Stefano Ermon {Stefano Ermon Dblpehxibdf}; Jiaming Song {Jiaming Song Dblpbhdxfbae}
+Semi-Discrete Normalizing Flows through Differentiable Voronoi Tessellation | Tian Qi Chen; Brandon Amos {Brandon Amos Dblpbddxeiab}; Maximilian Nickel {Maximilian Nickel Dblpidxbagcc}
+Meta-FAVAE: Toward Fast and Diverse Few-shot Image Generation via Meta-Learning and Feedback Augmented Adversarial VAE | Fangli Ying {Fangli Ying Dblpdaxjegg}; Aniwat Phaphuangwittayakul {Aniwat Phaphuangwittayakul Dblpcdcxjcbh}; Yi Guo; Xiaoyue Huang {Xiaoyue Huang Dblpfaxbaifh}; Le Wang {Le Wang Dblphjxgfc}
+UNCONDITIONAL IMAGE-TEXT PAIR GENERATION WITH MULTIMODAL CROSS QUANTIZER | Hyungyung Lee {Hyungyung Lee Dblpcjdxiadc}; Sungjin Park {Sungjin Park Dblphgxgjih}; Edward Choi {Edward Choi Dblpebxdiigyd}
+MMVAE+: Enhancing the Generative Quality of Multimodal VAEs without Compromises | Emanuele Palumbo {Emanuele Palumbo Dblpdaexbjjh}; Imant Daunhawer {Imant Daunhawer Dblpcfjxafeb}; Julia E Vogt {Julia E Vogt Dblpbdxiebc}
+Can GANs Recover Faults in Electrical Motor Sensors? | Sagar Verma {Sagar Verma Dblpccexggbb}; Nicolas Henwood {Nicolas Henwood Dblpbcfxfeif}; Marc Castella {Marc Castella Dblpbcxgjah}; Jean-Christophe Pesquet {Jean-Christophe Pesquet Dblphixcaga}; Al Jebai
+Video Diffusion Models | Jonathan Ho {Jonathan Ho Dblpiaxighh}; Tim Salimans {Tim Salimans Dblpbbgxchjb}; Alexey Gritsenko {Alexey A. Gritsenko Dblpdaxbbehi}; William Chan {William Chan Dblpfixcdab}; Mohammad Norouzi {Mohammad Norouzi Dblpbcxhgfjyc}; David Fleet {David Fleet Dblpahxcajj}
+Score-Based Generative Models for Wireless Channel Modeling and Estimation | Marius Arvinte {Marius Arvinte Dblpcdgxdbfc}; Jonathan Tamir {Jonathan Tamir Dblpcjxbbcff}
+Oracle Guided Image Synthesis with Relative Queries | Alec Helbling {Alec Helbling Dblpcbhxdfjb}; Christopher Rozell {Christopher Rozell Dblpaexcgbh}; Matthew O'Shaughnessy {Matthew O'Shaughnessy Dblpbijxicjd}; Kion Fallah {Kion Fallah Dblpciaxbbfc}
+Scalable Computation of Monge Maps with General Costs | Jiaojiao Fan {Jiaojiao Fan Dblphixbabhg}; Shu Liu {Shu Liu Dblpfhxbbia}; Shaojun Ma {Shaojun Ma Dblpcbgxddff}; Yongxin Chen {Yongxin Chen Dblpbedxfihf}; Hao-Min Zhou {Hao-Min Zhou Dblphexhgbeyb}
+Causal-TGAN: Modeling Tabular Data Using Causally-Aware GAN | Bingyang Wen {Bingyang Wen Dblpcejxjcgi}; Yupeng Cao {Yupeng Cao Dblpbfbxjaaa}; Fan Yang {Fan Yang Dblpcjxdaibybca}; Koduvayur Subbalakshmi {Koduvayur Subbalakshmi Dblpsxkpsubbalakshmi}; Rajarathnam Chandramouli {Rajarathnam Chandramouli Dblpccxcgif}
+Implicit Neural Video Compression | Yunfan Zhang {Yunfan Zhang Dblpbebxjaihyf}; Ties van Rozendaal {Ties van Rozendaal Dblpcehxbbej}; Johann Brehmer {Johann Brehmer Dblpccaxfhgd}; Markus Nagel {Markus Nagel Dblpdixbegd}; Taco Cohen {Taco Cohen Dblpbecxcjad}
+Semantic Image Synthesis with Semantically Coupled VQ-Model | Stephan Alaniz {Stephan Alaniz Dblpcbhxbjbj}; Thomas Hummel {Thomas Hummel Dblpgfxdecjyb}; Zeynep Akata {Zeynep Akata Dblpbbhxeidi}
+Annealed Importance Sampling meets Score Matching | Arnaud Doucet {Arnaud Doucet Dblpgixbgci}; Will Grathwohl {Will Grathwohl Dblpbjcxbfgf}; Alexander de G. Matthews; Heiko Strathmann {Heiko Strathmann Dblpbcgxbhid}
+From Points to Functions: Infinite-dimensional Representations in Diffusion Models | Sarthak Mittal {Sarthak Mittal Dblpccixichf}; Guillaume Lajoie {Guillaume Lajoie Dblpdbxbadie}; Stefan Bauer {Stefan Bauer Dblpefxjbba}; Arash Mehrjou {Arash Mehrjou Dblpbhexbcjf}
+Simulate Time-integrated Coarse-grained Molecular Dynamics with Geometric Machine Learning | Xiang Fu {Xiang Fu Dblpjhxdheyf}; Tian Xie {Tian Xie Dblpbixefieyc}; Nathan Rebello; Bradley Olsen; Tommi Jaakkola {Tommi Jaakkola Dblpjxtommijaakkola}
+Zero-Shot Recommender Systems | HAO Ding {HAO Ding Dblpfexebdjyd}; Anoop Deoras {Anoop Deoras Dblpffxihgb}; Bernie Wang {Bernie Wang Dblpedxidffyb}; Hao Wang {Hao Wang Dblpwxhaowangybe}
+SIReN-VAE: Leveraging Flows and Amortized Inference for Bayesian Networks | Jacobie Mouton {Jacobie Mouton Dblpcjgxadde}; Rodney Kroon {Rodney Kroon Dblpbbgxchhb}
+Improved Image Generation via Sparsity | Roy Ganz {Roy Ganz Dblpcijxficc}; Michael Elad {Michael Elad Dblpexmichaelelad}
+Graphical Residual Flows | Jacobie Mouton {Jacobie Mouton Dblpcjgxadde}; Rodney Kroon {Rodney Kroon Dblpbbgxchhb}
+Inkorrect: Digital Ink Spelling Correction | Andrii Maksai {Andrii Maksai Dblpbgaxfjfa}; Henry Rowley; Jesse Berent {Jesse Berent Dblpibxdjh}; Claudiu Musat {Claudiu Musat Dblpcafxjbii}
+Conditional Generative Quantile Networks via Optimal Transport | Jesse Sun {Jesse Sun Dblpcfgxjjgi}; Dihong Jiang {Dihong Jiang Dblpcdexiage}; Yaoliang Yu {Yaoliang Yu Dblpjaxejij}
+Benchmarking Generative Latent Variable Models for Speech | Jakob Havtorn {Jakob Havtorn Dblpcgexfaid}; Lasse Borgholt {Lasse Borgholt Dblpbgjxdcdd}; Søren Hauberg {Søren Hauberg Dblpdjxhccg}; Jes Frellsen {Jes Frellsen Dblpidxiceh}; Lars Maaløe {Lars Maaløe Dblpbfhxidhh}
+Object Representations as Fixed Points: Training Iterative Inference Algorithms with Implicit Differentiation | Michael Chang {Michael Chang Dblpbjcxbfgh}; Thomas L. Griffiths {Thomas L. Griffiths Dblpdexeehc}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+@session Talks and panels |
+@invited Invited talk | Max Welling {Max Welling Dblpbgxccig}
+@invited Invited talk | Ellen Zhong
+@invited Invited talk | Shakir Mohamed {Shakir Mohamed Dblpadxgagd}
+@invited Invited talk | Pratyush Tiwary {Pratyush Tiwary Dblpcjjxjegj}
+@talk Meta-GAN for Few-Shot Image Generation | Arvind Sridhar {Arvind Sridhar Dblpjjxhfha}
+@talk An Exploration of Learnt Representations of W Jets | Jack Collins {Jack Collins Dblpcccxdjbd}
+@session Organizers |
+@talk Organizing committee | Yuanqi Du {Yuanqi Du Dblpcggxcidh} [organizer]; Adji Bousso Dieng {Adji Bousso Dieng Dblpbiixgehi} [organizer]; Yoon Kim {Yoon Kim Dblpahxbfab} [organizer]; Rianne van den Berg {Rianne van den Berg Dblpbjixbahh} [organizer]; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd} [organizer]

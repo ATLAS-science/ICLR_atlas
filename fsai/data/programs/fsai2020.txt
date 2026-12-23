@@ -1,0 +1,11 @@
+# FSAI 2020, held with ICLR 2020
+# source: https://iclr2020-fsai.github.io/ (read 2026-12-23)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk | Pavlos Protopapas {Pavlos Protopapas Dblpgfxbaha}
+@invited Invited talk | François Lanusse {François Lanusse Dblpbicxdjde}
+@invited Invited talk | Ashish Mahabal {Ashish Mahabal Dblpcbxgddf}
+@invited Invited talk | Benjamin Nachman {Benjamin Nachman Dblpbghxebfi}
+@invited Invited talk | Tatjana Möller
+@session Organizers |
+@talk Organizing committee | Richard Armstrong {Richard Armstrong Dblphfxjjad} [organizer]; Bruce Bassett {Bruce Bassett Dblpcjdxjifi} [organizer]; Michelle Lochner {Michelle Lochner Dblpccdxgaej} [organizer]; Nadeem Oozeer {Nadeem Oozeer Dblpccdxgahb} [organizer]

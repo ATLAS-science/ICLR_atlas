@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,The Pitfalls of Next-Token Prediction,Gregor Bachmann; Vaishnavh Nagarajan,,,agi2024.txt
+1,2024,paper,Neural Retrievers are Biased Towards LLM-Generated Content,Sunhao Dai; Yuqi Zhou; Liang Pang; Weihao Liu; Xiaolin Hu; Yong Liu; Xiao Zhang; Gang Wang; Jun Xu,,,agi2024.txt
+1,2024,paper,"Thought-Retriever: Don’t Just Retrieve Raw Data, Retrieve Thoughts",Tao Feng; Pengrui Han; Guanyu Lin; Ge Liu; Jiaxuan You,,,agi2024.txt
+1,2024,paper,Understanding the Reasoning Ability of Language Models From the Perspective of Reasoning Paths Aggregation,Xinyi Wang; Alfonso Amayuelas; Kexun Zhang; Liangming Pan; Wenhu Chen; William Wang,,,agi2024.txt
+1,2024,paper,Rethinking harmless refusals when fine-tuning foundation models,Florin Pop; Judd Rosenblatt; Diogo de Lucena; Michael Vaiana,,,agi2024.txt
+1,2024,paper,Towards Human-like Machine Vision: Representing Part-Whole Relationship with hierarchically correlated neuronal activation in neural networks,Hao Zheng; Hui Lin; Rong Zhao; Huanyu Qu,,,agi2024.txt
+1,2024,paper,CatCode: A Comprehensive Evaluation Framework for LLMs On the Mixture of Code and Text,Zhenru Lin; Yiqun Yao; Yang Yuan,,,agi2024.txt
+1,2024,paper,An Embodied Generalist Agent in 3D World,Jiangyong Huang; Silong Yong; Xiaojian Ma; Xiongkun Linghu; Puhao Li; Yan Wang; Qing Li; Song-Chun Zhu; Baoxiong Jia; Siyuan Huang,,,agi2024.txt
+1,2024,paper,Do LLM Agents Have Regret? A Case Study in Online Learning and Games,Chanwoo Park; Xiangyu Liu; Asuman Ozdaglar; Kaiqing Zhang,,,agi2024.txt
+1,2024,paper,GPT Is Becoming a Turing Machine: Here Are Some Ways to Program It,Ana Jojic; Zhen Wang; Nebojsa Jojic,,,agi2024.txt
+1,2024,paper,Can Large Language Model Agents Simulate Human Trust Behaviors?,Chengxing Xie; Canyu Chen; Feiran Jia; Yeol Ye; Kai Shu; Adel Bibi; Ziniu Hu; Philip Torr; Bernard Ghanem; Guohao Li,,,agi2024.txt
+1,2024,paper,OpenFedLLM: Training Large Language Models on Decentralized Private Data via Federated Learning,Rui Ye; WenHao Wang; Jingyi Chai; Dihan Li; Zexi Li; Yinda Xu; Yaxin Du; Yanfeng Wang; Siheng Chen,,,agi2024.txt
+1,2024,paper,Probing the Multi-turn Planning Capabilities of LLMs via 20 Question Games,Yizhe Zhang; Jiarui Lu; Navdeep Jaitly,,,agi2024.txt
+1,2024,paper,LEAGUE++: EMPOWERING CONTINUAL ROBOT LEARNING THROUGH GUIDED SKILL ACQUISITION WITH LARGE LANGUAGE MODELS,Zhaoyi Li; Kelin Yu; Shuo Cheng; Danfei Xu,,,agi2024.txt
+1,2024,paper,CodeIt: Self-Improving Language Models with Prioritized Hindsight Replay,Natasha Butt; Blazej Manczak; Auke Wiggers; Corrado Rainone; David Zhang; Michaël Defferrard; Taco Cohen,,,agi2024.txt
+1,2024,paper,AI Alignment with Changing and Influenceable Reward Functions,Micah Carroll; Davis Foote; Anand Siththaranjan; Stuart Russell; Anca Dragan,,,agi2024.txt
+1,2024,paper,Exploring Iterative Enhancement for Improving Learnersourced Multiple-Choice Question Explanations with Large Language Models,Qiming Bao; Juho Leinonen; Alex Peng; Wanjun Zhong; Gaël Gendron; Timothy Pistotti; Alice Huang; Paul Denny; Michael Witbrock; Jiamou Liu,,,agi2024.txt
+1,2024,paper,RET-LLM: Towards a General Read-Write Memory for Large Language Models,Seyed MohammadAli Modarressi; Ayyoob Imani; Mohsen Fayyaz; Hinrich Schuetze,,,agi2024.txt
+1,2024,paper,Speak It Out: Solving Symbol-Related Problems with Symbol-to-Language Conversion for Language Models,Yile Wang; Sijie Cheng; Zixin Sun; Peng Li; Yang Liu,,,agi2024.txt
+1,2024,paper,SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code,Ziniu Hu; Ahmet Iscen; Aashi Jain; Thomas Kipf; Yisong Yue; David A. Ross; Cordelia Schmid; Alireza Fathi,,,agi2024.txt
+1,2024,paper,Incentivizing Inclusive Data Contributions in Personalized Federated Learning,Enpei Zhang; Jingyi Chai; Rui Ye; Yanfeng Wang; Siheng Chen,,,agi2024.txt
+1,2024,paper,RD2Bench: Toward Data-Centric Automatic R&D,Haotian Chen; Xinjie Shen; Zeqi Ye; Xiao Yang; Xu Yang; Weiqing Liu; Jiang Bian,,,agi2024.txt
+1,2024,paper,Large Language Models Are Not Strong Abstract Reasoners Yet,Gaël Gendron; Qiming Bao; Michael Witbrock; Gillian Dobbie,,,agi2024.txt
+1,2024,paper,Collaborative LLM-Agents for Editable Driving Scene Simulation,Yuxi Wei; Zi Wang; Yifan Lu; Chenxin Xu; Changxing Liu; Hao Zhao; Siheng Chen; Yanfeng Wang,,,agi2024.txt
+1,2024,paper,DEFT: FLASH TREE-ATTENTION WITH IO-AWARENESS FOR EFFICIENT TREE-SEARCH-BASED LLM INFERENCE,Jinwei Yao; Kexun Zhang; Kaiqi Chen; Jiaxuan You; Zeke Wang; Binhang Yuan; Tao Lin,,,agi2024.txt
+1,2024,paper,FightLadder: A Benchmark for Competitive Multi-Agent Reinforcement Learning,Wenzhe Li; Zihan Ding; Seth Karten; Chi Jin,,,agi2024.txt
+1,2024,paper,On the Shape of Brainscores for Large Language Models (LLMs),Jingkai Li,,,agi2024.txt
+1,2024,paper,MARS: A Benchmark for Multi-LLM Algorithmic Routing System,Qitian Hu; Jacob Bieker; Xiuyu Li; Nan Jiang; Benjamin Keigwin; Gaurav Ranganath; Kurt Keutzer; Shriyash Upadhyay,,,agi2024.txt
+1,2024,paper,A Language Model's Guide Through Latent Space,Dimitri von Rütte; Sotiris Anagnostidis; Gregor Bachmann; Thomas Hofmann,,,agi2024.txt
+1,2024,paper,How Far Are We from Intelligent Visual Deductive Reasoning?,Yizhe Zhang; He Bai; Ruixiang Zhang; Jiatao Gu; Shuangfei Zhai; Joshua Susskind; Navdeep Jaitly,,,agi2024.txt
+1,2024,paper,Generative Representational Instruction Tuning,Niklas Muennighoff; Hongjin SU; Liang Wang; Nan Yang; Furu Wei; Tao Yu; Amanpreet Singh; Douwe Kiela,,,agi2024.txt
+1,2024,paper,Efficient Causal Graph Discovery Using Large Language Models,Thomas Jiralerspong; Xiaoyin Chen; Yash More; Vedant Shah; Yoshua Bengio,,,agi2024.txt
+1,2024,paper,Self-Alignment of Large Language Models via Monopolylogue-based Social Scene Simulation,Xianghe Pang; Shuo Tang; Rui Ye; Yuxin Xiong; Bolun Zhang; Yanfeng Wang; Siheng Chen,,,agi2024.txt
+1,2024,session,Talks and panels,,,,agi2024.txt
+1,2024,invited,Talk,Oriol Vinyals,Talks and panels,,agi2024.txt
+1,2024,invited,Talk,Yejin Choi,Talks and panels,,agi2024.txt
+1,2024,invited,Andrew Gordon Wilson,Andrew G Wilson,Talks and panels,,agi2024.txt
+1,2024,invited,Talk,Song Han,Talks and panels,,agi2024.txt
+1,2024,invited,Talk,Yoshua Bengio,Talks and panels,,agi2024.txt
+1,2024,talk,How to benchmark AGI: the Adversarial Game,Emmanouil Seferis,Talks and panels,,agi2024.txt
+1,2024,panel,Panel discussions: How far are we from AGI?,Yoshua Bengio; Yejin Choi; Andrew G Wilson; Song Han; Dawn Song; Jiaxuan You; Ge Liu,Talks and panels,,agi2024.txt
+1,2024,session,Organizers,,,,agi2024.txt
+1,2024,talk,Organizing committee,Jiaxuan You (organizer); Ge Liu (organizer); Yunzhu Li (organizer); Song Han (organizer); Dawn Song (organizer),Organizers,,agi2024.txt

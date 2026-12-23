@@ -1,0 +1,87 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Advancing Regulation in Artificial Intelligence: An Auction-Based Approach,Marco Bornstein; Zora Che; Suhas Julapalli; Abdirisak Mohamed; Amrit Singh Bedi; Furong Huang,,,aimech2026.txt
+1,2026,paper,Agent Exchange: An Auction Platform for AI Agent Marketplaces,Yingxuan Yang; Ying Wen; Jun Wang; Weinan Zhang,,,aimech2026.txt
+1,2026,paper,CAFE-RL: Counterfactual Augmented Reinforcement Learning for Mechanism-Aware Onboarding Fraud Detection in E-Commerce,Linfeng Cao; Hang Yin; Yang Zhao; Xinze Guan; Qiang Wang; Ming Ouyang,,,aimech2026.txt
+1,2026,paper,AgenticPay: A Multi-Agent LLM Negotiation System for Buyer–Seller Transactions,Xianyang Liu; Shangding Gu; Dawn Song,,,aimech2026.txt
+1,2026,paper,Strategic Hypothesis Testing,Yatong Chen; Safwan Hossain; Yiling Chen,,,aimech2026.txt
+1,2026,paper,Pay for The Second-Best Service: A Game-Theoretic Approach Against Dishonest LLM Providers,Yuhan Cao; Yu Wang; Sitong Liu; Miao Li; Yixin Tao; Tianxing He,,,aimech2026.txt
+1,2026,paper,A Comparative Study of Deep Reinforcement Learning Algorithms for Dynamic Option Hedging,Andrei Neagu; Frédéric Godin; Leila Kosseim,,,aimech2026.txt
+1,2026,paper,Miscalibrated Belief Updates in LLM Agents under Strategic Uncertainty,Harry Ilanyan; Krish Jain,,,aimech2026.txt
+1,2026,paper,Optimally Curating an Event,MohammadTaghi Hajiaghayi; Sebastien Lahaie; Mohammad Mahdavi; Suho Shin,,,aimech2026.txt
+1,2026,paper,Belief Estimation as Probabilistic Constraints for Performing Strategic Dialogue Acts,Hengli Li; Zhaoxin Yu; Qi Shen; Chenxi Li; Mengmeng Wang; Tinglang Wu; Yipeng Kang; Yuxuan Wang; Song-Chun Zhu; Zixia Jia; Zilong Zheng,,,aimech2026.txt
+1,2026,paper,Understanding Agent Scaling in LLM-Based Multi-Agent Systems via Diversity,Yingxuan Yang; Chengrui Qu; Muning Wen; Laixi Shi; Ying Wen; Weinan Zhang; Adam Wierman; Shangding Gu,,,aimech2026.txt
+1,2026,paper,Visualizing Coalition Formation: From Hedonic Games to Image Segmentation,Pedro Henrique de Paula Franca; Lucas Lopes Felipe; Daniel Sadoc Menasche,,,aimech2026.txt
+1,2026,paper,Influence-Salient Coordination Shaping for Scalable Cooperative MARL,Wei Sheng; Rohan Paleja,,,aimech2026.txt
+1,2026,paper,What-If Analysis of Large Language Models: Explore the Game World Using Proactive Thinking,Yuan Sui; Yanming Zhang; Yi Liao; Yu Gu; Guohua Tang; Zhongqian Sun; Yang Wei; Bryan Hooi,,,aimech2026.txt
+1,2026,paper,Optimal Control Meets Online Mechanism: Adaptive Policy Learning with Strategic Agent Response,Juan P. Madrigal Cianci,,,aimech2026.txt
+1,2026,paper,Selling Data as a Digital Good with Scaling Valuations,Xiaotie Deng; Yanru Guan; Ningyuan Li; Zihe Wang; Wu Xin; Jie Zhang,,,aimech2026.txt
+1,2026,paper,Learning to Staff: Offline Reinforcement Learning and Fine-Tuned LLMs for Warehouse Staffing Optimization,Kalle Kujanpää; Yuying Zhu; Kristina Lisa Klinkner; Shervin Malmasi,,,aimech2026.txt
+1,2026,paper,Do LLMs Act Like Rational Agents? Measuring Belief Coherence in Probabilistic Decision Making,Khurram Yamin; Jingjing Tang; Santiago Cortes-Gomez; Amit Sharma; Eric Horvitz; Bryan Wilder,,,aimech2026.txt
+1,2026,paper,GraphScholar: Compositional Strategic Decision Making for Knowledge Graph Reasoning via Relation-Dependency Graphs,Zhonglin Jiang; Hange Zhou; Enjun Du; Xuefeng; Sihao Chen; Yingjie Cui; Jingcheng Sha; Yong Chen; Yongqi Zhang,,,aimech2026.txt
+1,2026,paper,LLM-as-a-Prophet: Understanding AI's Predictive Intelligence with Prophet Arena,Qingchuan Yang; Simon Mahns; Sida Li; Anri Gu; Jibang Wu; Haifeng Xu,,,aimech2026.txt
+1,2026,paper,Who to Ask and What to Ask: Adaptive Multi-Turn Group Elicitation with LLMs,Ruomeng Ding; Tianwei Gao; Thomas P Zollo; Eitan Bachmat; Richard Zemel; Zhun Deng,,,aimech2026.txt
+1,2026,paper,Pacing with ROI: Budget Allocation in Sponsored Search,Mohamed A. Abd-Elmagid; Djordje Gligorijevic; Arnob Ghosh; Andrew Perrault; Xinxin Shu; Ness Shroff; Abraham Bagherjeiran,,,aimech2026.txt
+1,2026,paper,Optimal Treatment Assignment from Observational Data: A Decision-focused Learning Approach via Pseudo Labels,Jiaqi Yang; Zicheng Su; Zhichao Zou; Zhen Peng; Wanjing Ma; Kun An,,,aimech2026.txt
+1,2026,paper,Credibility Governance: A Social Mechanism for Collective Self-Correction under Weak Truth Signals,Wanying He; Lin Yanxi; Zhou Ziheng; Xue Feng; Min Peng; Qianqian Xie; Zilong Zheng; Yipeng Kang,,,aimech2026.txt
+1,2026,paper,Learning Against a Strategic Agent in Principal-Agent Games,Raj Kiriti Velicheti; Subhonmesh Bose; Tamer Basar,,,aimech2026.txt
+1,2026,paper,Agentic Federated Learning: The Future of Distributed Training Orchestration,Rafael O. Jarczewski; Gabriel Ukstin Talasso; Leandro Aparecido Villas; Allan M. de Souza,,,aimech2026.txt
+1,2026,paper,Text as the Richest Preference Signal,André F Cruz; Jon Kleinberg; Rediet Abebe,,,aimech2026.txt
+1,2026,paper,Very Credible Auction,Thanawat Sornwanee,,,aimech2026.txt
+1,2026,paper,Make an Offer They Can't Refuse: Grounding Bayesian Persuasion in Real-World Dialogues without Pre-Commitment,Buwei He; Yang Liu; Zhaowei Zhang; Zixia Jia; Huijia Wu; Zhaofeng He; Zilong Zheng; Yipeng Kang,,,aimech2026.txt
+1,2026,paper,Performative Personalization Incentivizes Truthfulness in Federated Learning,Kumar Kshitij Patel; Aniket Murhekar,,,aimech2026.txt
+1,2026,paper,Prompt Optimization Enables Stable Algorithmic Collusion in LLM Agents,Yingtao Tian,,,aimech2026.txt
+1,2026,paper,Avoiding the Tragedy of the Commons in AI Regulation via Dynamic Licensing,Rajeev Verma; Anurag Singh; Christian A. Naesseth; Eric Nalisnick; Krikamol Muandet,,,aimech2026.txt
+1,2026,paper,GoT: Robust Information Seeking with LLMs using Game Theory,Langyuan Cui; Chun Kai Ling; Hwee Tou Ng,,,aimech2026.txt
+1,2026,paper,Allocate Marginal Reviews to Borderline Papers Using LLM Comparative Ranking,Elliot L Epstein; Rajat Vadiraj Dwaraknath; John Winnicki; Thanawat Sornwanee,,,aimech2026.txt
+1,2026,paper,MaRCA: Multi-Agent Reinforcement Learning for Dynamic Computation Allocation in Large-Scale Recommender Systems,Wan Jiang; Xinyi Zang; Yudong Zhao; Yusi Zou; Yunfei Lu; Junbo Tong; Yang Liu; Ming Li; Jiani Shi; Xin Yang,,,aimech2026.txt
+1,2026,paper,SOK: A Taxonomy of Attack Vectors and Defense Strategies for Agentic Supply Chain Runtime,Shiqi Yang; Wenting Yang; Xiaochong Jiang; Cheng Ji; Yichen Liu,,,aimech2026.txt
+1,2026,paper,Robust Trust,Piotr Dworczak; Alex Smolin,,,aimech2026.txt
+1,2026,paper,Computing Equilibria in Games with Stochastic Action Sets,Thomas Schwarz; Ryann Sim; Chun Kai Ling,,,aimech2026.txt
+1,2026,paper,AIGP: An LLM-Based Framework for Long-Term Value Alignment in E-Commerce Pricing,Chennan Ma; Yanning Zhang; Siqi Hong; Xiuchong Wang; Fei Xiao; Keping Yang; Bo Zheng,,,aimech2026.txt
+1,2026,paper,"Prices, Bids, Values: One ML-Powered Combinatorial Auction to Rule Them All",Ermis Soumalias; Jakob Heiss; Jakob Weissteiner; Sven Seuken,,,aimech2026.txt
+1,2026,paper,DecisionLLM: Large Language Models for Long Sequence Decision Exploration,Xiaowei Lv; Zhilin Zhang; Yijun Li; Yusen Huo; Siyuan Ju; Xuyan Li; Hong Chunxiang; Tianyu Wang; Yongcai Wang; Peng Sun; Chuan Yu; Jian Xu; Bo Zheng,,,aimech2026.txt
+1,2026,paper,Learning Revenue-Maximizing Auctions with Neural Affine Maximizer,Yunxuan Ma,,,aimech2026.txt
+1,2026,paper,Code Driven Game Theoretic Evolution of LLM Agents as Holistic Strategy Generators,Siwei Li; Xin Wang,,,aimech2026.txt
+1,2026,paper,Adaptive Bandit Algorithms for Contextual Matching Markets,Shiyun Lin; Simon Mauras; Vianney Perchet; Nadav Merlis,,,aimech2026.txt
+1,2026,paper,Steering LLMs for Multi-agent Decision-making using Representation Learning,Dom Huh; Prasant Mohapatra,,,aimech2026.txt
+1,2026,paper,GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory,Pepijn Cobben; X. Angelo Huang; Thao Amelia Pham; Isabel Dahlgren; Terry Jingchen Zhang; Zhijing Jin,,,aimech2026.txt
+1,2026,paper,LLM-Auction: Generative Auction towards LLM-Native Advertising,Chujie Zhao; Qun Hu; Shiping Song; Dagui Chen; Han Zhu; Jian Xu; Bo Zheng,,,aimech2026.txt
+1,2026,paper,Optimal Aggregation Mechanisms for AI Benchmarking and Platinum Benchmarks,Andreas Haupt; Anka Reuel; Mykel Kochenderfer; Sanmi Koyejo,,,aimech2026.txt
+1,2026,paper,COBRA: Contextual Bandit Algorithm for Ensuring Truthful Strategic Agents,Arun Verma; Indrajit Saha; Makoto Yokoo; Bryan Kian Hsiang Low,,,aimech2026.txt
+1,2026,paper,CASCADE: Cascaded Scoped Communication for Multi-Agent Re-planning in Disrupted Industrial Environments,Mingjie Bi,,,aimech2026.txt
+1,2026,paper,Iterative Scarcity-Guided Exploration: Bootstrapping Generative Auto-bidding from Narrow Support,Qingmao Yao; Guangzheng Hu; Yusen Huo; Zhilin Zhang; Chuan Yu; Jian Xu; Bo Zheng; Xiaotie Deng,,,aimech2026.txt
+1,2026,paper,Fine-tuning Large Language Model for Automated Algorithm Design,Fei Liu; Rui Zhang; Xi Lin; Zhichao Lu; Qingfu Zhang,,,aimech2026.txt
+1,2026,paper,"Cheap Talk, Empty Promise: Frontier LLMs easily break public promises for self-interest",Jerick Shi; Terry Jingchen Zhang; Vincent Conitzer; Zhijing Jin,,,aimech2026.txt
+1,2026,paper,Leaderboard Incentives: Model Rankings under Strategic Post-Training,Yatong Chen; Guanhua Zhang; Moritz Hardt,,,aimech2026.txt
+1,2026,paper,Decision Making under Imperfect Recall: Algorithms and Benchmarks,Emanuel Tewolde; Brian Hu Zhang; Ioannis Anagnostides; Tuomas Sandholm; Vincent Conitzer,,,aimech2026.txt
+1,2026,paper,Personalization Aids Pluralistic Alignment Under Competition,Natalie Collina; Surbhi Goel; Aaron Roth; Mirah Shi,,,aimech2026.txt
+1,2026,paper,Keep Everyone Happy: Online Fair Division of Numerous Items with Few Copies,Arun Verma; Indrajit Saha; Makoto Yokoo; Bryan Kian Hsiang Low,,,aimech2026.txt
+1,2026,paper,Equilibrium Structure of High-Resolution Differential Equations for Min–Max Optimization,Federico Praolini; Tatjana Chavdarova,,,aimech2026.txt
+1,2026,paper,How LLMs Reshape Equilibrium: A Study of Human-AI Competition in Auctions,Yuehu Zhao; Ruoran Chen; Yuxuan Zhang; Simin Huang,,,aimech2026.txt
+1,2026,paper,On the Edge of Core (Non-)Emptiness: An Automated Reasoning Approach to Approval-Based Multi-Winner Voting,Ratip Emin Berker; Emanuel Tewolde; Vincent Conitzer; Mingyu Guo; Marijn Heule; Lirong Xia,,,aimech2026.txt
+1,2026,paper,Towards Predictive Models of Strategic Behaviour in Large Language Model Agents,Jennifer Za; Aristeidis Panos; Jan Cuhel; Samuel Albanie,,,aimech2026.txt
+1,2026,paper,A Robust Multi-Item Auction Design with Statistical Learning,Jiale Han; Xiaowu Dai,,,aimech2026.txt
+1,2026,paper,Persona Vectors in Games: Measuring and Steering Strategies via Activation Vectors,Johnathan Sun; Andrew Zhang,,,aimech2026.txt
+1,2026,paper,SEGB: SELF-EVOLVED GENERATIVE BIDDING WITH LOCAL AUTOREGRESSIVE DIFFUSION,Yulong Gao; Wan Jiang; Mingzhe Cao; Xuepu Wang; Zeyu Pan; Haonan Yang; Ye Liu; Xin Yang,,,aimech2026.txt
+1,2026,paper,Continuous RTS-PnO: Constraint-Aware Training for Robust Rolling-Horizon Budget Allocation,Rassul Magauin; Fuyuan Lyu; Lu Han; Xue Liu,,,aimech2026.txt
+1,2026,paper,Explicit Budget Optimization: Activating Traffic under Budget Constraints in Cold-Start Ad Bidding,Hongchang Wu; Size Wang; Weitong Ou; Zixin Shao; Feihong Liu; Yang Liu; Hongyan Xue; Nianhua Xie,,,aimech2026.txt
+1,2026,paper,C2: Cenerative learning module enhanced decision transformer with Constraint-aware loss for auto-bidding,Jinren Ding; Xuejian Xu; Shen Jiang; Zhitong Hao; Jinhui Yang; Peng Jiang,,,aimech2026.txt
+1,2026,paper,"Agents for Experiment, Experiments for Agents: A Topological Framework for Automated Mechanism Discovery",Yingjie Zhang; Weizhang Zhu; Chun Feng; Tianshu Sun,,,aimech2026.txt
+1,2026,paper,Agentic Large Language Models for Decentralized Multi-agent Games,Dom Huh; Prasant Mohapatra,,,aimech2026.txt
+1,2026,paper,Toward a Dynamic Stackelberg Game-Theoretic Framework for Agentic AI Defense Against LLM Jailbreaking,Zhengye Han; Quanyan Zhu,,,aimech2026.txt
+1,2026,paper,SAC-Opt: Semantic Anchors for Iterative Correction in Optimization Modeling,Yansen Zhang; Qingcan Kang; Yujie chen; Yufei Wang; Xiongwei Han; Tao Zhong; Mingxuan Yuan; Chen Ma,,,aimech2026.txt
+1,2026,paper,Automating Forecasting Question Generation and Resolution for AI Evaluation,Lawrence Gabriel Phillips; Nikos I. Bosse; Peter Mühlbacher; Jack Wildman; Dan Schwarz,,,aimech2026.txt
+1,2026,paper,Test-Time Compute Games,Ander Artola Velasco; Dimitrios Rontogiannis; Stratis Tsirtsis; Manuel Gomez Rodriguez,,,aimech2026.txt
+1,2026,paper,Post-Training LLMs as Better Decision-Making Agents: A Regret-Minimization Approach,Chanwoo Park; Ziyang Chen; Asuman E. Ozdaglar; Kaiqing Zhang,,,aimech2026.txt
+1,2026,paper,AI Realtor: Towards Grounded Persuasive Language Generation for Automated Copywriting,Chenghao Yang; Jibang Wu; Yi Wu; Simon Mahns; Chaoqi Wang; Hao Zhu; Fei Fang; Haifeng Xu,,,aimech2026.txt
+1,2026,paper,CoopEval: Benchmarking Cooperation-Sustaining Mechanisms and LLM Agents in Social Dilemmas,Emanuel Tewolde; Xiao Zhang; David Guzman Piedrahita; Vincent Conitzer; Zhijing Jin,,,aimech2026.txt
+1,2026,paper,Large Language Model (LLM) as an Excellent Reinforcement Learning Researcher in both Single-Agent and Multi-Agent Scenarios,Tianhao Fu; Xinxin Xu; Weichen Xu; Ruilong Ren; Bowen Deng; Jue Chen; Xinyu Zhao; Jian Cao; Xixin Cao,,,aimech2026.txt
+1,2026,paper,Calibrating Behavioral Parameters with Large Language Models,Brandon Yee; Krishna Sharma,,,aimech2026.txt
+1,2026,paper,DIRECTING THE UNSCRIPTED: ALT-MIRAGE FOR EMERGENT SOCIAL DECEPTION DRAMA,Liu Yan; Baoyang Chen; Zhao Yang; Huamin Qu; Zhai Lidong,,,aimech2026.txt
+1,2026,session,Talks and panels,,,,aimech2026.txt
+1,2026,invited,Talk,Tuomas Sandholm,Talks and panels,,aimech2026.txt
+1,2026,invited,Talk,Niklas Karlsson,Talks and panels,,aimech2026.txt
+1,2026,invited,Talk,Song Zuo,Talks and panels,,aimech2026.txt
+1,2026,invited,Vijay V. Vazirani,Vijay Vazirani,Talks and panels,,aimech2026.txt
+1,2026,session,Organizers,,,,aimech2026.txt
+1,2026,talk,Organizing committee,Xiaotie Deng (organizer); Jian Xu (organizer); Fabrizio Silvestri (organizer); Alireza Fallah (organizer); Yurong Chen (organizer); Brian Zhang (organizer); Haoran Sun (organizer),Organizers,,aimech2026.txt

@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Organizers Opening Remarks,Feryal Behbahani; Louis Kirsch; Khimya Khetarpal; Rose Wang; Annie Xie,,,neverendingrl2021.txt
+1,2021,paper,Continuous Coordination As a Realistic Scenario For Lifelong Learning,Akilesh Badrinaaraayanan; Hadi Nekoei; Aaron Courville; Sarath Chandar,,,neverendingrl2021.txt
+1,2021,paper,Reward and Optimality Empowerments: Information-Theoretic Measures for Task Complexity in Deep Reinforcement Learning,Hiroki Furuta; Tatsuya Matsushima; Tadashi Kozuno; Yutaka Matsuo; Sergey Levine; Ofir Nachum; Shixiang Gu,,,neverendingrl2021.txt
+1,2021,paper,RECON: Rapid Exploration for Open-World Navigation with Latent Goal Models,Dhruv Shah; Benjamin Eysenbach; Nicholas Rhinehart; Sergey Levine,,,neverendingrl2021.txt
+1,2021,paper,PsiPhi-Learning: Reinforcement Learning with Demonstrations using Successor Features and Inverse TD Learning,Angelos Filos; Clare Lyle; Yarin Gal; Sergey Levine; Natasha Jaques; Gregory Farquhar,,,neverendingrl2021.txt
+1,2021,paper,Persistent Reinforcement Learning via Subgoal Curricula,Archit Sharma; Abhishek Gupta; Karol Hausman; Sergey Levine; Chelsea Finn,,,neverendingrl2021.txt
+1,2021,paper,Fast Inference and Transfer of Compositional Task Structure for Few-shot Task Generalization,Sungryull Sohn; Hyunjae Woo; Jongwook Choi; Izzeddin Gur; Aleksandra Faust; Honglak Lee,,,neverendingrl2021.txt
+1,2021,paper,Multi-Task Reinforcement Learning with Context-based Representations,Shagun Sodhani; Amy Zhang; Joelle Pineau,,,neverendingrl2021.txt
+1,2021,paper,On Lottery Tickets and Minimal Task Representations in Deep Reinforcement Learning,Marc Vischer; Henning Sprekeler; Robert Lange,,,neverendingrl2021.txt
+1,2021,paper,CoMPS: Continual Meta Policy Search,Glen Berseth; Zhiwei Zhang; Chelsea Finn; Sergey Levine,,,neverendingrl2021.txt
+1,2021,paper,RL for Autonomous Mobile Manipulation with Applications to Room Cleaning,Charles Sun; Coline Devin; Abhishek Gupta; Glen Berseth; Sergey Levine,,,neverendingrl2021.txt
+1,2021,paper,OptiDICE: Offline Policy Optimization via Stationary Distribution Correction Estimation,Jongmin Lee; Wonseok Jeon; Byung-Jun Lee; Joelle Pineau; Kee-Eung Kim,,,neverendingrl2021.txt
+1,2021,paper,COMBO: Conservative Offline Model-Based Policy Optimization,Tianhe Yu; Aviral Kumar; Aravind Rajeswaran; Rafael Rafailov; Sergey Levine; Chelsea Finn,,,neverendingrl2021.txt
+1,2021,paper,Towards Reinforcement Learning in the Continuing Setting,Abhishek Naik; Zaheer Abbas; Adam White; Richard Sutton,,,neverendingrl2021.txt
+1,2021,paper,Self-Constructing Neural Networks through Random Mutation,Samuel Schmidgall,,,neverendingrl2021.txt
+1,2021,paper,Reset-Free Reinforcement Learning via Multi-Task Learning: Learning Dexterous Manipulation Behaviors without Human Intervention,Abhishek Gupta; Justin Yu; Vikash Kumar; Tony Zhao; Kelvin Xu; Aaron Rovinsky; Thomas Devlin; Sergey Levine,,,neverendingrl2021.txt
+1,2021,paper,What is Going on Inside Recurrent Meta Reinforcement Learning Agents?,Safa Alver; Doina Precup,,,neverendingrl2021.txt
+1,2021,session,Talks and panels,,,,neverendingrl2021.txt
+1,2021,invited,Talk,Danijar Hafner,Talks and panels,,neverendingrl2021.txt
+1,2021,invited,Talk,Anna Harutyunyan,Talks and panels,,neverendingrl2021.txt
+1,2021,invited,Talk,Joel Lehman,Talks and panels,,neverendingrl2021.txt
+1,2021,invited,Natalia Díaz-Rodríguez,Natalia Diaz Rodriguez,Talks and panels,,neverendingrl2021.txt
+1,2021,invited,Hyo Gweon,Hyowon Gweon,Talks and panels,,neverendingrl2021.txt
+1,2021,talk,Speaker & Panelist Introduction #1: Danijar Hafner & Eric Eaton,Feryal Behbahani,Talks and panels,,neverendingrl2021.txt
+1,2021,talk,Speaker & Panelist Introduction #2: Anna Harutyunyan & Martha White,Feryal Behbahani,Talks and panels,,neverendingrl2021.txt
+1,2021,talk,Speaker & Panelist Introduction #3: Joel Lehman & Pierre-Yves Oudeyer,Louis Kirsch,Talks and panels,,neverendingrl2021.txt
+1,2021,talk,Speaker & Panelist Introduction #4: Natalia Díaz-Rodríguez & Aleksandra Faust,Annie Xie,Talks and panels,,neverendingrl2021.txt
+1,2021,talk,Speaker & Panelist Introduction #5: Hyo Gweon & Matt Botvinick,Rose Wang,Talks and panels,,neverendingrl2021.txt
+1,2021,panel,Roundtable Panel,Adam White,Talks and panels,,neverendingrl2021.txt
+1,2021,session,Organizers,,,,neverendingrl2021.txt
+1,2021,talk,Organizing committee,Feryal Behbahani (organizer); Khimya Khetarpal (organizer); Louis Kirsch (organizer); Rose Wang (organizer); Annie Xie (organizer); Adam White (organizer); Doina Precup (organizer),Organizers,,neverendingrl2021.txt

@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Discovery of Intersectional Bias in Machine Learning Using Automatic Subgroup Generation,Angel Cabrera; Minsuk Kahng; Fred Hohman; Jamie Morgenstern; Duen Horng Chau,,,debugml2019.txt
+1,2019,paper,Calibration of Encoder Decoder Models for Neural Machine Translation,Aviral Kumar; Sunita Sarawagi,,,debugml2019.txt
+1,2019,paper,Step-wise Sensitivity Analysis: Identifying Partially Distributed Representations for Interpretable Deep Learning,Botty Dimanov; Mateja Jamnik,,,debugml2019.txt
+1,2019,paper,Handling Bias in AI Using Simulation,Daniel McDuff; Roger Cheng; Ashish Kapoor,,,debugml2019.txt
+1,2019,paper,Inverting Layers of a Large Generator,David Bau; Jun-Yan Zhu; William Peebles; Hendrik Strobelt; Jonas Wulff; Bolei Zhou; Antonio Torralba,,,debugml2019.txt
+1,2019,paper,MAST: A Tool for Visualizing CNN Model Architecture Searches,Dylan Cashman; Adam Perer; Hendrik Strobelt,,,debugml2019.txt
+1,2019,paper,Visualizations of Decision Regions in the Presence of Adversarial Examples,Grzegorz Swirszcz; Brendan O'Donoghue; Pushmeet Kohli,,,debugml2019.txt
+1,2019,paper,BertViz: A Tool for Visualizing Multi-Head Self-Attention in the BERT Model,Jesse Vig,,,debugml2019.txt
+1,2019,paper,Where To Be Adversarial Perturbations Added? Investigating and Manipulating Pixel Robustness Using Input Gradients,Jisung Hwang; Younghoon Kim; Sanghyuk Chun; Jaejun Yoo; Ji-Hoon Kim; Dongyoon Han,,,debugml2019.txt
+1,2019,paper,Dissecting Pruned Neural Networks,Jonathan Frankle; David Bau,,,debugml2019.txt
+1,2019,paper,Monitoring Opaque Learning Systems,Leilani Gilpin,,,debugml2019.txt
+1,2019,paper,Model Agnostic Globally Interpretable Explanations,Piyush Gupta; Nikaash Puri; Sukriti Verma; Pratiksha Agarwal; Balaji Krishnamurthy,,,debugml2019.txt
+1,2019,paper,Debugging Trained Machine Learning Models Using Flip Points,Roozbeh Yousefzadeh; Dianne O'Leary,,,debugml2019.txt
+1,2019,paper,Universal Multi-Party Poisoning Attacks,Saeed Mahloujifar; Ameer Mohammed; Mohammad Mahmoody,,,debugml2019.txt
+1,2019,paper,Failing Loudly: An Empirical Study of Methods for Detecting Dataset Shift,Stephan Rabanser; Stephan Guennemann; Zachary Lipton,,,debugml2019.txt
+1,2019,paper,Empirically Measuring Concentration: Fundamental Limits on Intrinsic Robustness,Xiao Zhang; Saeed Mahloujifar; Mohammad Mahmoody; David Evans,,,debugml2019.txt
+1,2019,paper,Taking a HINT: Leveraging Explanations to Make Vision and Language Models More Grounded,Ramprasaath R. Selvaraju; Stefan Lee; Yilin Shen; Hongxia Jin; Shalini Ghosh; Dhruv Batra; Devi Parikh,,,debugml2019.txt
+1,2019,paper,Similarity of Neural Network Representations Revisited,Simon Kornblith; Mohammad Norouzi; Honglak Lee; Geoffrey Hinton,,,debugml2019.txt
+1,2019,paper,NeuralVerification.jl: Algorithms for Verifying Deep Neural Networks,Changliu Liu; Tomer Arnon; Christopher Lazarus; Mykel Kochenderfer,,,debugml2019.txt
+1,2019,paper,Debugging Machine Learning via Model Assertions,Daniel Kang; Deepti Raghavan; Peter Bailis; Matei Zaharia,,,debugml2019.txt
+1,2019,paper,The Scientific Method in the Science of Machine Learning,Jessica Zosa Forde; Michela Paganini,,,debugml2019.txt
+1,2019,paper,"Operationalising Risk Management for Machine Learning: Building a Protocol-Driven System for Performance, Explainability, and Fairness",Imran Ahmed; Giles L. Colclough; Daniel First; QuantumBlack contributors,,,debugml2019.txt
+1,2019,paper,Building Models for Mobile Video Understanding,Franck Ngamkan; Geneviève Patterson,,,debugml2019.txt
+1,2019,paper,Debugging Large Scale Deep Recommender Systems using uncertainty estimations and attention,Inbar Naor; Ofer Alper; Dan Friedman; Gil Chamiel,,,debugml2019.txt
+1,2019,paper,Adversarial Examples for Electrocardiograms,Xintian Han; Yuxuan Hu; Luca Foschini; Lior Jankelson; Rajesh Ranganath,,,debugml2019.txt
+1,2019,paper,Debuggable Machine Learning with ConX and Comet.ml,Cecelia Shao; Douglas Blank,,,debugml2019.txt
+1,2019,paper,Evidence Based Debugging with DRL-Monitor,Giang Dao; Minwoo Lee,,,debugml2019.txt
+1,2019,paper,Black Box Attacks on Transformer Language Models,Vedant Misra,,,debugml2019.txt
+1,2019,paper,"Improving Jobseeker-Employer Match Models at Indeed Through Process, Visualization, and Exploration",Benjamin Link; Eric Lawrence; Rosemarie Scott; Aaron Pigeon; Jon Witte,,,debugml2019.txt
+1,2019,session,Talks and panels,,,,debugml2019.txt
+1,2019,invited,A New Perspective on Adversarial Perturbations,Aleksander Madry,Talks and panels,,debugml2019.txt
+1,2019,invited,Verifiable Reinforcement Learning via Policy Extraction,Osbert Bastani,Talks and panels,,debugml2019.txt
+1,2019,invited,Discovering Natural Bugs Using Adversarial Data Perturbations,Sameer Singh,Talks and panels,,debugml2019.txt
+1,2019,invited,"""Debugging"" Discriminatory ML Systems",Deborah Raji,Talks and panels,,debugml2019.txt
+1,2019,invited,Safe and Reliable Machine Learning: Preventing and Identifying Failures,Suchi Saria,Talks and panels,,debugml2019.txt
+1,2019,invited,Better Code for Less Debugging with AutoGraph,Dan Moldovan,Talks and panels,,debugml2019.txt
+1,2019,invited,"Don't debug your black box, replace it",Cynthia Rudin,Talks and panels,,debugml2019.txt
+1,2019,talk,Error terrain analysis for machine learning: Tool and visualizations,Besmira Nushi,Talks and panels,,debugml2019.txt
+1,2019,panel,The Future of ML Debugging,Aleksander Madry; Cynthia Rudin; Dan Moldovan; Deborah Raji; Osbert Bastani; Sameer Singh; Suchi Saria; Himabindu Lakkaraju,Talks and panels,,debugml2019.txt
+1,2019,session,Organizers,,,,debugml2019.txt
+1,2019,talk,Organizing committee,Julius Adebayo (organizer); Himabindu Lakkaraju (organizer); Sarah Tan (organizer); Rich Caruana (organizer); Jacob Steinhardt (organizer); D. Sculley (organizer),Organizers,,debugml2019.txt

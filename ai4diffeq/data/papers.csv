@@ -1,0 +1,92 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Application of gauge equivariant convolutional neural networks to learning a fixed point action for SU(3) gauge theory,Kieran Holland; Andreas Ipp; David Müller; Urs Wenger,,,ai4diffeq2024.txt
+1,2024,paper,Physics-constrained DeepONet for Surrogate CFD models: a curved backward-facing step case,Anas Jnini; Harshinee Goordoyal; Sujal Dave; Artem Korobenko; Flavio Vella; Katharine Fraser,,,ai4diffeq2024.txt
+1,2024,paper,Investigation of Latent Time-Scales in Neural ODE Surrogate Models,Ashish Nair; Shivam Barwey; Pinaki Pal; Romit Maulik,,,ai4diffeq2024.txt
+1,2024,paper,Minimizing Structural Vibrations via Guided Diffusion Design Optimization,Jan van Delden; Julius Schultz; Christopher Blech; Sabine Langer; Timo Lüddecke,,,ai4diffeq2024.txt
+1,2024,paper,DOF: Accelerating High-order Differential Operators with Forward Propagation,Ruichen Li; Chuwei Wang; Haotian Ye; Di He; Liwei Wang,,,ai4diffeq2024.txt
+1,2024,paper,PointSAGE: Mesh-independent superresolution approach to fluid flow predictions,Rajat sarkar; Sudhir Aripirala; Vishal Jadhav; Sagar Srinivas Sakhinana; Venkataramana Runkana,,,ai4diffeq2024.txt
+1,2024,paper,Application of Neural Ordinary Differential Equations for Tokamak Plasma Dynamics Analysis,Zefang Liu; Weston Stacey,,,ai4diffeq2024.txt
+1,2024,paper,Hierarchy-based Clifford Group Equivariant Message Passing Neural Networks,Takashi Maruyama; Francesco Alesiani,,,ai4diffeq2024.txt
+1,2024,paper,XDDPM: EXPLAINABLE DENOISING DIFFUSION PROB- ABILISTIC MODEL FOR SCIENTIFIC MODELING,Qianru Zhang; Chenglei Yu; Yudong Yan; Xiangyu Kuang; Yi Ma; Yuansheng Cao; Siu Ming Yiu; Tailin Wu,,,ai4diffeq2024.txt
+1,2024,paper,CLIFFORD NEURAL OPERATORS ON ATMOSPHERIC DATA INFLUENCED PARTIAL DIFFERENTIAL EQUATIONS,Sujit Roy; Wei Ji Leong; Rajat Shinde; Christopher Phillips; Kumar Ankur; Manil Maskey; Rahul Ramachandran,,,ai4diffeq2024.txt
+1,2024,paper,Generative PDE Control,Long Wei; Peiyan Hu; Ruiqi Feng; Yixuan Du; Tao Zhang; Rui Wang; Yue Wang; Zhi-Ming Ma; Tailin Wu,,,ai4diffeq2024.txt
+1,2024,paper,Targeted Reduction of Causal Models,Armin Kekić; Bernhard Schoelkopf; Michel Besserve,,,ai4diffeq2024.txt
+1,2024,paper,Consistency Matters: Neural ODE Parameters are Dependent on the Training Numerical Method,C. Coelho; M.Fernanda Costa; Luís Ferrás,,,ai4diffeq2024.txt
+1,2024,paper,"FASTVPINNS: A FAST, VERSATILE AND ROBUST VARIATIONAL PINNS FRAMEWORK FOR FORWARD AND INVERSE PROBLEMS IN SCIENCE",Divij Ghose; Thivin Anandh; Sashikumaar Ganesan,,,ai4diffeq2024.txt
+1,2024,paper,Mixture of Neural Operators: Incorporating Historical Information for Longer Rollouts,Harris Abdul Majid; Francesco Tudisco,,,ai4diffeq2024.txt
+1,2024,paper,Neural SPH: Improved Neural Modeling of Lagrangian Fluid Dynamics,Artur Toshev; Jonas A Erbesdobler; Nikolaus Adams; Johannes Brandstetter,,,ai4diffeq2024.txt
+1,2024,paper,Data-Driven Higher Order Differential Equations Inspired Graph Neural Networks,Moshe Eliasof; Eldad Haber; Eran Treister; Carola-Bibiane Schönlieb,,,ai4diffeq2024.txt
+1,2024,paper,Scaling Transformers for Skillful and Reliable Medium-range Weather Forecasting,Tung Nguyen; Rohan Shah; Hritik Bansal; Troy Arcomano; Sandeep Madireddy; Romit Maulik; Veerabhadra Kotamarthi; Ian Foster; Aditya Grover,,,ai4diffeq2024.txt
+1,2024,paper,Vectorized Conditional Neural Fields: A Framework for Solving Time-dependent PDEs,Jan Hagnberger; Marimuthu Kalimuthu; Mathias Niepert,,,ai4diffeq2024.txt
+1,2024,paper,MATHEMATICAL MODELING OF SPATIO-TEMPORAL DISEASE SPREADING USING PDES FOR MACHINE LEARNING,Jost Arndt; Jackie Ma,,,ai4diffeq2024.txt
+1,2024,paper,Efficient GPU-Accelerated Global Optimization for Inverse Problems,Utkarsh Utkarsh; Vaibhav Dixit; Julian Samaroo; Avik Pal; Alan Edelman; Chris Rackauckas,,,ai4diffeq2024.txt
+1,2024,paper,Ensemble learning for Physics Informed Neural Networks: a Gradient Boosting approach,Zhiwei Fang; Sifan Wang; Paris Perdikaris,,,ai4diffeq2024.txt
+1,2024,paper,Physics-Informed Koopman Network for time-series prediction of dynamical systems,Yuying Liu; Aleksei Sholokhov; Hassan Mansour; Saleh Nabi,,,ai4diffeq2024.txt
+1,2024,paper,Neural Context Flows for Learning Generalizable Dynamical Systems,Roussel Desmond Nzoyem; David Barton; Tom Deakin,,,ai4diffeq2024.txt
+1,2024,paper,Hessian Reparametrization for Coarse-grained Energy Minimization,Nima Dehmamy; Csaba Both; Jeet Mohapatra; Subhro Das; Tommi Jaakkola,,,ai4diffeq2024.txt
+1,2024,paper,A Novel ML Model for Numerical Simulations Leveraging Fourier Neural Operators,Ali Takbiri-Borujeni; Mohammad Kazemi; Sam Takbiri,,,ai4diffeq2024.txt
+1,2024,paper,Uncertainty Quantification for Fourier Neural Operators,Tobias Weber; Emilia Magnani; Marvin Pförtner; Philipp Hennig,,,ai4diffeq2024.txt
+1,2024,paper,Comparing and Contrasting Deep Learning Weather Prediction Backbones on Navier-Stokes Dynamics,Matthias Karlbauer; Danielle Maddix; Abdul Fatir Ansari; Boran Han; Gaurav Gupta; Bernie Wang; Andrew Stuart; Michael W Mahoney,,,ai4diffeq2024.txt
+1,2024,paper,Equivariant Neural Fields For Symmetry Preserving Continous PDE Forecasting,David Knigge; David Wessels; Riccardo Valperga; Samuele Papa; Efstratios Gavves; Erik Bekkers,,,ai4diffeq2024.txt
+1,2024,paper,LEARN TO ADAPT PARAMETRIC SOLVERS UNDER INCOMPLETE PHYSICS,Armand Kassaï Koupaï; Yuan Yin; patrick Gallinari,,,ai4diffeq2024.txt
+1,2024,paper,Learning iterative algorithms to solve PDEs,Lise Le Boudec; Emmanuel de Bézenac; Louis Serrano; Yuan Yin; patrick Gallinari,,,ai4diffeq2024.txt
+1,2024,paper,MultiSTOP: Solving Functional Equations with Reinforcement Learning,Alessandro Trenta; Davide Bacciu; Andrea Cossu; Pietro Ferrero,,,ai4diffeq2024.txt
+1,2024,paper,Neural operators with localized integral and differential kernels,Miguel Liu-Schiaffini; Julius Berner; Boris Bonev; Thorsten Kurth; Kamyar Azizzadenesheli; Anima Anandkumar,,,ai4diffeq2024.txt
+1,2024,paper,Optimizing Computationally-Intensive Simulations Using a Biologically-Inspired Acquisition Function and a Fourier Neural Operator Surrogate,John Lins; Wei Liu,,,ai4diffeq2024.txt
+1,2024,paper,Approximating Family of Steep Traveling Wave Solutions to Fisher's Equation with PINNs,Franz M. Rohrhofer; Stefan Posch; Clemens Gößnitzer; Bernhard C Geiger,,,ai4diffeq2024.txt
+1,2024,paper,Solving Poisson Equations using Neural Walk-on-Spheres,Hong Chul Nam; Julius Berner; Anima Anandkumar,,,ai4diffeq2024.txt
+1,2024,paper,CONTINUOUS-TIME NEURAL NETWORKS FOR MODELING LINEAR DYNAMICAL SYSTEMS,Chinmay Datar; Adwait Datar; Felix Dietrich; Wil Schilders,,,ai4diffeq2024.txt
+1,2024,paper,Joint Parameter and Parameterization Inference with Uncertainty Quantification Through Differentiable Programming,Yongquan Qu; Mohamed Aziz Bhouri; Pierre Gentine,,,ai4diffeq2024.txt
+1,2024,paper,The conjugate kernel for efficient training of physics-informed deep operator networks,Amanda Howard; Saad Qadeer; Andrew Engel; Adam Tsou; Max Vargas; Tony Chiang; Panos Stinis,,,ai4diffeq2024.txt
+1,2024,paper,Physics-Informed Machine Learning for Fluid Flow Prediction in Porous Media,Ali Takbiri-Borujeni; Mohammad Kazemi; Sam Takbiri,,,ai4diffeq2024.txt
+1,2024,paper,Conformalized Physics-Informed Neural Networks,Lena Podina; Torabi Rad; Mohammad Kohandel,,,ai4diffeq2024.txt
+1,2024,paper,Latent Diffusion Transformer with Local Neural Field as PDE Surrogate Model,Louis Serrano; Jean-Noël Vittaut; patrick Gallinari,,,ai4diffeq2024.txt
+1,2024,paper,On training Physics-Informed Neural Networks for Oscillating Problems,Martin Hofmann-Wellenhof; Alexander Fuchs; Franz Pernkopf,,,ai4diffeq2024.txt
+1,2024,paper,Learning time-dependent PDE via graph neural networks and deep operator network for robust accuracy on irregular grids,Sung Woong Cho; JaeYong Lee; Hyung Ju Hwang,,,ai4diffeq2024.txt
+1,2024,paper,Learning The Delay in Delay Differential Equations,Robert Stephany; Maria Oprea; Gabriella Torres Nothaft; Mark Walth; Arnaldo Rodriguez-Gonzalez; William Clark,,,ai4diffeq2024.txt
+1,2024,paper,INTEGRAL PINNS FOR HYPERBOLIC CONSERVATION LAWS,Manvendra P. Rajvanshi; David Ketcheson,,,ai4diffeq2024.txt
+1,2024,paper,Traversing Chemical Space with Latent Potential Flows,Guanghao Wei; Yining Huang; Chenru Duan; Yue Song; Yuanqi Du,,,ai4diffeq2024.txt
+1,2024,paper,Neural Langevin-type Stochastic Differential Equations for Astronomical time series Classification under Irregular Observations,YongKyung Oh; Seungsu Kam; Dongyoung Lim; Sungil Kim,,,ai4diffeq2024.txt
+1,2024,paper,Efficient Fourier Neural Operators by Group Convolution and Channel Shuffling,Myungjoon Kim; Junhyung Park; Jonghwa Shin,,,ai4diffeq2024.txt
+1,2024,paper,A PHYSICS-INFORMED NEURAL NETWORK FOR COUPLED CALCIUM DYNAMICS IN A CABLE NEURON,Zachary Miksis; Gillian Queisser,,,ai4diffeq2024.txt
+1,2024,paper,Investigation of Numerical Diffusion in Aerodynamic Flow Simulations with Physics Informed Neural Networks,Alok Warey; Taeyoung Han; Shailendra Kaushik,,,ai4diffeq2024.txt
+1,2024,paper,Heteroscedastic uncertainty quantification in Physics-Informed Neural Networks,Olivier Claessen; Yuliya Shapovalova; Tom Heskes,,,ai4diffeq2024.txt
+1,2024,paper,GA-ReLU: an activation function for Geometric Algebra Networks applied to 2D Navier-Stokes PDEs,Alberto Pepe; Sven Buchholz; Joan Lasenby,,,ai4diffeq2024.txt
+1,2024,paper,CHAROT: Robustly controlling chaotic PDEs with partial observations,Max Weissenbacher; Anastasia Borovykh; Georgios Rigas,,,ai4diffeq2024.txt
+1,2024,paper,RBF-PINN: NON-FOURIER POSITIONAL EMBEDDING IN PHYSICS-INFORMED NEURAL NETWORKS,Chengxi Zeng; Tilo Burghardt; Alberto Gambaruto,,,ai4diffeq2024.txt
+1,2024,paper,Optimal Experimental Design for Bayesian Inverse Problems using Energy-Based Couplings,Paula Cordero Encinar; Tobias Schröder; Andrew Duncan,,,ai4diffeq2024.txt
+1,2024,paper,Learning Stochastic Dynamics from Data,Ziheng Guo; Ming Zhong; Igor Cialenco,,,ai4diffeq2024.txt
+1,2024,paper,Physics-informed neural networks for sampling,Jingtong Sun; Julius Berner; Kamyar Azizzadenesheli; Anima Anandkumar,,,ai4diffeq2024.txt
+1,2024,paper,Zebra: a continuous generative transformer for solving parametric PDEs,Louis Serrano; Pierre Erbacher; Jean-Noël Vittaut; patrick Gallinari,,,ai4diffeq2024.txt
+1,2024,paper,Multi-Lattice Sampling of Quantum Field Theories via Neural Operator-based Flows,Bálint Máté; François Fleuret,,,ai4diffeq2024.txt
+1,2024,paper,Verlet Flows: Exact-Likelihood Integrators for Flow-Based Generative Models,Ezra Erives; Bowen Jing; Tommi Jaakkola,,,ai4diffeq2024.txt
+1,2024,paper,Adaptive Multilevel Neural Networks for Parametric PDEs with Error Estimation,Janina Enrica Schütte; Martin Eigel,,,ai4diffeq2024.txt
+1,2024,paper,Estimating field parameters from multiphysics governing equations with scarce data,Xuyang Li; Masmoudi; Nizar Lajnef; Vishnu Boddeti,,,ai4diffeq2024.txt
+1,2024,paper,Galerkin meets Laplace: Fast uncertainty estimation in neural PDEs,Christian Jimenez; Antonio Vergari; Aretha Teckentrup; Konstantinos Zygalakis,,,ai4diffeq2024.txt
+1,2024,paper,Multigrid-Augmented Deep Learning Preconditioners for the Helmholtz Equation using Compact Implicit Layers,Ido Ben-Yair; Bar Lerer; Eran Treister,,,ai4diffeq2024.txt
+1,2024,paper,PDEformer: Towards a Foundation Model for One-Dimensional Partial Differential Equations,Zhanhong Ye; Xiang Huang; Leheng Chen; Hongsheng Liu; Zidong Wang; Bin Dong,,,ai4diffeq2024.txt
+1,2024,paper,APPLICATIONS OF FOURIER NEURAL OPERATORS IN THE IFMIFDONES ACCELERATOR,Guillermo Rodríguez-Llorente; Galo Romero; Roberto Gómez-Espinosa Martín,,,ai4diffeq2024.txt
+1,2024,paper,Extension of Physics-informed Neural Networks to Solving Parameterized PDEs,Woojin Cho; Minju Jo; Haksoo Lim; Kookjin Lee; Dongeun Lee; Sanghyun Hong; Noseong Park,,,ai4diffeq2024.txt
+1,2024,paper,On Representing Electronic Wave Functions with Sign Equivariant Neural Networks,Nicholas Gao; Stephan Günnemann,,,ai4diffeq2024.txt
+1,2024,paper,Accelerating Neural Differential Equations for Irregularly-Sampled Dynamical Systems Using Variational Formulation,Hongjue Zhao; Yuchen Wang; Hairong Qi; Jiajia Li; Lui Sha; Han Zhao; Huajie Shao,,,ai4diffeq2024.txt
+1,2024,paper,"Comparing PINNs Across Frameworks: JAX, TensorFlow, and PyTorch",Reza Akbarian Bafghi; Maziar Raissi,,,ai4diffeq2024.txt
+1,2024,paper,PINA: a PyTorch Framework for Solving Differential Equations by Deep Learning for Research and Production Environments,Dario Coscia; Nicola Demo; Gianluigi Rozza,,,ai4diffeq2024.txt
+1,2024,paper,AutoBasisEncoder: Pre-trained Neural Field Basis via Autoencoding for Operator Learning,Thomas Wang; Nicolas Baskiotis; patrick Gallinari,,,ai4diffeq2024.txt
+1,2024,paper,JAX-SPH: A Differentiable Smoothed Particle Hydrodynamics Framework,Artur Toshev; Harish Ramachandran; Jonas A Erbesdobler; Gianluca Galletti; Johannes Brandstetter; Nikolaus Adams,,,ai4diffeq2024.txt
+1,2024,paper,Data-driven Multi-Fidelity Modelling for Time-dependent Partial Differential Equations using Convolutional Neural Networks,Freja Terp Petersen; Allan Engsig-Karup,,,ai4diffeq2024.txt
+1,2024,paper,INVESTIGATING THE EFFECTS OF PLANT DIVERSITY ON SOIL THERMAL DIFFUSIVITY USING PHYSICS- INFORMED NEURAL NETWORKS,Gideon Stein; Sai Karthikeya Vemuri; Yuanyuan Huang; Anne Ebeling; Nico Eisenhauer; Maha Shadaydeh; Joachim Denzler,,,ai4diffeq2024.txt
+1,2024,paper,Extending Deep Learning Emulation Across Parameter Regimes to Assess Stochastically Driven Spontaneous Transition Events,Ira Shokar; Peter Haynes; Rich Kerswell,,,ai4diffeq2024.txt
+1,2024,paper,Semiparametric Inference and Equation Discovery with the Bayesian Machine Scientist,Kai-Hendrik Cohrs; Gherardo Varando; Roger Guimerà; Marta Pardo; Gustau Camps-Valls,,,ai4diffeq2024.txt
+1,2024,paper,Learning a vector field from snapshots of unidentified particles rather than particle trajectories,Yunyi Shen; Renato Berlinghieri; Tamara Broderick,,,ai4diffeq2024.txt
+1,2024,paper,Neural Parameter Regression for Explicit Representations of PDE Solution Operators,Konrad Mundinger; Max Zimmer; Sebastian Pokutta,,,ai4diffeq2024.txt
+1,2024,paper,Integrating Kernel Methods and Deep Neural Networks for Solving PDEs,Carlos Mora; Amin Yousefpour; Shirin Hosseinmardi; Ramin Bostanabad,,,ai4diffeq2024.txt
+1,2024,paper,A Multi-Grained Symmetric Differential Equation Model for Learning Protein-Ligand Binding Dynamics,Shengchao Liu; Weitao Du; Yanjing Li; Zhuoxinran Li; Vignesh Bhethanabotla; Nakul Rampal; Omar Yaghi; Christian Borgs; Anima Anandkumar; Hongyu Guo; Jennifer Chayes,,,ai4diffeq2024.txt
+1,2024,paper,Neural ODE for Multi-channel Attribution,Yudi Zhang; Oshry Ben-Harush; Xin Liang; Siyu Zhu,,,ai4diffeq2024.txt
+1,2024,paper,Guided Autoregressive Diffusion Models with Applications to PDE Simulation,Federico Bergamin; Cristiana Diaconu; Aliaksandra Shysheya; Paris Perdikaris; José Miguel Hernández Lobato; Richard E Turner; Emile Mathieu,,,ai4diffeq2024.txt
+1,2024,paper,TUCKER DECOMPOSITION FOR INTERPRETABLE NEU- RAL ORDINARY DIFFERENTIAL EQUATIONS,Dimitrios Halatsis; Grigorios Chrysos; Joao Pereira; Michael Alummoottil,,,ai4diffeq2024.txt
+1,2024,paper,Mechanistic Neural Networks for Scientific Machine Learning,Adeel Pervez; Francesco Locatello; Efstratios Gavves,,,ai4diffeq2024.txt
+1,2024,paper,Data-Efficient Operator Learning via Unsupervised Pretraining and In-Context Learning,Wuyang Chen; Jialin Song; Pu Ren; Shashank Subramanian; Dmitriy Morozov; Michael W Mahoney,,,ai4diffeq2024.txt
+1,2024,session,Talks and panels,,,,ai4diffeq2024.txt
+1,2024,panel,Panel Discussion,Kevin Carlberg; Marta D'Elia; Shirley ho; Max Welling,Talks and panels,,ai4diffeq2024.txt
+1,2024,session,Organizers,,,,ai4diffeq2024.txt
+1,2024,talk,Organizing committee,Danielle Maddix (organizer); Shima Alizadeh (organizer); Boran Han (organizer); Aditi Krishnapriyan (organizer); Neil Ashton (organizer); Vitus Benson (organizer); Markus Reichstein (organizer); Bernie Wang (organizer); Mahkameh Zarekarizi (organizer); Michael W Mahoney (organizer); Andrew Gordon Wilson (organizer); George Karypis (organizer),Organizers,,ai4diffeq2024.txt

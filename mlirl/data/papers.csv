@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Attention-Based Prototypical Learning,Sercan O. Arik; Tomas Pfister,,,mlirl2020.txt
+1,2020,paper,Participatory Problem Formulation for Fairer Machine Learning Through Community Based System Dynamics,Donald Martin Jr; Vinodkumar Prabhakaran; Jill Kuhlberg; Andrew Smart; William Isaac,,,mlirl2020.txt
+1,2020,paper,Using Simulated Data to Generate Images of Climate Change,Mélisande Teng; Gautier Cosne; Adrien Juraver; Victor Schmidt; Vahe Vardanyan; Sasha Luccioni; Yoshua Bengio,,,mlirl2020.txt
+1,2020,paper,Deep Learning Mobile Application Towards Malaria Diagnosis,Emilian A Ngatunga; Saidi Mmaka,,,mlirl2020.txt
+1,2020,paper,Getting a CLUE: A Method for Explaining Uncertainty Estimates,Javier Antoran; Umang Bhatt; Tameem Adel; Adrian Weller; Jose Miguel Hernandez-Lobato,,,mlirl2020.txt
+1,2020,paper,Population Mapping in Informal Settlements with High-Resolution Satellite Imagery and Equitable Ground-Truth,Konstantin Klemmer; Godwin Yeboah; João Porto de Albuquerque; Stephen Jarvis,,,mlirl2020.txt
+1,2020,paper,Counterfactual Accuracies of Alternative Models,Umang Bhatt; Adrian Weller; Muhammad Bilal Zafar; Krishna Gummadi,,,mlirl2020.txt
+1,2020,paper,Machine Learning for Digital Try-On,Junbang Liang; Ming Lin,,,mlirl2020.txt
+1,2020,paper,RL Agents Implicitly Learning Human Preferences,Nevan Wichers,,,mlirl2020.txt
+1,2020,paper,Using competency questions to select optimal clustering structures for residential energy consumption patterns,Wiebke Toussaint; Deshendran Moodley,,,mlirl2020.txt
+1,2020,paper,Leveraging Nationwide Data and Domain Expertise to Infer Causal Effect of Cesarean Section Birth on Long Term Pediatric Health,Ayya Keshet,,,mlirl2020.txt
+1,2020,paper,Training Self-Driving Vehicles Using Transfer Learning and Simulated Accidents,Shivam Akhauri; Laura Zheng; Ming Lin,,,mlirl2020.txt
+1,2020,paper,Autonomous Driving in Dense Urban Scenarios: Recent Progress and Challenges,Rohan Chandra; Uttaran Bhattacharya; Trisha Mittal; Aniket Bera; Dinesh Manocha,,,mlirl2020.txt
+1,2020,paper,Towards Classification Parity Across Cohorts,Aarsh Patel; Rahul Gupta; Mukund Sridhar; Satyapriya Krishna; Alok Aman; Peng Liu,,,mlirl2020.txt
+1,2020,paper,Identifying Interpretable Word Vector Subspaces with PCA,Jessica Zhao; Bill Zhang,,,mlirl2020.txt
+1,2020,paper,Active Learning for Efficient Construction of Diverse Biobanks,Daniel Mas Montserrat; Carlos Bustamante; Alexander Ioannidis,,,mlirl2020.txt
+1,2020,paper,Adaptive Prediction Timing for Electronic Health Records,Jacob T Deasy,,,mlirl2020.txt
+1,2020,paper,"Egoshots, an ego-vision life-logging dataset and semantic fidelity metric to evaluate diversity in image captioning models",Pranav Agarwal; Alejandro Betancourt; Vana Panagiotou; Natalia Diaz Rodriguez,,,mlirl2020.txt
+1,2020,paper,Real world applications of machine learning require new strategies for anticipating out of distribution data,Bernease R Herman,,,mlirl2020.txt
+1,2020,paper,"Concrete Problems in AI Safety, Revisited",Deborah I Raji; Roel Dobbe,,,mlirl2020.txt
+1,2020,session,Talks and panels,,,,mlirl2020.txt
+1,2020,invited,Safe and Reliable Machine Learning: critical for building trust,Suchi Saria,Talks and panels,,mlirl2020.txt
+1,2020,invited,Challenges in Developing Learning Algorithms to Personalize Treatment in Real Time,Susan Murphy,Talks and panels,,mlirl2020.txt
+1,2020,invited,Invited talk,Nyalleng Moorosi,Talks and panels,,mlirl2020.txt
+1,2020,invited,Invited talk,Andreas Gros,Talks and panels,,mlirl2020.txt
+1,2020,session,Organizers,,,,mlirl2020.txt
+1,2020,talk,Organizing committee,Samantha Kleinberg (organizer); Rumi Chunara (organizer),Organizers,,mlirl2020.txt

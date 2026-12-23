@@ -1,0 +1,40 @@
+# PML4DC 2020, held with ICLR 2020
+# source: https://pml4dc.github.io/iclr2020/ (read 2026-12-23)
+Beyond Good Intentions - Data Sharing in and for Africa | Kehinde Aruleba; Abeba Birhane {Abeba Birhane Dblpbjbxeaaj}; Sara Kingsley {Sara Kingsley Dblpcghxccdc}; George Obaido {George Obaido Dblpcaixigfd}; Sekou Remy {Sekou Remy Dblpdfbxiajb}; Swathi Sadagopan {Swathi Sadagopan Dblpcigxhehi}
+Measuring Changes in Poverty with Deep Learning and Satellite Imagery | Lukas Kondmann {Lukas Kondmann Dblpcjixhhig}; Xiaoxiang Zhu {Xiaoxiang Zhu Dblpdfxijfe}
+Rigging the Lottery - Making All Tickets Winners | Utku Evci {Utku Evci Dblpbhjxibeg}; Erich Elsen {Erich Elsen Dblpjexdgag}; Pablo Samuel Castro {Pablo Samuel Castro Dblpafxfeff}; Jacob Menick {Jacob Menick Dblpbjjxcdad}; Trevor Gale {Trevor Gale Dblpbjaxhbee}
+Distributed Learning - Sequential Decision Making in Resource-Constrained Environments | Udari Madhushani {Udari Madhushani Dblpcacxfgff}; Naomi Leonard {Naomi Leonard Dblpjgxegdg}
+Distant Supervision and Noisy Label Learning for Low Resource Named Entity Recognition - A Study on Hausa and Yorùbá | David Adelani {David Adelani Dblpcdaxgjhd}; Michael Hedderich {Michael Hedderich Dblpccdxechc}; Dawei Zhu {Dawei Zhu Dblpbcxjfea}; Esther van den Berg {Esther van den Berg Dblpbghxeifj}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}
+Streamlining Tensor and Network Pruning in PyTorch | Michela Paganini {Michela Paganini Dblpcbaxcgaj}; Jessica Forde {Jessica Forde Dblpcdjxiejg}
+Convolutional Neural Network for ECG-based Virtual Pathology Stethoscope Tracking in Patient Heart Auscultation | Haben Yhdego {Haben Yhdego Dblpcecxjegc}
+Spanish pre-trained BERT model and evaluation data | José Cañete {José Cañete Dblpdbixchhf}; Gabriel Chaperon {Gabriel Chaperon Dblpdfexgdgg}; Rodrigo Fuentes {Rodrigo Fuentes Dblpcgbxchbg}; Jorge Pérez {Jorge Pérez Dblpbcxgeahyb}
+Low resource breast cancer detection with mammograms | Sara Ebrahim {Sara Ebrahim Dblpbgaxjcib}; Kris Sankaran {Kris Sankaran Dblpcaxbaefb}
+Predicting Legal Proceedings Status: an Approach Based on Sequential Texts | Felipe Polo {Felipe Polo Dblpcgbxjfib}; Itamar Ciochetti {Itamar Ciochetti Dblpcgbxjefb}; Emerson Bertolo {Emerson Bertolo Dblpcgbxjhcd}
+On Iterative Neural Network Pruning, Reinitialization, and the Similarity of Masks | Michela Paganini {Michela Paganini Dblpcbaxcgaj}; Jessica Forde {Jessica Forde Dblpcdjxiejg}
+BiPedalNet: Binarized Neural Networks for Resource-Constrained On-Device Gait Identification | Daniel Jeffrey Wu; Avoy Datta {Avoy Datta Dblpcijxbgja}; Vinay Uday Prabhu {Vinay Uday Prabhu Dblpjbxibjg}
+Afro-MNIST: Synthetic generation of MNIST-style datasets for low-resource languages | Daniel Jeffrey Wu; Andrew Chuming Yang; Vinay Uday Prabhu {Vinay Uday Prabhu Dblpjbxibjg}
+Deep Learning Mobile Application Towards Malaria Diagnosis | Martha Shaka {Martha Shaka Dblpdgdxacjf}; Frederick Apina {Frederick Apina Dblpedixaada}
+Developing Machine Learning Competence in Africa in the Francophone Sahel Region | Michael Leventhal {Michael Leventhal Dblpgaxcbdh}; Haby Sanou Diarra
+Lip Reading by Leveraging Hahn Convolutional Neural Network in Low-Resourced Environments | Hicham Hammouchi {Hicham Hammouchi Dblpccdxbhad}
+Location Information and Racial Biases in Credit Scoring | Ramon Vilarino {Ramon Vilarino Dblpchjxcjbe}; Renato Vicente {Renato Vicente Dblpfjxfegh}
+Bilateral Trade Modelling with Graph Neural Networks | Kobby Panford-Quainoo {Kobby Panford-Quainoo Dblpchexahcb}
+Classification and Detection of Plasmodium Vivax Infected Cells in Blood Smears Images | Erick Diaz; Jorge Balsells; Allan Orozco {Allan Orozco Dblpbdfxfhie}
+Artificial Intelligence for Global Health: Learning From a Decade of Digital Transformation in Health Care | Varoon Mathur {Varoon Mathur Dblpcdixadjj}; Judy Gichoya {Judy Gichoya Dblpbdexcdfd}; Saptarshi Purkayastha {Saptarshi Purkayastha Dblpfdxbaghh}
+Modeling, Visualization, and Analysis of African Innovation Performance | Muhammad Omer {Muhammad Omer Dblpbbjxcddd}; Moayad Elamin {Moayad Elamin Dblpchcxiijg}; Ammar Khairi {Ammar Khairi Dblpebaxfjbb}; Rami Ahmed {Rami Ahmed Dblpcdjxbbfa}
+Gradient and magnitude-based pruning for sparse deep neural networks | Kaleab Belay {Kaleab Belay Dblpdcexbaga}; Naol Negassa
+Transition Based Dependency Parser For Amharic Language Using Deep Learning | Mizanu Degu; Million Meshesha {Million Meshesha Dblpifxdcec}
+HyperEmbed - Tradeoffs between Resources and Performance in NLP tasks with Hyperdimensional Computing enabled embedding of n-gram statistics | Kumar Shridhar {Kumar Shridhar Dblpcccxcjjd}; Pedro Alonso {Pedro Alonso Dblpacxbadi}; Denis Kleyko {Denis Kleyko Dblpbcaxicdi}; Marcus Liwicki {Marcus Liwicki Dblpcixbceh}; Evgeny Osipov {Evgeny Osipov Dblphcxchjf}
+Data Parallelism in Training Sparse Neural Networks | Namhoon Lee {Namhoon Lee Dblpgdxfdfj}; Philip Torr {Philip Torr Dblptxphiliphstorr}; Martin Jaggi {Martin Jaggi Dblpbhxeeac}
+Class Agnostic Object Segmentation using Few-Shot Weakly Supervised Guidance | Mennatullah Siam {Mennatullah Siam Dblpbgdxjaei}; Naren Doraiswamy {Naren Doraiswamy Dblpcffxfjec}; Boris Oreshkin {Boris Oreshkin Dblpddxbabh}; Hengshuai Yao {Hengshuai Yao Dblpcfxejga}; Martin Jagersand {Martin Jagersand Dblpjxmartinjagersand}
+Exploiting general purpose sequence representations for low resource neural machine translation | Hou Jeung Han; Sathish Indurthi {Sathish Indurthi Dblpccdxcdhj}; Sangha Kim
+Selection via Proxy: Increasing the Computational Efficiency of Deep Active Learning | Cody Coleman {Cody Coleman Dblpcccxbiej}; Christopher Yeh {Christopher Yeh Dblpcbaxceia}; Stephen Mussmann {Stephen Mussmann Dblpbffxijbd}; Baharan Mirzasoleiman {Baharan Mirzasoleiman Dblpfcxbaahf}; Peter Bailis {Peter Bailis Dblpehxiibg}; Percy Liang {Percy Liang Dblpaexbhab}; Jure Leskovec {Jure Leskovec Dblplxjureleskovec}; Matei Zaharia {Matei Zaharia Dblpdgxcbdd}
+Practical Parallel Data Collection for Low-Resource Languages via Images | Aman Madaan {Aman Madaan Dblpbdixbaed}; Shruti Rijhwani {Shruti Rijhwani Dblpbiixjaia}; Antonios Anastasopoulos {Antonios Anastasopoulos Dblpbeixjehj}; Yiming Yang {Yiming Yang Dblpcfxbgggyc}
+A Data and Compute Efficient Design for Limited-Resources Deep Learning | Merghaney Mohammed; Gabriele Cesa {Gabriele Cesa Dblpcfexbfdg}; Taco Cohen {Taco Cohen Dblpbecxcjad}; Max Welling {Max Welling Dblpbgxccig}
+@session Talks and panels |
+@invited Practical Machine Learning for Developing Countries: Lessons and Reflections | Charity Wayua {Charity Wayua Dblpbeixecec}
+@invited Lessons learned from practicing and teaching data science in Latin America | John Alexis Guerra Gómez {John Alexis Guerra Gómez Dblphjxjfef}
+@invited Learning with less resources - minimizing the labeling effort | Negar Rouzmateh
+@invited Lessons learned from practicing and teaching data science in Latin America | Charity Wayua {Charity Wayua Dblpbeixecec}
+@panel Practical issues of AI for developing countries | Jade Abbott; Kommy Weldemariam {Kommy Weldemariam Dblpgbxfcea}; Geoffrey Siwo {Geoffrey Siwo Dblpihxihai}; Muthoni Wanyoike {Muthoni Wanyoike Dblpdjdxbcea}
+@session Organizers |
+@talk Organizing committee | Esube Bekele {Esube Bekele Dblpbjaxdafi} [organizer]; Ioana Baldini {Ioana Baldini Dblpbeaxcccj} [organizer]; Nyalleng Moorosi {Nyalleng Moorosi Dblpbhhxggdb} [organizer]; Vukosi Marivate {Vukosi Marivate Dblphdxbdad} [organizer]; Victor Dibia {Victor Dibia Dblpbehxgfci} [organizer]; Amanuel Mersha {Amanuel Mersha Dblpcggxbabf} [organizer]; Tewodoros Gebreselassie [organizer]; Meareg Hailemariam [organizer]; Michael Melese {Michael Melese Dblpbiexigfj} [organizer]; Timnit Gebru {Timnit Gebru Dblpbffxdbbj} [organizer]; Rediet Abebe {Rediet Abebe Dblpbjaxhffc} [organizer]; Waheeda Saib {Waheeda Saib Dblpchexbafg} [organizer]

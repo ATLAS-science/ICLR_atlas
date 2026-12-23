@@ -1,0 +1,16 @@
+# SNN 2023, held with ICLR 2023
+# source: https://iclr.cc/virtual/2023/workshop/12845 (read 2026-12-23)
+PopSparse: Accelerated block sparse matrix multiplication on IPU | Zhiyi Li {Zhiyi Li Dblphdxcjbh}; Douglas Orr {Douglas Orr Dblpddxifdf}; Valeriu Ohan {Valeriu Ohan Dblpcaixibeh}; Godfrey Da Costa {Godfrey Da Costa Dblpcghxcdai}; Tom Murray {Tom Murray Dblpdbfxaibh}; Adam Sanders {Adam Sanders Dblpcafxeeib}; Deniz Beker {Deniz Beker Dblpcghxjfgh}; Dominic Masters {Dominic Masters Dblpcbixgeed}
+Ten Lessons We Have Learned in the New ''Sparseland'': A Short Handbook for Sparse Neural Network Researchers | Shiwei Liu {Shiwei Liu Dblpcdexigjhyd}; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}
+Dynamic Sparsity Is Channel-Level Sparsity Learner | Lu Yin {Lu Yin Dblpihxcfciyg}; Gen Li {Gen Li Dblpcixfdiybc}; Meng Fang {Meng Fang Dblpghxegdyd}; Li Shen {Li Shen Dblpjbxdgiayi}; Tianjin Huang {Tianjin Huang Dblpbijxdjhc}; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}; Xiaolong Ma {Xiaolong Ma Dblpehxfhbe}; Mykola Pechenizkiy {Mykola Pechenizkiy Dblpdhxegej}; Shiwei Liu {Shiwei Liu Dblpcdexigjhyd}
+Massive Language Models Can be Accurately Pruned in One-Shot | Elias Frantar {Elias Frantar Dblpcfjxccba}; Dan Alistarh {Dan Alistarh Dblpdgxdcfb}
+Efficient Backpropagation for Sparse Training with Speedup | Mahdi Nikdan {Mahdi Nikdan Dblpcjixcjcj}; Tommaso Pegolotti {Tommaso Pegolotti Dblpddexdhdi}; Eugenia Iofinova {Eugenia Iofinova Dblpcjfxjfdj}; Eldar Kurtic {Eldar Kurtic Dblpcjhxdhbd}; Dan Alistarh {Dan Alistarh Dblpdgxdcfb}
+Automatic Noise Filtering with Dynamic Sparse Training in Deep Reinforcement Learning | Bram Grooten {Bram Grooten Dblpdbhxbcbf}; Ghada Sokar {Ghada Sokar Dblpceexhidd}; Shibhansh Dohare {Shibhansh Dohare Dblpcacxbhda}; Elena Mocanu {Elena Mocanu Dblpaixbbcb}; Matthew E. Taylor {Matthew E. Taylor Dblpegxecih}; Mykola Pechenizkiy {Mykola Pechenizkiy Dblpdhxegej}; Decebal Mocanu {Decebal Constantin Mocanu Dblpbddxhhge}
+@session Talks and panels |
+@talk Sparsity is Coming of Age | Dan Alistarh {Dan Alistarh Dblpdgxdcfb}
+@talk Talk | Aakanksha Chowdhery {Aakanksha Chowdhery Dblpebxhfdc}
+@talk Talk | Ce Zhang
+@talk Talk | Pavlo Molchanov {Pavlo Molchanov Dblpbgfxibgj}
+@talk Talk | Jeff Dean {Jeff Dean Dblpdxjeffreydean}
+@session Organizers |
+@talk Organizing committee | Baharan Mirzasoleiman {Baharan Mirzasoleiman Dblpfcxbaahf} [organizer]; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg} [organizer]; Decebal Constantin Mocanu {Decebal Constantin Mocanu Dblpbddxhhge} [organizer]; Elena Mocanu {Elena Mocanu Dblpaixbbcb} [organizer]; Utku Evci {Utku Evci Dblpbhjxibeg} [organizer]; Trevor Gale {Trevor Gale Dblpbjaxhbee} [organizer]; Aleksandra Nowak {Aleksandra Nowak Dblpdexbabagyb} [organizer]; Ghada Sokar {Ghada Sokar Dblpceexhidd} [organizer]; Zahra Atashgahi {Zahra Atashgahi Dblpcgixfhdd} [organizer]

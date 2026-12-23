@@ -1,0 +1,238 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Optimizing Genetically-Driven Synaptogenesis,Tommaso Boccato; Matteo Ferrante; Nicola Toschi,,,mlgenx2024.txt
+1,2024,paper,Contrastive Poincaré Maps for single-cell data analysis,Nithya Bhasker; Hattie Chung; Louis Boucherie; Vladislav Kim; Stefanie Speidel; Melanie Weber,,,mlgenx2024.txt
+1,2024,paper,Whole Genome Transformers for Gene Interaction Effects in Microbiome Habitat Prediction,Sandeep Cranganore; Nicholas Youngblut; Niki Kilbertus,,,mlgenx2024.txt
+1,2024,paper,Joint Embedding of Transcriptomes and Text Enables Interactive Single-Cell RNA-seq Data Exploration via Natural Language,Moritz Schaefer; Peter Peneder; Daniel Malzl; Anna Hakobyan; Varun Sharma; Thomas Krausgruber; Jörg Menche; Eleni Tomazou; Christoph Bock,,,mlgenx2024.txt
+1,2024,paper,cellFlow: a generative flow-based model for single-cell count data,Alessandro Palma; Till Richter; Hanyi Zhang; Andrea Dittadi; Fabian Theis,,,mlgenx2024.txt
+1,2024,paper,Multi-Modal Contrastive Learning for Proteins by Combining Domain-Informed Views,Haotian Xu; Yuning You; Yang Shen,,,mlgenx2024.txt
+1,2024,paper,Scalable Amortized GPLVMs for Single Cell Transcriptomics Data,Sarah Zhao; Aditya Ravuri; Vidhi R Lalchand; Neil Lawrence,,,mlgenx2024.txt
+1,2024,paper,AcceleratedLiNGAM: Learning causal DAGs at the speed of GPUs,Victor Akinwande; J Kolter,,,mlgenx2024.txt
+1,2024,paper,Cell-Type Prediction in Spatial Transcriptomics Data using Graph Neural Networks,Moritz Lampert; Christopher Blöcker; Ingo Scholtes; Dominic Grün,,,mlgenx2024.txt
+1,2024,paper,Active learning to discover pairwise genetic interactions via representation learning,Moksh Jain; Alisandra Denton; Shawn Whitfield; Aniket Rajiv Didolkar; Berton Earnshaw; Jason Hartford,,,mlgenx2024.txt
+1,2024,paper,sc-OTGM: Single-Cell Perturbation Modeling by Solving Optimal Mass Transport on the Manifold of Gaussian Mixtures,Andac Demir; Elizaveta Solovyeva; Jamie Boylan; Mei Xiao; Fabrizio Serluca; Sebastian Hoersch; Murthy Devarakonda; Bulent Kiziltan,,,mlgenx2024.txt
+1,2024,paper,Evaluating predictive patterns of antigen specific B cells by single cell transcriptome and antibody repertoire sequencing,Lena Erlach; Raphael Kuhn; Andreas Agrafiotis; Danielle Shlesinger; Alexander Yermanos; Sai Reddy,,,mlgenx2024.txt
+1,2024,paper,ROBUST SYMBOLIC REGRESSION FOR NETWORK TRAJECTORY INFERENCE,Ramzi Dakhmouche; Ivan Lunati; Hossein Gorji,,,mlgenx2024.txt
+1,2024,paper,BioDiscoveryAgent: An AI Agent for Designing Genetic Perturbation Experiments,Yusuf Roohani; Jian Vora; Qian Huang; Percy Liang; Jure Leskovec,,,mlgenx2024.txt
+1,2024,paper,"Sample, estimate, aggregate: A recipe for causal discovery foundation models",Menghua Wu; Yujia Bao; Regina Barzilay; Tommi Jaakkola,,,mlgenx2024.txt
+1,2024,paper,Drug Discovery with Dynamic Goal-aware Fragments,Seul Lee; Seanie Lee; Kenji Kawaguchi; Sung Ju Hwang,,,mlgenx2024.txt
+1,2024,paper,Biologically Interpretable VAE with Supervision for Transcriptomics Data Under Ordinal Perturbations,Seyednami Niyakan; Xihaier Luo; Byung-Jun Yoon; Xiaoning Qian,,,mlgenx2024.txt
+1,2024,paper,Dirichlet Flow Matching with Applications to DNA Sequence Design,Hannes Stärk; Bowen Jing; Chenyu Wang; Gabriele Corso; Bonnie Berger; Regina Barzilay; Tommi Jaakkola,,,mlgenx2024.txt
+1,2024,paper,Enhancing generative perturbation models with LLM-informed gene embeddings,Kaspar Märtens; Rory Donovan-Maiye; Jesper Ferkinghoff-Borg,,,mlgenx2024.txt
+1,2024,paper,Interpretable and Generalizable Graph Learning via Subgraph Multilinear Extension,Yongqiang Chen; Yatao Bian; Bo Han; James Cheng,,,mlgenx2024.txt
+1,2024,paper,Fine-tuning Protein Language Models with Deep Mutational Scanning improves Variant Effect Prediction,Aleix Lafita; Ferran Gonzalez; Mahmoud Hossam; Paul Smyth; Jacob Deasy; Ari Allyn-Feuer; Daniel Seaton; Stephen Young,,,mlgenx2024.txt
+1,2024,paper,DARKIN: A zero-shot classification benchmark and an evaluation of protein language models,Emine Ayşe Sunar; Zeynep Işık; Mert Pekey; Ramazan Gokberk Cinbis; Oznur Tastan,,,mlgenx2024.txt
+1,2024,paper,Expanding Genomic Discovery: Causally-Inspired Neural Networks for Predicting Therapeutic Targets,Guadalupe Gonzalez; Isuru Herath; Kirill Veselkov; Michael Bronstein; Marinka Zitnik,,,mlgenx2024.txt
+1,2024,paper,Season combinatorial intervention predictions with Salt & Peper,Thomas Gaudelet; Alice Del Vecchio; Eli Carrami; Juliana Cudini; Chantriolnt-Andreas Kapourani; Caroline Uhler; Lindsay Edwards,,,mlgenx2024.txt
+1,2024,paper,DNA language models identify variants predictive across the human phenome,Benjamin Wild; Julius Upmeier zu Belzen; Luis Herrmann; Paul Kittner; Roland Eils,,,mlgenx2024.txt
+1,2024,paper,IST-editing: Infinite spatial transcriptomic editing in a generated gigapixel mouse pup,Jiqing Wu; Ingrid Berg; Viktor Koelzer,,,mlgenx2024.txt
+1,2024,paper,Pairing interacting protein sequences using masked language modeling,Damiano Sgarbossa; Umberto Lupo; Anne-Florence Bitbol,,,mlgenx2024.txt
+1,2024,paper,Multi-ContrastiveVAE disentangles perturbation effects in single cell images from optical pooled screens,Zitong Jerry Wang; Romain Lopez; Jan-Christian Huetter; Takamasa Kudo; Heming Yao; Philipp Hanslovsky; Burkhard Hoeckendorf; Rahul Mohan; David Richmond; Aviv Regev,,,mlgenx2024.txt
+1,2024,paper,ResTran: A GNN Alternative to Learn A Graph with Features,Shota Saito; Takanori Maehara; Mark Herbster,,,mlgenx2024.txt
+1,2024,paper,A mechanistically interpretable neural-network architecture for discovery of regulatory genomics,Alex M Tseng; Gökcen Eraslan; Nathaniel Diamant; Tommaso Biancalani; Gabriele Scalia,,,mlgenx2024.txt
+1,2024,paper,Deep Learning and Direct Sequencing of Labeled RNA Captures Transcriptome Dynamics,Vlastimil Martinek; Jessica Martin; Cedric Belair; Matthew Payea; Sulochan Malla; Panagiotis Alexiou; Manolis Maragkakis,,,mlgenx2024.txt
+1,2024,paper,ADVANCING DNA LANGUAGE MODELS: THE GENOMICS LONG-RANGE BENCHMARK,Chia Hsiang Kao; Evan Trop; McKinley Polen; Yair Schiff; Bernardo Almeida; Aaron Gokaslan; Thomas Pierrot; Volodymyr Kuleshov,,,mlgenx2024.txt
+1,2024,paper,Recurrent memory augmentation of GENA-LM improves performance on long DNA sequence tasks,Yuri Kuratov; Aleksei Shmelev; Veniamin Fishman; Olga Kardymon; Mikhail Burtsev,,,mlgenx2024.txt
+1,2024,paper,INTEGRATION OF GRAPH NEURAL NETWORK AND NEURAL-ODES FOR TUMOR DYNAMICS PREDICTION,Omid Bazgir; Zichen Wang; Ji Won Park; Marc Hafner; James Lu,,,mlgenx2024.txt
+1,2024,paper,NICHEVI: A PROBABILISTIC FRAMEWORK TO EMBED CELLULAR INTERACTION IN SPATIAL TRANSCRIPTOMICS,Nathan Levy; Florian Ingelfinger; Can Ergen-Behr; Boaz Nadler,,,mlgenx2024.txt
+1,2024,paper,Learning Drug Perturbations via Conditional Map Estimators,Benedek Harsanyi; Marianna Rapsomaniki; Jannis Born,,,mlgenx2024.txt
+1,2024,paper,Unveiling Zero Shot Prediction for Gene Attributes Through Interpretable AI,Ala Jararweh; Oladimeji Macaulay; David Arredondo; Olufunmilola Oyebamiji; Luis Tafoya; Kushal Virupakshappa; Avinash Sahu,,,mlgenx2024.txt
+1,2024,paper,Are Genomic Language Models All You Need? Exploring Genomic Language Models on Protein Downstream Tasks,Sam Boshar; Evan Trop; Bernardo Almeida; Thomas Pierrot,,,mlgenx2024.txt
+1,2024,paper,Disentanglement via Mechanism Sparsity by Replaying Realizations of the Past,Soroor Hediyeh-zadeh; Tom Fischer; Fabian Theis,,,mlgenx2024.txt
+1,2024,paper,Propensity Score Alignment of Unpaired Multimodal Data,Johnny Xi; Jason Hartford,,,mlgenx2024.txt
+1,2024,paper,Protein Representation Learning by Capturing Protein Sequence-Structure-Function Relationship,Eunji Ko; Seul Lee; Minseon Kim; Dongki Kim; Sung Ju Hwang,,,mlgenx2024.txt
+1,2024,paper,Evaluating Spatial Encoding Strategies for Cell Type Annotation with Spatial Omics Data,Merel Kuijs; Alma Andersson; Ehsan Hajiramezanali; Tommaso Biancalani; Aicha BenTaieb,,,mlgenx2024.txt
+1,2024,paper,Multi-Resolution Graph Diffusion,Mahdi Karami; Igor Krawczuk; Volkan Cevher,,,mlgenx2024.txt
+1,2024,session,Talks and panels,,,,mlgenx2024.txt
+1,2024,talk,Functional Causal Bayesian Optimization and DiscoGen for Learning Optimal Interventions and Inferring Gene Regulatory Networks,Silvia Chiappa,Talks and panels,,mlgenx2024.txt
+1,2024,talk,Leveraging (natural) language models for biology,James Y Zou,Talks and panels,,mlgenx2024.txt
+1,2024,talk,DNA-DIFFUSION: Leveraging generative models for controlling chromatin accessibility and gene expression via synthetic regulatory elements,Luca Pinello,Talks and panels,,mlgenx2024.txt
+1,2024,talk,EvoSBDD: Latent Evolution for Accurate and Efficient Structure-Based Drug Design,Danny Reidenbach,Talks and panels,,mlgenx2024.txt
+1,2024,talk,DNA-DIFFUSION: LEVERAGING GENERATIVE MODELS FOR CONTROLLING CHROMATIN ACCESSIBILITY AND GENE EXPRESSION VIA SYNTHETIC REGULATORY ELEMENTS,Luca Pinello,Talks and panels,,mlgenx2024.txt
+1,2024,talk,scvi-hub: A flexible framework for reference enabled single-cell data analysis,Can Ergen,Talks and panels,,mlgenx2024.txt
+1,2024,talk,Efficiently detecting interactions from high dimensional observations of pairwise perturbations,Jason Hartford,Talks and panels,,mlgenx2024.txt
+1,2024,talk,Evo: Long-context modeling from molecular to genome scale,Brian Hie,Talks and panels,,mlgenx2024.txt
+1,2024,panel,Panel Discussion,Kyunghyun Cho; Lindsay Edwards; Nicola Richmond; Michael Bronstein,Talks and panels,,mlgenx2024.txt
+1,2024,session,Organizers,,,,mlgenx2024.txt
+1,2024,talk,Organizing committee,Ehsan Hajiramezanali (organizer); Arman Hasanzadeh (organizer); Tommaso Biancalani (organizer); Eric Nguyen (organizer); Ying Jin (organizer); Maria Brbic (organizer); Aviv Regev (organizer); Fabian Theis (organizer),Organizers,,mlgenx2024.txt
+2,2025,paper,Test-Time View Selection for Multi-Modal Decision Making,Eeshaan Jain; Johann Wenckstern; Benedikt von Querfurth; Charlotte Bunne,,,mlgenx2025.txt
+2,2025,paper,LangPert: LLM-Driven Contextual Synthesis for Unseen Perturbation Prediction,Kaspar Märtens; Marc Boubnovski Martell; Cesar Prada-Medina; Rory Donovan-Maiye,,,mlgenx2025.txt
+2,2025,paper,Graph Pseudotime Analysis and Neural Stochastic Differential Equations for Analyzing Retinal Degeneration Dynamics and Beyond,Dai Shi; Kuan Yan; Lequan Lin; Yue Zeng; Ting Zhang; Jialing Zhang; Matsypura Dmytro; Mark Gillies; Ling Zhu; Junbin Gao,,,mlgenx2025.txt
+2,2025,paper,Detecting cell level transcriptomic changes of Perturb-seq using Contrastive Fine-tuning of Single-Cell Foundation Models,Millie Zhao; Ana Solaguren-Beascoa Negre; Grant Neilson; Regina Reynolds; Louwai Muhammed; Liisi Laaniste; Sera Aylin Cakiroglu,,,mlgenx2025.txt
+2,2025,paper,Learning Representations of Instruments for Partial Identification of Treatment Effects,Jonas Schweisthal; Dennis Frauen; Maresa Schröder; Konstantin Hess; Niki Kilbertus; Stefan Feuerriegel,,,mlgenx2025.txt
+2,2025,paper,Capturing functional context of genetic pathways through hyperedge disentanglement,Yoonho Lee; Junseok Lee; Sangwoo Seo; Sungwon Kim; Yeongmin Kim; Chanyoung Park,,,mlgenx2025.txt
+2,2025,paper,GENATATOR: de novo Gene Annotation With DNA Language Model,Aleksei Shmelev; Artem Shadskiy; Yuri Kuratov; Mikhail Burtsev; Olga Kardymon; Veniamin Fishman,,,mlgenx2025.txt
+2,2025,paper,When repeats drive the vocabulary: a Byte-Pair Encoding analysis of T2T primate genomes,Marina Popova; Iaroslav Chelombitko; Aleksey Komissarov,,,mlgenx2025.txt
+2,2025,paper,ProteinGPT: Multimodal LLM for Protein Property Prediction and Structure Understanding,Yijia Xiao; Edward Sun; Yiqiao Jin; Qifan Wang; Wei Wang,,,mlgenx2025.txt
+2,2025,paper,SPACE: Your Genomic Profile Predictor is a Powerful DNA Foundation Model,Jiwei Zhu; Zhao Yang; Bing Su,,,mlgenx2025.txt
+2,2025,paper,GraphPINE: Graph importance propagation for interpretable drug response prediction,Yoshitaka Inoue; Tianfan Fu; Augustin Luna,,,mlgenx2025.txt
+2,2025,paper,Sampling Protein Language Models for Functional Protein Design,Jeremie Theddy Darmawan; Yarin Gal; Pascal Notin,,,mlgenx2025.txt
+2,2025,paper,ESM-Effect: An Effective and Efficient Fine-Tuning Framework towards accurate prediction of Mutation's Functional Effect,Moritz Glaser; Johannes Brägelmann,,,mlgenx2025.txt
+2,2025,paper,ECG-Nest-FM: A Frequency-Focused ECG Foundation Model with Nested Embeddings,Abhishek Sharma; Lin Yang; Cory McLean; Justin Cosentino; Farhad Hormozdiari,,,mlgenx2025.txt
+2,2025,paper,RAG-ESM: Improving pretrained protein language models via sequence retrieval,Damiano Sgarbossa; Anne-Florence Bitbol,,,mlgenx2025.txt
+2,2025,paper,Building Foundation Models to Characterize Cellular Interactions via Geometric Self-Supervised Learning on Spatial Genomics,Yuning You; Zitong Jerry Wang; Kevin Fleisher; Rex Liu; Matt Thomson,,,mlgenx2025.txt
+2,2025,paper,PREDICTING TIME-VARYING METABOLIC DYNAMICS USING STRUCTURED NEURAL ODE PROCESSES,Santanu Rathod; Pietro Lio; Xiao Zhang,,,mlgenx2025.txt
+2,2025,paper,ShortListing Model: A Streamlined Simplex Diffusion for Biological Sequence Generation,Yuxuan Song; Zhe Zhang; Yu Pei; Jingjing Gong; Mingxuan Wang; Hao Zhou; Jingjing Liu; Wei-Ying Ma,,,mlgenx2025.txt
+2,2025,paper,Large Language Models for Zero-shot Inference of Causal Structures in Biology,Izzy Newsham; Luka Kovacevic; Richard Moulange; Nan Rosemary Ke; Sach Mukherjee,,,mlgenx2025.txt
+2,2025,paper,Supervised Contrastive Block Disentanglement,Taro Makino; Ji Won Park; Natasa Tagasovska; Takamasa Kudo; Paula Coelho; Heming Yao; Jan-Christian Huetter; Ana Leote; Burkhard Hoeckendorf; Stephen Ra; David Richmond; Kyunghyun Cho; Aviv Regev; Romain Lopez,,,mlgenx2025.txt
+2,2025,paper,LLM4GRN: Discovering Causal Gene Regulatory Networks with LLMs – Evaluation through Synthetic Data Generation,Tejumade Afonja; Ivaxi Sheth; Ruta Binkyte; Waqar Hanif; Shubhi Ambast; Charles Kaumbutha; Matthias Becker; Mario Fritz,,,mlgenx2025.txt
+2,2025,paper,Talk2Biomodels and Talk2KnowledgeGraph: AI agent-based application for prediction of patient biomarkers and reasoning over biomedical knowledge graphs,Gurdeep Singh; Lilija Wehling; Ahmad Wisnu Mulyadi; Rakesh Sreenath; Thomas Klabunde; Tommaso Andreani; Douglas McCloskey,,,mlgenx2025.txt
+2,2025,paper,A Topologically Guided Machine Learning Framework for Enhanced Fine-Mapping in Whole-Genome Bacterial Studies,Tamsin James; Peter Tino; Nicole Wheeler,,,mlgenx2025.txt
+2,2025,paper,Uncertainty-aware genomic deep learning with knowledge distillation,Jessica Zhou; Kaeli Rizzo; Ziqi Tang; Peter Koo,,,mlgenx2025.txt
+2,2025,paper,RAG-Enhanced Collaborative LLM Agents for Drug Discovery,Namkyeong Lee; Edward De Brouwer; Ehsan Hajiramezanali; Tommaso Biancalani; Chanyoung Park; Gabriele Scalia,,,mlgenx2025.txt
+2,2025,paper,EFFICIENT FINE-TUNING OF SINGLE-CELL FOUNDATION MODELS ENABLES ZERO-SHOT MOLECULAR PERTURBATION PREDICTION,Sepideh Maleki; Jan-Christian Huetter; David Richmond; Kangway Chuang; Gabriele Scalia; Tommaso Biancalani,,,mlgenx2025.txt
+2,2025,paper,Multiplexed DNA Assembly from Oligo-pools,Shaozhong Zou; Zhien Wu; Chunfu Xu,,,mlgenx2025.txt
+2,2025,paper,AI-Powered Virtual Tissues from Spatial Proteomics for Clinical Diagnostics and Biomedical Discovery,Johann Wenckstern; Eeshaan Jain; Kiril Vasilev; Matteo Pariset; Andreas Wicki; Gabriele Gut; Charlotte Bunne,,,mlgenx2025.txt
+2,2025,paper,A data-driven recommendation framework for genomic discovery,Ying Yang; Zhaoying Pan; Jinge Ma; Daniel Klionsky,,,mlgenx2025.txt
+2,2025,paper,Piloting Structure-Based Drug Design via Modality-Specific Optimal Schedule,Keyue Qiu; Yuxuan Song; Zhehuan Fan; Peidong Liu; Zhe Zhang; Mingyue Zheng; Hao Zhou; Wei-Ying Ma,,,mlgenx2025.txt
+2,2025,paper,Featurization of sinlge cell trajectories through kernel mean embedding of optimal transport maps,Alec Plotkin; Justin Milner; Natalie Stanley,,,mlgenx2025.txt
+2,2025,paper,Structure-based metabolite function prediction using graph neural networks,Tancredi Cogne; Mariam Ait Oumelloul; Ali Saadat; Janna Hastings; Jacques Fellay,,,mlgenx2025.txt
+2,2025,paper,Leveraging GPT Continual Fine-Tuning for Improved RNA Editing Site Prediction,Zohar Rosenwasser-Maymon; Erez Levanon; Michael Levitt; Gal Oren,,,mlgenx2025.txt
+2,2025,paper,Enhancing DNA Foundation Models to Address Masking Inefficiencies,Monireh Safari; Pablo Millan Arias; Scott C Lowe; Lila Kari; Angel Chang; Graham W Taylor,,,mlgenx2025.txt
+2,2025,paper,Predicting Drug-likeness via Biomedical Knowledge Alignment and EM-like One-Class Boundary Optimization,Dongmin Bang; Inyoung Sung; Yinhua Piao; Sangseon Lee; Sun Kim,,,mlgenx2025.txt
+2,2025,paper,RNAGym: Benchmarks for RNA Fitness and Structure Prediction,Rohit Arora; Murphy Angelo; Christian Choe; Aaron Kollasch; Fiona Qu; Courtney Shearer; Ruben Weitzman; Artem Gazizov; Sarah Gurev; Erik Xie; Debora Marks; Pascal Notin,,,mlgenx2025.txt
+2,2025,paper,PIONEER: a virtual platform for iterative improvement of genomic deep learning,Alessandro Crnjar; John Desmarais; Justin Kinney; Peter Koo,,,mlgenx2025.txt
+2,2025,paper,NOLAN: SELF-SUPERVISED FRAMEWORK FOR MAPPING CONTINUOUS TISSUE ORGANIZATION,Artemii Bakulin; Nathan Levy; Can Ergen; Jonas Maaskola; Nir Yosef,,,mlgenx2025.txt
+2,2025,paper,AI AGENT FOR DATA-DRIVEN HYPOTHESIS EXPLORATION IN SINGLE-CELL TRANSCRIPTOMICS,Artemii Bakulin; Pierre Boyeau; Nir Yosef,,,mlgenx2025.txt
+2,2025,paper,Curly Flow Matching for Learning Non-gradient Field Dynamics,Katarina Petrović; Lazar Atanackovic; Kacper Kapusniak; Michael Bronstein; Joey Bose; Alexander Tong,,,mlgenx2025.txt
+2,2025,paper,MolCap-Arena: A Comprehensive Captioning Benchmark on Language-Enhanced Molecular Property Prediction,Carl Edwards; Ziqing Lu; Ehsan Hajiramezanali; Tommaso Biancalani; Heng Ji; Gabriele Scalia,,,mlgenx2025.txt
+2,2025,paper,Spatially-Informed Sampling Enables Accurate Prediction of Large-Scale Mutational Effects,Maxime Basse; Dianzhuo Wang; Eugene Shakhnovich,,,mlgenx2025.txt
+2,2025,paper,HybriDNA: A Hybird Transformer-Mamba2 Long-Range DNA Language Model,Mingqian Ma; Guoqing Liu; Chuan Cao; Pan Deng; Tri Dao; Albert Gu; Peiran Jin; Zhao Yang; Yingce Xia; Renqian Luo; Pipi Hu; Zun Wang; Yuan-Jyue Chen; Haiguang Liu; Tao Qin,,,mlgenx2025.txt
+2,2025,paper,SpaceDX: A Bayesian test for localized differential expression in population-level spatial transcriptomics datasets,Niklas Stotzem; Simon Chang; Na Cai; Francesco Paolo Casale,,,mlgenx2025.txt
+2,2025,paper,Relaxed Equivariance via Multitask Learning,Ahmed Elhag; T. Konstantin Rusch; Francesco Di Giovanni; Michael Bronstein,,,mlgenx2025.txt
+2,2025,paper,Flexible Models of Functional Annotations to Variant Effects using Accelerated Linear Algebra,Alan Amin; Andres Potapczynski; Andrew Gordon Wilson,,,mlgenx2025.txt
+2,2025,paper,Integrating Protein Language Model and Active Learning for Few-Shot Viral Variant Detection,Marian Huot; Dianzhuo Wang; Jiacheng Liu; Eugene Shakhnovich,,,mlgenx2025.txt
+2,2025,paper,COLOR: A COMPOSITIONAL LINEAR OPERATION BASED REPRESENTATION OF PROTEIN SEQUENCES FOR IDENTIFICATION OF MONOMER CONTRIBUTIONS TO PROPERTIES,Akash Pandey; Wei Chen; Sinan Keten,,,mlgenx2025.txt
+2,2025,paper,Decision Tree Induction with Dynamic Feature Generation: A Framework for Interpretable DNA Sequence Analysis,Nicolas Huynh; Krzysztof Kacprzyk; Ryan Sheridan; David Bentley; Mihaela van der Schaar,,,mlgenx2025.txt
+2,2025,paper,Uncovering BioLOGICAL Motifs and Syntax via Sufficient and Necessary Explanations,Beepul Bharti; Gabriele Scalia; Tommaso Biancalani; Alex M Tseng,,,mlgenx2025.txt
+2,2025,paper,InfoSEM: A Deep Generative Model with Informative Priors for Gene Regulatory Network Inference,Tianyu Cui; Song-Jun Xu; Artem Moskalev; Shuwei Li; Tommaso Mansi; Mangal Prakash; Rui Liao,,,mlgenx2025.txt
+2,2025,paper,Exploring the potential of genetic variation and zygosity in DNA language models,Ali Saadat; Jacques Fellay,,,mlgenx2025.txt
+2,2025,paper,Transferring Preclinical Drug Response to Patient via Tumor Heterogeneity-Aware Alignment and Perturbation Modeling,Inyoung Sung; Dongmin Bang; Sun Kim; Sangseon Lee,,,mlgenx2025.txt
+2,2025,paper,Gene Set Function Discovery with LLM-Based Agents and Knowledge Retrieval,Daniela Pinto Veizaga; Aécio Santos; Juliana Freire; Wenke Liu; Sarah Keegan; David Fenyo,,,mlgenx2025.txt
+2,2025,paper,Aligning Molecules and Fragments in a Shared Embedding Space for RL-Based Molecule Generation,Youngkuk Kim; Yinhua Piao; Sangseon Lee; Sun Kim,,,mlgenx2025.txt
+2,2025,paper,LIMEADE: Local Interpretable Manifold Explanations for Dimension Evaluations,Tarek Zikry; Genevera Allen,,,mlgenx2025.txt
+2,2025,paper,Reference-free cell-type annotation with LLM agents,Yidi Huang; Ivan Cohen; Van Truong; Pedram Bayat; Sameer Bhatti; Luca Paruzzo; Mark Painter; Shirong Zheng; Derek Oldridge; Joost Wagenaar; Allison Greenplate; Dokyoon Kim,,,mlgenx2025.txt
+2,2025,paper,MutEmbed: Self-Supervised Learning of Biological Latent Embeddings from Cancer Mutational Profiles,Aakansha Narain; Wu Andy; Hannan Wong; Vedant Sandhu; Jason J. Pitt,,,mlgenx2025.txt
+2,2025,paper,Searching for Phenotypic Needles in Genomic Haystacks: DNA Language Models for Sex Prediction,Alla Chepurova; Yuri Kuratov; Polina Belokopytova; Mikhail Burtsev; Veniamin Fishman,,,mlgenx2025.txt
+2,2025,paper,BEYOND SEQUENCE-ONLY MODELS: LEVERAGING STRUCTURAL CONSTRAINTS FOR ANTIBIOTIC RESISTANCE PREDICTION IN SPARSE GENOMIC DATASETS,Mahbuba Tasmin; Anna G. Green,,,mlgenx2025.txt
+2,2025,paper,stDiffusion: A Diffusion Based Model for Generative Spatial Transcriptomics,Sumeer Khan; Xabier de Morentin; Vincenzo Lagani; Robert Lehmann; Narsis Kiani; David Gomez-Cabrero; Jesper Tegnér,,,mlgenx2025.txt
+2,2025,paper,Enhancing Downstream Analysis in Genome Sequencing: Species Classification While Basecalling,Riselda Kodra; Hadjer Benmeziane; Irem Boybat; William A Simon,,,mlgenx2025.txt
+2,2025,paper,Pathway-Attentive GAN for Interpretable Biomolecular Design,Azmine Toushik Wasi; Mahfuz Ahmed Anik,,,mlgenx2025.txt
+2,2025,paper,HARMONY: A Multi-Representation Framework for RNA Property Prediction,Junjie Xu; Artem Moskalev; Tommaso Mansi; Mangal Prakash; Rui Liao,,,mlgenx2025.txt
+2,2025,paper,SPELL: Spatial Prompting with Chain-of-Thought for Zero-Shot Learning in Spatial Transcriptomics,Sumeer Khan; Xabier Martinez de Morentin; Vincenzo Lagani; Robert Lehmann; Abdel Rahman Alsabbagh; Mahmoud Zahran; Narsis Kiani; David Gomez-Cabrero; Jesper Tegnér,,,mlgenx2025.txt
+2,2025,paper,DrugAgent: Multi-Agent Large Language Model-Based Reasoning for Drug-Target Interaction Prediction,Yoshitaka Inoue; Tianci Song; Xinling Wang; Augustin Luna; Tianfan Fu,,,mlgenx2025.txt
+2,2025,paper,Benchmarking Fine-Tuned RNA Language Models for Branch Point Prediction,Pablo Ruiz; Ali Saadat; Timothy Tran; Oliver Smedt; Peng Zhang; Jacques Fellay,,,mlgenx2025.txt
+2,2025,paper,Multi-modal single-cell foundation models via dynamic token adaptation,Millie Zhao; Ana Solaguren-Beascoa Negre; Grant Neilson; Louwai Muhammed; Liisi Laaniste; Sera Aylin Cakiroglu,,,mlgenx2025.txt
+2,2025,paper,Interpretable single-cell perturbations from decoder gradients,Andreas Bjerregaard; Vivek Das; Anders Krogh,,,mlgenx2025.txt
+2,2025,paper,Multi-omic Causal Discovery using Genotypes and Gene Expression,Stephen Asiedu; David Watson,,,mlgenx2025.txt
+2,2025,paper,Helix-mRNA: A Hybrid Foundation Model For Full Sequence mRNA Therapeutics,Matthew Wood; Mathieu Klop; Maxime Allard,,,mlgenx2025.txt
+2,2025,paper,BirdieDNA: Reward-Based Pre-Training for Genomic Sequence Modeling,Samuel Blouir; Defne Circi; Asher Moldwin; Amarda Shehu,,,mlgenx2025.txt
+2,2025,paper,PRISM: Enhancing Protein Inverse Folding through Fine-Grained Retrieval on Structure-Sequence Multimodal Representations,Sazan Mahbub; Souvik Kundu; Eric P Xing,,,mlgenx2025.txt
+2,2025,paper,Knockoff Statistics-Driven Interpretable Deep Learning Models for Uncovering Potential Biomarkers for COVID-19 Severity Prediction,Qian Liu; Daryl Xing; Huanjing Liu; Pingzhao Hu,,,mlgenx2025.txt
+2,2025,paper,2DE: a probabilistic method for differential expression across niches in spatial transcriptomics data,Nathan Levy; Florian Ingelfinger; Artemii Bakulin; Giacomo Cinnirella; Pierre Boyeau; Can Ergen; Nir Yosef,,,mlgenx2025.txt
+2,2025,paper,Interpretable prediction of DNA replication origins in S. cerevisiae using attention-based motif discovery,Zohreh Piroozeh; Ildem Akerman; Stefan Kesselheim; Olga Kalinina; Alina Bazarova,,,mlgenx2025.txt
+2,2025,paper,WASSERSTEIN CYCLEGAN FOR SINGLE-CELL RNA- SEQ DATA GENERATION USING CROSS-MODALITY TRANSLATION,Sajib Acharjee Dip; Liqing Zhang,,,mlgenx2025.txt
+2,2025,paper,To trap or not to trap--analyzing the trade-offs in diffusion transport models,Rushmila Shehreen Khan; Md. Shahriar Karim,,,mlgenx2025.txt
+2,2025,paper,Gradient-Based Gene Selection for scRNA-seq Foundation Models,Farhan khodaee; Rohola Zandie; Pakaphol Thadawasin; Elazer Edelman,,,mlgenx2025.txt
+2,2025,session,Talks and panels,,,,mlgenx2025.txt
+2,2025,invited,Talk,Jure Leskovec,Talks and panels,,mlgenx2025.txt
+2,2025,talk,"Empowering Biomedical Discovery with ""AI Scientists",Marinka Zitnik,Talks and panels,,mlgenx2025.txt
+2,2025,talk,The Next Genomics Frontier: From Risk Prediction to Digital Twins,Mihaela van der Schaar,Talks and panels,,mlgenx2025.txt
+2,2025,talk,Large Language Models and AI Agents in Cancer Research and Oncology,Jakob Nikolas Kather,Talks and panels,,mlgenx2025.txt
+2,2025,talk,CellMemory: Hierarchical Interpretation of Out-of-Distribution Cells Using Bottlenecked Transformer,Qifei Wang,Talks and panels,,mlgenx2025.txt
+2,2025,talk,LoFTPat: Low-Rank Subspace Optimization for Parameter-Efficient Fine-Tuning of Genomic Language Models in Pathogenicity Identification,Sajib Acharjee Dip,Talks and panels,,mlgenx2025.txt
+2,2025,talk,Learning Non-Equilibrium Signaling Dynamics in Single-Cell Perturbation Dynamics,Heman Shakeri,Talks and panels,,mlgenx2025.txt
+2,2025,talk,Enhancing E. coli Genomic Analysis with Retrieval-Augmented Generation,Kritika Chugh,Talks and panels,,mlgenx2025.txt
+2,2025,talk,FACA-GEN: Investigating Bias and Generalization in Active Learning for Genomics AI,Amber Hawabaz,Talks and panels,,mlgenx2025.txt
+2,2025,panel,Panel Discussion - AI Agents in Biology and Drug Discovery,Gabriele Scalia; Limsoon Wong; Aya Ismail; Daniel Burkhardt; Jan-Christian Huetter,Talks and panels,,mlgenx2025.txt
+2,2025,session,Organizers,,,,mlgenx2025.txt
+2,2025,talk,Organizing committee,Ehsan Hajiramezanali (organizer); Aviv Regev (organizer); Arman Hasanzadeh (organizer); Mengdi Wang (organizer); Fabian Theis (organizer); Sara Mostafavi (organizer); Tommaso Biancalani (organizer),Organizers,,mlgenx2025.txt
+3,2026,paper,SynthPert: Enhancing LLM Biological Reasoning via Synthetic Reasoning Traces for Cellular Perturbation Prediction,Lawrence Phillips; Marc Boubnovski Martell; Aditya Misra; Josefa Stoisser; Cesar Prada-Medina; Rory Donovan-Maiye; Kaspar Märtens,,,mlgenx2026.txt
+3,2026,paper,ChatSpatial: Schema-Enforced Agentic Orchestration for Reproducible Spatial Transcriptomics Analysis,Chen Yang; Xianyang Zhang; Jun Chen,,,mlgenx2026.txt
+3,2026,paper,DELBERT: Fingerprint Language Modeling For Generalizable Hit Discovery in DNA-Encoded Libraries,Arman Seyed-Ahmadi; Bing Hu; Armin Geraili; Helen Chen; Shana Kelley; BO Wang,,,mlgenx2026.txt
+3,2026,paper,Event Embedding of Protein Networks : Compositional Learning of Biological Function,Antonin Sulc,,,mlgenx2026.txt
+3,2026,paper,CellxPert: Inference-Time MCMC Steering of a Multi-Omics Single-Cell Foundation Model for In-Silico Perturbation,Andac Demir; Erik Anderson; Jeremy Jenkins; Srayanta Mukherjee,,,mlgenx2026.txt
+3,2026,paper,Active Learning for Optimal Experimental Design in Alzheimer's Disease Drug Discovery: Prioritizing NAD+-Enhancing Therapeutic Analogs via Multi-Objective Bayesian Optimization,David Lewis; Enrique Zueco,,,mlgenx2026.txt
+3,2026,paper,STAGE: A Foundation Model for Spatial Transcriptomics Analysis via Graph Embeddings with Hierarchical Prototypes,Zhengchao Luo; Peiting Shi; Qichen Sun; Li Yongge; Han Wen; Jinzhuo Wang,,,mlgenx2026.txt
+3,2026,paper,DREAM-DNA: Controlled Design via Reasoning and Matched-flows for DNA,Weimin Wu; Jiunhau Chen; Xuefeng Song; Jerry Yao-Chieh Hu; Han Liu,,,mlgenx2026.txt
+3,2026,paper,RAPTORGraph: Graph-Based Pathway Modeling for Causal Discovery in Single-Cell Perturbations,Yeremia Adhisantoso; Stephanie Kristin Schröder; Maximilian Greß; Mikel Hernaez; Jan Voges,,,mlgenx2026.txt
+3,2026,paper,Interpretability Driven Evolutionary Approach for the Design of Biological Sequences,Akash Pandey; Wei Chen; Sinan Keten,,,mlgenx2026.txt
+3,2026,paper,Nexus: A Multi-Scale Simulator for Biological Control and Causal Discovery,Amogh Singh; Patrick Schwab; Kim Branson; Pietro Lio; Arash Mehrjou,,,mlgenx2026.txt
+3,2026,paper,The Mechanistic Invariance Test: Genomic Language Models Fail To Learn Positional Regulatory Logic,Bryan Cheng; Jasper Zhang,,,mlgenx2026.txt
+3,2026,paper,Learning Adaptive Perturbation-Conditioned Contexts for Robust Transcriptional Response Prediction,Yinhua Piao; Hyomin Kim; Seonghwan Kim; Yunhak Oh; Junhyeok Jeon; Sang-Yeon Hwang; Jaechang Lim; Woo Youn Kim; Chanyoung Park; Sungsoo Ahn,,,mlgenx2026.txt
+3,2026,paper,Enigma: An Efficient Model for Deciphering Regulatory Genomics,Andrew Jung; Alice Gao; Vivian Chu; Leo J Lee; Brendan Frey,,,mlgenx2026.txt
+3,2026,paper,Adversarial Genomic Sequences Could Evade Biosecurity Screening,Jeyashree Krishnan; Ajay Mandyam Rangarajan; Andrea Loehr; Jason Hoelscher-Obermaier,,,mlgenx2026.txt
+3,2026,paper,MapPFN: Learning Causal Perturbation Maps in Context,Marvin Sextro; Weronika Kłos; Gabriel Dernbach,,,mlgenx2026.txt
+3,2026,paper,GenePT Revisited: Do Better Text Embeddings Make Better Gene Embeddings?,Jonathan Hedley; Philip Torr; Kaspar Märtens,,,mlgenx2026.txt
+3,2026,paper,Conditional Single-Cell RNA Generation: A Decoder Model and A Benchmark of Generative Models,Skander Karkar; Olav De Clerck,,,mlgenx2026.txt
+3,2026,paper,SIMULTANEOUS LEARNING FROM BULK AND SINGLE-CELL EXPRESSION DATA WITH PERCEIVER-BASED MODELS,Rafal Powalski; Albert Roethel; Joanna Krawczyk; Przemysław Pietrzak; Łukasz Smoliński; Maciej Sypetkowski; Paweł Biernat; Dariusz Plewczyński; Tomasz Jetka,,,mlgenx2026.txt
+3,2026,paper,CAUSALPERT: GROUNDING LLM HYPOTHESES IN REGULATORY NETWORKS FOR GENE PERTURBATION PREDICTION,Marc Boubnovski Martell; Josefa Stoisser; Lawrence Phillips; Aditya Misra; Robert Kitchen; Jesper Ferkinghoff-Borg; Jialin Yu; Philip Torr; Kaspar Märtens,,,mlgenx2026.txt
+3,2026,paper,Reinforcement Learning for Black-Box Objectives in Logit-Based Protein Hallucination,Jacob Pettit; Steven Magana-Zook; Mikel Landajuela Larma,,,mlgenx2026.txt
+3,2026,paper,Hierarchical Multi-Omic CLIP for Missing-Modality Imputation & Transfer Learning in Blood Cancers,Leonardo Biral; Dennis Owusu; Sandeep Dave,,,mlgenx2026.txt
+3,2026,paper,Modern Gene Finders: ab initio gene discovery benchmark with DNA language models,Aleksei Shmelev; Artem Shadskiy; Yuri Kuratov; Mikhail Burtsev; Olga Kardymon; Veniamin Fishman,,,mlgenx2026.txt
+3,2026,paper,A CONVERSATIONAL MULTI-AGENT AI FRAMEWORK FOR INTEGRATED MULTI-OMICS ANALYSIS AND BIOMEDICAL DISCOVERY,Pankaj Rajdeo; Shunya Asanuma; Michal Kouril; Peixin Lu; Jichao Chen; Aman Chadha; Surya Prasath; Bruce Aronow; Nathan Salomonis,,,mlgenx2026.txt
+3,2026,paper,PerturBERT: Learning Gene Co-Variation Embeddings from Perturbation Signatures,Artur Szałata; Russell Littman; Zoe Piran; Fabian Theis; David Richmond; Jan-Christian Huetter; Alexander Wu,,,mlgenx2026.txt
+3,2026,paper,Investigation of Scaling Laws for Encoder-Decoder Protein Language Models,Mufan Qiu; Sharmi Banerjee; Athanasios Nikolakopoulos; Gherman Uritskiy; Hamid Mohamadi; Huda Khayrallah; Jonah Noh; Jiachen Li; Mostafa Karimi; Tianlong Chen; Bella Dubrov; Shang Shang,,,mlgenx2026.txt
+3,2026,paper,Learning Perturbation Effects Through Contrastive Alignment of Transcriptomics and Textual Embeddings,Tianyu Liu; Artur Szałata; Wenxin Long; Fabian Theis; Lingzhou Xue; Hongyu Zhao,,,mlgenx2026.txt
+3,2026,paper,mRNABench: A curated benchmark for mature mRNA property and function prediction,Ruian Shi; Taykhoom Dalal; Philip Fradkin; Divya Koyyalagunta; Simran Chhabria; Andrew Jung; Cyrus Tam; Defne Ceyhan; Jessica Lin; Kaitlin Laverty; Ilyes Baali; BO Wang; Quaid Morris,,,mlgenx2026.txt
+3,2026,paper,Bayesian Rips Active Learning: Topology-Aware Acquisition for Rare Lineages,Weixiao Wang; Anibal Medina-Mardones,,,mlgenx2026.txt
+3,2026,paper,"ECLIPSE: A Composable Pipeline for Predicting ecDNA Formation, Evolution, and Therapeutic Vulnerabilities in Cancer",Bryan Cheng; Jasper Zhang,,,mlgenx2026.txt
+3,2026,paper,"Back to BERT in 2026: ModernGENA as a Strong, Efficient Baseline for DNA Foundation Models",Alena Aspidova; Yuri Kuratov; Artem Shadskiy; Mikhail Burtsev; Veniamin Fishman,,,mlgenx2026.txt
+3,2026,paper,Beyond Mean Shifts: Predicting Distributional Responses to Unseen Genetic Perturbations,Kalyan Ramakrishnan; Jonathan Hedley; Sisi Qu; Puneet Dokania; Philip Torr; Cesar Prada-Medina; Julien Fauqueur; Kaspar Märtens,,,mlgenx2026.txt
+3,2026,paper,Agentic Orchestration of Drug Discovery ML Tools Under Partial Observability,Sara Masarone; Katie Victoria Beckwith; Matthew Mason; Thomas Clelford; Arran Willmott; Layla Hosseini-Gerami,,,mlgenx2026.txt
+3,2026,paper,Genomic Next-Token Predictors are In-Context Learners,Nathan Breslow; Aayush Mishra; Mahler Revsine; Michael Schatz; Anqi Liu; Daniel Khashabi,,,mlgenx2026.txt
+3,2026,paper,Joint Variable Selection in Proteomics Survival Models,Jakub Bajzik; Al Depope; Yasaman Zolfimoselo; Alexander Sharipov; Holger Klein; Marco Mondelli; Matthew Robinson,,,mlgenx2026.txt
+3,2026,paper,SplicedVAE: Learning Splicing Ratios from scRNA-seq to Enhance RNA Velocity and Cellular Trajectories,Sahil Gupta; Andrew Ni; Jiaqi Zhang,,,mlgenx2026.txt
+3,2026,paper,Agentic Active Causal Discovery for Alzheimer's Disease Reversal: Closing the Genomic Experimental Loop,David Lewis; Enrique Zueco,,,mlgenx2026.txt
+3,2026,paper,BIO-Distiller: Boosting Supervised Baselines by Distilling Biological Foundation Models,Mohan Vamsi Nallapareddy; Maria Boulougouri; Pierre Vandergheynst; Francesco Craighero,,,mlgenx2026.txt
+3,2026,paper,GREmLN: A Cellular Graph Structure Aware Transcriptomics Foundation Model,Mingxuan Zhang; Vinay Swamy; Rowan Cassius; Léo Dupire; Charilaos Kanatsoulis; Evan Paull; Mohammed AlQuraishi; Theofanis Karaletsos; Andrea Califano,,,mlgenx2026.txt
+3,2026,paper,From Edge Detection to Regulatory Logic Discovery: Residual Set Models for Exact Regulator Recovery in Gene Regulatory Networks,Siddhi Kanta Mishra; Maryam Rahimimovassagh; Niloofar Yousefi; Ivan Garibay,,,mlgenx2026.txt
+3,2026,paper,Uncertainty-Aware Biomarker Discovery for Alzheimer's Disease Reversal: Bridging Mouse Models and Human Translation with Conformal Prediction,David Lewis; Enrique Zueco,,,mlgenx2026.txt
+3,2026,paper,From k-mers to Genomic Foundation Models: Benchmarking COX1 Taxonomy under Extreme Class Imbalance,Luis Valenzuela; Sebastian Aguilera; Luis Martí; Nayat Sánchez-Pi,,,mlgenx2026.txt
+3,2026,paper,"Optimizing Genomic Language Models for Efficient Training, Fine-Tuning, and Inference",Ali Saadat; Jacques Fellay,,,mlgenx2026.txt
+3,2026,paper,DNACHUNKER: Learnable Tokenization for DNA Language Models,Taewon Kim; Jihwan Shin; Hyomin Kim; Youngmok Jung; Jonghoon Lee; Won-Chul Lee; Insu Han; Sungsoo Ahn,,,mlgenx2026.txt
+3,2026,paper,PANGENSA: A graph-constrained machine learning framework for identifying antibiotic resistance determinants in bacterial pangenomes,Tamsin James; Jordan Meadows; Andreas Karwath; Nicole Wheeler; Peter Tino,,,mlgenx2026.txt
+3,2026,paper,DC-W2S: Dual-Consensus Weak-to-Strong Training for Reliable Process Reward Modeling in Biological Reasoning,Chi-Min Chan; Ehsan Hajiramezanali; Xiner Li; Edward De Brouwer; Carl Edwards; Wei Xue; Sirui Han; Yike Guo; Gabriele Scalia,,,mlgenx2026.txt
+3,2026,paper,BioCOMPASS: Integrating Biomarkers into Transformer-Based Immunotherapy Response Prediction,Sayed Hashim; Frank Soboczenski; Paul Cairns,,,mlgenx2026.txt
+3,2026,paper,Taking The Easy Way Out: When Single-Cell Foundation Models Learn Shortcuts Instead of Biology,Alon Hacohen; Joseph Bingham; Binyamin Perets; Dvir Aran,,,mlgenx2026.txt
+3,2026,paper,VOUS: Variational Ornstein-Uhlenbeck Stochastics Linking Single-Cell Lineage Tracing with Dynamic Gene Expression,Jiawei Xing; Adam Siepel,,,mlgenx2026.txt
+3,2026,paper,Generating and decoding methylated DNA with a Human Epigenetic Foundation Model,Pouya Niki; Christoforos Nalmpantis; Javkhlan-Ochir Ganbat; Donal Byrne; Husam Babikir; Anjeet Jhutty; Andrey Karailiev; Pooja Kathail; Luca Giacomoni; Francisco M Martín-Zamora; Netanel Loyfer; Khaled Saab; Hannah Madan; Jonathan Wan; Ravi Solanki,,,mlgenx2026.txt
+3,2026,paper,D3LM: A Discrete DNA Diffusion Language Model for Bidirectional DNA Understanding and Generation,Zhao Yang; Hengchang Liu; Chuan Cao; Bing Su,,,mlgenx2026.txt
+3,2026,paper,SCOPES: Measuring Accuracy–Portability Trade-offs Across Microarray and RNA-Seq,Abdullah Emran; Tanveer Rahman,,,mlgenx2026.txt
+3,2026,paper,CP-BG-1M: A Controlled Multi-View Benchmark for Density and Background Shortcuts in Morphology Profiling,Tim Treis; Nikita Moshkov; Ghaith Mqawass; Fabian Theis,,,mlgenx2026.txt
+3,2026,paper,Multimodal Latent Causal VAE for Joint Inference of Gene Regulatory and Protein Interaction Networks,Shervin Goudarzi; Nuo Liu; Hani Goodarzi,,,mlgenx2026.txt
+3,2026,paper,Discrete Diffusion for Single-Cell Gene Expression Modeling,Sanjukta Bhattacharya; Christian Gensbigler; Shaamil Karim Shaw Alem; Jon Lees,,,mlgenx2026.txt
+3,2026,paper,LENS: LLM-based Enrichment of Nested Subclusters,Alisha Saboowala; Yogesh Pandit; David Richmond; Jan-Christian Huetter; Avtar Singh; Vladimir Ermakov,,,mlgenx2026.txt
+3,2026,paper,Beyond single-axis designs: multi-objective optimization for complex perturbation atlases,Zihe Zheng; Soroor Hediyeh-zadeh; Jenni Liu; Fabian Theis,,,mlgenx2026.txt
+3,2026,paper,LLM-Guided Retrieval for Prediction of Molecular Perturbation Responses,Betty Xiong; Jan-Christian Huetter; Gabriele Scalia; Tommaso Biancalani; Sepideh Maleki,,,mlgenx2026.txt
+3,2026,paper,Rethinking Perturbation Prediction Baselines,Junwei Sun; Ouyang Zhu; Yiqun Chen,,,mlgenx2026.txt
+3,2026,paper,CONSTRAINED LANGUAGE-GUIDED REFINEMENT FOR ZERO-SHOT SPATIAL ANNOTATION,Sajib Acharjee Dip; Liqing Zhang,,,mlgenx2026.txt
+3,2026,paper,SQUINT: Spatial Quantization for Understanding and IN-painting Tissues,Arpit Merchant; Sebastian Birk; Amirhossein Vahidi; Daniyal Jafree; Lloyd Steele; April Foster; Vijaya Baskar; Muzlifah Haniffa; Mohammad Lotfollahi,,,mlgenx2026.txt
+3,2026,paper,Distilling Genomic Models for Efficient mRNA Representation Learning via Embedding Matching,Rasched Haidari; Sam Martin; Maxime Allard,,,mlgenx2026.txt
+3,2026,paper,Predictive Performance is Often Insensitive to Feature Selection in High-Dimensional Biological Classification,Bhavesh Neekhra; Debayan Gupta; Partha Chakrabarti,,,mlgenx2026.txt
+3,2026,paper,Structure-aware graph learning predicts RNA editability across tissues and species,Zohar Rosenwasser-Maymon; Michael Levitt; Erez Levanon; Gal Oren,,,mlgenx2026.txt
+3,2026,paper,Causal Field Theory: Mechanistic Interpretability for Spatio-Temporal Biological Systems,Arash Mehrjou; Bernhard Schölkopf,,,mlgenx2026.txt
+3,2026,paper,Contrastive Alignment of Expression and Copy Number Highlights Dosage-Insensitive Genes in Cancer,Garv Goswami; David Xu; Hwi Park,,,mlgenx2026.txt
+3,2026,paper,Addressing Instrument-Outcome Confounding in Mendelian Randomization through Representation Learning,Shimeng Huang; Matthew Robinson; Francesco Locatello,,,mlgenx2026.txt
+3,2026,paper,Exploring Perturbation Effects on Transcriptional Dynamics with ContrastiveBiVI,Ashenafee Mandefro; Ethan Weinberger; Addie Woicik; Tal Ashuach,,,mlgenx2026.txt
+3,2026,paper,Dissecting and Steering Cell Identity in a Single-Cell Foundation Model Using Sparse Autoencoders,Nicolas Yanovsky; Ariel Chernomoretz,,,mlgenx2026.txt
+3,2026,paper,Sparse Control of Disease-Aligned Gene Programs in Single-Cell Transcriptomics,Adithya Madduri; Chirag Patel,,,mlgenx2026.txt
+3,2026,paper,Conditional Monte Carlo Tree Diffusion for Designing Cell-Type-Specific and Biologically Faithful Regulatory DNA,Animesh Awasthi; Raphael Bednarsky; Moritz Schaefer; Christoph Bock,,,mlgenx2026.txt
+3,2026,paper,Ancestry Inference with GNNs on IBD Graphs for Genetically Similar Populations,Aleksei Shmelev; Nikita Chervov; Dmitriy Glyzin; Valery Ilinsky; Alexander Rakitko; Vladimir Shchur,,,mlgenx2026.txt
+3,2026,paper,Single-Cell Concept Bottleneck Generative Models for Interpretable and Controllable Cellular Editing,Alma Andersson; Aya Ismail; Edward De Brouwer; Doron Haviv; Tommaso Biancalani; Kyunghyun Cho; Gabriele Scalia; Aicha BenTaieb; Hector Corrada Bravo,,,mlgenx2026.txt
+3,2026,paper,"VALIDATING INTERPRETABILITY IN SIRNA EFFICACY PREDICTION: A PERTURBATION-BASED, DATASET- AWARE PROTOCOL",Shadi Khodagholi; Niloofar Yousefi,,,mlgenx2026.txt
+3,2026,session,Talks and panels,,,,mlgenx2026.txt
+3,2026,invited,Learning data-driven dynamics models for lab-in-the-loop AI scientists,Smita Krishnaswamy,Talks and panels,,mlgenx2026.txt
+3,2026,invited,II - Nona: A unifying multimodal masking framework for functional genomics,Gökcen Eraslan,Talks and panels,,mlgenx2026.txt
+3,2026,talk,Announcing - BioReasoning Challenge -- MLGenX LLM Perturbation Competition,Carl Edwards,Talks and panels,,mlgenx2026.txt
+3,2026,talk,Observation-Regime-Aware Bayesian Updates for Closed-Loop Scientific Agents,Manish Kota,Talks and panels,,mlgenx2026.txt
+3,2026,talk,Attractome: From Theory to Generative Models for Cancer Dynamics and Control,Arash Mehrjou,Talks and panels,,mlgenx2026.txt
+3,2026,talk,TRUST-REGION SALIENCY-GUIDED LOCAL SEARCH FOR INTERPRETABLE SEQUENCE DESIGN AT FIXED EDIT BUDGETS,Sara Pour,Talks and panels,,mlgenx2026.txt
+3,2026,talk,CELLTARNET: SINGLE-CELL PERTURBATION PREDICTION USING TRANSFORMER BASED NORMALIZING FLOW,Shiv Shankar,Talks and panels,,mlgenx2026.txt
+3,2026,talk,LLM-BMC: Resolving Cell Type Ambiguity through Bayesian Integration of Biological Knowledge,Chenxi He,Talks and panels,,mlgenx2026.txt
+3,2026,talk,ELISA: An Interpretable Hybrid Agent for Expression-Grounded Discovery in Single-Cell Genomics,Omar Coser,Talks and panels,,mlgenx2026.txt
+3,2026,talk,Spatial Instrumental Variables for Causal Gene Regulatory Network Discovery from Spatial Transcriptomics,Ben Jenkins,Talks and panels,,mlgenx2026.txt
+3,2026,talk,"ACTIVEGENE: REWARD-FREE, HOMEOSTASIS- ALIGNED CONTROL FOR CLOSED-LOOP GENE REGULATION VIA ACTIVE INFERENCE",Mujtaba hasan,Talks and panels,,mlgenx2026.txt
+3,2026,talk,REIGN: Robust Expected Information Gain for Navigating Adaptive Perturbation Screens,Noel Thomas,Talks and panels,,mlgenx2026.txt
+3,2026,panel,Panel Discussion - AI Agents in Biology and Drug Discovery,Nick Myerberg; Claudia Iriondo; Patrick Schwab; Sara-Jane Dunn; Gabriele Corso,Talks and panels,,mlgenx2026.txt
+3,2026,session,Organizers,,,,mlgenx2026.txt
+3,2026,talk,Organizing committee,Ehsan Hajiramezanali (organizer); Wei Qiu (organizer); Arman Hasanzadeh (organizer); Tommaso Biancalani (organizer); Mihaela van der Schaar (organizer); Fabian Theis (organizer); Aviv Regev (organizer),Organizers,,mlgenx2026.txt

@@ -1,0 +1,17 @@
+# AI for Public Health 2021, held with ICLR 2021
+# source: https://iclr.cc/virtual/2021/workshop/2122 (read 2026-12-23)
+Multilingual Medical Question Answering and Information Retrieval for Rural Health Intelligence Access | Vishal Vinod {Vishal Vinod Dblpcjexaigh}; Susmit Agrawal {Susmit Agrawal Dblpchixdfhj}; Vipul Gaurav {Vipul Gaurav Dblpcjexbcib}; Pallavi R {Pallavi R Dblpcjexfdbb}; Savita Choudhary {Savita Choudhary Dblpcjexbaba}
+A Deep Variational Approach to Clustering Survival Data | Laura Manduchi {Laura Manduchi Dblpcejxjcfh}; Ricards Marcinkevics {Ricards Marcinkevics Dblpcdexiffd}; Michela Carlotta Massi {Michela Carlotta Massi Dblpchaxhbde}; Verena Gotta {Verena Gotta Dblpbegxhjee}; Timothy Müller {Timothy Müller Dblpcjexiegd}; Flavio Vasella {Flavio Vasella Dblpcjexijag}; Marian C. Neidert {Marian C. Neidert Dblpcjexijbg}; Marc Pfister {Marc Pfister Dblpcijxfdba}; Julia E. Vogt {Julia E. Vogt Dblpbdxiebc}
+@session Talks and panels |
+@invited Aisha Walcott | Aisha Walcott-Bryant {Aisha Walcott-Bryant Dblpbcdxgfch}
+@invited Talk | Suvrit Sra {Suvrit Sra Dblpjaxjda}
+@invited Talk | Susan Murphy
+@talk Network Group Testing | Paolo Bertolotti {Paolo Bertolotti Dblpcidxcbee}
+@talk Online sentiment and reactions to posts on Facebook: leading indicators for state-level COVID-19 confirmed cases | Rong-Ching Chang {Rong-Ching Chang Dblpcigxhhcd}
+@talk Data Science to fight against COVID-19 | Nuria Oliver {Nuria Oliver Dblpoxnuriaoliver}
+@talk Creating a health taxonomy with social media | Sanja Šćepanović {Sanja Šćepanović Dblpbfbxjdcc}
+@talk A Bayesian Optimization Approach to Estimating Expected Match Time and Organ Quality in Kidney Exchange | Naveen Durvasula {Naveen Durvasula Dblpccaxdbef}
+@talk Inference in Network-based Epidemiological Simulations with Probabilistic Programming | Niklas Smedemark-Margulies {Niklas Smedemark-Margulies Dblpchexbddg}
+@talk Co-clustering of evolving count matrices in pharmacovigilance with the dynamic latent block model | Giulia Marchello {Giulia Marchello Dblpdccxigfh}
+@session Organizers |
+@talk Organizing committee | Bryan Wilder {Bryan Wilder Dblpbgexbgei} [organizer]; Ioana Bica {Ioana Bica Dblpccjxfdja} [organizer]; Marie-Laure Charpignon {Marie-Laure Charpignon Dblpdcgxeage} [organizer]; Emma Pierson {Emma Pierson Dblpbfjxafhc} [organizer]
