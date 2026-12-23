@@ -1,0 +1,214 @@
+{
+ "year": 2019,
+ "source": "https://iclr.cc/Conferences/2019/Schedule",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Highlights of Recent Developments in Algorithmic Fairness",
+     "authors": [
+      "Cynthia Dwork {Cynthia Dwork Dblpidxggbg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learning Representations Using Causal Invariance",
+     "authors": [
+      "Leon Bottou {Léon Bottou Dblpdaxbaeg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Can Machine Learning Help to Conduct a Planetary Healthcheck?",
+     "authors": [
+      "Emily Shuckburgh {Emily Shuckburgh Dblpddexhhed}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Adversarial Machine Learning",
+     "authors": [
+      "Ian Goodfellow {Ian J. Goodfellow Dblpedxhjea}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Developmental Autonomous Learning: AI, Cognitive Sciences and Educational Technology",
+     "authors": [
+      "Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "While We're All Worried about Failures of Machine Learning, What Dangers Lurk If It (Mostly) Works?",
+     "authors": [
+      "Zeynep Tufekci {Zeynep Tufekci Dblpibxgaid}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "ICLR Debate",
+     "authors": [
+      "Leslie Kaelbling {Leslie Kaelbling Dblpeegxgaed}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learning Natural Language Interfaces with Neural Models",
+     "authors": [
+      "Mirella Lapata {Mirella Lapata Dblpfjxghab}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learning (from) language in context",
+     "authors": [
+      "Noah Goodman {Noah Goodman Dblpebaxfjbi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral presentations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generating High Fidelity Images with Subscale Pixel Networks and Multidimensional Upscaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BA-Net: Dense Bundle Adjustment Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large Scale GAN Training for High Fidelity Natural Image Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Random Deep Weight-Tied Autoencoders: Exact Asymptotic Analysis, Phase Transitions, and Implications to Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How Powerful are Graph Neural Networks?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Protein Structure with a Differentiable Simulator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Factorized Piano Music Modeling and Generation with the MAESTRO Dataset",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Theory of Early Visual Representations from Retina to Cortex through Anatomically Constrained Deep CNNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Slalom: Fast, Verifiable and Private Execution of Neural Networks in Trusted Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Remember More with Less Memorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Robust Representations by Projecting Superficial Statistics Out",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning deep representations by mutual information estimation and maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "KnockoffGAN: Generating Knockoffs for Feature Selection using Generative Adversarial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic Variational Inference for Robust Bayesian Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FFJORD: Free-Form Continuous Dynamics for Scalable Reversible Generative Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pay Less Attention with Lightweight and Dynamic Convolutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smoothing the Geometry of Probabilistic Box Embeddings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ordered Neurons: Integrating Tree Structures into Recurrent Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta-Learning Update Rules for Unsupervised Representation Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Temporal Difference Variational Auto-Encoder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transferring Knowledge across Learning Processes",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdaxbaeg": "30/1046",
+  "Dblpddexhhed": "334/7743",
+  "Dblpddxffbd": "33/5513",
+  "Dblpebaxfjbi": "410/5918",
+  "Dblpedxhjea": "43/7940",
+  "Dblpeegxgaed": "446/6043",
+  "Dblpfjxghab": "59/6701",
+  "Dblpibxgaid": "81/6083",
+  "Dblpidxggbg": "83/6616"
+ }
+}

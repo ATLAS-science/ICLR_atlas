@@ -1,0 +1,447 @@
+{
+ "year": 2022,
+ "source": "https://iclr.cc/virtual/2022/calendar",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Leveraging AI for Science",
+     "authors": [
+      "Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Beyond interpretability: developing a language to shape our relationships with AI",
+     "authors": [
+      "Been Kim {Been Kim Dblphhxidgf}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Representation Learning in the Global South: Societal Considerations-Fairness, Safety and Privacy",
+     "authors": [
+      "John Amuasi {John Amuasi Dblpedjxhijg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "‘Affordances’ for Machine Learning",
+     "authors": [
+      "Jenny Davis {Jenny Davis Dblpcbdxafid}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Do you see what I see? Large-scale learning from multimodal videos",
+     "authors": [
+      "Cordelia Schmid {Cordelia Schmid Dblpsxcordeliaschmid}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Accelerating AI Systems: Let the Data Flow!",
+     "authors": [
+      "Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Invited talk",
+     "authors": [
+      "Doina Precup {Doina Precup Dblppxdoinaprecup}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Petascale connectomics and beyond",
+     "authors": [
+      "H. Sebastian Seung {H. Sebastian Seung Dblpadxeiid}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral 1: AI Applications",
+   "chairs": [
+    "Andrew Dai",
+    "Michael Ryoo {Michael S. Ryoo Dblprxmichaelsryoo}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Language modeling via stochastic processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MIDI-DDSP: Detailed Control of Musical Performance via Hierarchical Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Neural Voice Camouflage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ProtoRes: Proto-Residual Network for Pose Authoring via Learned Inverse Kinematics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Open-Set Recognition: A Good Closed-Set Classifier is All You Need",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vision-Based Manipulators Need to Also See from Their Hands",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1: Learning in the wild, Reinforcement learning",
+   "chairs": [
+    "Aleksandra Faust {Aleksandra Faust Dblpbdfxieca}",
+    "Lin Yang"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hyperparameter Tuning with Renyi Differential Privacy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PiCO: Contrastive Label Disambiguation for Partial Label Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Poisoning and Backdooring Contrastive Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transform2Act: Learning a Transform-and-Control Policy for Efficient Agent Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Information Geometry of Unsupervised Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably Filtering Exogenous Distractors using Multistep Inverse Dynamics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2: Structured learning",
+   "chairs": [
+    "Bruno Ribeiro {Bruno Ribeiro Dblpbfxgag}",
+    "Yanan Sui {Yanan Sui Dblpbfbxgjde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding over-squashing and bottlenecks on graphs via curvature",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently Modeling Long Sequences with Structured State Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Structured Prediction for Inductive Node Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Perspective on \"How Graph Neural Networks Go Beyond Weisfeiler-Lehman?\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CycleMLP: A MLP-like Architecture for Dense Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variational Inference for Discriminative Learning with Generative Modeling of Feature Incompletion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2: Understanding Deep Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Expressiveness and Approximation Properties of Graph Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Collapse Under MSE Loss: Proximity to and Dynamics on the Central Path",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Strides in Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Hidden Convex Optimization Landscape of Regularized Two-Layer ReLU Networks: an Exact Characterization of Optimal Solutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minibatch vs Local SGD with Shuffling: Tight Convergence Bounds and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DISCOVERING AND EXPLAINING THE REPRESENTATION BOTTLENECK OF DNNS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Representational Continuity for Unsupervised Continual Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2: AI applications",
+   "chairs": [
+    "Chiranjib Bhattacharyya {Chiranjib Bhattacharyya Dblpbxcbhattacharyya}",
+    "Andrew Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Filtered-CoPhy: Unsupervised Learning of Counterfactual Physics in Pixel Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Transferable Learning: A New Approach for Model Ownership Verification and Applicability Authorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-Efficient Graph Grammar Learning for Molecular Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "iLQR-VAE : control-based learning of input-driven dynamics with applications to neural data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Einops: Clear and Reliable Tensor Manipulations with Einstein-like Notation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StyleAlign: Analysis and Applications of Aligned StyleGAN Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3: Meta-learning and adaptation",
+   "chairs": [
+    "Boqing Gong {Boqing Gong Dblpcjxhefh}",
+    "Deepak Pathak {Deepak Pathak Dblpbffxjiga}",
+    "Tongliang Liu {Tongliang Liu Dblpbfaxgggh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bootstrapped Meta-Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coordination Among Neural Modules Through a Shared Global Workspace",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta-Learning with Fewer Tasks through Task Interpolation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weighted Training for Cross-Task Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domino: Discovering Systematic Errors with Cross-Modal Embeddings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending the WILDS Benchmark for Unsupervised Adaptation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3: Learning from distribution shift",
+   "chairs": [
+    "Zsolt Kira {Zsolt Kira Dblpdgxebch}",
+    "Dustin Tran {Dustin Tran Dblpbgdxcbag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymmetry Learning for Counterfactually-invariant Classification in OOD Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fine-Grained Analysis on Distribution Shift",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Communication via Mixed Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frame Averaging for Invariant and Equivariant Network Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "F8Net: Fixed-Point 8-bit Only Multiplication for Network Quantization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4: Probablistic Models, Vision",
+   "chairs": [
+    "José Miguel Hernández Lobato {José Miguel Hernández-Lobato Dblpeaxgafi}",
+    "Tim Salimans {Tim Salimans Dblpbbgxchjb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analytic-DPM: an Analytic Estimate of the Optimal Reverse Variance in Diffusion Probabilistic Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing Distributions by Measuring Differences that Affect Decision Making",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Vision-Language Grammar Induction with Shared Structure Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RISP: Rendering-Invariant State Predictor with Differentiable Simulation and Rendering for Cross-Domain Parameter Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BEiT: BERT Pre-Training of Image Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resolving Training Biases via Influence-based Data Relabeling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4: Sequence modeling",
+   "chairs": [
+    "Caglar Gulcehre {Caglar Gulcehre Dblpbcfxcbdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diffusion-Based Voice Conversion with Fast Maximum Likelihood Sampling Scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural Language Descriptions of Deep Features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finetuned Language Models are Zero-Shot Learners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large Language Models Can Be Strong Differentially Private Learners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GeoDiff: A Geometric Diffusion Model for Molecular Conformation Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pyraformer: Low-Complexity Pyramidal Attention for Long-Range Time Series Modeling and Forecasting",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpadxeiid": "03/4883",
+  "Dblpbbgxchjb": "116/2791",
+  "Dblpbcfxcbdc": "125/2132",
+  "Dblpbdfxieca": "135/8420",
+  "Dblpbfaxgggh": "150/6667",
+  "Dblpbfbxgjde": "151/6934",
+  "Dblpbffxjiga": "155/9860",
+  "Dblpbfxgag": "15/606",
+  "Dblpbgdxcbag": "163/2106",
+  "Dblpbxcbhattacharyya": "b/CBhattacharyya",
+  "Dblpcbdxafid": "213/0583",
+  "Dblpcjxhefh": "29/7457",
+  "Dblpdgxebch": "36/4127",
+  "Dblpeaxgafi": "40/6058",
+  "Dblpedjxhijg": "439/7896",
+  "Dblpfxandrewwfitzgibbon": "f/AndrewWFitzgibbon",
+  "Dblphhxidgf": "77/8365",
+  "Dblpjexcei": "94/248",
+  "Dblpoxkunleolukotun": "o/KunleOlukotun",
+  "Dblppxdoinaprecup": "p/DoinaPrecup",
+  "Dblprxmichaelsryoo": "r/MichaelSRyoo",
+  "Dblpsxcordeliaschmid": "s/CordeliaSchmid"
+ }
+}

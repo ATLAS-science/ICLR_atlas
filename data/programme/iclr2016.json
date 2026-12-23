@@ -1,0 +1,143 @@
+{
+ "year": 2016,
+ "source": "https://iclr.cc/archive/www/2016.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Oral session, May 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Deep Robotic Learning",
+     "authors": [
+      "Sergey Levine {Sergey Levine Dblpiaxhfje}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Programmer-Interpreters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regularizing RNNs by Stabilizing Activations",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Should Model Architecture Reflect Linguistic Structure?",
+     "authors": [
+      "Chris Dyer {Chris Dyer Dblpebxgijf}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "BlackOut: Speeding up Recurrent Neural Network Language Models With Very Large Vocabularies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Universal Paraphrastic Sentence Embeddings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral session, May 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Guaranteed Non-convex Learning Algorithms through Tensor Factorization",
+     "authors": [
+      "Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Convergent Learning: Do different neural networks learn the same representations?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Net2Net: Accelerating Learning via Knowledge Transfer",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Beyond Backpropagation: Uncertainty Propagation",
+     "authors": [
+      "Neil Lawrence {Neil D. Lawrence Dblplxneildlawrence}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Variational Gaussian Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Variational Fair Autoencoder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A note on the evaluation of generative models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral session, May 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Compression: Compressing Deep Neural Network with Pruning, Trained Quantization and Huffman Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Networks with Few Multiplications",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Incorporating Structure in Deep Learning",
+     "authors": [
+      "Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Order-Embeddings of Images and Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Images from Captions with Attention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Density Modeling of Images using a Generalized Normalization Transformation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcfxbfcj": "25/1529",
+  "Dblpebxgijf": "41/6895",
+  "Dblpiaxhfje": "80/7594",
+  "Dblplxneildlawrence": "l/NeilDLawrence",
+  "Dblpuxraquelurtasun": "u/RaquelUrtasun"
+ }
+}

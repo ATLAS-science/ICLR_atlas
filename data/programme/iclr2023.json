@@ -1,0 +1,1501 @@
+{
+ "year": 2023,
+ "source": "https://iclr.cc/virtual/2023/calendar",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Entanglements, Exploring Artificial Biodiversity",
+     "authors": [
+      "Sofia Crespo"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Understanding Systematic Deviations in Data for Trustworthy AI",
+     "authors": [
+      "Girmaw Abebe Tadesse {Girmaw Abebe Dblpbicxigfg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Importance-Weighting Approach to Distribution Shift Adaptation",
+     "authors": [
+      "Masashi Sugiyama {Masashi Sugiyama Dblpdfxbcci}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "AI, History and Equity",
+     "authors": [
+      "Elaine Nsoesie"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Dialogue Research in the Era of LLMs",
+     "authors": [
+      "Dilek Hakkani-Tur {Dilek Hakkani-Tür Dblphxdilekzhakkanitur}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learned optimizers: why they're the future, why they’re hard, and what they can do now",
+     "authors": [
+      "Jascha Sohl-Dickstein {Jascha Sohl-Dickstein Dblpfbxhbbh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral 1 Track 2: Machine Learning for Sciences",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Phase2vec: dynamical systems embedding with a physics-informed convolutional network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolve Smoothly, Fit Consistently: Learning Smooth Latent Dynamics For Advection-Dominated Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compressing multidimensional weather and climate data into neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "D4FT: A Deep Learning Approach to Kohn-Sham Density Functional Theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conditional Antibody Design as 3D Equivariant Graph Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Equiformer: Equivariant Graph Attention Transformer for 3D Atomistic Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CROM: Continuous Reduced-Order Modeling of PDEs Using Implicit Neural Representations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1 Track 3: Neuroscience and Cognitive Science & General Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A probabilistic framework for task-aligned intra- and inter-area neural manifold estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neuroevolution is a Competitive Alternative to Reinforcement Learning for Skill Discovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Disentanglement with Biological Constraints: A Theory of Functional Cell Types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hebbian Deep Learning Without Feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domain Generalization via Heckman-type Selection Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1 Track 5: Reinforcement Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DEP-RL: Embodied Exploration for Reinforcement Learning in Overactuated and Musculoskeletal Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The In-Sample Softmax for Offline Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emergence of Maps in the Memories of Blind Navigation Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Does Zero-Shot Reinforcement Learning Exist?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Soft Constraints From Constrained Expert Demonstrations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Offline Q-learning on Diverse Multi-Task Data Both Scales And Generalizes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VIP: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1 Track 6: Deep Learning and representational learning II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparsity May Cry: Let Us Fail (Current) Sparse Neural Networks Together!",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fisher-Legendre (FishLeg) optimization of deep neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling the Data-Generating Process is Necessary for Out-of-Distribution Generalization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta-prediction Model for Distillation-Aware NAS on Unseen Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NeRN: Learning Neural Representations for Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Divide to Adapt: Mitigating Confirmation Bias for Domain Adaptation of Black-Box Predictors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continual Unsupervised Disentangling of Self-Organizing Representations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1 Track 1: Deep Learning and representational learning I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Token Merging: Your ViT But Faster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Group Importance using the Differentiable Hypergeometric Distribution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Networks and the Chomsky Hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning on Large-scale Text-attributed Graphs via Variational Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 1 Track 4: Social Aspects of Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quantifying Memorization Across Neural Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Human-Guided Fair Classification for Natural Language Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is Adversarial Training Really a Silver Bullet for Mitigating Data Poisoning?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is the Performance of My Deep Network Too Good to Be True? A Direct Approach to Estimating the Bayes Error in Binary Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UNICORN: A Unified Backdoor Trigger Inversion Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Canary in a Coalmine: Better Membership Inference with Ensembled Adversarial Queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Estimate Shapley Values with Vision Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provable Defense Against Geometric Transformations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2 Track 2: General Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Symmetric Generalized Eigenvalue Problem as a Nash Equilibrium",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Metadata Archaeology: Unearthing Data Subsets by Leveraging Training Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Targeted Hyperparameter Optimization with Lexicographic Preferences Over Multiple Objectives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LAVA: Data Valuation without Pre-Specified Learning Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning a Data-Driven Policy Network for Pre-Training Automated Feature Engineering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning where and when to reason in neuro-symbolic inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2 Track 4: Reinforcement Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-skill Mobile Manipulation for Object Rearrangement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Surprising Effectiveness of Equivariant Models in Domains with Latent Symmetry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A System for Morphology-Task Generalization via Unified Representation and Behavior Distillation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sample-Efficient Reinforcement Learning by Breaking the Replay Ratio Barrier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Powderworld: A Platform for Understanding Generalization via Rich Task Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal Policy Identification in Active Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BC-IRL: Learning Generalizable Reward Functions from Demonstrations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning About Progress From Experts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2 Track 3: Generative models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prompt-to-Prompt Image Editing with Cross-Attention Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Latent Variable Models for Few-Shot High-Dimensional Time-Series Forecasting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diffusion Models Already Have A Semantic Latent Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DreamFusion: Text-to-3D using 2D Diffusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sampling is as easy as learning the score: theory for diffusion models with minimal data assumptions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2 Track 1: Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GPViT: A High Resolution Non-Hierarchical Vision Transformer with Group Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is Reinforcement Learning (Not) for Natural Language Processing: Benchmarks, Baselines, and Building Blocks for Natural Language Policy Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Human Motion Diffusion Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NTFields: Neural Time Fields for Physics-Informed Robot Motion Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UNIFIED-IO: A Unified Model for Vision, Language, and Multi-modal Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mass-Editing Memory in a Transformer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Usefulness of Embeddings, Clusters and Strings for Text Generation Evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2 Track 5: Generative models & Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neural Optimal Transport",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implicit Bias of Large Depth Networks: a Notion of Rank for Nonlinear Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effects of Graph Convolutions in Multi-layer Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling content creator incentives on algorithm-curated platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Transport for Offline Imitation Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 2 Track 6: Applications & Social Aspects of Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Call to Reflect on Evaluation Practices for Failure Detection in Image Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Associative Memory Augmented Asynchronous Spatiotemporal Representation Learning for Event-based Perception",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MapTR: Structured Modeling and Learning for Online Vectorized HD Map Construction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ROSCOE: A Suite of Metrics for Scoring Step-by-Step Reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ask Me Anything: A simple strategy for prompting language models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Code Translation with Compiler Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hidden Markov Transformer for Simultaneous Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Selection-Inference: Exploiting Large Language Models for Interpretable Logical Reasoning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3 Track 5: Deep Learning and representational learning & Neuroscience and Cognitive Science",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sign and Basis Invariant Networks for Spectral Graph Representation Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ACMP: Allen-Cahn Message Passing with Attractive and Repulsive Forces for Graph Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QuAnt: Quantum Annealing with Learnt Couplings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unmasking the Lottery Ticket Hypothesis: What's Encoded in a Winning Ticket's Mask?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Asymmetric Maximum Margin Bias of Quasi-Homogeneous Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Lie Derivative for Measuring Learned Equivariance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Training language models to summarize narratives improves brain alignment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3 Track 4: General Machine Learning & Unsupervised and Self-supervised learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the duality between contrastive and non-contrastive self-supervised learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Meta-learning via Few-shot Pseudo-supervised Contrastive Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Trade-off between Universality and Label Efficiency of Representations from Contrastive Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-supervised learning with rotation-invariant kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DINO as a von Mises-Fisher mixture model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loss Landscapes are All You Need: Neural Network Generalization Can Be Explained Without the Implicit Bias of Gradient Descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Discrete Multi Marginal Optimal Transport Regularization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparsity-Constrained Optimal Transport",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3 Track 1: Reinforcement Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adversarial Diversity in Hanabi",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Moving Forward by Moving Backward: Embedding Action Impact over Action Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programmatically Grounded, Compositionally Generalizable Robotic Manipulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Sensitivity of Reward Inference to Misspecified Human Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding and Adopting Rational Behavior by Bellman Score Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SMART: Self-supervised Multi-task pretrAining with contRol Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dichotomy of Control: Separating What You Can Control from What You Cannot",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Precise: Adjusting Planning Horizon with Adaptive Subgoal Search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3 Track 2: Deep Learning and representational learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Conditionally Invariant Representation Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image to Sphere: Learning Equivariant Features for Efficient Pose Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Omnigrok: Grokking Beyond Algorithmic Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse MoE as the New Dropout: Scaling Dense and Self-Slimmable Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Rate VAE: Train Once, Get the Full Rate-Distortion Curve",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-lingual Evaluation of Code Generation Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rethinking the Expressive Power of GNNs via Graph Biconnectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hyperbolic Deep Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 3 Track 3: Generative models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Role of ImageNet Classes in Fréchet Inception Distance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Diffusion Bridges on Constrained Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning multi-scale local conditional probability models of images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Image is Worth One Word: Personalizing Text-to-Image Generation using Textual Inversion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rarity Score : A New Metric to Evaluate the Uncommonness of Synthesized Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic training of generative autoencoders using invertible layers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D generation on ImageNet",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4 Track 3: Reinforcement Learning I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Planning Goals for Exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Outcome-directed Reinforcement Learning by Uncertainty \\& Temporal Distance-Aware Curriculum Goal Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pink Noise Is All You Need: Colored Noise Exploration in Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Benchmarking Offline Reinforcement Learning on Real-Robot Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Choreographer: Learning and Adapting Skills in Imagination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A CMDP-within-online framework for Meta-Safe Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Confidence-Conditioned Value Functions for Offline Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extreme Q-Learning: MaxEnt RL without Entropy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4 Track 2: Probabilistic Methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Active Learning in Bayesian Neural Networks with Balanced Entropy Learning Principle",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SAM as an Optimal Relaxation of Bayes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generative Augmented Flow Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Laplace-inspired Distribution on SO(3) for Probabilistic Rotation Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domain-Indexing Variational Bayes: Interpretable Domain Index for Domain Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GRACE-C: Generalized Rate Agnostic Causal Estimation via Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rhino: Deep Causal Temporal Relationship Learning with History-dependent Noise",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4 Track 5: Machine Learning for Sciences & Probabilistic Methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Draft, Sketch, and Prove: Guiding Formal Theorem Provers with Informal Proofs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flow Annealed Importance Sampling Bootstrap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Controllable Adaptive Simulation for Multi-resolution Physics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimax Optimal Kernel Operator Learning via Multilevel Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Lagrangian Schr\\\"{o}dinger Bridge: Diffusion Modeling for Population Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pre-training via Denoising for Molecular Property Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MARS: Meta-learning as Score Matching in the Function Space",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4 Track 1: Unsupervised and Self-supervised learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Minimalistic Unsupervised Representation Learning with the Sparse Manifold Transform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AANG : Automating Auxiliary Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STUNT: Few-shot Tabular Learning with Self-generated Tasks from Unlabeled Tables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Task-customized Masked Autoencoder via Mixture of Cluster-conditional Experts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When Source-Free Domain Adaptation Meets Learning with Noisy Labels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Stable Test-time Adaptation in Dynamic Wild World",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proposal-Contrastive Pretraining for Object Detection from Fewer Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Semantic Segmentation with Self-supervised Object-centric Representations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4 Track 4: Reinforcement Learning II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transformers are Sample-Efficient World Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building a Subspace of Policies for Scalable Continual Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Episodic Control with State Abstraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learnable Behavior Control: Breaking Atari Human World Records via Sample-Efficient Behavior Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Offline RL with No OOD Actions: In-Sample Learning via Implicit Value Regularization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is Conditional Generative Modeling all you need for Decision Making?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RLx2: Training a Sparse Deep Reinforcement Learning Model from Scratch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Effective and Interpretable Human-Agent Collaboration in MOBA Games: A Communication Perspective",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 4 Track 6: Deep Learning and representational learning- Reinforcement Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CUDA: Curriculum of Data Augmentation for Long-tailed Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One-Pixel Shortcut: On the Learning Preference of Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Label Encodings for Deep Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multifactor Sequential Disentanglement via Structured Koopman Autoencoders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Algebraic Perspective on Lipschitz Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Play to Policy: Conditional Behavior Generation from Uncurated Robot Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Git Re-Basin: Merging Models modulo Permutation Symmetries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In-context Reinforcement Learning with Algorithm Distillation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5 Track 4: Applications & Optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Socratic Models: Composing Zero-Shot Multimodal Reasoning with Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clean-image Backdoor: Attacking Multi-label Models with Poisoned Labels Only",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DocPrompting: Generating Code by Retrieving the Docs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "View Synthesis with Sculpted Neural Points",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VA-DepthNet: A Variational Approach to Single Image Depth Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visual Classification via Description from Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mitigating Gradient Bias in Multi-objective Learning: A Provably Convergent Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5 Track 1: Unsupervised and Self-supervised learning & Social Aspects of Machine Learning-",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Progress measures for grokking via mechanistic interpretability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Localized Randomized Smoothing for Collective Robustness Certification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Interpretable Deep Reinforcement Learning with Human-Friendly Prototypes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CLIP-Dissect: Automatic Description of Neuron Representations in Deep Vision Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-based Causal Bayesian Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Corrupted Image Modeling for Self-Supervised Visual Pre-Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SimPer: Simple Self-Supervised Learning of Periodic Targets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simplicial Embeddings in Self-Supervised Learning and Downstream Classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5 Track 5: Deep Learning and representational learning & Reinforcement Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient recurrent architectures through activity sparsity and sparse back-propagation through time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PLOT: Prompt Learning with Optimal Transport for Vision-Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Aligning Model and Macaque Inferior Temporal Cortex Representations Improves Model-to-Human Behavioral Alignment and Adversarial Robustness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implicit regularization in Heavy-ball momentum accelerated stochastic gradient descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Primal-Dual Framework for Transformers and Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning with Logical Constraints but without Shortcut Satisfaction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "No Reason for No Supervision: Improved Generalization in Supervised Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Diverse Cooperative Agents by Learning Incompatible Policies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5 Track 2: Optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DASHA: Distributed Nonconvex Optimization with Communication Compression and Optimal Oracle Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Single-shot General Hyper-parameter Optimization for Federated Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving Constrained Variational Inequalities via a First-order Interior Point-based Method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FedExP: Speeding Up Federated Averaging via Extrapolation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LMC: Fast Training of GNNs via Subgraph Sampling with Provable Convergence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Objective Online Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous PDE Dynamics Forecasting with Implicit Neural Representations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 5 Track 3: Deep Learning and representational learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hungry Hungry Hippos: Towards Language Modeling with State Space Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relative representations enable zero-shot latent space communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ExpressivE: A Spatio-Functional Embedding For Knowledge Graph Completion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distilling Model Failures as Directions in Latent Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph Neural Networks for Link Prediction with Subgraph Sketching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Influence of Learning Rule on Representation Dynamics in Wide Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "REVISITING PRUNING AT INITIALIZATION THROUGH THE LENS OF RAMANUJAN GRAPH",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Closer Look at Model Adaptation using Feature Distortion and Simplicity Bias",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6 Track 4: Applications & Social Aspects of Machine Learning & General Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Binding Language Models in Symbolic Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MeshDiffusion: Score-based Generative 3D Mesh Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Modality Focusing Hypothesis: Towards Understanding Crossmodal Knowledge Distillation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoGT: Automated Graph Transformer Architecture Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Shot Image Restoration Using Denoising Diffusion Null-Space Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LightGCL: Simple Yet Effective Graph Contrastive Learning for Recommendation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Certified Training: Small Boxes are All You Need",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inequality phenomenon in $l_{\\infty}$-adversarial training, and its unrealized threats",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6 Track 1: Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near-optimal Coresets for Robust Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently Computing Nash Equilibria in Adversarial Team Markov Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Efficiency of Score Matching: The View from Isoperimetry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Subquadratic Algorithms for Kernel Matrices via Kernel Density Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Depth Separation with Multilayer Mean-Field Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning with Stochastic Orders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonlinear Reconstruction for Operator Learning of PDEs with Discontinuities",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6 Track 6: Deep Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unsupervised Model Selection for Time Series Anomaly Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Kernel Perspective of Skip Connections in Convolutional Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A framework for benchmarking Class-out-of-distribution detection and its application to ImageNet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Packed Ensembles for efficient uncertainty estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6 Track 2: Infrastructure & Social Aspects of Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DaxBench: Benchmarking Deformable Object Manipulation with Differentiable Physics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Betty: An Automatic Differentiation Library for Multilevel Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WikiWhy: Answering and Explaining Cause-and-Effect Questions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MEDFAIR: Benchmarking Fairness for Medical Imaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Confidential-PROFITT: Confidential PROof of FaIr Training of Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Disparate Impact in Differential Privacy from Gradient Misalignment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6 Track 5: Applications- & Deep Learning and representational learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Language Modelling with Pixels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parametrizing Product Shape Manifolds by Composite Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ImageNet-X: Understanding Model Mistakes with Factor of Variation Annotations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Continuity Matters: Improving Sequence Modeling with Lipschitz Regularizer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dual Algorithmic Reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DIFFormer: Scalable (Graph) Transformers Induced by Energy Constrained Diffusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Warping the Space: Weight Space Rotation for Class-Incremental Few-Shot Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Last Layer Re-Training is Sufficient for Robustness to Spurious Correlations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral 6 Track 3: Deep Learning and representational learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Agree to Disagree: Diversity through Disagreement for Better Transferability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What learning algorithm is in-context learning? Investigations with linear models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Addressing Parameter Choice Issues in Unsupervised Domain Adaptation by Aggregation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Encoding Recurrence into Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal Few-shot Learning of Dense Prediction Tasks with Visual Token Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simplified State Space Layers for Sequence Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relational Attention: Generalizing Transformers for Graph-Structured Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Mixture-of-Experts are Domain Generalizable Learners",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbicxigfg": "182/8656",
+  "Dblpdfxbcci": "35/1228",
+  "Dblpfbxhbbh": "51/7117",
+  "Dblphxdilekzhakkanitur": "h/DilekZHakkaniTur"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "year": 2015,
+ "source": "https://iclr.cc/archive/www/2015.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Oral session, May 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Artificial Tasks for Artificial Intelligence",
+     "authors": [
+      "Antoine Bordes {Antoine Bordes Dblpejxefhc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Word Representations via Gaussian Embedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Captioning with Multimodal Recurrent Neural Networks (m-RNN)",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Deep Reinforcement Learning",
+     "authors": [
+      "David Silver {David Silver Dblpdexdgab}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Structured Output Learning for Unconstrained Text Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Convolutional Nets With fbfft: A GPU Performance Evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral session, May 8",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Beyond Representation Learning",
+     "authors": [
+      "Terrence Sejnowski {Terrence Sejnowski Dblpdiaxjcdj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Reweighted Wake-Sleep",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The local low-dimensionality of natural images",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Learning Latent Programs for Question Answering",
+     "authors": [
+      "Percy Liang {Percy Liang Dblpaexbhab}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Memory Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Object detectors emerge in Deep Scene CNNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Qualitatively characterizing neural network optimization problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral session, May 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Algorithms that Learn to Think on their Feet",
+     "authors": [
+      "Hal Daumé III {Hal Daumé III Dblphhxcifg}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ICLR/AISTATS oral session, May 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Ebb and Flow of Deep Learning: a Theory of Local Learning",
+     "authors": [
+      "Pierre Baldi {Pierre Baldi Dblpfexbfge}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexbhab": "04/1701",
+  "Dblpdexdgab": "34/3601",
+  "Dblpdiaxjcdj": "380/9239",
+  "Dblpejxefhc": "49/4572",
+  "Dblpfexbfge": "54/1564",
+  "Dblphhxcifg": "77/2856"
+ }
+}

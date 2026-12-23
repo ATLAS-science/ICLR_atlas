@@ -1,0 +1,187 @@
+{
+ "year": 2017,
+ "source": "https://iclr.cc/archive/www/doku.php%3Fid=iclr2017:schedule.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Morning session, April 24",
+   "chairs": [
+    "Dhruv Batra {Dhruv Batra Dblpghxgfig}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Elucidating and testing hierarchical sensory models through synthesis",
+     "authors": [
+      "Eero Simoncelli {Eero P. Simoncelli Dblpdaxfgae}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-end Optimized Image Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Amortised MAP Inference for Image Super-resolution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Afternoon session, April 24",
+   "chairs": [
+    "Joan Bruna {Joan Bruna Dblpeexihhg}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "What can deep learning learn from linear regression?",
+     "authors": [
+      "Benjamin Recht {Benjamin Recht Dblprxbenrecht}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding deep learning requires rethinking generalization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Large-Batch Training for Deep Learning: Generalization Gap and Sharp Minima",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Principled Methods for Training Generative Adversarial Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Morning session, April 25",
+   "chairs": [
+    "Tara Sainath {Tara Sainath Dblpeafxcccb}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "High-dimensional feature selection in precision medicine",
+     "authors": [
+      "Chloé-Agathe Azencott {Chloé-Agathe Azencott Dblpfgxiaja}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Graphical State Transitions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Afternoon session, April 25",
+   "chairs": [
+    "Raia Hadsell {Raia Hadsell Dblpjixfbdg}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Learning by Local Entropy Maximization: the effective landscape of neural networks learning algorithms",
+     "authors": [
+      "Riccardo Zecchina {Riccardo Zecchina Dblpabxcegd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Act by Predicting the Future",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning with Unsupervised Auxiliary Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Q-Prop: Sample-Efficient Policy Gradient with An Off-Policy Critic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Morning session, April 26",
+   "chairs": [
+    "Slav Petrov {Slav Petrov Dblpbixfjag}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Moving Beyond Supervised Realm",
+     "authors": [
+      "Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning End-to-End Goal-Oriented Dialog",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Agent Cooperation and the Emergence of (Natural) Language",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Afternoon session, April 26",
+   "chairs": [
+    "Navdeep Jaitly {Navdeep Jaitly Dblpaexgbdh}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "New Directions For Recurrent Neural Networks",
+     "authors": [
+      "Alex Graves {Alex Graves Dblpfhxfbhh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Making Neural Programming Architectures Generalize via Recursion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Architecture Search with Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization as a Model for Few-Shot Learning",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxcegd": "01/2463",
+  "Dblpaexgbdh": "04/6137",
+  "Dblpbixfjag": "18/5906",
+  "Dblpbxreginabarzilay": "b/ReginaBarzilay",
+  "Dblpdaxfgae": "30/5604",
+  "Dblpeafxcccb": "405/2221",
+  "Dblpeexihhg": "44/8776",
+  "Dblpfgxiaja": "56/8090",
+  "Dblpfhxfbhh": "57/5177",
+  "Dblpghxgfig": "67/6586",
+  "Dblpjixfbdg": "98/5136",
+  "Dblprxbenrecht": "r/BenRecht"
+ }
+}

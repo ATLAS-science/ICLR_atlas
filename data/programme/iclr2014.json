@@ -1,0 +1,158 @@
+{
+ "year": 2014,
+ "source": "https://iclr.cc/archive/2014/old-site/program-details/conference-program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Oral session, April 14",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Myths of Representation Learning",
+     "authors": [
+      "Rich Sutton {Richard S. Sutton Dblpeixgaha}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Simple Model for Learning Multilingual Compositional Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Shot Learning by Convex Combination of Semantic Embeddings",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Speech Representations: Knowledge or Data?",
+     "authors": [
+      "Hynek Hermansky {Hynek Hermansky Dblphaxbfi}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Exact solutions to the nonlinear dynamics of learning in deep linear neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting Natural Gradient for Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unit Tests for Stochastic Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral session, April 15",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Symmetry-Based Learning",
+     "authors": [
+      "Pedro Domingos {Pedro Domingos Dblpcfjxjjcc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Auto-Encoding Variational Bayes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Group-sparse Embeddings in Collective Matrix Factorization",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Learning Visual Representations at Scale",
+     "authors": [
+      "Vincent Vanhoucke {Vincent Vanhoucke Dblpgjxhbfh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Relaxations for inference in restricted Boltzmann machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Semantic Script Knowledge with Event Embeddings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Feature Learning by Deep Sparse Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-End Text Recognition with Hybrid HMM Maxout Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral session, April 16",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "OverFeat: Integrated Recognition, Localization and Detection using Convolutional Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-digit Number Recognition from Street View Imagery using Deep Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequentially Generated Instance-Dependent Image Representations for Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learned versus Hand-Designed Feature Representations for 3d Agglomeration",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Representing Relations",
+     "authors": [
+      "Roland Memisevic {Roland Memisevic Dblpjixefai}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Spectral Networks and Locally Connected Networks on Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse similarity-preserving hashing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Transformations for Classification Forests",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcfjxjjcc": "259/9922",
+  "Dblpeixgaha": "48/6070",
+  "Dblpgjxhbfh": "69/7157",
+  "Dblphaxbfi": "70/158",
+  "Dblpjixefai": "98/4508"
+ }
+}
