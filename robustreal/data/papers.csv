@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,On the Benefits of Defining Vicinal Distributions in Latent Space,Puneet Mangla; Vedant Singh; Shreyas Jayant Havaldar; Vineeth Balasubramanian,,,robustreal2021.txt
+1,2021,paper,Neural Lower Bounds for Verification,Florian Jaeckle; M. Pawan Kumar,,,robustreal2021.txt
+1,2021,paper,Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks,Curtis G. Northcutt; Anish Athalye; Jonas Mueller,,,robustreal2021.txt
+1,2021,paper,A Causal Lens for Controllable Text Generation,Zhiting Hu; Li Erran Li,,,robustreal2021.txt
+1,2021,paper,On Calibration and Out-of-Domain Generalization,Yoav Wald; Amir Feder; Daniel Greenfeld; Uri Shalit,,,robustreal2021.txt
+1,2021,session,Talks and panels,,,,robustreal2021.txt
+1,2021,talk,AI in the Open World: Discovering Blind Spots of AI,Ece Kamar,Talks and panels,,robustreal2021.txt
+1,2021,talk,Panda v. Gibbon: Legal Liability for Adversarial ML Attacks,Kendra Albert,Talks and panels,,robustreal2021.txt
+1,2021,talk,Self-training Algorithms and Analyses for Unsupervised Domain Adaptation,Percy Liang,Talks and panels,,robustreal2021.txt
+1,2021,talk,Talk,Ruoxi Jia,Talks and panels,,robustreal2021.txt
+1,2021,talk,Secure Learning in Adversarial Environments with Knowledge Inference,Bo Li,Talks and panels,,robustreal2021.txt
+1,2021,session,Organizers,,,,robustreal2021.txt
+1,2021,talk,Organizing committee,Di Jin (organizer); Eric Wong (organizer); Yonatan Belinkov (organizer); Kai-Wei Chang (organizer); Zhijing Jin (organizer); Yanjun Qi (organizer); Aditi Raghunathan (organizer); Tristan Naumann (organizer); Mohit Bansal (organizer),Organizers,,robustreal2021.txt

@@ -32,7 +32,7 @@ eml	EML	Embodied Multimodal Learning	robots that see, hear and touch
 mlpcp	MLPCP	Machine Learning for Preventing and Combating Pandemics	learning against epidemics
 neucair	NeuCAIR	Neural Conversational AI: Bridging the Gap Between Research and Real World	programs that hold a conversation
 rai	RAI	Responsible AI	fair and careful use of learned programs
-robustml	RobustML	Robust and Reliable Machine Learning in the Real World	programs that do not break when the world changes
+robustreal	RobustML	Robust and Reliable Machine Learning in the Real World	programs that do not break when the world changes
 s2dolad	S2D-OLAD	From Shallow to Deep: Overcoming Limited and Adverse Data	learning from few or bad data
 sedl	SEDL	Science and Engineering of Deep Learning	why networks work and how to build them properly
 aisecure	Security & Safety in ML	Security and Safety in Machine Learning Systems	attacks on learned programs and defences
