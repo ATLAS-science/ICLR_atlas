@@ -67,7 +67,6 @@ trustlimited	Trustworthy ML, limited data	Pitfalls of Limited Data and Computati
 rrl	RRL	Reincarnating Reinforcement Learning	learners that start from an older learner and not from zero
 sr4ad	SR4AD	Scene Representations for Autonomous Driving	how a self-driving car describes the road to itself
 tsrl4h	TSRL4H	Time Series Representation Learning for Health	describing records of a patient over time
-tml4h	TML4H	Trustworthy Machine Learning for Healthcare	medical programs that can be trusted
 rtml	RTML	Trustworthy and Reliable Large-Scale Machine Learning Models	big models that can be trusted
 domaingen	Domain Generalization	What do we need for successful domain generalization?	models that work on data of a new kind
 ai4diffeq	AI4DiffEqtnsInSci	AI4DifferentialEquations in Science	solving the equations of nature with networks
