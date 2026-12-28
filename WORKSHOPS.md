@@ -118,7 +118,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [SynthData](https://atlas-science.github.io/ICLR_atlas/syndataaccess/) | Will Synthetic Data Finally Solve the Data Access Problem? | 2025 | 45 |
 | [Synthetic Data Generation](https://atlas-science.github.io/ICLR_atlas/syndatagen/) | Synthetic Data Generation: Quality, Privacy, Bias | 2021 | 7 |
 | [TARL](https://atlas-science.github.io/ICLR_atlas/tarl/) | Task-Agnostic Reinforcement Learning | 2019 | 24 |
-| [TML4H](https://atlas-science.github.io/ICLR_atlas/tml4h/) | Trustworthy Machine Learning for Healthcare | 2023 | 18 |
 | [TrustML](https://atlas-science.github.io/ICLR_atlas/ttml/) | Towards Trustworthy ML: Rethinking Security and Privacy for ML | 2020 | 16 |
 | [Trustworthy AI](https://atlas-science.github.io/ICLR_atlas/trustworthyai/) | Principled Design for Trustworthy AI: Interpretability, Robustness, and Safety Across Modalities | 2026 | 144 |
 | [Trustworthy ML, limited data](https://atlas-science.github.io/ICLR_atlas/trustlimited/) | Pitfalls of Limited Data and Computation for Trustworthy ML | 2023 | 44 |

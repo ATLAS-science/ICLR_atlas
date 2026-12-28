@@ -24,7 +24,7 @@ Every ICLR from the first one in 2013 to 2026. The exact numbers of the current 
 - **Journal papers**: papers of journals that were shown at the conference (since 2023). They have a label and are counted
   apart from the papers.
 - **Programmes**: oral sessions, session chairs, invited talks and panels.
-- **Workshops**: 128 workshops that were held only together with ICLR. Each has its own organizers and its own map; the list
+- **Workshops**: 127 workshops that were held only together with ICLR. Each has its own organizers and its own map; the list
   is in [WORKSHOPS.md](WORKSHOPS.md). 33 more met also with other conferences: they are in
   [ML-Workshops_atlas](https://github.com/ATLAS-science/ML-Workshops_atlas).
 
